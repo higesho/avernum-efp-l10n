@@ -1,0 +1,21 @@
+{
+ "0": "Ihr habt ein verlassenes Lager gefunden. Überall liegen Vorräte herum, aber niemand ist zu sehen.",
+ "1": "Neben der Feuerstelle liegen ein paar abgewetzte Rucksäcke. Sie sehen nicht leer aus.",
+ "6": "In einem Lederrucksack steckt eine Kürbisflasche, gefüllt mit einer schwarzen, zähen Masse. Ihr nehmt sie mit. Sonst findet ihr nur schimmeligen Trockenfisch und ein paar grobe Steinmesser. Nichts, was sich mitzunehmen lohnt. ",
+ "7": "Als ihr die Höhle gerade verlassen wollt, stellt ihr fest, dass die Besitzer des Lagers zurückgekehrt sind. Es sind bewaffnete, dreckige Briganten, und sie dulden niemanden, der sich an dem bedient, was sie sich so mühsam zusammengestohlen haben. Auf euer Eindringen reagieren sie mit größter Gewalt.",
+ "12": "Vor nicht allzu langer Zeit hat hier eine große Gruppe von Menschen oder menschenähnlichen Wesen gelagert. Jetzt sind nur noch ein verstreutes Lagerfeuer und ein zerbrochenes Messer übrig.",
+ "18": "Ihr stoßt auf eine Gruppe Avernianer-Soldaten. Verstohlen schleichen sie von einer Tropfsteingruppe zur nächsten und versuchen, den Slithzerikai und den Nepharim-Plünderern aus dem Weg zu gehen. Sie sehen aus, als hätten sie in letzter Zeit schwere Kämpfe hinter sich.",
+ "19": "Misstrauisch mustern sie euch im Vorbeigehen. Einer von ihnen sagt: „Wenn ihr nach Westen wollt, seid vorsichtig. Dort draußen treiben sich Slith herum, und die sind zähe Gegner.“ Dann stapfen sie weiter und suchen sich einen sicheren Lagerplatz.",
+ "20": "Eine kleine Quelle, ein angenehmer Kontrast zum kahlen Fels der Umgebung. Das abfließende Wasser bildet einen kleinen Bach, der nach Süden zum Fluss hinunterläuft.",
+ "21": "Ihr trinkt einen Schluck und wendet euch ab. Dabei bemerkt ihr, dass ihr nicht allein seid. Ihr habt an der Tränke von irgendetwas getrunken.",
+ "32": "Rüstungsfetzen und zerbrochene Waffen deuten darauf hin, dass hier ein Kampf oder Hinterhalt stattgefunden hat. Die Blutspuren auf dem Boden sind noch frisch, denn hier unten gibt es keinen Regen, der sie wegspülen könnte. Wer gegen wen gekämpft hat, wisst ihr nicht.",
+ "38": "Ihr steht auf einem sumpfigen Vorsprung mitten in einem großen, stehenden Tümpel. Der Gestank ist furchtbar. Ihr entdeckt ein kleines Büschel leuchtend grünes Moos. Einige Büschel sind noch ganz frisch, und ihr erkennt darin eine Sorte, die für Heiltränke verwendet wird.",
+ "40": "Ihr steht auf einem sumpfigen Vorsprung mitten in einem großen, stehenden Tümpel. Der Gestank ist furchtbar. Ihr entdeckt ein kleines Büschel leuchtend grünes Moos. Leider wisst ihr nicht genug über die Höhlenkunde, um es zu erkennen.",
+ "44": "Ihr steht auf dem sumpfigen Vorsprung. Hier wachsen noch immer Heilkräuter, aber keines sieht frisch aus. Vielleicht sind sie später nützlicher.",
+ "50": "Hier steht eine Gruppe Nepharim-Wachen. Nepharim sind eine andere Art von Nephilim: größer, unfruchtbar und weit gewalttätiger. Sobald sie euch sehen, greifen sie an.",
+ "54": "Nördlich des Sees führt ein Tunnel in die Felswand. Am Eingang brennen Lagerfeuer, und Rauch steigt in die reglose Luft der Höhle.",
+ "55": "Zwei Gruppen Nepharim-Wachposten lagern unweit des Eingangs. Nepharim sind weit gefährlicher als Nephilim, und wenn ihr es einrichten könnt, ist es vielleicht klug, ihnen aus dem Weg zu gehen.",
+ "_voices": {
+  "Avernite soldiers": "ihr to the party; wary, curt"
+ }
+}

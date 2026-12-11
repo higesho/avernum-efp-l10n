@@ -1,0 +1,30 @@
+{
+ "0": "Im südlichen Teil dieser trümmerübersäten Höhle findet ihr die Überreste eines uralten Steinkreises. Ihr steht zwischen den Steinen, doppelt so hoch wie ihr selbst und so alt, dass sie von Stalagmiten und Kalkablagerungen überzogen sind, und könnt nicht anders, als euch zu fragen, wer sie errichtet hat.",
+ "2": "Hier sitzt eine große Schar zerlumpter, schwer bewaffneter Männer und Frauen um ein Feuer aus Höhlenholz. In dieser Höhle ist es sehr neblig, deshalb könnt ihr ziemlich nah herankommen, ohne dass sie euch bemerken.",
+ "3": "Ihr versucht, ihrem Gespräch zu lauschen, aber der Schall trägt sehr schlecht. Ihr wisst nicht, wer sie sind oder was sie hier tun.",
+ "6": "Ein kleiner Tunnel führt in die Höhlenwand. Ihr lauscht, schnüffelt und starrt angestrengt hinein und setzt alle Tricks eines Abenteurers ein, um herauszufinden, was drinnen ist. Ihr entdeckt keine Hinweise.",
+ "8": "Ihr nähert euch mit eingesteckten Waffen und offenen Händen. Sie wirken sehr erleichtert, als sie sehen, dass ihr keine Banditen seid. Es ist eine Gruppe von Händlern auf dem Weg nach Süden zur Großen Höhle.",
+ "9": "Ihr Anführer erzählt euch, dass sie Vorräte durch diese gefährlichen Höhlen von der Großen Höhle zum Abgrund und zurück bringen. Im Westen liegt der Abgrund, wohin Avernum alle seine Verbrecher und gefährlichen Elemente abschiebt.",
+ "10": "Ihr verbringt einen langen Abend damit, mit den Händlern allerlei Getränke zu kippen. Dann heben sie ihre schweren Säcke auf und ziehen vorsichtig nach Südosten weiter.",
+ "12": "Die Höhle ist voller Dreck und Unrat aller Art. Das Einzige von Interesse ist ein polierter Hartholzbogen, dick mit Rost und Schleim überkrustet. Erstaunlicherweise könnte er trotz der Jahre der Vernachlässigung nach einer gründlichen Reinigung wieder brauchbar sein.",
+ "13": "Ihr stürmt aus dem Nebel hervor und greift an. Die Wachen ziehen ihre Waffen. Erst als ihr näher kommt und ihre Packen seht, erkennt ihr, dass es Händler sind! Ihr greift eine Gruppe freundlicher Reisender an.",
+ "14": "Ihr bleibt abrupt stehen und kehrt um, denn ihr wollt kein Leben als Banditen beginnen. Die Wachen beschließen glücklicherweise, euch nicht zu verfolgen. Nach ein paar Minuten schleicht ihr zurück und stellt fest, dass die Karawane im Nebel verschwunden ist.",
+ "15": "Die Händler sind tot. Der eine oder andere mag im Durcheinander entkommen sein, aber ihr bezweifelt es. Gierig reißt ihr ihre Säcke auf und findet eine große Auswahl nützlicher Waren. Ihr füllt eure Rucksäcke mit so vielen Vorräten, wie hineinpassen.",
+ "18": "Die Höhle ist leer. Ihr findet nur ein paar Anzeichen dafür, dass vor etlichen Jahren einige Echsen hier gelebt haben.",
+ "20": "Ihr nähert euch mit eingesteckten Waffen und offenen Händen.  Als sie euch sehen, grinsen sie. Einer von ihnen brüllt: „Seht mal! Reiche Reisende! Packt sie!“ Die Banditen ziehen ihre Waffen und greifen an.",
+ "21": "Ihr stürmt aus dem Nebel hervor und greift die Lagernden an. Sie sind gut bewaffnet, und ihre Waffen und Rüstungen tragen Spuren jüngster Kämpfe. Avernianische Soldaten sind sie jedoch eindeutig nicht.",
+ "22": "Im Lager findet ihr mehrere Säcke voller Beute, teils noch mit dem Blut der früheren Besitzer befleckt. Die Leute hier waren Banditen (und erfolgreiche), bis sie euch begegnet sind.",
+ "23": "Ihr füllt eure Rucksäcke mit Vorräten und Münzen, dem Lohn für eure tapfere Arbeit.",
+ "24": "Als ihr die Höhle verlasst, kehrt ihr Besitzer mit seinem Gefolge zurück. Er scheint sich zu freuen, euch zu sehen, aber nicht auf eine Weise, die euch gefällt.",
+ "26": "Zum Glück kommt euch eure beträchtliche Höhlenkunde zugute. Auf dem Rückweg findet ihr einige wertvolle alchemistische Kräuter.",
+ "30": "Die Höhle ist beinahe völlig leer. Ihr findet nur ein paar merkwürdig riechende Stofffetzen, zerfallende Knochen und ein schmutziges, zerrissenes Lederwams. Alles wertlos.",
+ "32": "Angewidert betrachtet ihr die Schleimlachen und die faulende Vegetation, die sich am Rand dieses Tümpels türmen. Es stinkt fürchterlich. Dann beginnt sich der Unrat zu bewegen, anfangs langsam, dann viel schneller.",
+ "35": "Ihr steht am Rand eines alten Steinbruchs. Viele Tonnen Kalkstein und Granit wurden hier abgebaut und nach Süden geschafft. Der Stein aus dieser Grube muss für den Bau der vielen Forts und Städte der Großen Höhle verwendet worden sein.",
+ "38": "Eine große Schar wandelnder Toter irrt durch dieses Ödland. Es sind sehr viele. Sie schlurfen ziellos hin und her und geben ihre seltsamen Stöhnlaute von sich. Sie scheinen euch nicht zu bemerken (und sonst auch kaum etwas).",
+ "39": "Solche Gruppen können harmlos wirken, bis sie versehentlich in eine menschliche Siedlung stolpern, und dann gibt es ein Blutbad. Irgendjemand Mutiges sollte die Höhlen wohl von diesen Schrecken befreien.",
+ "42": "Vertrocknete Reste von Unholden und Zombies übersäen den Boden um euch. Es ist völlig widerlich. Ihr säubert eure Waffen und seid zutiefst zufrieden mit der Wärme einer wichtigen, gut erledigten Arbeit.",
+ "_voices": {
+  "Bandit": "ihr to the party (rough, mocking)",
+  "Merchant leader": "reported speech only"
+ }
+}

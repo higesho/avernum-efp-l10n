@@ -1,0 +1,30 @@
+{
+ "0": "Der Anführer dieses Außenpostens wurde vernichtet, ebenso die meisten seiner Verbündeten. Das ist ein gewaltiger Rückschlag für die nördlichen Stämme, die gegen Avernum kämpfen.",
+ "1": "Ein Goblin-Schamane steht aufrecht (nun ja, so aufrecht wie möglich) vor diesem dunklen, befleckten Altar. Er wankt unter dem Gewicht all der Trophäen und geschnitzten Fetische, die er trägt.",
+ "2": "Er zeigt von seinem Podest auf euch herab. „Ihr Menschen, so überheblich! Denkt immer, Goblins töten ist leicht! Nun, Schamane Dorva sagt, ist Ende für euch! Wir kämpfen mit Nephilim, und die groß!“",
+ "3": "Die Nephilim-Krieger hinter ihm knurren wild. Dann greifen alle an.",
+ "4": "Hinthek",
+ "5": "Ihr trefft einen Menschen in zerlumpter Rüstung. Er ist offensichtlich unterernährt, und auch ihn haben die Goblins geschlagen.",
+ "6": "Er freut sich, wenig überraschend, riesig, euch zu sehen. „Eine Rettung! Endlich! Ich bin Hinthek. Ist es sicher zu fliehen?“",
+ "7": "Hinthek versteckt sich immer noch in der Zelle. Er scheint verzweifelt fliehen zu wollen. „Ist es schon sicher rauszugehen?“",
+ "8": "„Was machst du hier?“",
+ "9": "„Ich gehörte zu einer Gruppe, die diese Höhlen überfallen hat. Wir dachten, sie wüssten nicht, dass wir kommen, aber sie müssen uns gesehen haben, denn sie haben uns erwischt, als wir die Haupthöhle betraten. Ich weiß nicht, was aus den anderen wurde.“",
+ "10": "„Wo ist die Haupthöhle?“",
+ "11": "„Ich weiß nicht genau, wo sie von hier aus ist. Ich weiß, dass sie gleich hinter dem Eingang liegt. In der Mitte ist eine Quelle mit einem Becken. Da ihr hier seid, müsst ihr sie gesehen haben.“",
+ "12": "„Wer hat dich angegriffen?“",
+ "13": "„Goblins. Nephilim. Sogar ein Schamane. Ich bin geflohen, als einer der anderen einen Flammenblitz in die Brust bekam.“",
+ "14": "„Wie viele waren in deiner Gruppe?“",
+ "15": "„Wir waren zehn. Etliche starben im Hinterhalt. Andere versteckten sich in den Tunneln. Dieser Ort ist voller verborgener Gänge. Zwei von uns wurden gefangen genommen. Nur ich habe überlebt.“",
+ "16": "„Verborgene Gänge?“",
+ "17": "„Die Goblins haben ein paar versteckte Türen gebaut. Sucht nach seltsam gefärbten Stellen an den Wänden. Dann drückt dagegen ...“",
+ "18": "„Nun, du bist frei.“",
+ "19": "„Danke! Eure Hilfe vergesse ich nie!“ Er überlegt. „Wisst ihr, ich habe gehört, wie einer von ihnen etwas von einem Schamanen in einem der hinteren Räume erzählt hat, und von einem Schlüssel, den er bewacht. Dachte nur, das wollt ihr wissen.“",
+ "20": "Er flieht aus der Zelle und rennt, so schnell er kann, zum Ausgang. Damit habt ihr eure gute Tat für heute getan.",
+ "21": "„Da draußen ist es immer noch gefährlich. Bleib lieber vorerst hier.“",
+ "22": "„Klar. Viel Glück beim Töten dieser Goblins.“ Er überlegt. „Wisst ihr, ich habe gehört, wie einer von ihnen etwas von einem Schamanen in einem der hinteren Räume erzählt hat, und von einem Schlüssel, den er bewacht. Dachte nur, das wollt ihr wissen.“",
+ "23": "Er versteckt sich hinter ein paar Trümmern in der Ecke.",
+ "_voices": {
+  "Hinthek": "ihr to the party; desperate, grateful, rough raider. Party → him: du",
+  "Schamane Dorva": "broken German, ihr to the party, hostile"
+ }
+}

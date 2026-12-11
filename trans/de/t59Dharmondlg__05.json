@@ -1,0 +1,11 @@
+{
+ "224": "Mentta",
+ "225": "Eine Frau mit einem großen Speer steht an der Tür. Ihr scheint sie überhaupt nicht zu beeindrucken.",
+ "226": "„Was ist da hinten?“",
+ "227": "„Das Gefängnis von Dharmon. Da wollt ihr nicht hin. Wir sorgen dafür, dass jeder in unseren Zellen bereut, was er getan hat.“",
+ "228": "„Dürfen wir zu Besuch rein?“",
+ "229": "„Nein. Nur Soldaten aus Dharmon dürfen hinein. Verschwindet.“",
+ "_voices": {
+  "guard (Dharmon prison door)": "ihr to the party; curt, unimpressed. Party -> her: no direct address"
+ }
+}

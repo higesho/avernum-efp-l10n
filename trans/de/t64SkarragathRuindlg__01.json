@@ -1,0 +1,26 @@
+{
+ "0": "Nizzrek",
+ "1": "Ein winziger Imp sitzt auf dem riesigen Thron. Er wirft müßig kleine Flammenbälle von einer Klaue in die andere.",
+ "2": "Als er euch sieht, kreischt er vor Lachen, völlig unbekümmert um die eigene Sicherheit. „Lord Nizzrek! Nizzrek ich bin! Ist jetzt meine Festung! Festung von Nizzrek für immer!“",
+ "3": "Nizzrek sitzt auf dem Thron und kichert. „Ihr jetzt in Festung Nizzrek! Fort Nizzrek! Immer gewusst, ich noch mal was werden!“",
+ "4": "„Was bist du? Warum bist du hier?“",
+ "5": "Er quiekt vor Freude. „Ich wurde hiergelassen, um euch eine kleine Nachricht zu überbringen. Nur eine kleeeine Nachricht! Hihiii!“ Er grinst und zeigt viele winzige, rote, messerscharfe Zähne.",
+ "6": "„Dann heraus damit.“ ",
+ "7": "„Der mächtige Grah-Hoth lädt euch höflichst ein, ihn in seinem neuen Fort zu besuchen!“",
+ "8": "„Das tut er? Warum?“",
+ "9": "„Damit er euch einfrieren kann.“",
+ "10": "„Warum sollte er das tun?“",
+ "11": "„Damit er euch den vollen tausend Qualen der Verdammten unterwerfen kann, eine nach der anderen. Ihr werdet darum betteln, ganz Avernum verraten zu dürfen, nur um einen Augenblick Linderung von eurem Leiden zu erhalten.“",
+ "12": "„Wo ist sein neues Fort?“",
+ "13": "Er wälzt sich auf dem Thron, zuckend vor Aufregung und Belustigung. „Nordwesten. Jenseits des Lavasees! Er ruft euch dorthin, zu fairem Kampf! Ihr geht besser, sonst seid ihr verloren!“",
+ "14": "„Grah-Hoth ist es, der verloren ist.“",
+ "15": "Der Imp kreischt, ein abscheulich durchdringendes Geräusch, das zugleich schmerzt und verstört. „Nein, neeein. Er wird euch alle töten! Euch alle! Er wird seine Rache haben. Er wird euch einfrieren, wo ihr steht, und wir werden euch jahrelang quälen.“",
+ "16": "„Ihr werdet alle sterben, und langsam sterben.“",
+ "17": "„Wir werden ihn töten, so wie wir gleich dich töten.“",
+ "18": "„Und er wird euren Klingen entgehen, so wie ich gleich.“ Er lacht wieder und verschwindet. Nur seine Stimme bleibt in der Luft, und das nur für einen Moment. „Bald beginnt eure Qual!“",
+ "19": "„Dein Spott reicht uns.“ (Ihr geht davon.)",
+ "20": "Ihr wendet euch ab. Der Imp lacht höhnisch, während ihr geht.",
+ "_voices": {
+  "Nizzrek": "ihr to the party; gleeful imp, slightly broken German in his boasting. Party -> him: du"
+ }
+}

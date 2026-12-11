@@ -1,0 +1,25 @@
+{
+ "0": "Dieser verborgene Gang wurde lange nicht betreten. Eine dicke Staubschicht bedeckt alles. Merkwürdig. Ein Stück des Bodens direkt vor euch ist leicht erhöht.",
+ "1": "(Der Gang vor euch ist durch eine Falle versperrt. Wähle sie aus, um zu versuchen, sie zu entschärfen.)",
+ "2": "Die Kunde von euren zahlreichen aufregenden und heldenhaften Taten hat sich herumgesprochen. Als die Bewohner von Silvar euch erkennen, veranstalten sie spontan eine kurze Parade zu euren Ehren.",
+ "6": "In der Kiste findet ihr ein sehr schönes Kurzschwert, bedeckt von einer dünnen Schicht Schutzöl.",
+ "12": "In einem Buch steckt ein zerfleddertes Blatt Papier, eindeutig schon sehr alt. Es trägt eigentümliche Symbole.",
+ "18": "Vor euch zeichnen sich Gestalten ab, die in den allgegenwärtigen Schatten lauern. Ihr versucht, unbemerkt zurückzuweichen, doch sie wittern euch. Es sind Goblin-Späher!",
+ "19": "Die Goblins waren auf der Oberfläche eine gewöhnliche Plage, bis das Imperium begann, sie auszurotten. Die meisten wurden getötet, aber eine große Zahl von ihnen wurde nach Avernum abgeschoben. Hier haben sie sich wie verrückt vermehrt. Jetzt sind sie euer Problem.",
+ "24": "In der Mitte dieser Stadt liegt ein kleiner, eigentümlicher Park. Mehrere Bäume Avernums, halb Holz, halb Pilz, umgeben einen kleinen Teich. Es gibt weder Seerosenblätter noch Enten. Dafür gibt es jede Menge Flechten, und winzige Echsen tollen herum.",
+ "25": "Seltsam. Ihr hört jemanden in der Nähe summen, doch das Geräusch scheint von keinem der Stadtbewohner zu kommen.",
+ "30": "„Ausgezeichnet. Danke für eure Hilfe. Als Lohn für eure Dienste hier 100 Gold.“ Er bezahlt euch und gibt euch außerdem eine Runde Pilzbier aus. „Hoffentlich habe ich dort eines Tages ein Erholungsheim, das allen Avernianern teure Dienste anbietet.“",
+ "31": "Ihr ladet ihn ein, sich euch anzuschließen.",
+ "34": "Ihr betretet eine der Städte Avernums. Nun ja, man nennt sie dort eine Stadt. Nach den Maßstäben des Imperiums ist es eine jämmerliche Ansammlung verfallender Steinhütten am Ufer eines schwarzen, eisigen Flusses. Das schwache grüne Leuchten des Leuchtmooses über euch verleiht allem ein unheimliches Aussehen.",
+ "35": "Als ihr eintretet, murmelt eine der Wachen: „Willkommen in Silvar, Neuankömmlinge. Fremde sind hier willkommen, wenn sie sich benehmen.“ Sie winken euch durch.",
+ "39": "Am Südende dieses Weges hängt ein Brett aus Höhlenholz an zwei Pfosten. Mehrere Papyrusbögen sind daran festgeheftet. Das muss ein Aushang für Aufträge sein, wo Hilfesuchende Gesuche anschlagen können.",
+ "40": "(Wähle den Aushang aus, um ihn zu lesen und zu sehen, welche Aufträge es gibt.)",
+ "43": "Ihr betretet die Tunnel unter Silvar. Arbeiter haben sich abgemüht, sich nach Süden zum Wasser vorzugraben, um den Abfall und den Müll der Menschen oben endlich abzuleiten.",
+ "44": "Von den Arbeitern ist allerdings keiner zu sehen. Die Tunnel sind verlassen. Es herrscht eine unheimliche Stille. Auf dem Boden fällt euch eine kleine Pfütze aus grünem, zähem Schleim auf. Sie ist unangenehm frisch.",
+ "47": "Als ihr durch diese Tür geht, stellen sich euch sofort die Haare auf. In der Nähe wirkt mächtige Magie. Im Nordosten seht ihr einen steinernen Pylon. Kleine Machtstöße sind schwach um ihn herum zu erkennen.",
+ "48": "Seltsamerweise spürt ihr einen starken Drang, hinzugehen und den Pylon zu berühren. Natürlich könnte das auch nur ein raffinierter magischer Trick sein, der euch einen qualmenden Stumpf hinterlässt, wo einmal ein Arm war.",
+ "_voices": {
+  "Gary": "ihr to the party (id 30); see t0Silvardlg",
+  "Silvar guard": "ihr to the party; curt, plural they"
+ }
+}

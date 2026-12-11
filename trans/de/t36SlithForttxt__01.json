@@ -1,0 +1,17 @@
+{
+ "0": "Ihr steht unmittelbar vor einem großen Steinfort, das von einer starken Streitmacht von Slith besetzt ist. Die Slith sind keine großen Baumeister. Sie haben diese Festung den Menschen gestohlen, die einst hier lebten.",
+ "1": "Dieser Außenposten hat offensichtlich schwere Schläge einstecken müssen, teils durch Waffengewalt, teils durch Magie. Es ist erstaunlich, dass er angesichts der riesigen Risse in den Mauern noch so gut steht.",
+ "2": "Den Slith gelingt es kaum, das Fort zusammenzuhalten. Die größten Löcher in den Mauern wurden mit magischen Barrieren gestopft.",
+ "6": "In einer kleinen Steinkiste in der Ecke findet ihr allerlei Schriftrollen. Sie wurden von den Menschen zurückgelassen, die dieses Fort zuvor besetzt hielten, und Schimmel und Feuchtigkeit haben sie unleserlich gemacht.",
+ "7": "Die Papiere sind wertlos, also lasst ihr sie liegen. Allerdings reizt euch der Beutel mit Edelsteinen, den ihr unter den Schriftrollen entdeckt.",
+ "9": "Der Anführer der hier stationierten Slith war ein mächtiger Brocken mit einem Eisenschild und einem zweizinkigen Speer von gut sieben Fuß Länge. Ein beeindruckender Kerl, aber bei Weitem nicht beeindruckend genug, um sich gegen euch zu retten.",
+ "12": "Diese Ecke des Forts wurde durch schweren Feuerballbeschuss zertrümmert, wahrscheinlich von einem menschlichen Kriegstrupp. Das größte Loch ist durch eine unregelmäßige Reihe leuchtender magischer Barrieren versperrt.",
+ "15": "In einer kleinen Steinkiste in der Ecke findet ihr allerlei Karten. Die meisten ergeben für euch wenig Sinn, aber ihr erkennt, dass sich fast genau östlich von hier auf einer Insel eine große, bedeutende Slith-Burg befindet.",
+ "16": "Ganz unten im Stapel findet ihr etwas viel Interessanteres. Es ist eine an den Rändern angesengte Karte mit den Plänen für einen Angriff auf Fort Emerald im Süden. Dieser Angriff schließt auch einen blutigen Überfall auf das ein, was die Karte als „Verhasstes Gnass“ bezeichnet.",
+ "17": "Der größte Teil der Karte hat die Flammen überstanden, die sie beschädigt haben, und jemand könnte sie recht aufschlussreich finden.",
+ "20": "Ein riesiger Slith hat euch entdeckt. Er ist der Häuptling der Slith-Bande, die dieses Fort genommen hat. Er richtet seinen gewaltigen zweizinkigen Speer auf euch und stößt ein wütendes Brüllen aus. „Sssss! Eindringlingsss! Töten! Töten!“",
+ "22": "Der Häuptling der Slithzerikai murmelt ein Gebet an seine barbarischen Götter. Leider wird sein Flehen erhört. Helle Blitzfäden beginnen an seinem massigen Speer auf und ab zu laufen.",
+ "_voices": {
+  "Slith chieftain": "hissing, hostile, ihr-less broken: Eindringlingsss! Töten!"
+ }
+}

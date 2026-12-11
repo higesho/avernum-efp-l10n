@@ -1,0 +1,30 @@
+{
+ "0": "Ihr findet ein verlassenes Lager. Hier liegt ein menschlicher Leichnam, stark verwest. Er oder sie ist eines gewaltsamen Todes gestorben, wahrscheinlich getötet von etwas mit großen Zähnen und Klauen.",
+ "1": "Ein fleckiges, leicht rostiges Schwert liegt in der Nähe auf dem Boden.",
+ "4": "Eine kleine Gruppe Goblins lagert am Fuß der Ostwand. Sie beobachten euch argwöhnisch, als ihr euch nähert. Es sind nicht viele, und sie sind nicht gut bewaffnet. Sie scheinen auch keinen Kampf zu wollen.",
+ "6": "Die Gremlins sind noch da und tanzen immer noch (seltsam, wie weit sie diese eine Flasche Wein strecken). Als sie euch sehen, winken sie fröhlich und laden euch ein. ",
+ "7": "Hinter ihnen, im hinteren Teil ihres Hains, seht ihr einen interessanten Hain leuchtender Pflanzen.",
+ "9": "Ihr durchsucht das Goblin-Lager. Sie waren bettelarm, aber ihr findet eine Handvoll schmutziger Kupfermünzen.",
+ "12": "Mitten in diesem Hain verkrümmter Bäume seht ihr eine riesige Gruppe Gremlins. Diese seltsamen, ausgelassenen Wesen sind an der Oberfläche selten. Sie sind sehr fröhlich, manchmal aber auch sehr unberechenbar und gefährlich.",
+ "13": "Seltsamerweise wirkt diese Gruppe überhaupt nicht glücklich. Im Gegenteil, sie scheinen geradezu lebensmüde. Sie liegen auf dem Rücken herum, schütteln die Köpfe und schluchzen hin und wieder.",
+ "15": "Als ihr näher kommt, werden sie munter. Während ihr euch noch fragt, warum, stürmen sie plötzlich auf euch zu und überrumpeln euch. Dann ziehen sie sich zurück und nehmen euren Krug billigen Wein mit.",
+ "16": "Leider befinden sie schon nach ein paar Schlucken, dass euer Fusel ihren anspruchsvollen Maßstäben nicht genügt. Beleidigt schieben sie euch aus ihrem Hain.",
+ "18": "Als ihr näher kommt, werden sie munter. Während ihr euch noch fragt, warum, stürmen sie plötzlich auf euch zu und überrumpeln euch. Dann ziehen sie sich zurück und nehmen eure Flasche Wein mit.",
+ "19": "Vor euren Augen beginnen sie eine wilde Feier, ihre Schwermut ist endlich geheilt. Einer von ihnen ruft euch zu: „Danke! Seit uns das Imperium hier herunterverbannt hat, hatten wir keinen Spaß mehr!“",
+ "20": "Dann laufen sie in den Wald und nehmen ihren Schatz mit. Wenn ihr wollt, könnt ihr den Hain betreten.",
+ "24": "Vorsichtig tretet ihr näher. Einige von ihnen kommen heran und beschnuppern euch. Sie scheinen nach etwas zu riechen. Bald befinden sie, dass ihr völlig uninteressant seid. Dann stürmen sie vor und treten euch unsanft aus ihrem Hain.",
+ "25": "Als ihr zurückblickt, seht ihr, dass sie in ihren teilnahmslosen, trauernden Zustand zurückgefallen sind. Ihr müsst nichts dabeigehabt haben, was sie aufheitert.",
+ "30": "Ihr greift an. Das zaubert ihnen zwar ein Lächeln aufs Gesicht, aber freundlich ist es nicht. Sie fallen über euch her, werfen euch zu Boden, verspotten euch nach Strich und Faden, leeren eure Taschen und setzen euch vor dem Hain ab.",
+ "36": "In einer Ecke des Hains wächst ein dichtes Flechtenpolster. Es ist eine ungewöhnliche Sorte. Die grau-grünen Büschel glitzern leicht. Einige sehen frisch aus, gut genug für die Herstellung von Tränken.",
+ "42": "Hier wächst ein Büschel Heilkräuter. Allerdings sieht keiner der zarten Triebe so aus, als wäre er bereit, zu Tränken verarbeitet zu werden. Versucht es später noch einmal.",
+ "48": "Hier hinten haben sich eine menschliche Frau und eine Gruppe Goblins versteckt. Eine seltsame Kombination. Sie haben euch kommen sehen und sind bereit, sich zu verteidigen. Sie scheinen aber nicht mit euch kämpfen zu wollen.",
+ "49": "Ihr weicht zurück. Erleichtert wenden sie sich wieder ihrer Arbeit zu. Sie scheinen einen Tunnel aus der hinteren Wand dieses Gangs zu graben.",
+ "50": "Der Sieg ist euer. Ihr erkundet die Gegend nach Beute. Ihr findet nichts außer einem Haufen Werkzeug und einem Tunnel, den die Kreaturen gegraben haben. Es sieht aus, als hättet ihr den Bau eines Verlieses unterbrochen. Sonst gibt es hier nichts für euch.",
+ "51": "Ihr begegnet einer verirrten Gruppe Höhlenkühe. Sie müssen von einem nahen Hof abgewandert sein. Ihr versucht, sie zusammenzutreiben, in der Hoffnung auf eine Belohnung, aber sie sind überraschend flink und störrisch. Schließlich entkommen sie.",
+ "53": "Eine Patrouille avernianischer Milizsoldaten bewacht die Straße zwischen Fort Avernum und Silvar. Ihre Waffen und Rüstungen sind grob und verbeult, offenbar seit Jahrzehnten von Krieger zu Krieger weitergereicht.",
+ "54": "Sie warnen euch vor Goblins und Banditen und setzen dann ihre Patrouille fort.",
+ "_voices": {
+  "Gremlin": "ihr to the party, cheerful; party: ihr",
+  "Avernite militia": "no speech"
+ }
+}

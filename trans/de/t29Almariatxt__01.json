@@ -1,0 +1,29 @@
+{
+ "0": "„Da gäbe es tatsächlich einen kleinen Dienst, den Ihr mir erweisen könntet. In einem der Häuser in der Nordwestecke der Stadt Blosk besitzt ein gewisser Bursche einen Ring in Form einer Schlange, die sich in den eigenen Schwanz beißt.“",
+ "1": "„Er ist nicht magisch, aber eine gewisse Dame hat mir eine Summe geboten, wenn ich ihn ihr beschaffen kann. Besorgt mir den Ring, und ich werde Euch großzügig entlohnen.“",
+ "2": "Ihr gebt Dexter den Ring. „Vielen Dank. Ich weiß Eure Bereitschaft zu schätzen, mir bei dieser kleinen, nicht ganz legalen Angelegenheit zu helfen.“ Er gibt euch einen kleinen Beutel. Er ist voller Goldmünzen.",
+ "3": "„Es war mir ein Vergnügen. Falls Ihr je wieder Arbeit braucht, lasst es mich wissen.“",
+ "4": "Dexter holt eine kleine Kiste aus Hartholz hervor, zweifellos von der Oberfläche, und reicht sie euch. „Ich brauche Euch, damit Ihr diese Kiste zu Meena nach Spire bringt. Ich rate Euch allerdings, sie den Wachen von Avernum nicht zu zeigen.“",
+ "5": "„Das Dorf Spire liegt im Abgrund, weit im Nordwesten. Zerbrecht Euch nicht zu sehr den Kopf darüber, was in der Kiste ist. Konzentriert Euch einfach darauf, sie zu überbringen.“",
+ "6": "„Ihr solltet diese Kiste erst zu Meena im Dorf Spire bringen, bevor Ihr mich um mehr Arbeit bittet.“",
+ "7": "„Hier ist eine schwierige Aufgabe, Eurer Talente würdig. In der Stadt Dharmon gibt es einen ungehobelten Kerl namens Mentta, ohne den wir meiner Ansicht nach alle besser dran wären.“",
+ "8": "„Wenn Ihr ihn zu einem Duell reizen und erledigen könntet, würde ich Euch sehr großzügig belohnen, und gewisse Parteien wären Euch äußerst dankbar. Fragen? Nun, stellt sie nicht. Es zählt allein, dass die Tat vollbracht wird.“",
+ "9": "„Ich habe im Moment keine Arbeit für Euch. Ihr habt mehr als genug für mich getan.“",
+ "10": "„Ihr habt das Päckchen überbracht, ja? Gut gemacht.“ Er gibt euch einen kleinen Silberring. „Ich hoffe, Ihr findet diesen Gegenstand als Belohnung angemessen. Außerdem habe ich noch eine Arbeit zu vergeben, falls Ihr Interesse habt.“",
+ "11": "Dexter schüttelt überrascht den Kopf. „Ich bin erstaunt, dass ich Abenteurer wie Euch dazu bewegen konnte, eine solche Arbeit zu übernehmen. Die Kunde von Euren Taten hat sich verbreitet … Ihr werdet künftig keine Mühe haben, solche Aufträge zu bekommen.“",
+ "12": "„Hier, als Belohnung, ein Paar Handschuhe, maßgefertigt für geborene Räuber wie Euch. Ich wüsste nicht, wie Ihr mir noch besser hättet helfen können.“ Er gibt euch einen Beutel Goldmünzen und ein Paar feine Wildlederhandschuhe, von der Oberfläche eingeschmuggelt.",
+ "13": "Bevan sieht überrascht aus. „Habt ihr es getan? Habt ihr sie tatsächlich getötet? Du meine Güte. Ich habe euch diese Aufgabe nur gegeben, um euch loszuwerden. Aber ein Handel ist ein Handel, nehme ich an.“ Er holt einen schweren Beutel Kupfermünzen.",
+ "14": "„Dennoch sind Söldner hier in Almaria nicht willkommen. Ich hoffe, ihr denkt bald ans Weiterziehen. Und jetzt bin ich sehr beschäftigt …“ Er wendet sich wieder seinen Papieren zu.",
+ "15": "Als ihr versucht, durch dieses offene Tor zu gehen, steckt ein mürrischer Wächter den Kopf aus einem Fenster und sagt: „Seid gegrüßt, Freund. Der Zoll für die Brücke beträgt fünf Münzen.“",
+ "16": "Dann erkennen euch die Wachen. Die Kunde von euren Heldentaten ist euch vorausgeeilt. Ein Hauptmann sagt: „Tausend Entschuldigungen. Passiert unser Tor, wann immer Ihr wollt.“",
+ "17": "Almaria ist die Heimat vieler mächtiger Wachen. Seid ihr sicher, dass ihr euch den Weg freikämpfen wollt?",
+ "21": "Die Wachen kommen eurem Wunsch nach einem Kampf nur zu gern nach. Da begreift ihr, wie töricht es wäre, gegen eine ganze Stadt von Avernum zu kämpfen. Ihr kehrt um, bevor es zu spät ist.",
+ "27": "Ihr zahlt die fünf Münzen. Die Wachen nicken und winken euch durch.",
+ "28": "Ihr beteuert äußerste Armut. Nach kurzer Beratung lachen die Wachen euch aus und schicken euch fort.",
+ "30": "Die Statue sagt mit großer Sorgfalt und Genauigkeit eine lange Folge magischer Silben auf. Ihr müht euch, sie euch einzuprägen. Sie sind sehr kompliziert. Als die Statue fertig ist, schließt sie die Augen. Sie hat nichts mehr zu sagen.",
+ "_voices": {
+  "Dexter": "Ihr to the party",
+  "Bevan (mayor)": "ihr to the party",
+  "guard": "no address (grumpy gate guard); captain: Ihr"
+ }
+}

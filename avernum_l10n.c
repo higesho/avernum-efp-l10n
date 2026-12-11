@@ -108,8 +108,15 @@ static int g_yAdjust = 0;      // px added to CJK vertical placement
 static int g_cjkSpacing = 0;   // extra px between CJK glyphs
 #define ENC_EUCJP 1
 #define ENC_EUCKR 2
-static int g_eucjp = ENC_EUCKR; // text encoding of game files: ENC_EUCJP, ENC_EUCKR, 0 = UTF-8
+#define ENC_MACROMAN 3
+static int g_eucjp = ENC_EUCKR; // text encoding of game files: ENC_EUCJP, ENC_EUCKR, ENC_MACROMAN, 0 = UTF-8
+static int g_markDyLower = 0;   // [font] mark_dy_lower: px added to the height of accents over small letters
+static int g_markDyUpper = -3;  // [font] mark_dy_upper: the same over capitals
+static int g_markDot = 0;       // [font] mark_dot: size of an umlaut dot in px (0 = by font size)
+#define MARK_ROW(bh) ((bh) >= 17 ? 2 : 1) // top row of the synthesized umlaut dots in the glyph cell
+static int g_markDx = 0;        // [font] mark_dx: px added to the horizontal position of accents
 static int g_wrapSpace = 1;     // 1 = break lines only at spaces (Korean, Latin); 0 = between CJK characters (Japanese)
+static int g_fitFont = 0;       // [text] fit_font: 1 = wrapped text taller than its box drops to a smaller font
 static int g_particles = 1;     // 1 = resolve Korean particle markers {A/B} after the preceding word
 static int g_lineGap = 1;      // min px between the CJK em box and the next line
 
@@ -118,12 +125,20 @@ static void load_config(const char *dir)
     char ini[MAX_PATH], enc[16];
     _snprintf(ini, sizeof ini, "%s\\avernum_l10n.ini", dir);
     GetPrivateProfileStringA("text", "encoding", "euckr", enc, sizeof enc, ini);
-    g_eucjp = !_stricmp(enc, "eucjp") ? ENC_EUCJP : (!_stricmp(enc, "utf8") || !_stricmp(enc, "utf-8")) ? 0 : ENC_EUCKR;
+    g_eucjp = !_stricmp(enc, "eucjp") ? ENC_EUCJP : (!_stricmp(enc, "utf8") || !_stricmp(enc, "utf-8")) ? 0
+            : !_stricmp(enc, "macroman") ? ENC_MACROMAN : ENC_EUCKR;
     GetPrivateProfileStringA("text", "wrap", g_eucjp == ENC_EUCJP ? "cjk" : "space", enc, sizeof enc, ini);
     g_wrapSpace = _stricmp(enc, "cjk") != 0;
     g_particles = GetPrivateProfileIntA("text", "particles", g_eucjp == ENC_EUCKR, ini);
+    g_fitFont = GetPrivateProfileIntA("text", "fit_font", 0, ini);
     if (g_eucjp == ENC_EUCKR)
         lstrcpynA(g_fontFace, "Malgun Gothic", sizeof g_fontFace);
+    if (g_eucjp == ENC_MACROMAN)
+        lstrcpynA(g_fontFace, "Palatino Linotype", sizeof g_fontFace); // the game's own font is a Palatino
+    g_markDyLower = GetPrivateProfileIntA("font", "mark_dy_lower", g_markDyLower, ini);
+    g_markDyUpper = GetPrivateProfileIntA("font", "mark_dy_upper", g_markDyUpper, ini);
+    g_markDx = GetPrivateProfileIntA("font", "mark_dx", g_markDx, ini);
+    g_markDot = GetPrivateProfileIntA("font", "mark_dot", g_markDot, ini);
     GetPrivateProfileStringA("font", "face", g_fontFace, g_fontFace, sizeof g_fontFace, ini);
     g_fontWeight = GetPrivateProfileIntA("font", "weight", g_fontWeight, ini);
     g_sizeAdjust = GetPrivateProfileIntA("font", "size_adjust", g_sizeAdjust, ini);
@@ -273,7 +288,8 @@ static HFONT get_hfont(int fi, const BYTE *font)
         if (em < 8)
             em = 8;
         shift = bh > em ? (bh - em) / 2 : 0; // centre the smaller em box in the cell
-        g_hfont[fi] = CreateFontA(-em, 0, 0, 0, g_fontWeight, 0, 0, 0, SHIFTJIS_CHARSET,
+        g_hfont[fi] = CreateFontA(-em, 0, 0, 0, g_fontWeight, 0, 0, 0,
+                                  g_eucjp == ENC_MACROMAN ? DEFAULT_CHARSET : SHIFTJIS_CHARSET,
                                   OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY,
                                   DEFAULT_PITCH, g_fontFace);
         SelectObject(g_dc, g_hfont[fi]);
@@ -292,7 +308,7 @@ static CGlyph *get_glyph(const BYTE *font, DWORD cp)
     DWORD h = (cp * 2654435761u ^ (DWORD)fi * 40503u) & (CACHE_SIZE - 1);
     CGlyph *g;
     WCHAR wc[2];
-    int wn, bh, adv, x, y;
+    int wn, bh, adv, x, y, synth, dot = 0, gap = 0;
     SIZE sz;
     DWORD *rgba;
     GLint oldRow, oldAlign;
@@ -322,6 +338,15 @@ static CGlyph *get_glyph(const BYTE *font, DWORD cp)
     }
     GetTextExtentPoint32W(g_dc, wc, wn, &sz);
     adv = sz.cx;
+    // MacRoman umlauts: the font's own diaeresis is 1-2 faint pixels at these sizes, so draw two
+    // solid square dots instead (size and gap follow the cell height).
+    synth = cp == 0x00A8 && g_eucjp == ENC_MACROMAN;
+    if (synth)
+    {
+        dot = g_markDot > 0 ? g_markDot : (box_h(font) >= 20 ? 3 : 2);
+        gap = box_h(font) >= 17 ? 3 : 2;
+        adv = dot * 2 + gap;
+    }
     if (adv > DIB_W - 2)
         adv = DIB_W - 2;
     bh = box_h(font);
@@ -350,6 +375,20 @@ static CGlyph *get_glyph(const BYTE *font, DWORD cp)
             a = g_alphaLut[a];
             rgba[y * adv + x] = (a << 24) | 0x00ffffff;
         }
+    if (synth)
+        for (y = 0; y < bh; y++)
+            for (x = 0; x < adv; x++)
+                rgba[y * adv + x] = (y >= MARK_ROW(bh) && y < MARK_ROW(bh) + dot && (x < dot || x >= dot + gap) ? 0xff000000u : 0) | 0x00ffffff;
+#ifdef AVL10N_TEST
+    {
+        int nz = 0, ymin = 99, ymax = -1;
+        for (y = 0; y < bh; y++)
+            for (x = 0; x < adv; x++)
+                if (rgba[y * adv + x] >> 24)
+                    nz++, ymin = y < ymin ? y : ymin, ymax = y > ymax ? y : ymax;
+        jp_log("glyph U+%04x font %d adv=%d bh=%d nonzero=%d rows %d-%d at %d,%d\n", cp, fi, adv, bh, nz, ymin, ymax, g_curX, g_curY);
+    }
+#endif
     glBindTexture(g_target, *(DWORD *)(g_pages[g_pageCount - 1] + TEXOBJ_GLID));
     *(DWORD *)VA(A_BOUND_TEX_CACHE) = *(DWORD *)(g_pages[g_pageCount - 1] + TEXOBJ_GLID);
     glGetIntegerv(GL_UNPACK_ROW_LENGTH, &oldRow);
@@ -413,6 +452,7 @@ typedef struct
     short x;      // x offset from start of the text (for wrapping)
     short w;      // advance
     BYTE ascii;   // 1 = draw with game font
+    WORD mark;    // MacRoman: spacing accent drawn over an ASCII letter (\u00a8 for a o u -> ä ö ü), 0 = none
 } Unit;
 
 static unsigned char mac_to_ascii(unsigned char c)
@@ -449,7 +489,55 @@ static DWORD euc_pair(const unsigned char *s)
     return wc;
 }
 
-// Decode EUC-JP or UTF-8 (per config), falling back to the game's MacRoman
+// Spacing form of a combining accent (U+0300 block) or 0.
+static WORD spacing_mark(WCHAR m)
+{
+    switch (m)
+    {
+    case 0x0308: return 0x00A8; // diaeresis
+    case 0x0301: return 0x00B4; // acute
+    case 0x0300: return 0x0060; // grave
+    case 0x0302: return 0x02C6; // circumflex
+    case 0x0303: return 0x02DC; // tilde
+    case 0x030A: return 0x02DA; // ring
+    }
+    return 0;
+}
+
+// MacRoman byte >= 0x80 -> unit. Accented letters with an ASCII base (ä ö ü Ä Ö Ü é ...) are drawn
+// as the game's own letter plus an accent from the GDI font, so they match the surrounding text.
+static void macroman_unit(unsigned char c, Unit *u)
+{
+    WCHAR wc = 0, d[4];
+    int k;
+    u->mark = 0;
+    if (c == 0xc4 || c == 0xd0 || c == 0xd2 || c == 0xd3 || c == 0xd4 || c == 0xd5)
+    {
+        u->cp = mac_to_ascii(c); // the game's own dash and quote glyphs
+        u->ascii = 1;
+        return;
+    }
+    MultiByteToWideChar(10000, 0, (const char *)&c, 1, &wc, 1);
+    k = FoldStringW(MAP_COMPOSITE, &wc, 1, d, 4);
+#ifdef AVL10N_TEST
+    {
+        static int nlog;
+        if (nlog++ < 20)
+            jp_log("macroman %02x -> U+%04x fold k=%d d0=%04x d1=%04x\n", c, wc, k, d[0], k > 1 ? d[1] : 0);
+    }
+#endif
+    if (k == 2 && d[0] < 0x80 && d[0] != 'i' && spacing_mark(d[1]))
+    {
+        u->cp = d[0];
+        u->ascii = 1;
+        u->mark = spacing_mark(d[1]);
+        return;
+    }
+    u->cp = wc ? wc : ' ';
+    u->ascii = 0;
+}
+
+// Decode EUC-JP, EUC-KR, MacRoman or UTF-8 (per config), falling back to the game's MacRoman
 // cleanup for bytes that are not part of a valid sequence.
 static int decode(const unsigned char *s, Unit *u, int max)
 {
@@ -459,6 +547,14 @@ static int decode(const unsigned char *s, Unit *u, int max)
         DWORD cp;
         int len = 0;
         unsigned char c = *s;
+        u[n].mark = 0;
+        if (c >= 0x80 && g_eucjp == ENC_MACROMAN)
+        {
+            macroman_unit(c, &u[n]);
+            n++;
+            s++;
+            continue;
+        }
         if (c < 0x80)
             cp = c, len = 1;
         else if (g_eucjp)
@@ -597,10 +693,10 @@ static int resolve_particles(Unit *u, int n)
                     // unknown: write "A(B)"
                     for (k = i + 1; k < slash; k++)
                         u[o++] = u[k];
-                    u[o].cp = '(', u[o].ascii = 1, o++;
+                    u[o].cp = '(', u[o].ascii = 1, u[o].mark = 0, o++;
                     for (k = slash + 1; k < end; k++)
                         u[o++] = u[k];
-                    u[o].cp = ')', u[o].ascii = 1, o++;
+                    u[o].cp = ')', u[o].ascii = 1, u[o].mark = 0, o++;
                 }
                 else
                 {
@@ -647,13 +743,41 @@ static void draw_line(const BYTE *font, Unit *u, int n, int x, int y, int r, int
     {
         if (u[i].ascii)
         {
-            int k = 0;
+            int k = 0, i0 = i, j;
             while (i < n && u[i].ascii && k < (int)sizeof buf - 1)
                 buf[k++] = (char)u[i++].cp;
             buf[k] = 0;
             *(short *)VA(A_PEN_X) = (short)x;
             *(short *)VA(A_PEN_Y) = (short)y;
             drawAscii(buf, r, g, b);
+            for (j = 0; j < k; j++) // accents over letters of this run
+                if (u[i0 + j].mark)
+                {
+                    CGlyph *gm = get_glyph(font, u[i0 + j].mark);
+                    int gi = glyph_of((unsigned char)buf[j]);
+                    int gw = fs(font, 0xc + gi * 8 + 2) - fs(font, 0xc + gi * 8 + 0);
+                    int cx = x + ascii_width(font, (unsigned char *)buf, j + 1) - gw + gw / 2;
+                    int up = buf[j] >= 'A' && buf[j] <= 'Z';
+#ifdef AVL10N_TEST
+                    {
+                        static int nlog;
+                        if (nlog++ < 20)
+                            jp_log("mark %04x over '%c' glyph=%p w=%d page=%d cx=%d y=%d\n", u[i0 + j].mark, buf[j], gm, gm ? gm->w : -1, gm ? gm->page : -1, cx, y);
+                    }
+#endif
+                    if (gm)
+                    {
+                        int mx = cx - gm->w / 2 + g_markDx, my = y + (up ? g_markDyUpper : g_markDyLower);
+                        DWORD src1 = ((DWORD)(WORD)gm->x << 16) | (WORD)gm->y;
+                        DWORD src2 = ((DWORD)(WORD)(gm->x + gm->w) << 16) | (WORD)(gm->y + bh);
+                        DWORD dst1 = ((DWORD)(WORD)mx << 16) | (WORD)my;
+                        DWORD dst2 = ((DWORD)(WORD)(mx + gm->w) << 16) | (WORD)(my + bh);
+                        *(float *)VA(A_COLOR_R) = r / 31.0f;
+                        *(float *)VA(A_COLOR_G) = g / 31.0f;
+                        *(float *)VA(A_COLOR_B) = b / 31.0f;
+                        call_blit(g_pages[gm->page], src1, src2, dst1, dst2);
+                    }
+                }
             x += ascii_width(font, (unsigned char *)buf, k) + fs(font, 0xa);
         }
         else
@@ -679,6 +803,64 @@ static void draw_line(const BYTE *font, Unit *u, int n, int x, int y, int r, int
 // ---------------------------------------------------------------- replacement
 #define MAX_UNITS 4096
 static Unit g_units[MAX_UNITS];
+
+static const BYTE *font_for_code(int c)
+{
+    return (BYTE *)VA(c == 16 ? A_FONT0 + 3 * FONT_STRIDE : c == 15 ? A_FONT0 + 1 * FONT_STRIDE
+                      : c == 14 ? A_FONT0 + 2 * FONT_STRIDE : c == 24 ? A_FONT0 + 4 * FONT_STRIDE : A_FONT0);
+}
+
+// Word-wrap u[0..n) into lines of at most maxw px from (x, y). draw = 0 only counts. Returns the line count.
+static int wrap_text(const BYTE *font, Unit *u, int n, int maxw, int x, int y, int lh, int draw, int r, int g, int b)
+{
+    int start = 0, first = 1, lines = 1, i;
+    while (start < n)
+    {
+        int lastBreak = -1, end = n, next = n;
+        while (start < n && u[start].cp == ' ' && !first)
+            start++;
+        first = 0;
+        for (i = start; i < n; i++)
+        {
+            if (u[i].cp == '|')
+            {
+                end = i;
+                next = i + 1;
+                break;
+            }
+            if (i > start && can_break_before(u, i))
+                lastBreak = i;
+            if (u[i].x + u[i].w - u[start].x > maxw && i > start)
+            {
+                if (lastBreak > start)
+                    end = next = lastBreak;
+                else
+                    end = next = i; // force break
+                break;
+            }
+        }
+        // trim trailing spaces
+        {
+            int e = end;
+            while (e > start && u[e - 1].cp == ' ')
+                e--;
+            if (e > start)
+            {
+                // re-measure x relative to line start
+                if (draw)
+                    draw_line(font, u + start, e - start, x, y, r, g, b);
+            }
+        }
+        if (next >= n)
+            break;
+        y += lh;
+        lines++;
+        if (draw)
+            *(short *)VA(A_LINE_ACC) = (short)(*(short *)VA(A_LINE_ACC) + lh);
+        start = next;
+    }
+    return lines;
+}
 
 static void __cdecl my_draw_text(int mode, const char *str, int code, int r, int g, int b, DWORD ra, DWORD rb)
 {
@@ -740,49 +922,57 @@ static void __cdecl my_draw_text(int mode, const char *str, int code, int r, int
     else if (mode == 0)
     {
         int maxw = rect[3] - rect[1] - 6;
-        int start = 0, y = rect[0] + 2, first = 1;
-        while (start < n)
+        // German and other longer languages: text that overflows a fixed box (intro slides, help)
+        // gets a smaller game font. The box remembers the smallest font it needed, so all its
+        // paragraphs (the intro slides draw each one separately) use the same size.
+        static DWORD shrunkKey[8];
+        static int shrunkCode[8], nshrunk;
+        DWORD boxKey = ((DWORD)(WORD)rect[1] << 16) ^ ((DWORD)(WORD)rect[3] << 4) ^ (DWORD)code;
+        int slot = -1, s;
+        for (s = 0; s < nshrunk; s++)
+            if (shrunkKey[s] == boxKey)
+                slot = s;
+        if (g_fitFont && code >= 14 && rect[2] - rect[0] > lh * 3 &&
+            (slot >= 0 || wrap_text(font, u, n, maxw, 0, 0, lh, 0, 0, 0, 0) * lh > rect[2] - rect[0] - 2))
         {
-            int lastBreak = -1, end = n, next = n;
-            while (start < n && u[start].cp == ' ' && !first)
-                start++;
-            first = 0;
-            for (i = start; i < n; i++)
+            static const int smaller[] = {16, 15, 14, 12};
+            int k, c2 = 12, lh2;
+            const BYTE *f2;
+            for (k = 0; k < 4; k++)
             {
-                if (u[i].cp == '|')
-                {
-                    end = i;
-                    next = i + 1;
+                c2 = smaller[k];
+                if (c2 >= code)
+                    continue;
+                if (slot >= 0 && c2 > shrunkCode[slot])
+                    continue;
+                f2 = font_for_code(c2);
+                measure(f2, u, n);
+                if (wrap_text(f2, u, n, maxw, 0, 0, c2 + 1, 0, 0, 0, 0) * (c2 + 1) <= rect[2] - rect[0] - 2)
                     break;
-                }
-                if (i > start && can_break_before(u, i))
-                    lastBreak = i;
-                if (u[i].x + u[i].w - u[start].x > maxw && i > start)
-                {
-                    if (lastBreak > start)
-                        end = next = lastBreak;
-                    else
-                        end = next = i; // force break
-                    break;
-                }
             }
-            // trim trailing spaces
-            {
-                int e = end;
-                while (e > start && u[e - 1].cp == ' ')
-                    e--;
-                if (e > start)
-                {
-                    // re-measure x relative to line start
-                    draw_line(font, u + start, e - start, rect[1] + 2, y, r, g, b);
-                }
-            }
-            if (next >= n)
-                break;
-            y += lh;
-            *(short *)VA(A_LINE_ACC) = (short)(*(short *)VA(A_LINE_ACC) + lh);
-            start = next;
+            if (k == 4)
+                c2 = 12;
+            if (slot < 0 && nshrunk < 8)
+                slot = nshrunk++, shrunkKey[slot] = boxKey, shrunkCode[slot] = c2;
+            if (slot >= 0 && c2 < shrunkCode[slot])
+                shrunkCode[slot] = c2;
+            f2 = font_for_code(c2);
+            lh2 = c2 + 1;
+            measure(f2, u, n);
+            font = f2;
+            lh = lh2;
+            *(BYTE **)VA(A_CUR_FONT) = (BYTE *)font;
         }
+#ifdef AVL10N_TEST
+        {
+            static int nlog;
+            static char last[32];
+            if (rect[2] - rect[0] > 60 && strncmp(last, str, 31) && nlog++ < 60 && strncpy(last, str, 31))
+                jp_log("wrap code=%d rect %d,%d-%d,%d lines=%d lh=%d %.20s\n", code, rect[1], rect[0], rect[3], rect[2],
+                       wrap_text(font, u, n, maxw, 0, 0, lh, 0, 0, 0, 0), lh, str);
+        }
+#endif
+        wrap_text(font, u, n, maxw, rect[1] + 2, rect[0] + 2, lh, 1, r, g, b);
     }
 }
 
@@ -901,6 +1091,21 @@ static char *to_game_encoding(const char *utf8, int *unmappable)
     *unmappable = 0;
     if (!g_eucjp)
         return _strdup(utf8);
+    if (g_eucjp == ENC_MACROMAN)
+    {
+        w = (WCHAR *)malloc(wn * sizeof(WCHAR));
+        MultiByteToWideChar(CP_UTF8, 0, utf8, -1, w, wn);
+        for (i = 0; i < wn; i++)
+            if (w[i] == 0x1E9E) // capital sharp s: not in MacRoman
+                w[i] = 0x00DF;
+        n = WideCharToMultiByte(10000, 0, w, wn, NULL, 0, NULL, NULL);
+        out = (char *)malloc(n + 1);
+        WideCharToMultiByte(10000, 0, w, wn, out, n, "?", &usedDefault);
+        out[n] = 0;
+        *unmappable = usedDefault;
+        free(w);
+        return out;
+    }
     if (g_eucjp == ENC_EUCKR)
     {
         // code page 949, keeping only KS X 1001 pairs (both bytes 0xA1-0xFE)

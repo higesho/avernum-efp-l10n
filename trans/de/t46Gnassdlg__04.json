@@ -1,0 +1,33 @@
+{
+ "165": "Sss-Schai",
+ "166": "Ein mächtiger Slithzerikai mit satter, dunkelgrüner Haut patrouilliert wachsam durch den Ort. Er hat eine stolze, königliche Haltung und einen gewaltigen Speer. Als er euch sieht, nickt er euch zu. „Ich bin Sss-Schai“, sagt er. „Ich bin Häuptling, Anführer von Gnass. Wir wollen Frieden mit Euch.“",
+ "167": "Der Häuptling von Gnass wartet geduldig darauf, dass ihr sprecht. Seinen riesigen zweizinkigen Speer hält er über der Schulter, als wöge er nichts.",
+ "168": "„Wonach haltet Ihr Ausschau?“",
+ "169": "„Ich wache über mein Volk. Ich suche Angreifer der zwei großen Mächte, die uns umgeben. Menschen und Dunkelwesen.“",
+ "170": "„Was haltet Ihr von den Menschen?“",
+ "171": "„Ich will nichts als Freundschaft und habe nichts als Willkommen für Euresgleichen. Ihr scheint viel näher an den wahren Idealen der Slith zu leben als die Dunkelwesen.“",
+ "172": "„Und doch hassen manche von Euch uns. Darum muss ich Wache halten.“",
+ "173": "„Wer sind die Dunkelwesen?“",
+ "174": "„Ah, jaaasss. Ich erzähle diese Geschichte jedem Menschen, den ich kann, damit Ihr unsss versteht. Die Slith hier sind Flüchtlinge, Verbannte wie Ihr, aus den mächtigen Slith-Königreichen in den tieferen Höhlen. Die Königreichesss werden regiert mit Weisheit und Gerechtigkeit. Und Frieden.“",
+ "175": "„Wir schätzten, was auch Ihr Menschen schätzt. Aber es gab Rebellen.“",
+ "176": "„Rebellen gegen was?“",
+ "177": "Sein Gesicht verfinstert sich vor Zorn. „Eine Bande, die dunklen Mächten folgte, angeführt von Sss-Thoss, Großvater von Sss-Thsss. Sie wurden verstoßen, in Gnade der Anführersss, und kamen hierher, bei Todesstrafe, sollten sie zurückkehren. Dann kamen die Menschen.“",
+ "178": "„Als der Krieg begann, Jahrzehnte nach unserer Ankunft, wandten sich einige von uns endlich von Sss-Thsss ab.“",
+ "179": "„Sss-Thsss hat es sicher nicht gern gesehen, abgelehnt zu werden.“",
+ "180": "„Nein, aber wir mussten unserem eigenen Geist folgen. Wir hatten von den Wegensss der Welt erfahren, aus der wir geworfen worden waren, und da wir nie dorthin zurückkehren konnten, beschlossen wir, sie neu zu erschaffen. So kamen wir in Frieden zu den Menschen und bauten diesen Ort, damit Ihr dies hören möget.“",
+ "181": "„Bitte. Richtet uns nicht nach dem, was andere von uns tun. Es gibt so viele Slith-Seelen wie Slith.“",
+ "182": "„Wir haben Sss-Thsss erschlagen.“",
+ "183": "„So haben wir gehört. Wir verneigen uns vor Euch und werden Euch stets ehren, weil Ihr den erschlagen habt, der uns quälte und den guten Namen aller Slithzerikai verdunkelte. Euer Mut wird nie vergessen.“",
+ "184": "„Wir sind Abenteurer. Können wir etwas für Euch tun?“",
+ "185": "Er denkt nach. „Jaaasss. Es gibsss. In unserer Nähe ist ein Fort, im Nordosten, voller Dunkelwesssen. Es bedroht unsss und auch die Menschensss hier in der Nähe. Erschlagt ihren Häuptling und kommt zu mir, und ich belohne Euch, so gut ich kann.“",
+ "186": "„Wie kommen wir dorthin?“",
+ "187": "„Am einfachsten geht man durch Fort Emerald, gleich im Südosten. Tretet ein und verlasst es durch das Nordtor. Der Feind ist nicht weit im Norden.“",
+ "188": "„Wir konnten den feindlichen Häuptling noch nicht erschlagen.“",
+ "189": "„Das betrübt mich. Es ist das kleine Fort im Nordosten. Wenn Ihr ihren Häuptling erschlagt und ihre Macht brecht, tut Ihr Eurer Art einen großen Dienst.“",
+ "190": "„Wir haben den feindlichen Häuptling erschlagen, wie Ihr wolltet.“",
+ "191": "„Können wir sonst noch etwas für Euch tun?“",
+ "192": "„Zum Glück nein. Wir kommen allein gut zurecht. Wir hoffen, das hält an.“",
+ "_voices": {
+  "Sss-Schai": "Ihr to the party; regal chieftain, formal, mild hisses. Party → him: Ihr"
+ }
+}

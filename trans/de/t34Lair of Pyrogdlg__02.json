@@ -1,0 +1,11 @@
+{
+ "42": "Riese",
+ "43": "Ihr begegnet einem Riesenwächter, einem Posten der Drachenhöhle. Er trägt eine riesige Keule mit Stacheln. Verächtlich blickt er auf euch herab.",
+ "44": "„Was tust du hier?“",
+ "45": "„Euch töten und fressen, bald genug. Wir brauchen nur das Wort der Drachin.“ Der Riese wendet sich ab.",
+ "46": "„Wir wollen mehr über die Drachin wissen.“",
+ "47": "„Dann sprecht mit ihr. Sie frisst Kleinzeug wie euch. Wir helfen.“ Der Riese wendet sich ab.",
+ "_voices": {
+  "Giant": "ihr to the party; curt, hostile, slightly broken. Party → giant: du"
+ }
+}

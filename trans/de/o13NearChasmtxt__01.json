@@ -1,0 +1,30 @@
+{
+ "0": "Diese riesige Höhle wird von einer Schlucht beherrscht, meilenlang und extrem tief. Aus weiter Tiefe steigt das Tosen rauschenden Wassers herauf. Ein feuchter, eisiger Wind weht aus dem Abgrund empor. Es ist ein atemberaubender Anblick.",
+ "1": "Eine schmale, natürliche Steinbrücke, unmöglich lang, wölbt sich über die Schlucht. Sie wird sicher von einer Reihe natürlicher Granitpfeiler getragen. Ihr fragt euch, ob Magie bei der Formung des Steins eine Rolle gespielt hat. Falls ja, geschah das vor Jahrhunderten.",
+ "2": "Auf halbem Weg über die Brücke seht ihr, dass jemand einen der riesigen Steinpfeiler zu einem Turm geformt hat. Er versperrt die Brücke. Wer sie überqueren will, muss ihn durchqueren.",
+ "6": "Diese große Höhle hat ein paar spärliche Flecken Schimmel und Pilze, besteht aber hauptsächlich aus Geröll und nacktem Stein. Es ist ein kahles Niemandsland, das die Große Höhle vom Abgrund und den wilden Gebieten im Norden trennt.",
+ "8": "Hier wächst ein seltsames Pilzbeet. Die Pilze sind sehr hübsch. Ihr wisst aber nichts damit anzufangen.",
+ "9": "Hier wächst ein seltsames Pilzbeet. Die Pilze sind sehr hübsch. Dank eurer Höhlenkunde wisst ihr außerdem, dass diese Pilzart oft in der Nähe von Alraunen wächst.",
+ "10": "Als ihr im Geröll sucht, findet ihr ein kleines Büschel dieser wertvollen Trankzutat.",
+ "12": "In einer abgeschiedenen Nische dieses breiten Felsvorsprungs findet ihr ein verfallenes, verlassenes Gebäude. Darin entdeckt ihr ein Vorratslager von Banditen. Ihr macht schnell Inventur. Es gibt einen Beutel mit gemischten Münzen, ein paar primitive Waffen (die ihr zurücklasst) und eine Flasche.",
+ "18": "Ihr seht eine große Gruppe gepanzerter Männer und Frauen. Sie sitzen in einiger Entfernung an der Straße um ein Lagerfeuer. Sie haben euch nicht bemerkt.",
+ "20": "Ihr stürmt mit gezückten Waffen aus dem Nebel und schreit wie wahnsinnig. Dann, als ihr nah genug seid, seht ihr, dass die Gegner Soldaten aus Avernum sind. Sehr schnelles Reden verhindert, dass ihr euch gegenseitig in Stücke hackt.",
+ "21": "Beschämt geht ihr davon und hört, wie die Soldaten hässliche Dinge über Abenteurer im Allgemeinen und über euch im Besonderen sagen.",
+ "24": "Ihr nähert euch vorsichtig, aus Angst vor einem Hinterhalt von Banditen. Dann seht ihr, dass die Leute die Abzeichen der Armee von Avernum tragen. Nachdem sie euch genauer angesehen haben, sind sie freundlich genug.",
+ "25": "Noch immer misstrauisch grüßt ihr sie. Die Befehlshaberin erzählt euch, dass sie nach Banditen Ausschau halten. Sie warnt euch, dass die Banditen hier in der Gegend mehrere versteckte Unterschlüpfe haben. Ihr dankt ihr und geht weiter.",
+ "27": "Diese Straße wird ständig von avernianischen Soldaten bewacht. Beim Vorbeigehen warnen sie euch vor Banditenüberfällen. Interessanterweise scheinen sie nicht zu vermuten, dass ihr selbst Banditen seid. Sie müssen von euch gehört haben.",
+ "29": "Beim Erkunden dieses Tunnels trefft ihr auf eine Gruppe avernianischer Soldaten. Ihr Anführer hält euch an. „Seid still“, flüstert er. „Wir legen einen Hinterhalt für eine Gruppe Banditen. Sie kommen oft diesen Weg entlang.“",
+ "30": "„Ihr seid Abenteurer, richtig? Wir haben einen harten Kampf vor uns. Wir könnten Unterstützung brauchen. Ihr könnt uns helfen. Oder ihr könnt Feiglinge sein und fliehen. Was sagt ihr?“",
+ "32": "Er schnaubt und wendet sich wieder seinem Hinterhalt zu. Als ihr versucht, den Gang weiter hinunterzugehen, hält er euch auf. „Bleibt zurück“, zischt er. „Sonst verratet ihr unsere Stellung.“ Ihr kehrt um.",
+ "34": "Ihr wartet mehrere Stunden mit den Soldaten, teilt trockenes Brot und diskutiert über die Politik der Gegend. Sie vermuten, dass die Banditen für den Abgrund im Norden arbeiten und den hart arbeitenden Avernianern Waren stehlen.",
+ "35": "Dann nähern sich, wie angekündigt, die Banditen aus dem Osten. Es ist gut, dass ihr euch zur Hilfe entschlossen habt. Diese kleine Gruppe Soldaten ist ihnen eindeutig unterlegen.",
+ "37": "Ihr siegt, obwohl mehrere der Soldaten schwer verwundet sind. Nachdem sie sich für eure Hilfe bedankt haben, packen sie ihre Vorräte zusammen und machen sich auf den schnellsten Weg zurück in die Sicherheit von Fort Spire.",
+ "39": "Puh. Harter Kampf. Ihr überlasst die Soldaten ihrem Schicksal und flieht in Sicherheit.",
+ "42": "Ihr findet die Trümmer einer Händlerkarawane. Ihr vermutet, dass sie von Banditen überfallen, an diesen versteckten Ort geschleppt und geplündert wurde. Sie nahmen alles mit, was sich leicht tragen ließ, und ließen den Rest zurück.",
+ "43": "Ihr findet tatsächlich etwas Wertvolles, das sie noch nicht abgeholt haben. Es ist ein großer Haufen Eisenbarren. Sie liegen hinten auf einem Wagen, mit einer Plane bedeckt. Der Wagen sinkt unter ihrem Gewicht ein.",
+ "44": "Sie sind zu schwer und sperrig, als dass ihr sie selbst zurück in die Zivilisation tragen könntet, aber vielleicht gibt es irgendwo jemanden, der gut für das Wissen um ihren Fundort bezahlt.",
+ "_voices": {
+  "Soldatenanführer (Avernum)": "ihr zur Gruppe; flüsternd, direkt, spöttisch gegenüber Feiglingen",
+  "Befehlshaberin": "indirekte Rede"
+ }
+}

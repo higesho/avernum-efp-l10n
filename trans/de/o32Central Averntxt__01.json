@@ -1,0 +1,24 @@
+{
+ "0": "Ihr findet die verfallenen Ruinen eines alten Steinturms, vielleicht fünfzig Jahre alt. In und um ihn herum steht eine große Zahl von Statuen, alle von Menschen mit entsetzten Gesichtern. Es sind ausgezeichnete Statuen, unglaublich detailreich.",
+ "1": "Mehr noch, vielleicht um die Wirklichkeitstreue zu steigern, trägt eine der Statuen noch immer einen wunderschönen Goldring.",
+ "4": "Als ihr den Ring nehmt, begreift ihr dank eurer Höhlenkunde, was diese Statuen sind. Es sind Menschen, die von Basilisken zu Stein verwandelt wurden. Ihr lauft mit dem Ring aus den Ruinen, bevor die Kreaturen zurückkehren.",
+ "5": "Als ihr weit genug entfernt seid, blickt ihr auf die Ruinen zurück. Ihr glaubt, ein paar Echsen zwischen den Statuen herumkriechen zu sehen. Ihr seid heil davongekommen.",
+ "6": "Ihr brecht den Ring von der Statue ab. Nachdem ihr ihn eingesteckt habt, seht ihr euch noch etwas um. Bald tauchen die Schöpfer der Statuen auf, um euch zu begrüßen.",
+ "12": "Ihr findet ein verfallenes Steinhaus neben dem Wrack eines Bootes. Es wurde vor langer Zeit hier auf den Strand gesetzt. Im Haus liegt nur Müll. Es ist kaum etwas Interessantes übrig, außer einem grünen Kristall am Bug des zerstörten Bootes.",
+ "14": "Auf dieser Insel wandern mehrere Slith-Priester umher. Ihr wisst nicht, weshalb. Sie sind nicht freundlich. Es sind barbarische Schamanen, die sich in einer Art Pilgerreise oder Reinigungsritual befinden. Sie greifen euch sofort an.",
+ "15": "Ihr durchsucht die toten Slith. Einer von ihnen trug eine Kiste mit drei Tränken bei sich. Vielleicht waren sie unterwegs, um sie irgendwo als Opfergabe darzubringen.",
+ "16": "Egal. Ihr bedient euch an den Tränken.",
+ "18": "Hier liegt ein kleines Slith-Dorf. Etwa ein Dutzend dieser Reptilienwesen schlägt sich hier draußen mit Höhlenfischen und dürren Echsen durch. Sie sind eine arme, ausgemergelte Truppe, aber gut bewaffnet.",
+ "19": "Sie haben euch nicht bemerkt. Ihr könnt euch ihnen auf gewaltsame oder gewaltlose Weise nähern.",
+ "20": "Ihr stürmt schreiend ins Freie. Die Slith greifen nach ihren zweizinkigen Speeren und stürzen sich in den Kampf gegen euch.",
+ "21": "Ihr durchsucht die Ruinen des Slith-Dorfes und findet eine Handvoll Kristalle und andere Tauschwaren.",
+ "22": "Überraschenderweise greifen die Slith nicht an, als sie euch sehen. Sie müssen zu der Gruppe gehören, die den Menschen freundlich gesinnt ist. Leider sprechen sie keine Sprache, die ihr versteht.",
+ "23": "Als sie jedoch ihre Waren hervorholen, versteht ihr, was sie wollen. Ihr könnt mit ihnen Handel treiben, wenn ihr möchtet.",
+ "24": "Ihr kehrt zum kleinen Slith-Dorf zurück. Wollt ihr mit ihnen Handel treiben?",
+ "27": "Als ihr euch dem breiten Tunnel vor euch nähert, hört ihr ein ohrenbetäubendes Tosen. Gewaltige Stromschnellen stürzen den Tunnel nach Süden hinab. Ein unüberwindliches Hindernis sind sie jedoch nicht. Ein schmaler Pfad führt am Rand an der Höhlenwand entlang.",
+ "28": "Dieser Pfad ist ein Trageweg, auf dem ihr euer Boot an den Stromschnellen hinauf- und hinabbringen könnt. Nur dadurch ist diese Passage befahrbar.",
+ "29": "(Um den Trageweg zu benutzen, steuere dein Boot an den nördlichen oder südlichen Rand der Stromschnellen.)",
+ "_voices": {
+  "Slith (friendly village)": "no speech"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "0": "Diese Schmiede wird von einem gewaltigen Metallamboss beherrscht. Mindestens zehn kräftige Leute wären nötig, um ihn zu heben, vermutlich mehr. Ein beeindruckender Anblick. Laut dem Schild draußen gehört er Boutell dem Schmied.",
+ "1": "Sobald ihr die Truhe berührt, springen winzige Energieblitze aus dem Metall und versengen euch die Hände. Erschrocken springt ihr zurück.",
+ "6": "Dieses riesige offene Gebäude ist voller Haufen von Roherz. Jeder Haufen trägt ein kleines Schild, das den Besitzer angibt. Hier bringen die Bergleute wohl ihr wertvolles Erz her, frisch aus den Steinwänden Avernums geschlagen.",
+ "8": "Bill schüttelt den Kopf. „Nett von euch, aber ihr habt eure Arbeit zu gut gemacht! Wir brauchen für eine ganze Weile keinen Wein mehr! Und bei dem Durst, den meine Leute haben, will das was heißen!“",
+ "9": "Bill nimmt eure Weinkrüge, riecht daran und nickt. „Jep. Das reicht für meine Leute! Gut ist er nicht, wohlgemerkt! Aber gerade gut genug, damit sie dahin kommen, wo sie hinwollen!“",
+ "10": "Er lässt einen Gießereiarbeiter den Wein abtransportieren und bezahlt euch die Krüge. „Nochmals danke! Ihr habt dieses Kohlenstück von einem Fort zu einem glücklicheren Ort gemacht! Oder zumindest zu einem benebelteren!“",
+ "12": "Ihr betretet eine rohe Gießerei. Erz aus den Minen rund um Fort Draco wird in das Becken aus geschmolzenem Gestein und Metall im Norden geschüttet, wo natürliche Hitze und magische Kräfte das reine Eisen ausscheiden.",
+ "13": "Schließlich werden aus dem sorgfältig gewonnenen Eisen Barren gegossen. Es ist erstaunlich, dass man hier unten so etwas errichten konnte. Metall ist überlebenswichtig für Avernum.",
+ "17": "Boutell grinst. „Endlich! Eine Herausforderung, meines Könnens würdig!“ Er nimmt die Teile von Dämonentöter vorsichtig von euch entgegen und macht sich an die Arbeit. Stunden vergehen. Er bringt seine Esse heißer, als ihr es für möglich gehalten hättet, und Funkenwolken stieben von seinem Amboss.",
+ "18": "Endlich ist die Arbeit getan. Eine Träne rollt ihm über die Wange, als er euch die glänzende Klinge reicht. „Das war wundervoll. Meine Zweifel sind verschwunden. Nun weiß ich, dass ich ein wahrhaft großer Schmied bin. Die mächtige Klinge Dämonentöter gehört Euch. Jetzt brauche ich eine lange Ruhe.“",
+ "19": "Ihr übergebt die Aranea-Fangzähne und erhaltet dafür einen Beutel Münzen. „Danke. Manche Spinnen sind freundlich, aber diese Aranea sind bösartige, unerbittliche Menschenfresser. Ihr habt diese Tunnel ein wenig sicherer gemacht.“",
+ "20": "Phyllea nimmt die Fangzähne ehrfürchtig entgegen, ihre feindselige Miene ist für einen Moment verschwunden. „Die müssen von der Spinnenkönigin stammen. Nun, von einer Spinnenkönigin. Erstaunlich. Mächtige, mächtige Magie. Eine angemessene Belohnung habt ihr verdient.“",
+ "21": "„Seht in die Kiste in meinen Gemächern. Darin liegt eine wahrhaft bemerkenswerte Rüstung. Nehmt sie, und das Geld ebenfalls. Sie gehören euch. Viel Glück.“",
+ "23": "Ihr betretet Fort Draco, die berühmte Quelle des meisten in Avernum erzeugten Metalls. Gold ist hier unten wertvoll, aber Eisen und Stahl sind Leben. Ohne sie gibt es keine Werkzeuge, keine Spitzhacken, keine Waffen. Fort Draco ist lebenswichtig für das Überleben Avernums.",
+ "24": "Doch diese Bedeutung hat für die Bewohner einen hohen Preis. Fort Draco ist ein Albtraum aus Ruß und Rauch. Es ist laut und dreckig, und überall türmen sich Schlacke und Erz. Fast sofort bekommt ihr rasende Kopfschmerzen.",
+ "25": "Die Bürger von Fort Draco sind eine schmutzige, derbe Truppe. Die Arbeit in der Gießerei und in den Minen hat diese Leute stark und selbstständig gemacht. Und völlig mit Ruß verkrustet.",
+ "_voices": {
+  "Bill": "ihr to the party; shouting",
+  "Boutell": "Ihr to the party",
+  "Phyllea": "ihr to the party",
+  "Aife": "Ihr to the party"
+ }
+}

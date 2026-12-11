@@ -5,6 +5,7 @@ Unofficial fan translations of Spiderweb Software's RPG *Avernum: Escape From th
 | Language | Status | Page | Download |
 |---|---|---|---|
 | 한국어 (Korean) | 시험판 v0.1.0 (prototype) | [ko/](https://higesho.github.io/avernum-efp-l10n/ko/) | [ko-v0.1.0](https://github.com/higesho/avernum-efp-l10n/releases/tag/ko-v0.1.0) |
+| Deutsch (German) | Testversion v0.1.0 (prototype) | [de/](https://higesho.github.io/avernum-efp-l10n/de/) | [de-v0.1.0](https://github.com/higesho/avernum-efp-l10n/releases/tag/de-v0.1.0) |
 | 日本語 (Japanese) | v0.9.6 (separate project) | [avernum-efp-jp](https://higesho.github.io/avernum-efp-jp/) | [releases](https://github.com/higesho/avernum-efp-jp/releases/latest) |
 
 More languages will follow, using the same patch engine.
@@ -14,7 +15,8 @@ More languages will follow, using the same patch engine.
 `dsound.dll` is a proxy DLL loaded by the game. On the first start it rebuilds the translated
 game data from the player's own files using `avernum_l10n/l10n_patch.bin` (a delta, no game data
 is redistributed) and saves it in `avernum_l10n/cache`. It then redirects the game's file reads
-to the cache, draws the text with a Windows font in the target language (EUC-KR for Korean), and
+to the cache, draws the text with a Windows font in the target language (EUC-KR for Korean;
+for German the game's own letters in MacRoman, with umlaut dots, ß and „“ added by the DLL), and
 replaces the strings built into `Avernum.exe` from `avernum_l10n_exe.tsv`.
 The game's own files are never modified. Deleting `dsound.dll`, `avernum_l10n.ini` and the
 `avernum_l10n` folder restores the original game.
@@ -22,6 +24,9 @@ The game's own files are never modified. Deleting `dsound.dll`, `avernum_l10n.in
 Korean particles (이/가, 을/를, 은/는, 와/과, 으로/로 …) after names the game inserts at run time
 are written as `{이/가}` in the translation and chosen by the DLL from the final consonant
 of the preceding word.
+
+German text that does not fit a fixed box (the intro slides) is drawn with a smaller game font
+(`fit_font=1` in `avernum_l10n.ini`).
 
 ## Repository layout
 

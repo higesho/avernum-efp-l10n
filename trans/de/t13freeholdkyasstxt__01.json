@@ -1,0 +1,16 @@
+{
+ "0": "Mitten in der Wildnis des Unterreichs habt ihr eine Festung gefunden. Es ist ein seltsamer Ort, planlos und doch solide. Die dicken Steinmauern verlaufen in wilden Winkeln und scheinen in keiner Weise geplant worden zu sein, doch sie sind stabil und bereit, einem schweren Angriff standzuhalten.",
+ "1": "Die Menschen in der Festung sind ebenso seltsam. Ein buntes Gemisch aus Menschen, Nephilim und Slithzerikai, alle schmutzig, ernst und schwer bewaffnet. Und doch scheinen sie irgendwie friedlich zusammenzuarbeiten, um diese Feste zu erhalten und auszubauen.",
+ "2": "Als ihr eintretet, blickt euch eine Wache durch eine Schießscharte an. „Willkommen in der Freistatt Kyass, Avernianer. Kein Rauben. Kein Kämpfen. Kein Ärger. Wer nicht gehorcht, wird schnell bestraft. Ach ja, und Kyass will euch sehen. Südwestturm.“",
+ "3": "Die Wache lehnt sich auf ihrem Stuhl zurück und hat kein Interesse mehr an euch. Mehr Willkommen in der Freistatt werdet ihr wohl nicht bekommen.",
+ "6": "Ihr betretet eine große Versammlungshalle, in der Kyass all seine Geschäfte erledigt. Er bemüht sich um einen großartigen Anblick, erreicht ihn aber nicht ganz. Auf dem Boden liegt ein fleckiger Teppich, an den Wänden stehen gesprungene Vasen. Wahrscheinlich alles gestohlen.",
+ "7": "Kyass selbst lehnt sich am Ende eines Tisches aus Höhlenholz in einem Stuhl zurück. Er mustert euch mit verständlichem Interesse.",
+ "8": "Er selbst ist ein muskulöser Mann von mittlerer Größe. Er trägt einen eisernen Brustpanzer, und vor ihm auf dem Tisch liegt eine Hellebarde. Seine Haut trägt noch Spuren der Sonne, und sein langes, zotteliges schwarzes Haar hat schon lange keinen Kamm mehr gesehen.",
+ "9": "„Ah, der Abenteurer. Tretet ein.“ Er winkt euch heran. „Ihr seid ein einzigartiger Besucher hier draußen in der Wildnis, und vielleicht kann ich mit Euch Geschäfte machen.“",
+ "12": "Ihr schlüpft in den Nordostturm der Freistatt und werdet sofort von einem durchdringenden Gestank angegriffen. Ungewaschene Wäsche (und Körper). Müllhaufen. Eingelagerte Rationen, die gerade zu faulen beginnen. Dieser Ort muss dringend gelüftet werden.",
+ "13": "Aus den Kammern vor euch hört ihr leises Gemurmel. Dieser Turm ist besetzt, und ihr wisst nicht, wie freundlich seine Bewohner unbefugte Eindringlinge empfangen werden.",
+ "_voices": {
+  "Kyass": "Ihr to the party; proud, wry leader. Party → him: Ihr",
+  "guard (Freehold gate)": "ihr to the party; curt, bored"
+ }
+}

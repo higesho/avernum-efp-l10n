@@ -1,0 +1,28 @@
+{
+ "0": "Auf euren Reisen durch die Höhlen Avernums ist euch immer wieder die Menge und Vielfalt der Lebensformen aufgefallen, sowohl der Pflanzen als auch der Tiere.",
+ "1": "Hier endet dieses wundersame, vielfältige Ökosystem abrupt. Die Große Höhle ist in diesem Gebiet viel eher das, was man sich unter einer Höhle vorstellt: eine kahle, verbrannte Steinwüste ohne Besonderheiten, bis auf gelegentliche Trümmer.",
+ "2": "So weit ihr in dieser Gegend sehen könnt, lebt nichts. Nichts wächst. Nicht einmal Schimmel. Die Luft ist besonders feucht und merkwürdig geruchlos.",
+ "6": "In diesem See lebt nichts. Es ist ein tiefes, übel riechendes Becken aus schwefligem Wasser, frisch aus der Quelle im Norden. Gelbe, krustige Ablagerungen umgeben es.",
+ "8": "Ihr geht an vielen Knochen vorbei. In dieser abgelegenen Nische in der Wand findet ihr, was sie dorthin gebracht hat. An der Westwand schwebt ein kugelförmiges Wesen, gefolgt von einer Gruppe körperloser Gestalten.",
+ "9": "Ihr vermutet, dass das schwebende Wesen ein Starrer sein könnte, einer der weit gefährlicheren Bewohner der Unterwelt. Obwohl es euch mit mehreren seiner vielen Augen gesehen hat, scheint es nicht in Kampflaune zu sein. Angesichts der Macht dieser Geschöpfe ist das ein Glück.",
+ "12": "Diese Insel ist von einem dichten Dunst aus schwefligem Nebel bedeckt. Euch brummt der Schädel, und die Augen tränen. Euch wird übel. ",
+ "13": "In der Mitte der Insel findet ihr die Ruinen einer einsamen Steinhalle. Beim Blick hinein seht ihr steinerne Nester, errichtet aus Trümmern, die aus den bröckelnden Mauern eines zerfallenen Gebäudes gezogen wurden. Seit einiger Zeit hat kein Mensch mehr in dem Bauwerk gehaust.",
+ "15": "Hier lagert eine Bande von Banditen. Sie versuchen nicht, euch zu behelligen. Der einfache Grund dafür ist, dass sie gerade eine Gruppe Händler angreifen, die sie in dieser Höhle in die Enge getrieben haben.",
+ "16": "Ihr schleicht euch davon. Hoffentlich nehmen sie den Händlern nur alles ab und töten sie nicht. Als ihr weggeht, glaubt ihr zu sehen, dass einer von ihnen euch beobachtet.",
+ "17": "Die Händler sind euch für eure Hilfe sehr dankbar. Während sie ihre Verwundeten verbinden, gibt euch einer von ihnen einen kleinen Beutel. Darin steckt eine Schriftrolle. Es ist keine sehr gute Belohnung, aber der Großteil ihrer Vorräte wurde bei dem Angriff zerstört.",
+ "18": "Als ihr die Halle betretet, seht ihr kleine Goldfunken zwischen den Steinen der Nester. Als ihr näher tretet, beginnt sich ein Teil der Trümmer leicht zu bewegen. Bevor ihr die Nester durchsuchen könnt, kommen ihre Besitzer hervor und stellen sich euch entgegen.",
+ "20": "Nun, da der mächtige Starrer tot ist, durchsucht ihr die Gegend in der Hoffnung, zwischen den Knochen prächtige Schätze zu finden. Ihr findet eine Handvoll hübscher Kristalle. Sonst nichts. Enttäuschend.",
+ "24": "In den Ruinen dieser Steinhalle findet ihr mehrere steinerne Nester. Beim Durchsuchen stoßt ihr auf allerlei Münzen und zerfetzte Rüstungsteile, alle aus der Welt an der Oberfläche, alle alt. Außerdem liegt dort ein glänzender Metallschild.",
+ "30": "In den Ruinen dieser Steinhalle findet ihr mehrere steinerne Nester, alle geplündert und verlassen.",
+ "33": "Eine kleine Gruppe avernianischer Soldaten patrouilliert auf der Straße. Zumindest glaubt ihr, dass es avernianische Soldaten sind. Ihre Rüstungen tragen das richtige Sonnenabzeichen. Ihre Waffen und Rüstungen sind jedoch fürchterlich schlecht gepflegt, und sie sind dreckig und schmerzhaft ungewaschen.",
+ "34": "Als sie nahe genug sind, um euch genau zu betrachten, treten sie schweigend von der Straße, um euch vorbeizulassen.",
+ "36": "Sie beobachten euch kalt, während ihr vorbeigeht. Dann setzen sie ihren Weg fort.",
+ "38": "Als ihr euch umdreht, um mit ihnen zu sprechen, werden sie sofort nervös. Auf eure Frage antworten sie nur mit leisem, undeutlichem Gemurmel und haben keine Gegenfrage an euch. Sie können die Augen nicht von euren Waffen lassen.",
+ "39": "Schließlich gebt ihr auf und zieht weiter.",
+ "41": "Als ihr euch umdreht, um mit ihnen zu sprechen, werden sie sofort nervös. Je mehr ihr sie nach den Banditen fragt, von denen ihr in Dharmon erfahren habt, desto unbehaglicher wird ihnen.",
+ "42": "Schließlich sagt ihr Anführer: „Man hat uns gefunden, Jungs. Unsere Jäger sehen allerdings nach leichter Beute aus. Bedienen wir uns an dieser feinen Ausrüstung.“ Und dann greifen sie euch ohne ein weiteres Wort an.",
+ "44": "Das waren eindeutig die Banditen, von denen ihr in Dharmon erfahren habt. Jetzt könnt ihr zurückkehren und euch euer Kopfgeld holen.",
+ "_voices": {
+  "Bandit leader": "ihr to the party; curt, cold (reported in quotes, speaks to his own men)"
+ }
+}

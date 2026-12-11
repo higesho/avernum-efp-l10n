@@ -1,0 +1,14 @@
+{
+ "1": "Grah-Hoth verbannt einen von euch!",
+ "2": "Grah-Hoth ruft Verstärkung herbei!",
+ "4": "Grah-Hoth ruft Verstärkung herbei!",
+ "5": "Grah-Hoth ruft Verstärkung herbei!",
+ "6": "Grah-Hoth ruft Verstärkung herbei!",
+ "8": "Grah-Hoth ruft Verstärkung herbei!",
+ "10": "Grah-Hoth ruft Verstärkung herbei!",
+ "12": "Grah-Hoth ruft Verstärkung herbei!",
+ "16": "reagiert nicht.",
+ "_voices": {
+  "Grah-Hoth": "ihr to the party (no dialogue here)"
+ }
+}

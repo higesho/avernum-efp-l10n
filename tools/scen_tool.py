@@ -37,7 +37,7 @@ def chunk(sdir, tdir):
         if t.get('keep') and t.get(l10n.L):
             gloss.append((re.compile(r'\b' + re.escape(t['en'].rstrip('.')) + r'\b'), t['en'].rstrip('.'), t[l10n.L].rstrip('。')))
     os.makedirs(os.path.join(sdir, 'chunks'), exist_ok=True)
-    os.makedirs(os.path.join(sdir, 'jobs'), exist_ok=True)
+    os.makedirs(os.path.join(sdir, l10n.JOBS), exist_ok=True)
     os.makedirs(os.path.join(sdir, l10n.L), exist_ok=True)
     for name, kinds in GROUPS:
         part = [{'id': u['id'], 'kind': u['kind'], 'en': u['en'], 'max_bytes': u['max_bytes']}
@@ -46,7 +46,7 @@ def chunk(sdir, tdir):
         g = {en: ja for rx, en, ja in gloss if rx.search(text)}
         json.dump({'units': part}, open(os.path.join(sdir, 'chunks', name + '.json'), 'w', encoding='utf-8'),
                   ensure_ascii=False, indent=0)
-        json.dump({'chunks': [name], 'glossary': g}, open(os.path.join(sdir, 'jobs', name + '.json'), 'w',
+        json.dump({'chunks': [name], 'glossary': g}, open(os.path.join(sdir, l10n.JOBS, name + '.json'), 'w',
                   encoding='utf-8'), ensure_ascii=False, indent=0)
         print(f'{name}: {len(part)} units, {sum(len(u["en"]) for u in part)} chars, {len(g)} glossary terms')
 
@@ -56,7 +56,7 @@ def check(sdir, names):
     ne = nw = 0
     for name in names:
         src = json.load(open(os.path.join(sdir, 'chunks', name + '.json'), encoding='utf-8'))['units']
-        job = json.load(open(os.path.join(sdir, 'jobs', name + '.json'), encoding='utf-8'))
+        job = json.load(open(os.path.join(sdir, l10n.JOBS, name + '.json'), encoding='utf-8'))
         gloss = sorted(((re.compile(r'\b' + re.escape(e) + r'\b'), e, j) for e, j in job['glossary'].items()),
                        key=lambda x: -len(x[1]))
         try:
@@ -82,13 +82,13 @@ def check(sdir, names):
             if '_' in t:
                 errs.append(f'{k}: _ が残っている（台詞の引用符にする）')
             errs += l10n.marker_errors(k, t)
-            if re.search(r'[A-Za-z]{3}', en) and not l10n.NATIVE_RE.search(t):
+            if re.search(r'[A-Za-z]{3}', en) and l10n.left_english(en, t):
                 warns.append(f'{k}: 英語のまま')
             used = en
             for rx, ten, tja in gloss:
                 if rx.search(used):
                     used = rx.sub(' ', used)
-                    if tja not in t:
+                    if not l10n.term_used(tja, t):
                         warns.append(f'{k}: 対訳表の「{ten}」→「{tja}」が使われていない')
         if errs or warns:
             print(f'== {name}: エラー{len(errs)} 警告{len(warns)}')

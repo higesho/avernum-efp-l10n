@@ -1,0 +1,17 @@
+{
+ "0": "Ihr überquert eine Landbrücke über eine Reihe kochender, brodelnder Fumarolen. Durch den Dampf seht ihr zwei Reihen von Schädeln auf Pfählen. Über euch ragt eine Festung aus feuchtem, glänzendem Basalt auf.",
+ "2": "Als ihr beginnt, über diese Runenreihe zu gehen, wird euch schwindlig. Ihr versucht, euch zu konzentrieren und euch zum geschlossenen Tor zu zwingen, aber je näher ihr kommt, desto verwirrter werdet ihr.",
+ "3": "Schließlich steht ihr wieder am Westrand der Runen. Euer Kopf wird klar. Das Tor ist immer noch geschlossen.",
+ "5": "Dies ist eine der Schatztruhen des Drachen. Sie wirkt wie eine recht schlichte, alltägliche Steinkiste. Nicht einmal Schutzrunen sind darauf.",
+ "7": "Ihr öffnet die Truhe. Darin liegt ein Schatz. Während ihr die Beute betrachtet, wird euch ein wenig schwindlig.",
+ "9": "Keuchend, erschöpft und grün und blau geschlagen betrachtet ihr den gewaltigen Leichnam von Sulfras. Sie überlebte Jahrhunderte, aber euren Zorn überlebte sie nicht.",
+ "10": "Als sie verendet, glaubt ihr zu sehen, wie sie etwas flüstert. Aber sicher seid ihr nicht. Vielleicht hat sie nur um Gnade gefleht.",
+ "12": "Mit zwei ihrer massiven Klauen pickt sie vorsichtig den Stirnreif aus euren Händen. Dann murmelt sie ein paar magische Worte. Er verschwindet. „Gut. Diese Aufgabe ist erledigt.“",
+ "14": "Mit zwei ihrer massiven Klauen pickt sie vorsichtig das Zepter aus euren Händen. Dann murmelt sie ein paar magische Worte, und es verschwindet. „Endlich ist mein Zepter zu mir zurückgekehrt.“",
+ "17": "Als ihr beginnt, über diese Runenreihe zu gehen, wird euch schwindlig. Dann vergeht das Gefühl. Das Tor öffnet sich langsam.",
+ "20": "Sulfras beginnt, mit den Füßen zu stampfen. Die Statuen, die ihre Halle säumen, fangen an zu beben. Staub und Schimmel blättern von ihnen ab. Dann setzen sie sich in Bewegung, auf euch zu. Ihr fragt euch, ob sie euch wohlgesinnt sein werden.",
+ "22": "Das ständige Sticheln beginnt Sulfras zu reizen. Sie murmelt Zauber, schöpft aus Jahrhunderten der Macht, die ihre Schläge unterstützt. „Es ist so lange her, dass Menschen es wagten, meine Stärke zu prüfen. Ich werde euch jetzt töten!“",
+ "_voices": {
+  "Sulfras": "ihr to the party; contemptuous dragon"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "0": "Hier liegt der zerfetzte, zerschundene Leichnam eines Soldaten. Er wurde wahrscheinlich irgendwann im letzten Jahr getötet, versengt von Feuerblitzen. ",
+ "1": "Die Rüstungsreste an der Leiche scheinen von der Oberfläche zu stammen. Ihr durchsucht die Umgebung.",
+ "2": "Was für ein Glücksfall! Als ihr weggeht, bemerkt ihr etwas, das unter einem nahen Felsen hervorragt. Überraschenderweise findet ihr darunter einen unversehrten Zauberstab.",
+ "6": "Während ihr diesem langen, gewundenen Gang folgt, müsst ihr über eine steinerne Plattform gehen, die zwischen zwei riesigen Steinpfeilern errichtet wurde. In dem Moment, in dem ihr sie betretet, erscheint vor euch eine Gruppe Dämonen!",
+ "12": "Ihr stoßt auf eine kleine Ansammlung von Höfen, umgeben von dichten Mauern, Gruben und Feldern voller Fußangeln. Die Leute, die in den Reihen der Pilzbeete arbeiten, sind wachsam, verängstigt und jederzeit bereit, sich zu verteidigen.",
+ "13": "Sie haben große Mühe, sich durchzubringen. Diese Höhlen sind sehr sumpfig und von giftigen Pilzen überwuchert. Das Wasser ist salzig und schwefelhaltig. Die Bauern erhalten für ihre Mühen nur sehr wenig Nahrung.",
+ "14": "Ihr geht auf die Bauern zu, aber da ihr aus Avernum kommt, wollen sie nichts mit euch zu tun haben.",
+ "17": "Hier steht ein gewaltiges Steintor. Es ist nicht neu. Nach dem Schimmel und der Abnutzung zu urteilen, ist es vielleicht hundert Jahre alt.",
+ "18": "Es wird von einer purpurn schimmernden Energiewand versperrt. Im Boden vor der Barriere ist ein Mosaik einer Krone eingelassen: das königliche Siegel des Imperiums.",
+ "19": "Offenbar führt der einzige Weg weiter mitten hindurch. Die Hitze ist enorm. Es sieht ziemlich gefährlich aus.",
+ "24": "In dem Moment, in dem ihr das Feld berührt, tasten Ranken aus blauem Licht um euch herum, als suchten sie etwas. Sie finden es nicht.",
+ "25": "Dann, einen Augenblick später, schleudert die Barriere Energiewellen hervor! Ihr springt zurück und entgeht nur knapp der Einäscherung.",
+ "30": "Ihr tretet vor, und das Feld umschließt euch. Heiß, ein wenig unangenehm, aber nicht wirklich schädlich. Euer königliches Siegel beginnt zu glühen, während ihr weitergeht. Ihr erreicht sicher die andere Seite.",
+ "36": "Hier ist ein roter Krummsäbel auf die Höhlenwand gemalt. Ihr musstet dicht an die Wand herantreten, um ihn überhaupt zu erkennen. Unter dem Bild ist ein einzelnes Wort in den Stein gemeißelt: „WARNUNG“",
+ "38": "Eine große Streitmacht von Riesen hat hier ihr Lager aufgeschlagen und blockiert jeden Verkehr in die Stadt Bargha und aus ihr heraus. Sie sehen nicht im Geringsten ängstlich aus. Um hier vorbeizukommen, müsst ihr gegen sie kämpfen.",
+ "39": "Diese Riesen müssen schon eine ganze Weile hier gewesen sein und sich schrecklich gelangweilt haben. Sie greifen euch begeistert an.",
+ "40": "Die Riesen sind alle tot. Die Straße ist frei, und die Bewohner von Bargha haben nun weniger Riesen zu bekämpfen.",
+ "42": "Ihr glaubt, am Rand dieser Höhle ein paar Geister zu sehen. Als ihr näher kommt, ist aber nichts zu entdecken. Das muss Einbildung gewesen sein.",
+ "44": "Ihr findet die Geister, von denen Ethridge euch erzählt hat. Es gibt eine ganze Menge verschiedener. Nephilim, Slithzerikai, Menschen. Alle Geister tragen furchtbare Wunden, und alle sehen sehr wütend aus.",
+ "45": "Als ihr näher kommt, wirken sie eher verärgert als sonst etwas. Ihr seid nicht die, gegen die sie kämpfen wollen. Dennoch scheuen sie nicht davor zurück, euch zu töten, wenn ihr sie weiter bedrängt.",
+ "47": "Die Geister sind fort, zurückgeschickt an den finsteren Ort, der sie hervorgebracht hat. Ethridge ist sie los. Ihr zweifelt nicht daran, dass sie dankbar sein wird.",
+ "49": "Ihr trefft auf eine Patrouille von Soldaten aus Bargha, der Stadt im Norden. Sie warnen euch, auf der Hut zu sein. Im Süden gibt es feindselige Riesen und Wegelagerer aus der Stadt Spire.",
+ "50": "Dann, zufrieden, dass von euch weder für sie noch für Bargha Gefahr ausgeht, setzen sie ihre Streife auf der Straße fort.",
+ "_voices": {
+  "Soldaten aus Bargha": "indirekte Rede, keine direkte Anrede",
+  "Ethridge": "nur erwähnt"
+ }
+}

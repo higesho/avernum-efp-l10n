@@ -1,0 +1,28 @@
+{
+ "0": "Geist",
+ "1": "Hier ist ein Geist, kaum sichtbar im Schatten des Raumes. Ein Mensch, glaubt ihr. Gut gekleidet. Sehr schwach.",
+ "2": "Er beginnt zu sprechen. Ihr müsst euch nahe zu ihm beugen, um zu verstehen, was er sagt. „Ist es ... Ist es fort? Hat es das Fort zerstört?“",
+ "3": "„Was ist mit diesem Fort geschehen?“",
+ "4": "„Ich konnte mich nicht verstecken. Es hat mich erwischt ... verbrannt. Es nahm seine Rache.“ Seine Stimme ist ein kaum hörbares Flüstern.",
+ "5": "„Rache wofür?“",
+ "6": "„Wir nahmen seine Schriftrolle. Heilige Rolle, für Schutz ... Schutzzauber. Die Schlange kam über uns alle. So stark ... so stark. Es brachte Flammen.“",
+ "7": "„Welche Schlange hat Euch angegriffen?“",
+ "8": "„Drache. Khoth. Mächtiger Drache. Hasste das Imperium. Wir hielten ihn für schwach. Wir nahmen seine Schriftrolle. Heilige Rolle, für Schutz ... Schutzzauber. Um das Geheimnis des Kristalls zu ergründen.“",
+ "9": "„Flammen gebracht? Wie?“",
+ "10": "„So heiß. Aber so schnell. Ich sah mich selbst brennen ... brennen ... Schmerz ... so viel Schmerz.“ Das erbärmliche Flüstern des Geistes schwillt an und ab.",
+ "11": "„Wovor würde die Schriftrolle Euch schützen?“",
+ "12": "„Das könnt Ihr nicht wissen.“",
+ "13": "„Was ist mit der Schriftrolle geschehen?“",
+ "14": "„Genommen, zum neuen Fort gebracht. Wäre sie hier gewesen, hätten wir überlebt, überlebt, oh ja, überlebt.“ Ihr hört ein leises Wimmern.",
+ "15": "„Wo ist das neue Fort?“",
+ "16": "„Neues Fort. Geheim. Kontrolliert Avernum. Kann nicht sagen ... Euch sagen.“",
+ "17": "„Kristall?“",
+ "18": "„Blauer magischer Kristall, mit einem Geist darin. Gefunden in Höhle bei den Riesen. Höhle, wo wir neues Fort bauten.“",
+ "19": "„Ein Kristall mit einem Geist darin?“",
+ "20": "„Davon dürft Ihr nichts wissen. Ist Geheimnis, mächtiges Geheimnis, und davon sage ich nicht mehr.“",
+ "21": "„Es gibt ein geheimes Fort bei den Riesen?“",
+ "22": "„Oh, Narr, Narr bin ich, dass ich Euch von unserem geheimen Fort erzählt habe. Darf das Imperium nicht verraten. Muss ... oh, das Brennen ... ohhhhh ...“ Er zittert und verblasst.",
+ "_voices": {
+  "Ghost": "Ihr to the party; sad, whispery, broken sentences; party → ghost: Ihr; party speaks wir/uns"
+ }
+}

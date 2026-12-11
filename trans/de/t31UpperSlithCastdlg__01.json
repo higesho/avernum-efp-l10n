@@ -1,0 +1,18 @@
+{
+ "0": "Ihr habt den stärksten Slith in ganz Avernum erschlagen, Sss-Thsss, den Anführer der barbarischen Slith, die durch euer Land gewütet haben.",
+ "1": "Nicht alle Slith sind böse. Nun, da Sss-Thsss tot ist, könnte die freundlichere Fraktion an Stärke gewinnen. Selbst wenn nicht, haben die bösen Slith einen schweren Schlag erlitten.",
+ "2": "Ihr nehmt den Halsreif der Führerschaft von seiner Leiche als Beweis eures Erfolgs.",
+ "3": "Sss-Thsss hört plötzlich auf anzugreifen. Er beugt das Knie und dreht den Oberkörper. Er will offenbar zu einem Berserkerhieb ansetzen, der alle in der Nähe zerschmettert.",
+ "4": "Ihr steht inmitten des Gemetzels im Thronsaal, eure Feinde sind besiegt. Ihr sucht nach Sss-Thsss. Er ist nicht schwer zu finden. Er sitzt auf seinem Thron und beobachtet euch. Ihr wisst nicht, wie er unbemerkt dorthin gelangen konnte. Vielleicht war er die ganze Zeit dort verborgen, verhüllt von Illusionen und Täuschung.",
+ "5": "Er spricht nicht. Er nickt nur. Er erhebt sich, tritt vor, schwingt seinen Speer und nimmt eine Kampfhaltung ein.",
+ "13": "Name",
+ "59": "Name",
+ "96": "Name",
+ "127": "Name",
+ "134": "Name",
+ "141": "Name",
+ "148": "Name",
+ "_voices": {
+  "Sss-Thsss": "no speech in this chunk"
+ }
+}

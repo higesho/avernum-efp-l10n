@@ -55,7 +55,10 @@ if LANG != 'ja':
     _missing = [lab[1] for lab in LABELS if lab[1] not in _map]
     if _missing:
         raise SystemExit('images_%s.json _maps is missing: %s' % (LANG, ' | '.join(_missing)))
-    LABELS = [(lab[0], _map[lab[1]]) + tuple(lab[2:]) for lab in LABELS]
+    # null: the name is the same as in the English map, so its original lettering is kept
+    LABELS = [(lab[0], _map[lab[1]]) + tuple(lab[2:]) for lab in LABELS if _map[lab[1]] is not None]
+    if LANG != 'ko':  # Latin-script names are never written vertically
+        LABELS = [lab[:2] + (False,) + tuple(lab[3:]) for lab in LABELS]
 
 
 def tbox(box, tr, w, h):

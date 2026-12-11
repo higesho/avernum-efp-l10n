@@ -1,0 +1,19 @@
+{
+ "0": "Das Buch verzeichnet ‚Jene, die starben, um Grah-Hoth zu besiegen.‘ Es ist eine lange Liste von Namen mit den Daten ihres Todes. Ihr erkennt keinen der Namen. Sie alle starben vor Jahrzehnten, ungefähr zur Zeit der Gründung von Avernum.",
+ "1": "Das Buch endet mit der Inschrift: ‚Und viele weitere werden dieser düsteren Liste hinzugefügt werden, sollte Grah-Hoth je befreit werden.‘",
+ "3": "Ihr hört im Süden ein Geräusch. Es ist Stahl, der langsam über Stein schleift.",
+ "4": "Ihr hört im Norden ein Geräusch. Es ist Stahl, der langsam über Stein schleift.",
+ "6": "Auf dieser Plattform steht ein riesiger Thron aus Messing. Zu beiden Seiten stehen zwei Kohlebecken, in denen duftendes Holz brennt. Seltsam, dass die Kohlebecken brennen, wenn man bedenkt, dass ihr die ersten lebenden Menschen seit geraumer Zeit hier seid.",
+ "7": "Neben dem Thron liegt gut sichtbar ein großes Kniekissen.",
+ "12": "Das Bild von König Micah von Avernum erscheint auf dem Thron sitzend. Er sieht deutlich jünger aus als der alternde Mann, dem ihr im Schloss begegnet seid. Das Bild beginnt zu sprechen.",
+ "13": "„Ich bin General Micah, stolzer Soldat von Avernum. Ich weiß nicht, wer Ihr seid. Ich weiß nicht, welchen Bündnissen Ihr angehört. Ich weiß nur dies: Ihr solltet nicht hier sein. Jenseits dieses Ortes liegt eine schreckliche Macht. Sollte sie befreit werden, wird unsere ganze junge Nation leiden.“",
+ "14": "„Doch wir wissen, dass es aus irgendeinem Grund eines Tages notwendig sein könnte, dass jemand hindurchgeht. Seid sicher, dass es notwendig ist. Und führt unbedingt das Ritual aus, um die Wächter zu deaktivieren.“ Das Bild verschwindet, und der Thron steht leer da.",
+ "15": "Ein Ritual? Niemand im Schloss hat euch von einem Ritual erzählt. Vielleicht haben sie es vergessen.",
+ "17": "Ein gewaltiges Bauwerk versperrt den Durchgang nach Osten vollständig. Die Mauern bestehen aus massiven Steinblöcken. Wer auch immer dies errichtete, war entschlossen, dass niemand ohne erhebliche Mühe vorbeikommt.",
+ "18": "Die Mauer vor euch hat keinen sichtbaren Eingang. Ihr habt keine Ahnung, wie ihr hineingelangen könntet.",
+ "19": "Die Mauer vor euch hat keinen sichtbaren Eingang. Während ihr das Fort betrachtet, öffnet sich langsam eine Öffnung in der Mauer und lässt euch ein. Während ihr zuseht, erscheint über der Öffnung ein in den Stein gemeißeltes Wort. „Skarragath.“",
+ "20": "Als ihr euch Skarragath nähert, öffnen sich die östlichen Tore für euch.",
+ "_voices": {
+  "King Micah (image)": "Ihr to the party; resolute young general. Party not answering"
+ }
+}

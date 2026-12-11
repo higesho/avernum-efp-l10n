@@ -1,0 +1,26 @@
+{
+ "0": "Hier ziehen sich tiefe Furchen durch den Tunnelboden. Ein sehr großes Wesen mit Klauen ist hier schon unzählige Male entlanggelaufen. Außerdem findet ihr ein paar große, ausgetrocknete Echsenschuppen, jede so groß wie ein Schild.",
+ "2": "Mit der Felswand im Norden stimmt etwas nicht, irgendetwas wirkt falsch daran. Ihr untersucht sie genauer, findet aber nichts Interessantes. Wenn ihr nur mehr über die Höhlenkunde wüsstet.",
+ "9": "Mit der Felswand im Norden stimmt etwas nicht, irgendetwas wirkt falsch daran. Ihr untersucht sie genauer.",
+ "10": "Zum Glück kommt euch jetzt euer überlegenes Wissen über die Höhlenkunde zugute. Ihr entdeckt einen schmalen Spalt in der Wand, etwa acht Fuß über dem Boden, größtenteils von dichtem Pilzbewuchs verdeckt. Hinaufzuklettern und hindurchzukommen, ist kein Problem.",
+ "12": "Ihr findet die Hütte eines Einsiedlers. Ihr klopft an die Tür. Es wohnt jemand darin, aber er, sie oder es weigert sich, euch hereinzulassen. Schließlich wird es euch zu langweilig, und ihr geht.",
+ "14": "In der Ferne seht ihr, dass eine Gruppe Slith-Krieger hier ein Vorauslager aufgeschlagen hat. Die Soldaten Avernums haben sie wohl noch nicht bemerkt. Es ist eine übel aussehende Truppe, aber ihr könntet mit ihr fertigwerden.",
+ "15": "Wollt ihr versuchen, den Südosten Avernums von dieser Bedrohung zu befreien?",
+ "16": "Siegreich durchsucht ihr das Slith-Lager. Einer von ihnen hatte ein sehr schönes Schwert. Da Slith keine Schwerter benutzen, diente es als Werkzeug. Zum Glück ist es noch in gutem Zustand.",
+ "18": "Ihr findet eine kleine Hütte, um die essbare Pilze wachsen. Aus dem Schornstein steigt eine dünne Rauchfahne. Höchstwahrscheinlich lebt hier ein Einsiedler. Viele Menschen werden nach Avernum geschickt, weil sie feindselig und ungesellig sind, und auch in der Unterwelt meiden sie weiterhin die Gesellschaft anderer.",
+ "24": "Hier lebt ein einsamer Mann, den die Härte des Lebens hier draußen zäh und wortkarg gemacht hat. Seine Haut ist tief zerfurcht und von reinem, blassem Weiß.",
+ "25": "Er serviert euch Pilzsuppe und Flechtentee und fragt nach den Ereignissen außerhalb der Waben. Eure Berichte von Gewalt und Blutvergießen scheinen ihn nicht zu überraschen.",
+ "26": "Schließlich steht ihr auf, um zu gehen. Da bietet er euch eine Brosche an, die er in den Tunneln gefunden hat. Nur 300 Goldmünzen.",
+ "30": "Ihr bezahlt den Einsiedler und stellt fest, dass es weniger eine Brosche als eine Halskette ist. Sie ist aus angelaufenem Kupfer. Sie ist nicht gerade beeindruckend. Enttäuscht geht ihr.",
+ "36": "Aus einem Riss im Boden sprudelt eine Quelle. Das Wasser funkelt und glitzert im Dämmerlicht beinahe wie ein Edelstein. Je länger ihr es anstarrt, desto durstiger werdet ihr.",
+ "42": "Das Wasser rinnt kühl und angenehm die Kehle hinunter. Ihr trinkt, bis ihr genug habt. Jetzt seid ihr nicht mehr so durstig. Ja. Das war ganz sicher Wasser.",
+ "48": "Das Wasser ist erfrischend und wunderbar. Ihr trinkt, bis ihr genug habt. Als ihr geht, werdet ihr wacher. Eure Gedanken sind klarer! Was für ein belebender Trunk das war.",
+ "51": "In der Ferne seht ihr ein Rudel roter Echsen, das die Gänge durchstreift. Aus der Entfernung ist leicht zu erkennen, dass sie da sind. Der Schwefelgestank, der von ihnen herüberweht, verrät sie deutlich.",
+ "53": "Die Echsen sind vernichtet. Die Siedlungen der Avernianer in der Nähe sind jetzt weit sicherer.",
+ "55": "Der Höhlenboden ist von Schleimspuren überzogen, so dick und zahlreich, dass der Halt äußerst tückisch ist. Im hinteren Teil der Höhle seht ihr einen Haufen (ein Nest? einen Klumpen?) Schleime, die sich beunruhigend zusammen winden und wabbeln.",
+ "56": "Die hirnlosen Kreaturen können euch nicht wahrnehmen, doch solche Ansammlungen können äußerst gefährlich werden, sobald sie sich ausbreiten.",
+ "58": "Die Schleime sind ausgelöscht. Ihr durchsucht die Knochen und den Unrat, den die Schleime auf ihren ziellosen Wanderungen aufgenommen haben. Dazwischen liegen mehrere Münzen und ein Stück polierter Knochen.",
+ "_voices": {
+  "Hermit": "no direct speech; narration only"
+ }
+}

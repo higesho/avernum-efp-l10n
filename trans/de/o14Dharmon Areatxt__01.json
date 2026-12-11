@@ -1,0 +1,22 @@
+{
+ "0": "Ein paar Banditen haben in einer Höhle hier ein Beutelager versteckt. Es gibt einen Haufen Gold und einen schönen Helm. Es besteht kein Grund, ihnen das Zeug zu lassen.",
+ "6": "Tief in der entlegenen Ecke dieser fernen Höhle findet ihr einen runden Steinturm. Der einzige Eingang ist mit einer dicken Lederplane verhängt. Eine Frau im Inneren ruft euch zu: „Kommt herein! Kommt herein!“",
+ "7": "Ein Schild am Eingang besagt: „Shaynees Basar“.",
+ "12": "Der Turm ist klein, von Weihrauch durchzogen und über alle Vorstellung hinaus mit Gegenständen aller Art vollgestopft. Es gibt Waffen, Rüstungen und Kunsthandwerk von Menschen, Slith und Nephilim.",
+ "13": "Zwischen den Waren wirbelt eine kleine, stämmige, unglaublich lebhafte Frau mit schwarzem Haar umher. „Willkommen in meinem Basar!“, sagt sie. „Ich bin Shaynee. Und wenn jemand etwas will, kommt er zu mir! Wollt ihr meine Waren sehen?“",
+ "15": "Das Gebäude ist klein, von Weihrauch durchzogen und über alle Vorstellung hinaus mit Gegenständen aller Art vollgestopft. Es gibt Waffen, Rüstungen und Kunsthandwerk von Menschen, Slith und Nephilim.",
+ "16": "Zwischen den Waren wirbelt eine kleine, stämmige, unglaublich lebhafte Frau mit schwarzem Haar umher. „Willkommen in meinem Basar!“, sagt sie. „Ich bin Shaynee.“ Ihr sagt ihr, dass ihr eine Nachricht für sie habt. Sie nimmt sie und liest sie.",
+ "17": "Nach einem Moment blickt sie zu euch auf. Sie wirkt verärgert. „Hättet ihr mir das nicht schneller bringen können? Das war eine geschäftliche Angelegenheit. Dringend! Wir könnten ein Vermögen machen, Leith und ich, wenn es nicht zu spät ist.“",
+ "18": "„Nun, ich sollte euch wohl belohnen. Ich habe ein paar alte magische Schriftrollen. Ihr könnt sie euch ansehen, wenn ihr wollt. Vielleicht lernt ihr etwas daraus. Oder ihr könnt ein bisschen einkaufen.“",
+ "24": "Rund um diese Quelle ist ein kleines Netz sehr erfolgreicher Höfe entstanden. Bewaffnete, wachsame Bauern kümmern sich um köstlich aussehende Pilze und fette, saftige Echsen.",
+ "25": "Die meisten Höfe, die ihr in der Großen Höhle gesehen habt, waren ziemlich dürftige Angelegenheiten. Diese reiche Gegend ist eine angenehme Ausnahme.",
+ "30": "Am Fuß eines riesigen Steinhügels findet ihr eine steinerne Halle, die als Eisenhütte dient. Verschwitzte, rußverschmierte Männer und Frauen fördern Erz und verarbeiten es, damit es zu Waffen geformt werden kann, mit denen man die vielen Feinde Avernums bekämpft.",
+ "31": "In der Nähe der Schmelze findet ihr einen Schmied, der eine große Auswahl hochwertiger Rüstungen verkauft. Sie ist viel besser als praktisch jede Rüstung, die ihr bisher in Avernum gesehen habt.",
+ "34": "Ihr trefft auf eine Gruppe avernianischer Soldaten. Die Kunde von euren Abenteuern hat sich verbreitet. Sie erkennen euch und begrüßen euch freundlich. Nach ein paar gewechselten Worten setzen sie ihre Streife auf den Straßen fort.",
+ "36": "Ihr begegnet einer Herde blasser Höhlenkühe. Sie sehen ein wenig dünn und kränklich aus, aber das tun ja alle Kühe in Avernum. Eine junge Hirtin hütet die unglücklichen Tiere. Sie nickt euch zu und zieht weiter.",
+ "38": "Ihr begegnet einer Herde Riesenechsen. Den bösartigen Geschöpfen wurden, wie üblich, Klauen und Zähne gezogen. Ein junger Hirte hütet die Reptilien. Er behält sie genau im Auge und stößt sie mit seinem Stab an, um sie in Reih und Glied zu halten.",
+ "40": "Ihr trefft auf eine Patrouille von Wachen aus Avernum. Sie sagen, sie hielten Ausschau nach Gremlins, und eine Menge dieser Wesen komme aus dem Süden. Ihr dankt ihnen für den Rat und geht weiter.",
+ "_voices": {
+  "Shaynee": "ihr zur Gruppe; überschwänglich, geschäftstüchtig, bei der Nachricht pikiert. Gruppe → sie: Ihr/du nicht nötig (keine direkte Rede)"
+ }
+}

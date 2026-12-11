@@ -1,0 +1,25 @@
+{
+ "0": "Hier finden sich Spuren, dass vor Kurzem eine kleine Gruppe von Wesen gelagert hat. Mit scharfem Blick entdeckt ihr im Kies ringsum einzelne Fellbüschel. Wer immer hier gelagert hat, Menschen waren es nicht.",
+ "3": "Ihr betretet eine große Höhle, die vollständig von den Avernianern besiedelt ist. Fast jeder freie, ebene Fleck wird von gepflegten Pilzfeldern und weitläufigen steinernen Bauernhäusern eingenommen. Wachen patrouillieren und halten die Horden feindseliger Humanoider in der Umgebung in Schach.",
+ "4": "In der Mitte der Höhle seht ihr eine große Stadt voller Geschäftigkeit. Das ist eindeutig eine lebendige, ertragreiche Gegend, weit mehr, als ihr bei eurer Verbannung nach Avernum je erwartet hättet.",
+ "6": "Ihr steht am Eingang einer heißen, dampferfüllten Höhle. Im Süden ragen Basalt- und Bimssteintürme aus Magmatümpeln auf. Ein schmaler Basaltsims säumt die zischende Fumarole.",
+ "8": "Eine Gruppe fahrender Händler mit zwei Wagen, die von riesigen Echsen gezogen werden, ruft euch an. Erst als sie sich überzeugt haben, dass ihr keine Banditen seid, kommen sie näher.",
+ "9": "„Nun“, sagt ihr Anführer, „wir sehen, dass Ihr schon weit gereist seid und noch weiter reisen müsst. Dürfen wir Euch ein paar Waren für Eure Reise verkaufen?“",
+ "12": "Das Wasser aus dem Becken erfrischt und belebt euch wunderbar. Eure Finger beginnen zu kribbeln, als sehnten sie sich danach, dass magische Kraft durch sie hindurchströmt.",
+ "14": "Ihr begegnet einer Gruppe riesiger Echsen, die aneinandergekettet als Herde umherstreift. Sie müssen Bauern in der Nähe gehören. Zähne und Klauen sind abgefeilt, und sie tragen Brandzeichen.",
+ "15": "Sie überleben, indem sie kleinere Echsen fangen und fressen, statt Menschen und Kühe. Riesige Echsen lassen sich natürlich nicht zähmen, aber man kann sie kontrollieren. Die Menschen Avernums sind bei der Viehzucht sehr einfallsreich.",
+ "16": "Ihr geht unter dem Nest riesiger Fleisch fressender Fledermäuse hindurch. Quiekend und die langen Fangzähne fletschend stürzen sie sich auf euch.",
+ "18": "Aus einem Riss im Boden sprudelt hier eine Quelle. Das Wasser funkelt und sieht äußerst einladend aus.",
+ "24": "Das Wasser rinnt kühl und angenehm die Kehle hinunter. Ihr trinkt, bis ihr genug habt. Minuten später wird das Wasser in euren Mägen sauer. Euch wird flau. Sonst passiert nichts.",
+ "27": "Das Wasser aus dem Becken erfrischt und belebt euch wunderbar. Eure Finger kribbeln vor magischer Energie. Am liebsten würdet ihr losstürmen und auf etwas einschlagen.",
+ "30": "In der Ecke dieser kleinen Höhle steht ein verfallenes Bauernhaus. Abfall und abgenagte Knochen liegen rings um das Haus verstreut. Als ihr näher kommt, tritt ein junger Oger heraus, um euch zu empfangen.",
+ "31": "Er knurrt euch an: „Das meine Höhle! Meine! Meine! Ihr jetzt gehen. Ich nicht weggehen!“",
+ "34": "Der Oger und seine Haustiere liegen geschlagen vor euch. Das Wesen war klein, aber es wäre noch viel größer geworden. Dann hätte es allerlei Ärger gemacht. Die Grenzen von Formello sind nun sicher.",
+ "35": "In den Ruinen des Hauses findet ihr ein paar gestohlene Waren. Es sind einige Münzen und eine rostige Hellebarde.",
+ "40": "Der Gang vor euch ist von gewaltigen Geröllhaufen versperrt, die ein Höhlenbeben vor Kurzem von der Decke gelöst hat. Ihr kommt nicht weiter, bis jemand das Geröll weggeräumt hat.",
+ "41": "(Weiter kannst du in der Demo in dieser Richtung nicht gehen. Sobald du Avernum: Escape From the Pit registriert hast, schickt das Schloss Arbeiter aus, die diese lästige Blockade beseitigen.)",
+ "_voices": {
+  "Merchant leader": "Ihr to the party; polite, trader",
+  "Young ogre": "broken German, ihr to the party; party: ihr"
+ }
+}

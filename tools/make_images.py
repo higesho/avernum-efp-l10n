@@ -65,8 +65,8 @@ SPEC = {
             ((84, 15, 172, 43), ['既定の攻撃', '（sで切替）'], GOTHIC_B, 12, INK, 'left'),
             ((84, 52, 180, 79), ['魔術・祈祷', '（m / p）'], GOTHIC_B, 12, INK, 'left'),
             ((84, 87, 172, 114), ['戦闘修練', '（d）'], GOTHIC_B, 12, INK, 'left'),
-            ((211, 17, 257, 33), ['拾う（g）'], GOTHIC_B, 12, INK, 'left'),
-            ((211, 47, 257, 75), ['日誌と', 'クエスト'], GOTHIC_B, 12, INK, 'left'),
+            ((211, 12, 259, 44), ['拾う（g）'], GOTHIC_B, 12, INK, 'left'),
+            ((211, 47, 259, 79), ['日誌と', 'クエスト'], GOTHIC_B, 12, INK, 'left'),
             ((299, 12, 369, 40), ['クイック呪文', '（F5〜F8）'], GOTHIC_B, 12, INK, 'left'),
             ((299, 47, 369, 75), ['クイック使用', '（F9〜F12）'], GOTHIC_B, 12, INK, 'left'),
         ]},
@@ -100,7 +100,7 @@ SPEC = {
             ((104, 81, 192, 100), '能力値', 'center'),
             ((40, 122, 139, 140), '筋力:', 'right'), ((40, 144, 139, 162), '器用さ:', 'right'),
             ((40, 164, 139, 183), '知力:', 'right'), ((40, 185, 139, 204), '持久力:', 'right'),
-            ((46, 224, 107, 243), '体力', 'center'), ((174, 224, 283, 243), '呪文力', 'center'),
+            ((26, 224, 142, 243), '体力', 'center'), ((174, 224, 283, 243), '呪文力', 'center'),
             ((101, 286, 201, 305), '耐性', 'center'),
             ((40, 326, 105, 344), '防御:', 'right'), ((40, 347, 105, 365), '魔法:', 'right'),
             ((40, 368, 105, 386), '火炎:', 'right'), ((40, 389, 105, 407), '冷気:', 'right'),
@@ -113,7 +113,7 @@ SPEC = {
             ((738, 306, 799, 324), ['メンバー'], MINCHO_B, 15, STONE_INK, 'center'),
             ((925, 310, 988, 329), ['戦闘'], MINCHO_B, 15, STONE_INK, 'center'),
             ((904, 346, 1008, 366), ['魔法・その他'], MINCHO_B, 15, STONE_INK, 'center'),
-            ((928, 383, 975, 402), ['特性'], MINCHO_B, 15, STONE_INK, 'center'),
+            ((906, 383, 1006, 402), ['特性'], MINCHO_B, 15, STONE_INK, 'center'),
         ]},
     'G133.png': {
         'erase': 'inpaint',
@@ -154,7 +154,7 @@ if LANG != 'ja':
             for _l in _t[1]:
                 if _l not in _map:
                     _missing.add(_l)
-                _lines.append(_map.get(_l, _l))
+                _lines.extend(_map.get(_l, _l).split('\n'))   # a translation may take two lines
             _new.append((_t[0], _lines, _font) + tuple(_t[3:]))
         _spec['texts'] = _new
     if _missing:

@@ -1,0 +1,19 @@
+{
+ "0": "Ihr steht der Hohepriesterin des Slith-Tempels gegenüber. Die Kultistin ist noch sehr jung, aber rohe Macht strahlt von ihr aus. Sie blickt zum Altar, um sich zu vergewissern, dass das abgebrochene Klingenstück dort noch sicher liegt.",
+ "1": "Dann zeigt sie auf euch und zischt: „Priesterin Puruass befiehlt euch! Vernichtet! Vernichtet die Eindringlingsss! Rächt die Verlorenen!“",
+ "2": "Die Priesterin zeigt auf ihr Ziel. „Hinweg, Menschen! Verlasst diesen Ort!“ Der Raum verzerrt sich, und ihr seid anderswo.",
+ "4": "Kell",
+ "5": "Ihr seht, was in Avernum ein wirklich seltener Anblick ist: ein Kind. Ein echtes kleines Mädchen, das zwischen Pilzen und Schleim spielt, als wäre es völlig normal.",
+ "6": "„Hallo. Was machst du da?“",
+ "7": "„Ach, ich spiele nur.“",
+ "8": "„Du spielst? Mit wem?“",
+ "9": "„Mit ... äh ... meinen Freunden.“ Sie lächelt euch schelmisch an. ",
+ "10": "„Wer sind deine Freunde?“",
+ "11": "„Die Statuen! Mit denen muss ich spielen, also spiele ich mit denen! Hier setzt Mama mich ab, wenn sie arbeitet!“ ",
+ "12": "„Wer sind deine Eltern?“",
+ "13": "„Rhiannon ist meine Mama. Julio ist mein Papa. Die machen Sachen!“ Sie wird nervös, mit schwer bewaffneten Fremden zu reden. „Ich muss jetzt los. Tschüss!“ Sie rennt davon.",
+ "_voices": {
+  "Puruass": "ihr to the party; young hissing high priestess",
+  "Kell": "child; ihr to the party; party -> her: du"
+ }
+}

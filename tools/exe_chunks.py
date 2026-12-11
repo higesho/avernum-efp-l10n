@@ -104,7 +104,7 @@ def main(argv):
     if cur:
         batches.append(cur)
     os.makedirs(os.path.join(out, 'chunks'), exist_ok=True)
-    os.makedirs(os.path.join(out, 'jobs'), exist_ok=True)
+    os.makedirs(os.path.join(out, l10n.JOBS), exist_ok=True)
     os.makedirs(os.path.join(out, l10n.L), exist_ok=True)
     n = 0
     for part in batches:
@@ -116,7 +116,7 @@ def main(argv):
                 g[en] = ja
         with open(os.path.join(out, 'chunks', name + '.json'), 'w', encoding='utf-8') as f:
             json.dump({'units': part}, f, ensure_ascii=False, indent=0)
-        with open(os.path.join(out, 'jobs', name + '.json'), 'w', encoding='utf-8') as f:
+        with open(os.path.join(out, l10n.JOBS, name + '.json'), 'w', encoding='utf-8') as f:
             json.dump({'chunks': [name], 'glossary': g, 'known': known}, f, ensure_ascii=False, indent=0)
         print(f'{name}: {len(part)} units, {len(g)} glossary terms')
         n += 1

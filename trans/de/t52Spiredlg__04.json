@@ -1,0 +1,30 @@
+{
+ "163": "Zagat",
+ "164": "Ein Mann sitzt mit den Beinen auf dem Tisch da. Er schärft eine Axt.",
+ "165": "Er blickt nicht zu euch auf. „Wollt ihr an den Spielen teilnehmen? Hier seid ihr richtig.“",
+ "166": "„Euer Kampf ist bereit. Geht durch das Tor.“",
+ "167": "„Weißt du, wofür dieses Gebäude da ist?“",
+ "168": "„Das ist die Arena. Ich bin der Arenameister.“",
+ "169": "„Was geschieht in der Arena?“",
+ "170": "„Ich erwarte nicht, dass Wühlmäuse wie ihr die feine Kunst des Blutsports zu schätzen wissen, aber wir genießen sie ungemein. Kämpfe unter Verbrechern. Gladiatoren, die gegen gefangene Slith und Riesen antreten. Es ist etwas Wunderschönes, ganz Wunderschönes.“",
+ "171": "„Und Gladiatoren können wir immer brauchen. Wenn ihr teilnehmen wollt, sagt Bescheid.“",
+ "172": "„Wir wollen an den Spielen teilnehmen.“",
+ "173": "„Gut! Geht durch das offene Tor. Sobald ihr sicher drinnen seid, lassen wir ein paar Monster raus. Überlebt den Kampf und geht durch das Tor auf der anderen Seite hinaus, und ihr bekommt eine Belohnung. Ihr sterbt, und ihr werdet Monsterfutter.“",
+ "174": "„Das Tor ist offen und wartet auf euch.“",
+ "175": "„Ihr habt alle Monster getötet, die wir haben. Hier könnt ihr nichts mehr tun, jedenfalls nicht, bis wir neue Beute gefunden haben.“",
+ "176": "„Wir wollen nicht an den Spielen teilnehmen.“",
+ "177": "„Eure Entscheidung. Ich respektiere euer Recht, Feiglinge zu sein.“ Er schärft wieder seine Axt.",
+ "178": "Tara",
+ "179": "Ihr trefft eine schmächtige, junge Frau mit kantigen Gesichtszügen. Sie sitzt da und trinkt. Kräftig.",
+ "180": "„Was führt dich in die Stadt?“",
+ "181": "„Nicht viel. Ich warte darauf, dass mein Krummsäbel repariert wird.“",
+ "182": "„Ikarus.“",
+ "183": "Sie lächelt. „Viel kann ich euch nicht helfen. Meena mag unsereins nicht. Sie besitzt diesen magischen Stirnreif, den wir ihr gern abnehmen würden, aber er ist stark geschützt, und wir kommen nicht heran. Ich habe gehört, Scab weiß etwas darüber. Und jetzt geht. Ich will nicht dabei gesehen werden, wie ich mit euch rede.“",
+ "184": "Sie lächelt. „Viel kann ich euch nicht helfen. Hier gab es einen magischen Stirnreif. Wir dachten, wir könnten ihn im Kampf gegen das Imperium einsetzen. Jetzt, wo er weg ist, tut sich nicht viel.“",
+ "185": "„Oh. Ist das eine schöne Waffe?“",
+ "186": "Das scheint nicht das zu sein, was sie hören wollte. Sie ignoriert euch.",
+ "_voices": {
+  "Zagat": "ihr zur Gruppe; Arenameister, blutrünstig, herablassend. Gruppe → ihn: du",
+  "Tara": "ihr zur Gruppe; knapp, trinkt. Gruppe → sie: du"
+ }
+}

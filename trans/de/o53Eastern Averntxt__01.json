@@ -1,0 +1,22 @@
+{
+ "0": "Ihr steht am Fuß einer gewaltigen Felsnadel, auf deren Spitze eine große Quelle entspringt. Klares, glitzerndes Wasser, das im Licht der leuchtenden Pilze darüber unheimlich schimmert, stürzt in einem kristallenen Wasserfall herab. Von hier fließt es nach Süden zum riesigen unterirdischen Meer.",
+ "6": "Der Anblick verschlägt euch den Atem. In dieser großen verborgenen Höhle bedecken riesige, makellose Quarzkristalle Boden und Wände. Sie fangen euer Licht ein und werfen es als blendenden Regenbogen zurück.",
+ "7": "Die Kristalle summen und vibrieren leise. Das Geräusch und die Bewegung wirken beinahe, aber nicht ganz beruhigend. Es ist nicht schwer, den Grund dafür zu erkennen ...",
+ "8": "Nahe dem Höhleneingang haben Vandalen eine Menge Kristalle abgebrochen. Der Schaden stört die beruhigende Wirkung der Kristallschwingungen.",
+ "12": "Den Schaden könnt ihr nicht beheben. Ihr stellt bald fest, dass sechs Kristalle fehlen, und ihr könnt dieser Höhle erst helfen, wenn ihr alle habt.",
+ "18": "Behutsam setzt ihr die sechs Kristalle wieder an ihre Plätze. Vor euren Augen schließen sich die Risse, und die abgebrochenen Kristalle verschmelzen mit der Höhle. Die Schwingungen werden mit einem plötzlichen, kraftvollen Stoß beruhigend und belebend.",
+ "19": "Ihr spürt, wie ihr stärker werdet. Dann, nach einem gewaltigen Höhepunkt, ebbt die Energie ab und pendelt sich auf ein bloß angenehmes Maß ein. Im ersten Schub haben die Kristalle euch gutgetan. Ihr fühlt euch gesund, so warm und geborgen, als wärt ihr wieder im Sonnenlicht.",
+ "24": "Ihr kehrt in die wiederhergestellte Kristallhöhle zurück und erlebt für kurze Zeit ihre überirdische Schönheit und ihre heilsame Wirkung.",
+ "30": "Hier liegt ein großer Haufen Geröll. Nicht alles davon ist langweiliges, wertloses Gestein. Am Fuß des Haufens liegt ein großer, makelloser Quarzkristall.",
+ "36": "Ihr trefft eine Gruppe Wachen aus der Stadt Cotra auf Patrouille. Nach gegenseitiger Begrüßung warnen sie euch: „Seid sehr vorsichtig, wenn ihr weiter nach Westen reisen wollt. In dieser Gegend gibt es viele Slith, und die sind äußerst gefährlich.“",
+ "37": "Ihr dankt ihnen für die Warnung und zieht weiter. Beim Weggehen fällt euch auf, dass sie aussehen, als hätten sie in letzter Zeit viel gekämpft. Abgenutzte Rüstungen, verbeulte Waffen, frisch angelegte Verbände.",
+ "40": "Hier hockt eine kleine Schar Nephilim zitternd um eine kalte Feuerstelle. Sie sind hungrig und räudig. Wahrscheinlich haben sie nur überlebt, weil sie die Höfe von Cotra im Süden bestohlen haben.",
+ "41": "Als ihr näher kommt, stehen sie auf, greifen nach ihren primitiven Waffen und fangen an, euch anzuheulen. Ein Lärm, der Tote aufwecken könnte.",
+ "43": "Ihr geht weg. Sie beruhigen sich und kehren zu ihrem elenden Dasein zurück.",
+ "45": "Ihr greift die Kreaturen an. Sie machen sich zur Verteidigung bereit. Diese Nephilim sind erbärmlich, gewiss, aber ihresgleichen greift Avernum seit Jahren an. Sie bleiben der Feind.",
+ "47": "Es kostet nicht viel Mühe, sie zu vertreiben. Sie greifen nach ihren primitiven Waffen und ziehen nach Norden, wahrscheinlich auf der Suche nach einem Stamm, der sie aufnimmt. Feinde Avernums oder nicht, sie waren zu erbärmlich, um sie zu töten.",
+ "49": "Diese tapferen Feinde Avernums sind vernichtet. Abgesehen von einem verbeulten Breitschwert findet ihr in ihrem Lager nichts von Wert.",
+ "_voices": {
+  "Cotra guards": "ihr to the party; polite, warning"
+ }
+}

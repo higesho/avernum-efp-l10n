@@ -1,0 +1,26 @@
+{
+ "0": "Diese riesige, gähnende Schlucht erstreckt sich weit, weit nach Westen. Ein paar Abfälle in der Nähe verraten ihren Hauptzweck: die Müllgruben der Riesen.",
+ "1": "Weit im Westen seht ihr durch den Nebel einen schmalen Sims, der am Rand der Schlucht entlangläuft.",
+ "3": "Ihr stoßt auf eine kleine, verirrte Goblinbande. Sie haben offensichtlich Todesangst, sowohl vor euch als auch vor den Riesen, die in diesen Höhlen jagen.",
+ "4": "Als sie euch sehen, sagt einer von ihnen: „Bitte! Bitte, bitte tut uns nichts! Wir geben euch all unser Geld, wenn ihr uns gehen lasst! Bitte bringt uns nicht um!“",
+ "6": "Am Fuß dieser Höhlenwand findet ihr einen kleinen, stillen Teich, der von einem winzigen Bach gespeist wird. Euer Spiegelbild ist darin ganz klar zu erkennen.",
+ "8": "Die Goblins geben euch ein paar Münzen und rennen voller Angst davon.",
+ "9": "Die Goblins machen sich bereit, sich so gut wie möglich zu verteidigen, obwohl sie genau wissen, dass sie verloren sind.",
+ "12": "Zuerst seht ihr nur euer Spiegelbild. Dann beginnt das Bild sich zu verändern, anfangs langsam, dann schneller. Ihr seht die Höhle, in der ihr euch befindet, dann eure Umgebung meilenweit in alle Richtungen. Schließlich seht ihr wieder eure Spiegelbilder.",
+ "13": "Diese Augenblicke völlig veränderter Sichtweise waren sehr aufschlussreich. Ihr habt das Gefühl, viel mehr über die Höhlen zu wissen, in denen ihr euch befindet.",
+ "15": "Ihr schaut in den Teich und seht euer eigenes Gesicht. Ihr richtet euer Haar und wischt einen grünen Fleck von der Wange, sodass ihr gleich viel präsentabler ausseht.",
+ "18": "Der Durchgang hier ist durch eine riesige Mauer versperrt, die sich fast eine Meile von Ost nach West und vom Boden bis zur Decke erstreckt. Sie hat zwei gewaltige Tore, die geschlossen und mit Riesenvorhängeschlössern gesichert sind. Riesig in doppeltem Sinne: Sie sind sehr groß, und sie wurden von Riesen gemacht.",
+ "24": "Der Zinnschlüssel, den ihr den Riesen gestohlen habt, öffnet das Vorhängeschloss. Mit großer Mühe zieht ihr das Tor auf und geht hindurch.",
+ "30": "Die Vorhängeschlösser sind weit stabiler, als ihr grobes Aussehen vermuten lässt. Ihr versucht es mit Dietrichen, dann mit Magie, dann mit roher Gewalt, aber nichts bringt sie auf.",
+ "31": "Ihr wisst nicht, wo ihr den Schlüssel finden könntet, aber die gewaltige Riesenburg im Westen wäre vielleicht keine schlechte Wahl.",
+ "36": "Im Hain seht ihr eine Jagdgesellschaft der Riesen, die nach Riesenechsen sucht. Als sie euch bemerken, beschließen sie, dass ihr eine ordentliche Beute abgeben würdet.",
+ "40": "Ihr kehrt zu diesem seltenen, kostbaren Alraunenbeet zurück. Leider ist keine der verkrüppelten kleinen Wurzeln reif genug für die Ernte.",
+ "42": "In diesem winzigen Hain findet ihr ein kleines Beet grüngrauer, verkrüppelter Pflanzen. Ihr wisst genug über Höhlenkunde, um sie zu erkennen. Es ist Alraune, die seltenste aller Zutaten für Tränke.",
+ "43": "In diesem winzigen Hain findet ihr ein kleines Beet grüngrauer, verkrüppelter Pflanzen. Ihr wisst nicht genug über Höhlenkunde, um irgendeinen Nutzen für sie zu finden.",
+ "45": "Ihr pflückt ein paar der Alraunensprossen. Zwei davon scheinen von ausreichender Qualität und Zappeligkeit zu sein, um wirksame Tränke daraus zu brauen. Im Beet ist nichts mehr übrig.",
+ "48": "Ihr findet ein Beet Alraunen, die seltenste Zutat für Tränke. Sie sind noch nicht weit genug nachgewachsen, um euch von Nutzen zu sein.",
+ "54": "Hier liegt ein toter Riese, offenbar von einem Haufen Riesenechsen überfallen. Unter seinen Sachen findet ihr ein menschliches Breitschwert, das er wohl als Dolch benutzt hat.",
+ "_voices": {
+  "Goblins": "ihr to the party (frightened, begging, plain German); party not addressed in speech otherwise"
+ }
+}

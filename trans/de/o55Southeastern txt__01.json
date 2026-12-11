@@ -1,0 +1,31 @@
+{
+ "0": "In dieser Ecke der Höhle findet ihr einige interessante Pilze. Euer Wissen über die Höhlenkunde sagt euch, dass sie auf den, der sie isst, belebend wirken. Es ist eine Sorte, die sich hervorragend für die Herstellung von Tränken eignet.",
+ "1": "In dieser Ecke der Höhle findet ihr einige interessant aussehende Pilzbüschel. Leider wisst ihr nicht genug über die Höhlenkunde, um zu beurteilen, ob sie essbar oder tödlich sind. Aus Angst vor einer tödlichen Vergiftung lasst ihr sie lieber in Ruhe.",
+ "6": "Das Pilzbeet ist noch da, aber keines der Büschel ist reif genug, um für Tränke gepflückt zu werden. Kommt später wieder.",
+ "8": "Mehrere der Händler, die in dieser drückend heißen Oase lagern, sehen aus, als würden sie gern ein bisschen Geld an euch verdienen. Bleibt ihr stehen, um ein wenig einzukaufen?",
+ "12": "Am Ende dieses Gangs findet ihr ein riesiges Nest aus aufgeschichteten Steinen, das die Feuerechsen im Lauf vieler Jahre gebaut haben.",
+ "13": "Das Nest besteht hauptsächlich aus allerlei Unrat, der in der schwefelhaltigen Luft größtenteils zerfressen ist. Eines fällt euch jedoch auf: ein großer Helm auf dem Boden nahe seinem Fuß. Der Schädel steckt noch darin, aber den könnt ihr leicht ausschütten.",
+ "18": "Vorsichtig tastet ihr euch an das Ende eines Felsvorsprungs über einer unterirdischen Fumarole vor. Unter euch brodelt ein riesiger Tümpel dampfenden Schlamms, der jedem den sicheren Tod verspricht, der ausrutscht.",
+ "19": "Am Ende des Vorsprungs entdeckt ihr einen Kreis aus Runen, den jemand in den Stein geritzt hat. Nach wenigen Augenblicken seht ihr darüber ein Bild schweben. Es wird fester und kommt näher.",
+ "20": "Als der Schatten näher schwebt, erkennt ihr, dass es ein Dämon ist, gefesselt mit geisterhaften Ketten.",
+ "24": "Die Gestalt formt sich zu einem gewaltigen, bezahnten Dämon, der über der Lava schwebt. Riesige goldene Ketten halten ihn fest.",
+ "25": "Er blickt euch voller Verachtung an und sagt: „Hinweg, Sterbliche, und lasst mich in meiner Schmach allein. Kehrt zurück, wenn ihr die Macht habt, Grah-Hoth zu erreichen. Bis dahin seid ihr mir nutzlos.“",
+ "26": "„Kommt nicht wieder, ehe Grah-Hoth aus seinem Gefängnis befreit ist.“ Nachdem er gesagt hat, was er zu sagen hatte, schwebt er wieder davon und lässt euch allein.",
+ "28": "Die Gestalt formt sich zu einem gewaltigen, bezahnten Dämon, der über der Lava schwebt. Riesige goldene Ketten halten ihn fest. Er sagt: „Oh. Ihr. Ich spüre, dass der mächtige Grah-Hoth noch immer aus seinem Gefängnis heraus nach euch schlägt. Kehrt nicht zurück, bis er frei ist!“",
+ "29": "Dann verblasst der dämonische Schatten.",
+ "30": "Die Gestalt formt sich zu einem gewaltigen, bezahnten Dämon, der über der Lava schwebt. Riesige goldene Ketten halten ihn fest.",
+ "31": "Als er erscheint, beginnt er zu sprechen. „Ich bin Astar, einst Grah-Hoths Leutnant, nun von ihm hier gefangen gehalten, weil ich versucht habe, ihn zu töten. Ich verlange Rache und will, dass ihr meine Werkzeuge seid. Darum hört gut zu.“",
+ "32": "„Grah-Hoths Festung liegt weit, weit im Nordwesten. Jenseits eines Abgrunds und vieler Lavaströme. Um die Festung zu erreichen, müsst ihr lernen zu fliegen. Ich weiß nicht, wie ihr Menschen das anstellen könntet.“",
+ "33": "„Seine Festung wurde zerstört, und ich weiß nicht, in welcher Gestalt er sie wieder aufbauen mag, aber Menschen, die so stark sind wie ihr, sollten keine Mühe haben, den Weg hinein zu finden.“ Er lacht, und nachdem er gesagt hat, was er zu sagen hatte, schwebt er wieder davon und lässt euch allein.",
+ "36": "Ihr steht am Eingang einer riesigen Höhle. Euch bietet sich ein wahrhaft erstaunlicher Anblick, zugleich wunderschön und furchteinflößend. Der Höhlenboden fällt zur Mitte hin ab, sodass ihr trotz des Nebels eine ausgezeichnete Sicht habt.",
+ "37": "In der Mitte der Höhle seht ihr einen großen See, der von einer natürlichen Quelle gespeist wird. Sein Abfluss strömt nach Süden und ergießt sich in einen riesigen See aus Magma. Dort verdampft das Wasser mit einem ohrenbetäubenden Zischen.",
+ "38": "Die Folge ist, dass die Höhle nicht nur laut ist, sondern auch von dichtem, erstickendem weißem Nebel erfüllt. Die Feuchtigkeit lässt eine große Vielfalt an Pilzen gedeihen.",
+ "39": "Ihr spürt schon, wie sich unter eurer Rüstung Schimmel bildet. Es ist nicht gerade der bequemste Ort, aber ein herrlicher Anblick.",
+ "48": "Hier steht eine baufällige Ansammlung von Gebäuden, mal mehr, mal weniger dauerhaft. Ihr nähert euch und stellt fest, dass dies ein Rastplatz für Händlerkarawanen ist, die zwischen der Großen Höhle und den nördlichen Städten unterwegs sind.",
+ "49": "Die Händler, stets froh über frische Gesellschaft und Neuigkeiten von der Straße, heißen euch willkommen und bewirten euch mit reichhaltiger Pilzsuppe und Gespräch.",
+ "50": "Ihr unterhaltet euch eine Weile mit ihnen. Dabei hört ihr ein interessantes Gerücht: Scheußliches Geheul war sowohl in der Nähe der Lava im Süden als auch beim Magierturm im Osten zu hören. Ein Händler schwört, es klinge wie das Heulen von Dämonen.",
+ "_voices": {
+  "Astar": "demon in chains; archaic, authoritative; ihr to the party",
+  "Grah-Hoth's shade demon": "ihr to the party; contemptuous, archaic"
+ }
+}

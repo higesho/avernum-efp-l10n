@@ -1,0 +1,26 @@
+{
+ "0": "Die dämonischen Gestalten um die Schamanin sind jetzt fast ganz fest. Bald wird sie sie aus dem Äther rufen, damit sie euch verschlingen ...",
+ "10": "Name",
+ "11": "Eine Slithzerikai-Schamanin faucht euch an, als ihr ihre Werkstatt betretet. Sie dreht sich zu euch um.",
+ "12": "Der wilde Dämon, der in ihrem Labor frei herumläuft, scheint sie völlig unberührt zu lassen. Er stellt seine Angriffe für einen Moment ein, neugierig auf eure Auseinandersetzung.",
+ "13": "„Ein Eindringling? Und ein Mensch? Am heiligen Ort der Anrufung? Für diese Dreistigkeit zahlt ihr mit dem Leben! Betteln wird euch nicht retten!“",
+ "14": "Während sie spricht, wird der Raum spürbar wärmer. Substanzlose Gestalten tauchen rings um die Schamanin auf. Noch sind es nur verzerrte Luftflecken, aber sie werden mit jedem Augenblick fester.",
+ "15": "„Wir suchen einen Schlüssel zur Slith-Burg. Gib uns einen, dann verschonen wir dich.“",
+ "16": "„Was? Ihr verlangt, dass ich meinen heiligen Eid auf den mächtigen Sss-Thsss breche? Allein für diese Beleidigung werde ich euch erschlagen! Den Schlüssel bekommt ihr nie!“ Sie beginnt, einen Zauber zu wirken.",
+ "17": "„Wozu dient dieser Ort?“",
+ "18": "„Die Kunst zu meistern, die Dämonenbrut herbeizurufen. Wir haben die erbärmlichen menschlichen Kultisten erschlagen, die hier lebten. Wir haben ihre Geheimnisse genommen. Bald wird unsere Armee der Höllischen eure Östliche Galerie niederbrennen!“",
+ "19": "„Ihr werdet aber nicht überleben, um das Geheimnis zurückzubringen. Macht euch bereit zu sterben ...“ Sie beginnt, einen Zauber zu wirken.",
+ "20": "„Slith! Tötet sie!“ Angreifen.",
+ "21": "Die Schamanin wirkt enttäuscht, dass ihr ihr ein wenig Prahlerei vor dem Kampf verwehrt. Der Mangel an Dramatik stört sie sichtlich, doch sie trägt es mit Würde. Sie beginnt, einen Zauber zu wirken.",
+ "22": "„Oh nein! Dämonen! Hab Erbarmen mit uns!“",
+ "23": "Die Schamanin lacht. „Nein! Niemals! Ihr dürft die Geheimnisse unserer Dämonenbeschwörung nicht nach Avernum tragen. Ihr werdet dort sterben, wo ihr steht!“ Sie beginnt, einen Zauber zu wirken.",
+ "24": "Name",
+ "61": "Name",
+ "92": "Name",
+ "99": "Name",
+ "106": "Name",
+ "113": "Name",
+ "_voices": {
+  "Slithzerikai shaman": "ihr to the party; haughty, fanatical, loyal to Sss-Thsss. Party → her: du"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "0": "Ihr versetzt der riesigen, grotesken Spinnenkönigin den letzten Schlag. Nie wieder werden Reisende in dieser Gegend ausgesaugt, um ihre gewaltige Masse zu vermehren.",
+ "1": "Nachdem sie gefallen ist, bemerkt ihr zwei große, weiße, bösartige Fangzähne an ihr. Vielleicht weiß ein Trankbrauer oder Sammler sie zu schätzen. Ihr zieht sie heraus und steckt sie in euren Rucksack.",
+ "2": "Die Spinnenkönigin wirkt einen mächtigen Zauber. Ihr findet euch an einem anderen Ort wieder. Umgeben von Spinneneiern. Mehrere davon schlüpfen.",
+ "3": "Der geistlose Beschützer der Aranea-Königin beobachtet euch schweigend und wartet auf sein Stichwort, um euch anzugreifen.",
+ "11": "Name",
+ "12": "Ihr steht Auge in Auge mit der Königin dieses Nests verdrehter, bösartiger Spinnen. Sie ist eine uralte, verschrumpelte Aranea, verzerrt und vernarbt von Jahrzehnten der Herrschaft über ihr Reich. Obwohl sie verdreht und verkrüppelt ist, ist sie auch groß, fett geworden durch die vielen Männchen, die hierherkamen, um sich ihr zur Paarung zu stellen.",
+ "13": "Als sie euch sieht, beobachtet sie euch argwöhnisch. Ihre Facettenaugen glitzern, und ihre Pedipalpen zucken. Sie ist hin- und hergerissen zwischen dem Verlangen nach eurem Fleisch und der Furcht vor Verletzung (oder Tod). Sie gibt klickende Laute von sich, während sie euch beobachtet und abwartet, was ihr tut.",
+ "14": "„Wow. Du bist hässlich.“",
+ "15": "Sie stößt ein gereiztes Zischen aus. Sie kann eure Sprache nicht sprechen, aber sie versteht sie ganz sicher.",
+ "16": "„Wir wollen mit dir verhandeln.“",
+ "17": "Sie bleibt still und stumm. Mit Menschen spricht sie nicht.",
+ "18": "Warten.",
+ "19": "Sie wartet auch. Ihr wartet. Ihr wartet noch länger.",
+ "20": "„Stirb, Scheusal!“ Angreifen.",
+ "21": "Die Aranea-Königin war darauf vorbereitet und weicht nicht zurück. Sie stößt ein boshaftes Zischen aus und beginnt, einen Zauber zu weben.",
+ "22": "„Wir gehen jetzt.“ Gehen.",
+ "23": "Die Aranea-Königin sieht euch nach, auf ihrem vernarbten Spinnengesicht ist keine einzige Regung zu erkennen.",
+ "24": "Name",
+ "61": "Name",
+ "92": "Name",
+ "99": "Name",
+ "106": "Name",
+ "113": "Name",
+ "_voices": {
+  "aranea queen": "does not speak; party -> her: du (hostile)"
+ }
+}

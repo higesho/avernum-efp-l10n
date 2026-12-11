@@ -11,23 +11,74 @@ the exe string table; the DLL decodes the same way, see avernum_l10n.ini):
       so no byte collides with the ASCII characters the game treats specially
       ('_', '|', '"', ...). Hangul syllables outside the 2,350 of KS X 1001 are
       reported as errors: rephrase or transliterate them.
+  de  MacRoman (code page 10000), one byte per character: the game's own English text is
+      MacRoman, so untranslated strings keep working. The game font has no glyphs above 0x7F:
+      the DLL draws ä ö ü Ä Ö Ü as the game's a o u A O U plus the marks of the GDI font, and
+      ß „ ‚ … with the GDI font. “ (0xD2) and ‘ ’ (0xD4/0xD5) use the game's own quote glyphs.
 """
 import os
 import re
 
 L = os.environ.get('L10N_LANG', 'ko')
 
-CHARSET = {'ko': 'EUC-KR (KS X 1001)'}[L]
+CHARSET = {'ko': 'EUC-KR (KS X 1001)', 'de': 'MacRoman'}[L]
 # characters of the target script: a unit without any is reported as "left in English"
-NATIVE = {'ko': r'[가-힣]'}[L]
+NATIVE = {'ko': r'[가-힣]',
+          'de': r'[äöüÄÖÜß]|\b(?:der|die|das|und|ist|nicht|ein|eine|einen|du|ich|wir|ihr|Sie|mit|zu|den|dem|auf|für|von|sich|es|hat|sind|war|nach|aus|noch|auch|hier|wird|kann)\b'}[L]
 NATIVE_RE = re.compile(NATIVE)
+
+
+def left_english(en, tr):
+    """True when a translation looks untranslated. Korean: no Hangul at all. Latin-script languages share
+    letters and many words with English, so only a translation identical to the English counts."""
+    if L == 'ko':
+        return not NATIVE_RE.search(tr)
+    return tr.strip().lower() == en.strip().lower()
 
 # Typographic characters the codec does not map, folded to ones it does.
 NORMALIZE = str.maketrans({'～': '~', '－': '-', ' ': ' ', '–': '-', '—': '―'})
 
 
+# German: no capital sharp s in MacRoman; a no-break space is 0xCA, which the game treats as a letter
+NORMALIZE_DE = str.maketrans({'ẞ': 'SS', ' ': ' ', ' ': ' ', '−': '-'})
+# MacRoman characters allowed in German text (the DLL draws these; anything else is a typo or a calque)
+DE_EXTRA = set('äöüÄÖÜßéèêàâçëïîôûñÉÈ„“‚‘’–—…«»°§')
+
+
+def term_used(term, tr):
+    """Is the glossary translation `term` used in `tr`? German inflects nouns and adjectives
+    (die Große Höhle -> in der Großen Höhle) and drops the article (Das Schloss -> im Schloss), so each
+    word only has to occur with its ending trimmed."""
+    if L != 'de':
+        return term in tr
+    if term in tr:
+        return True
+    words = re.findall(r"[\w'’-]+", re.sub(r'^(?:Der|Die|Das|Den|Dem|Des) ', '', term))
+    low = tr.lower()
+    for w in words:
+        w = w.lower()
+        stem = re.sub(r'(?:e|en|er|es|em|n|s)$', '', w) if len(w) > 4 else w
+        if stem not in low:
+            return False
+    return True
+
+
 def enc(s):
     """str -> game bytes. Raises UnicodeEncodeError for characters the game cannot show."""
+    if L == 'de':
+        s = s.translate(NORMALIZE_DE)
+        out = bytearray()
+        for i, ch in enumerate(s):
+            o = ord(ch)
+            if o < 0x80:
+                out.append(o)
+            elif 0xDC80 <= o <= 0xDCFF:
+                out.append(o - 0xDC00)
+            elif ch in DE_EXTRA:
+                out += ch.encode('mac_roman')
+            else:
+                raise UnicodeEncodeError(CHARSET, s, i, i + 1, 'not allowed in German text')
+        return bytes(out)
     s = s.translate(NORMALIZE)
     out = bytearray()
     for i, ch in enumerate(s):
@@ -65,7 +116,13 @@ def enc_lossy(s):
 
 
 def dec(b):
-    return b.decode('cp949', errors='replace')
+    return b.decode('mac_roman' if L == 'de' else 'cp949', errors='replace')
+
+
+# translation job files: trans/jobs, trans_exe/jobs, trans_scen/jobs for Korean (the first language), jobs_<lang> for others
+JOBS = 'jobs' if L == 'ko' else 'jobs_' + L
+# exe string table of this language (repository root)
+EXE_TSV = 'exe_strings.tsv' if L == 'ko' else 'exe_strings_%s.tsv' % L
 
 
 def path(tdir, name):
@@ -74,7 +131,7 @@ def path(tdir, name):
     return os.path.join(tdir, f'{base}_{L}{ext}')
 
 
-METRIC = {'ko': r'미터|센티|킬로'}[L]
+METRIC = {'ko': r'미터|센티|킬로', 'de': r'\b(?:Meter|Zentimeter|Kilometer|Millimeter)\b|\d\s?(?:m|cm|km)\b'}[L]
 # particle markers resolved by the DLL after a run-time value ({A/B}: A after a final consonant)
 MARKERS = {'{이/가}', '{을/를}', '{은/는}', '{과/와}', '{으로/로}', '{아/야}', '{이나/나}', '{이에요/예요}',
            '{이라는/라는}', '{}'}
@@ -99,6 +156,21 @@ def check_style(u, en, tr):
             errs.append(f'{i}: 原文全体が台詞（_…_）なのに “ ” で囲まれていない')
         if '  ' in tr.strip() and '  ' not in en.strip():
             errs.append(f'{i}: 空白が2つ続いている')
+    if L == 'de':
+        if re.fullmatch(r'\s*_[^_]*_\s*', en) and not re.match(r'\s*„', tr):
+            errs.append(f'{i}: the whole English is speech (_..._) but the German does not start with „')
+        if tr.count('„') != tr.count('“'):
+            errs.append(f'{i}: „ and “ are not paired ({tr.count("„")} vs {tr.count("“")})')
+        if tr.count('‚') != tr.count('‘'):
+            errs.append(f'{i}: ‚ and ‘ are not paired')
+        if '  ' in tr.strip() and '  ' not in en.strip():
+            errs.append(f'{i}: two spaces in a row')
+        m = re.search(r"\b[A-Z][a-zäöü]+['’]s\s+[A-ZÄÖÜ]|\bSinn mach", tr)
+        if m:
+            errs.append(f'{i}: English-style {m.group(0)!r} (genitive without apostrophe: Raistlins; ergibt Sinn)')
+        m = re.search(r'\b(?:fur|uber|Schlussel|konnen|mussen|naturlich|grosse?n?|heisst|Strasse)\b', tr)
+        if m:
+            errs.append(f'{i}: umlaut or ß missing in {m.group(0)!r}')
     return errs
 
 

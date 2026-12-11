@@ -1,0 +1,23 @@
+{
+ "0": "Dieses kleine, dampfgefüllte Gebäude ist eine Slith-Kinderstube. Junge Slithzerikai jeden Alters tummeln sich in viel zu kleinen Becken, während Kohlebecken sich mühen, sie warm genug zum Überleben zu halten.",
+ "1": "Die zerbrechlichen Wesen erfüllen die Luft mit Spielgeräuschen und zischendem Lachen. Euch fällt jedoch auf, dass sie euch stets genau beobachten. Vielleicht hoffen sie, dass ihr stolpert, damit sie euch an die Kehle springen können.",
+ "2": "Kinder. Was soll man machen?",
+ "3": "Sss-Schai ist überaus erfreut. „Ah, jaaasss. Es betrübt mich nicht, wenn einer meiner Art stirbt, der verdreht und im Unrecht ist.“ Er entfernt sich kurz und kehrt mit einem Sack und einem geflochtenen Ledergürtel zurück. Beides reicht er euch.",
+ "4": "Der Sack enthält Silbermünzen. „Dies ist Eure Belohnung. Unsere Dankbarkeit ist groß. Reist sicher und unter den gütigen Blicken der Götter.“",
+ "6": "Auf dieser sorgfältig gepflegten Insel steht ein kleiner Schrein. Er ist weder dunkel noch blutig, wie man es von diesen seltsamen Wesen erwarten könnte, sondern schlicht und friedlich. Gebetsmatten umgeben ihn.",
+ "12": "Als ihr niederkniet, bemerkt ihr, dass für euch Becken zum Waschen bereitstehen. Ihr reinigt Hände und Füße und kehrt zurück.",
+ "13": "Ein friedliches Gefühl überkommt euch augenblicklich. Ihr fühlt euch getröstet und beruhigt. Nach eurer Wanderschaft durch diese gewalttätigen Lande ist es seltsam, sich so entspannt zu fühlen. Dann beginnt eine kleine, sanfte Stimme vom Altar zu sprechen.",
+ "14": "„Bitte fürchtet euch nicht, Menschen. Versucht, mein Volk nicht zu hassen. Nicht alle von ihnen sind verdreht, bösartig und grausam. Nur einige, angeführt von einem, der es nicht verdient zu führen ...“",
+ "15": "Ihr seht die Vision eines riesigen männlichen Slith, sieben Fuß groß, der in einem dunklen Thronsaal betet, während sich vor ihm ein seltsamer roter Nebel windet. Dann verschwindet die Vision.",
+ "16": "„Das ist Sss-Thsss, und obwohl es mich schmerzt, es zu sagen: Es wird keinen Frieden und kein Glück für mein Volk hier geben, bis er fällt. Ich spüre, dass ihr diejenigen sein könntet, die die letzte Tat vollbringen. Bitte helft ihnen.“ Die Stimme und das Gefühl vergehen. Ihr erhebt euch.",
+ "18": "Ihr reinigt euch und betet. Ein Gefühl von Frieden und Stille überkommt euch, dann verblasst es. Ihr erhebt euch.",
+ "20": "Als ihr euch niederkniet, bemerkt ihr, dass für euch Becken zum Waschen bereitstehen. Ihr reinigt Hände und Füße und kehrt zurück.",
+ "21": "Ein friedliches Gefühl überkommt euch augenblicklich. Ihr fühlt euch getröstet und beruhigt. Nach eurer Wanderschaft durch diese gewalttätigen Lande ist es seltsam, sich so entspannt zu fühlen. Dann beginnt eine kleine, sanfte Stimme vom Altar zu sprechen.",
+ "22": "„Bitte fürchtet euch nicht, Menschen. Ihr habt euch als wahre Freunde meines Volkes erwiesen. Die meisten Slithzerikai sind freundlich und weise.“",
+ "23": "„Der grausame Sss-Thsss war der Anführer derer, die es nicht sind. Nun, da er erschlagen ist, hat mein Volk in diesem Land endlich Hoffnung, Glück zu finden. Ich möchte euch für eure Güte und Tapferkeit belohnen.“",
+ "24": "Einen Augenblick lang fühlt ihr euch voller Kraft. „Nun geht, und viel Glück. Euer Land steht tief in eurer Schuld. Ich ebenso. Reist in Frieden.“ Erfrischt erhebt ihr euch.",
+ "_voices": {
+  "Sss-Schai": "Ihr to the party (same as dialogue chunk)",
+  "Shrine voice": "ihr to the party; soft, peaceful"
+ }
+}

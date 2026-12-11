@@ -1,0 +1,14 @@
+{
+ "0": "Kiste öffnen: Einer eurer Schlüssel sperrt die Kiste auf. Ihr öffnet sie.",
+ "1": "Kiste öffnen: Es gelingt euch, das Schloss zu knacken.",
+ "2": "Kiste öffnen: Die Kiste ist verschlossen. Ihr habt keinen Schlüssel, und ",
+ "3": "  das Schloss ist zu kompliziert zum Knacken.",
+ "4": "Kiste öffnen: Die Kiste ist verschlossen. Ihr habt keinen Schlüssel, und eure Werkzeugnutzung",
+ "5": "  reicht nicht aus, um sie zu öffnen. (Schwierigkeit: ",
+ "7": "Kiste öffnen: Die Kiste ist verschlossen, und eure Werkzeugnutzung reicht ",
+ "8": "  nicht aus, um sie zu öffnen. (Schwierigkeit: ",
+ "10": "Entsperrzauber: Die Kiste ist bereits entsperrt.",
+ "11": "Entsperrzauber: Der Zauber löst das Schloss. Die Kiste ist entsperrt.",
+ "12": "Entsperrzauber: Der Zauber ist zu schwach, um das Schloss zu beeinflussen.",
+ "_voices": {}
+}

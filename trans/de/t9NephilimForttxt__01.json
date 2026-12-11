@@ -1,0 +1,19 @@
+{
+ "0": "In diesem Bereich hat sich offenbar der Abfall mehrerer Monate aus dem Fort angesammelt. Manche der Knochen stammen eindeutig von anderen Humanoiden. Oder von Menschen. Im Westen führt ein Tunnel steil nach unten.",
+ "2": "Ihr steht am Eingang der Nephilim-Festung. Diese grobe Steinruine wurde von ihnen besetzt und ist jetzt das Zentrum ihrer Besatzung im Nordosten von Avernum. Hier erhalten ihre Krieger ihre Befehle und reiten aus, um Verwüstung anzurichten.",
+ "3": "Es ist außerdem eines der am besten bewachten Forts in Avernum. Der dunkle Gang vor euch stinkt nach Öl, und Schießscharten säumen die Hallen. Man muss kein Magier sein, um zu ahnen, dass ab hier große Gefahr droht.",
+ "4": "Ihr fragt euch, ob es einen anderen Weg hinein gibt, der nicht so gut bewacht ist.",
+ "6": "Ihr habt die Trophäenkammer des Forts betreten. Ringsum liegen Andenken, die den Opfern der Katzenmenschen abgenommen wurden. Manche Stücke sind verbeulte Waffen und Rüstungsteile. Andere sind weit weniger erfreulich.",
+ "8": "Ihr steht am geheimen Hintereingang dieser Festungsruine, die jetzt von den Nephilim besetzt ist. Dies ist der Stützpunkt für die Umtriebe des grausamen Katzenvolks im Nordosten von Avernum. Der Gang spuckt euch an einer schmutzigen Müllgrube aus, voller Ratten und anderem Ungeziefer.",
+ "9": "Drinnen hört ihr die finsteren Humanoiden heulen und zechen. Ihr habt den Vorteil der Überraschung, aber wenn ihr nicht aufpasst, geht er sehr leicht verloren.",
+ "12": "Diese Halle ist eine kleine Trophäenkammer. Abgetrennte Köpfe und zerbrochene Waffen bedecken die Wände. ",
+ "13": "An einem Haken in der Nähe seht ihr eine Halskette hängen. Begeistert greift ihr danach, merkt dann aber, dass sie aus Messing ist. Wertlos.",
+ "18": "In diesem Winkel steht ein mit Papieren bedeckter Schreibtisch. Die meisten sind in der Sprache der Nephilim verfasst und daher unverständlich, aber eines ist in der Sprache der Menschen geschrieben. Es lautet:|",
+ "19": "Dünnschatten – ich will die Halskette zurück, und zwar bald. Es waren meine Krieger, die den Überfall ausgeführt haben, und es werden meine Krieger sein, die den Lohn ernten. Wenn du mich zwingst, kann ich in deinen Tempel einbrechen. Ich muss nur den Schlüssel im Goblinbau in der Östlichen Galerie holen. – Zemera",
+ "24": "Dies ist eine kleine, verborgene Ankleidekammer des Tempels. An den Wänden hängen rote und graue Roben sowie diverse Kapuzen, Stäbe und dergleichen.",
+ "30": "Dies ist ein schmaler, gut bewachter Korridor. Schießscharten säumen die Wände, und in der Decke darüber befinden sich mehrere unheilvoll aussehende Löcher. Durch die Löcher hört ihr katzenhaftes Heulen. Dann riecht ihr Öl. Dann regnet Feuer von oben herab.",
+ "31": "Zum Glück dauert der brennende Schwall nur kurz. Ihr könnt nicht wissen, wie lange die Nephilim über euch brauchen werden, um ihre Kessel nachzufüllen.",
+ "_voices": {
+  "Zemera": "writer of a note to Thinshadow; du to him, curt and haughty"
+ }
+}

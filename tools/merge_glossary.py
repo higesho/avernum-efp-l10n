@@ -45,7 +45,7 @@ def main(argv):
             if en is None:
                 continue
             if fn == 'zz_fix.json' or en not in tr:
-                tr[en] = {l10n.L: (it.get(l10n.L) or '').strip(), 'keep': bool(it.get('keep', True))}
+                tr[en] = {l10n.L: (it.get(l10n.L) or '').strip(), 'keep': bool(it.get('keep', True)), 'g': it.get('g')}
     problems = []
     out = []
     for en, c in cands.items():
@@ -54,6 +54,8 @@ def main(argv):
             continue
         t = tr[en]
         e = {'en': en, l10n.L: t[l10n.L], 'keep': t['keep'], 'cat': c['cat']}
+        if t.get('g') is not None:
+            e['g'] = t['g']  # German grammatical gender
         if c.get('max_bytes'):
             e['max_bytes'] = c['max_bytes']
             try:
@@ -81,7 +83,7 @@ def main(argv):
         if ' ' not in en:
             continue
         for w in re.findall(r"[A-Z][a-z]+", en):
-            if w in singles and singles[w] not in ja and w not in ('The', 'Of'):
+            if w in singles and singles[w].lower() not in ja.lower() and w not in ('The', 'Of'):
                 problems.append(f'表記ゆれ: {en} → {ja}（{w} は「{singles[w]}」）')
     with open(l10n.path(tdir, 'glossary.json'), 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, indent=0)

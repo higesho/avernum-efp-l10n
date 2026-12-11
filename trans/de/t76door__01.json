@@ -1,0 +1,19 @@
+{
+ "0": "Tür schließen: Jemand versperrt die Tür.",
+ "1": "Tür schließen: Ein Feind in der Nähe hindert euch daran, die Tür zu schließen.",
+ "2": "Tür schließen: Ihr schließt die Tür.",
+ "3": "Tür öffnen: Ihr schließt die Tür mit einem Schlüssel auf.",
+ "4": "Tür öffnen: Die Tür ist verschlossen, aber ihr schafft es, das Schloss zu knacken.",
+ "5": "Tür öffnen: Die Tür ist verschlossen. Ihr habt keinen Schlüssel, und",
+ "6": "  der Mechanismus ist zu kompliziert für euch. Ihr müsst einen Weg finden, ihn zu überwinden.",
+ "7": "Tür öffnen: Die Tür ist verschlossen. Ihr habt keinen Schlüssel, und eure Werkzeugnutzung",
+ "8": "  reicht nicht aus, um sie zu knacken. (Schwierigkeit: ",
+ "10": "Tür öffnen: Die Tür ist verschlossen, und eure Werkzeugnutzung reicht",
+ "11": "  nicht aus, um sie zu knacken. (Schwierigkeit: ",
+ "13": "Tür öffnen: Ihr öffnet die Tür.",
+ "14": "Entsperrzauber: Die Tür ist bereits offen.",
+ "15": "Entsperrzauber: Die Tür ist bereits aufgeschlossen.",
+ "16": "Entsperrzauber: Der Zauber bricht das Schloss auf.",
+ "17": "Entsperrzauber: Der Zauber ist zu schwach, um das Schloss zu beeinflussen.",
+ "_voices": {}
+}

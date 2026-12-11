@@ -1,0 +1,20 @@
+{
+ "0": "Hier am Flussufer steht ein kleines, stark besetztes Fort. Die Avernum-Soldaten ignorieren euch. Sie sind zu sehr damit beschäftigt, den Fluss sorgfältig nach Slith-Kriegertrupps abzusuchen.",
+ "6": "Am Flussufer steht eine kleine Ansammlung von Steinhütten. Ein großer Clan von Fischern lebt hier und zieht zu Hunderten bleiche, schleimige Höhlenfische aus dem Fluss.",
+ "7": "Als sie euch sehen, laden sie euch zu gebratenen Fischsteaks und Pilzbier ein. Es sind freundliche Leute, auch wenn sie sich alle große Sorgen wegen der Slith-Plünderer machen.",
+ "12": "Ihr findet eine lockere Ansammlung von Farmen. Fleißige, bleiche Leute ziehen fette, rosa Pilze auf und kümmern sich um bleiche Kühe und mordlustige Riesenechsen.",
+ "14": "Jemand hat seine Herde Höhlenkühe zum Weiden freigelassen. Sie alle sind gebrandmarkt, und die dunklen Brandzeichen heben sich gut von dem blassen, fast durchscheinenden Fleisch ab.",
+ "15": "Die Schatten, die Feuchtigkeit und die Pilzdiät bekommen diesen armen Rindviechern nicht. Sie sehen euch an, muhen traurig und trotten davon.",
+ "16": "Die Große Höhle wird stark von Avernum-Wachen patrouilliert, die nicht nur nach Slithzerikai, sondern auch nach Räubern Ausschau halten. Da ihr keines von beidem seid, lassen sie euch in Ruhe.",
+ "18": "In dieser abgelegenen Ecke der Großen Höhle findet ihr eine kleine Ansammlung von Farmen. Die Bauern, die sich verzweifelt nach Besuch sehnen, laden euch freudig ein.",
+ "24": "Es sind angenehme, schlichte Leute, die schon lange fern von Gewalt und Zwietracht leben, die im Norden ein Dauerzustand sind. Die Nachrichten vom ständigen Krieg gegen die Nephilim und Slithzerikai scheinen sie nicht zu beunruhigen.",
+ "25": "Als ihr gerade gehen wollt, zieht eine drahtige Frau euch beiseite. „Ihr seid Abenteurer. Ich muss es wissen. Ich war selbst eine“, murmelt sie lächelnd. „Wenn ihr nach Almaria kommt, fragt Dexter, ob ihr seine Werkzeuge sehen dürft. Ihr werdet es nicht bereuen.“",
+ "27": "Es sind angenehme, schlichte Leute, die schon lange fern von Gewalt und Zwietracht leben, die im Norden ein Dauerzustand sind. Die Nachrichten vom ständigen Krieg gegen die Nephilim und Slithzerikai scheinen sie nicht zu beunruhigen.",
+ "28": "Sie reichen euch Schalen mit Pilzbrühe, und ihr unterhaltet euch eine Weile. Dann brecht ihr, ausgeruht, wieder auf.",
+ "30": "Ihr betretet zum ersten Mal die Große Höhle. Der Anblick im Westen raubt euch den Atem. Es ist eine Höhle, die größte, die ihr je gesehen habt, größer, als ihr je für möglich gehalten hättet, dass eine natürliche Höhle sein kann.",
+ "31": "Das Licht der Deckenpilze ist außergewöhnlich hell und zeigt, dass sich die Höhle viele Meilen nach Westen erstreckt. Sie ist übersät mit einer großen Vielfalt an Farmen und kleinen Städten.",
+ "32": "Das östliche Ende der Großen Höhle ist feucht, dampfig und warm, beheizt von der gewaltigen Caldera im Osten. Hier wachsen Pilze sehr gut. Die Decke ist so hoch, dass man sich vorstellen kann, dass es hier gelegentlich regnet.",
+ "_voices": {
+  "Drahtige Frau": "Ihr-Form nicht nötig; sie spricht die Gruppe mit ihr an (ehemalige Abenteurerin, verschwörerisch, locker)"
+ }
+}

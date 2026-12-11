@@ -1,0 +1,23 @@
+{
+ "0": "Hier lehnt ein zerfetzter, ausgetrockneter Leichnam an der Wand, um ihn herum ein paar erschlagene Lavafledermäuse. Auf dem Boden daneben liegt ein rostiges Schwert, und an einem morschen Ledergürtel hängt eine Metallflasche. Alles andere Brauchbare ist längst weggerostet.",
+ "5": "Als ihr euch diesem Schatten nähert, salutiert er vor euch. Dann beginnt er zu verblassen. Binnen weniger Augenblicke ist er verschwunden.",
+ "12": "Ein leuchtender Geist steht vor euch. Sein sanftes, beruhigendes Glühen ist eine willkommene Wohltat nach dem grellen Licht der Lava. Er winkt euch heran.",
+ "18": "Er schwebt näher. Ihr erkennt, dass es der Geist oder Schatten eines jungen Mannes ist. Er lächelt. „Willkommen, Mensch. Wir wurden gesandt, um gegen Grah-Hoth zu helfen. Seine Befreiung hat in den Sphären große Bestürzung ausgelöst.“",
+ "19": "„Ich kann nicht lange bleiben. Wir müssen ohnehin darum kämpfen, Grah-Hoths Blick zu entgehen. Aber eines kann ich euch sagen. Einer von uns hat in seinem Turm spioniert. Sie kann euch helfen. Sie hält sich versteckt. Hier in der Nähe. Geht zu ihr. Viel Glück.“ Der Geist verblasst.",
+ "24": "Eine gewaltige Basaltfestung versperrt den Gang. Sie hat keine sichtbaren Tore. Es ist nur eine riesige Felswand, die sich von Mauer zu Mauer und vom Boden bis zur Decke erstreckt.",
+ "25": "Gewaltige Worte, die Buchstaben fünf Fuß hoch, sind in den Fels gemeißelt: „Von Höllenbrut befallenes Reich, versiegelt auf Befehl von König Micah. Niemand darf passieren.“",
+ "29": "Er schwebt näher. Ihr erkennt, dass es der Geist oder Schatten einer jungen Frau ist. Sie lächelt, offensichtlich erfreut, euch zu sehen. „Seid gegrüßt. Wir wurden vom Zauberer Solberg gerufen und entsandt. Wir können euch helfen.“",
+ "30": "Dann tritt ein dringlicher Ausdruck auf ihr Gesicht. „Ich spüre, dass man mich verfolgt. Ich muss fliehen. Ich war in der Festung unseres gemeinsamen Feindes! Die Barrieren lassen sich überwinden!“ Sie reicht euch einen verdrehten, schwarzen Eisenschlüssel.",
+ "31": "Sie leuchtet einen Moment lang heller. „Wenn ihr Grah-Hoths Feste nicht erreichen könnt, geht zum Wasserfallbau. Thralnis Kugel wird euch helfen. Nun muss ich gehen. Solberg lässt euch seine besten Wünsche ausrichten.“",
+ "32": "Sie verschwindet in einer Wand. Augenblicke später hört ihr ein Brüllen, und mehrere rote Lichtblitze schießen ihr in die Wand hinterher. Ihr steckt den schwarzen Schlüssel ein und weicht zurück.",
+ "35": "Eine gewaltige Basaltfestung versperrt den Gang. Zwei verdrehte, geschlossene Eisentore hindern euch am Weiterkommen.",
+ "36": "Während ihr zuseht, öffnen sich die Tore, und eine riesige Schar Dämonen und anderer seltsamer Kreaturen strömt heraus. Sie warten darauf, dass ihr näher kommt, offensichtlich bereit, ein paar Menschen zu bekämpfen. Sie verhöhnen euch und fordern euch heraus, euch ihnen zu widersetzen.",
+ "38": "Ihr stolpert in eine dämonische Patrouille. Die Horde bösartiger Kreaturen stürmt sofort auf euch los, gierig nach dem Geschmack frischen Fleisches.",
+ "42": "Ihr stürmt die Barrikade. Die entzückten Dämonen überschütten euch bei eurer Annäherung mit Zaubern.",
+ "48": "Ihr findet einen gewaltigen Basaltaltar. Er ist mit schweren Flecken und verstörenden Schnitzereien bedeckt. Er überblickt ein wildes Tosen aus Magma und Flammen. Riesige, krallenbewehrte Fledermäuse fliegen durch die schwefligen Wolken. Ihr Heulen hallt durch den Dampf zu euch herüber.",
+ "49": "Dies ist das Reich des Dämonenfürsten Grah-Hoth, den ihr befreit habt und der nun auf euer Kommen wartet.",
+ "_voices": {
+  "Spirit (young man)": "ihr to the party; courteous, hurried",
+  "Spirit (young woman)": "ihr to the party; courteous, urgent"
+ }
+}

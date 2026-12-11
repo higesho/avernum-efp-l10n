@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avernum: Escape From the Pit – Deutsche Übersetzung (Testversion)</title>
+<meta name="description" content="Inoffizieller Patch, mit dem ihr das Rollenspiel „Avernum: Escape From the Pit“ von Spiderweb Software (Steam-Version) auf Deutsch spielen könnt – Gespräche, Bücher, Gegenstände, Bildschirmtexte und Karten.">
+<meta property="og:title" content="Avernum: Escape From the Pit – Deutsche Übersetzung (Testversion)">
+<meta property="og:description" content="Die Unterwelt Avernum auf Deutsch: ein inoffizieller Patch für Gespräche, Bücher, Gegenstände, Bildschirmtexte und Karten.">
+<meta property="og:image" content="https://higesho.github.io/avernum-efp-l10n/de/img/worldmap.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #120f0c;
+  --bg2: #1b1712;
+  --panel: #231d16;
+  --line: #3a3026;
+  --text: #e9e1d2;
+  --muted: #b3a690;
+  --gold: #d9b26a;
+  --gold2: #f0d79c;
+  --accent: #7fb7a4;
+  --danger: #e48a6d;
+  --radius: 10px;
+  --serif: "IM Fell English", "Palatino Linotype", Georgia, serif;
+  --sans: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  line-height: 1.85;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--gold2); }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+/* hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(180deg, rgba(18,15,12,.55) 0%, rgba(18,15,12,.82) 60%, var(--bg) 100%),
+    url("img/worldmap.jpg") center 30% / cover no-repeat;
+}
+.hero .wrap { padding-top: 88px; padding-bottom: 72px; }
+.eyebrow {
+  display: inline-block;
+  font-size: 13px;
+  letter-spacing: .12em;
+  color: var(--accent);
+  border: 1px solid rgba(127,183,164,.45);
+  border-radius: 999px;
+  padding: 2px 12px;
+  margin-bottom: 18px;
+  background: rgba(18,15,12,.5);
+}
+h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(30px, 5.4vw, 54px);
+  line-height: 1.25;
+  margin: 0 0 6px;
+  color: var(--gold2);
+  text-shadow: 0 2px 18px rgba(0,0,0,.7);
+}
+h1 small {
+  display: block;
+  font-size: .5em;
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: .04em;
+  margin-top: 6px;
+}
+.lead {
+  max-width: 640px;
+  font-size: 17px;
+  color: var(--text);
+  text-shadow: 0 1px 8px rgba(0,0,0,.8);
+  margin: 20px 0 30px;
+}
+.cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: var(--radius);
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 17px;
+  transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+.btn-primary {
+  background: linear-gradient(180deg, #e7c47c, #c8974a);
+  color: #23170a;
+  box-shadow: 0 6px 24px rgba(217,178,106,.25), inset 0 1px 0 rgba(255,255,255,.4);
+}
+.btn-primary:hover { transform: translateY(-1px); box-shadow: 0 10px 30px rgba(217,178,106,.35), inset 0 1px 0 rgba(255,255,255,.4); }
+.btn-ghost { color: var(--text); border: 1px solid var(--line); background: rgba(35,29,22,.7); }
+.btn-ghost:hover { border-color: var(--gold); }
+.btn svg { width: 20px; height: 20px; }
+.meta { font-size: 13px; color: var(--muted); margin-top: 14px; }
+
+/* sections */
+section { padding: 64px 0 8px; }
+h2 {
+  font-family: var(--serif);
+  font-size: 28px;
+  color: var(--gold2);
+  margin: 0 0 22px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--line), transparent); }
+h3 { font-size: 18px; margin: 0 0 6px; color: var(--text); }
+p { margin: 0 0 14px; }
+.muted { color: var(--muted); }
+
+/* gallery */
+.gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.shot { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.shot a { display: block; background: #000; }
+.shot img { width: 100%; aspect-ratio: 16 / 11; object-fit: cover; object-position: center; transition: opacity .15s; }
+.shot a:hover img { opacity: .9; }
+.shot figcaption { padding: 10px 14px 12px; font-size: 14px; color: var(--muted); }
+.shot figcaption b { color: var(--text); font-weight: 700; }
+
+/* stats */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 26px; }
+.stat { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+.stat .num { font-family: var(--serif); font-size: 30px; font-weight: 800; color: var(--gold2); line-height: 1.2; font-variant-numeric: tabular-nums; }
+.stat .lbl { font-size: 13px; color: var(--muted); }
+
+.features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 28px; list-style: none; padding: 0; margin: 0; }
+.features li { padding-left: 22px; position: relative; }
+.features li::before { content: ""; position: absolute; left: 2px; top: .78em; width: 8px; height: 8px; border-radius: 2px; background: var(--gold); transform: rotate(45deg); }
+
+/* steps */
+.steps { counter-reset: step; list-style: none; padding: 0; margin: 0 0 20px; display: grid; gap: 14px; }
+.steps li {
+  counter-increment: step;
+  position: relative;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px 14px 64px;
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute; left: 18px; top: 16px;
+  width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center;
+  font-family: var(--serif); font-weight: 800;
+  background: var(--gold); color: #23170a;
+}
+.steps li p:last-child { margin-bottom: 0; }
+code, kbd {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: .9em;
+  background: #2e261d;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 1px 6px;
+}
+.note {
+  border-left: 3px solid var(--accent);
+  background: rgba(127,183,164,.08);
+  padding: 12px 16px;
+  border-radius: 0 var(--radius) var(--radius) 0;
+  margin: 0 0 14px;
+}
+.note.warn { border-left-color: var(--danger); background: rgba(228,138,109,.08); }
+
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+.card p:last-child, .card ul:last-child { margin-bottom: 0; }
+.card ul { padding-left: 1.2em; margin: 0 0 12px; }
+
+footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 28px 0 40px; font-size: 13px; color: var(--muted); }
+footer p { margin: 0 0 6px; }
+
+@media (max-width: 760px) {
+  .hero .wrap { padding-top: 56px; padding-bottom: 48px; }
+  .gallery, .features, .cols { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .wrap { padding: 0 16px; }
+  .btn { width: 100%; justify-content: center; }
+}
+.parent-link {
+  display: inline-block;
+  margin: 0 0 18px;
+  font-size: 13px;
+  opacity: .85;
+  text-decoration: none;
+}
+.parent-link:hover { opacity: 1; text-decoration: underline; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <a class="parent-link" href="../">← Avernum: Escape From the Pit — Translations / Übersetzungen / 翻訳</a><br>
+    <span class="eyebrow">Inoffizielle Fan-Übersetzung · Testversion v0.1.0</span>
+    <h1>Avernum: Escape From the Pit<small>Deutsche Übersetzung</small></h1>
+    <p class="lead">
+      Verbannt in die Unterwelt Avernum – überlebt in den Höhlen und findet einen Weg zurück an die Oberfläche.
+      Dieser Patch bringt das Rollenspiel-Juwel von Spiderweb Software auf Deutsch: Gespräche, Bücher, Gegenstände,
+      Bildschirmtexte und sogar die Karten.
+    </p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://github.com/higesho/avernum-efp-l10n/releases/tag/de-v0.1.0">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        Patch herunterladen
+      </a>
+      <a class="btn btn-ghost" href="#install">Installation</a>
+    </div>
+    <p class="meta">Windows-Version (getestet mit der Steam-Version; GOG usw. ungetestet) · enthält keine Originaldateien des Spiels</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="note warn" style="margin-top:36px">
+    <b>Dies ist eine Testversion.</b> Die Übersetzung wurde mit KI-Unterstützung erstellt und nur im Anfangsteil des Spiels auf dem Bildschirm geprüft.
+    Holprige Sätze, Übersetzungsfehler oder Darstellungsfehler meldet ihr bitte über <a href="https://github.com/higesho/avernum-efp-l10n/issues">GitHub Issues</a> –
+    gern auf Deutsch.
+  </div>
+
+  <section id="screens">
+    <h2>Bildschirmfotos</h2>
+    <div class="gallery">
+      <figure class="shot">
+        <a href="img/title.jpg"><img src="img/title.jpg" alt="Das Titelmenü auf Deutsch" loading="lazy"></a>
+        <figcaption><b>Titelbildschirm</b> – auch das Menü ist deutsch</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/intro.jpg"><img src="img/intro.jpg" alt="Die Einleitung der Geschichte auf Deutsch" loading="lazy"></a>
+        <figcaption><b>Einleitung</b> – wie ihr in die Unterwelt verbannt werdet</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/party.jpg"><img src="img/party.jpg" alt="Die Gruppenerstellung mit deutschen Hilfetexten" loading="lazy"></a>
+        <figcaption><b>Gruppe erstellen</b> – mit Umlauten und deutschen Hilfetexten</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/character.jpg"><img src="img/character.jpg" alt="Der Charakterbogen mit Werten und Widerständen auf Deutsch" loading="lazy"></a>
+        <figcaption><b>Charakterbogen</b> – Werte, Widerstände und Fertigkeiten</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/tutorial.jpg"><img src="img/tutorial.jpg" alt="Das Tutorial in Fort Avernum auf Deutsch" loading="lazy"></a>
+        <figcaption><b>Tutorial</b> – die ersten Schritte in Fort Avernum</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/worldmap.jpg"><img src="img/worldmap.jpg" alt="Die Weltkarte mit deutschen Ortsnamen" loading="lazy"></a>
+        <figcaption><b>Weltkarte</b> – die Ortsnamen wurden neu beschriftet</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>Was übersetzt wird</h2>
+    <div class="stats">
+      <div class="stat"><div class="num">11.978</div><div class="lbl">Gesprächs-, Buch- und Ereignistexte</div></div>
+      <div class="stat"><div class="num">1.685</div><div class="lbl">Namen von Personen, Gegenständen, Zaubern</div></div>
+      <div class="stat"><div class="num">1.121</div><div class="lbl">Ortsnamen, Schilder, Ortsbeschreibungen</div></div>
+      <div class="stat"><div class="num">912</div><div class="lbl">Bildschirm- und Kampfmeldungen</div></div>
+    </div>
+    <ul class="features">
+      <li>Alle Gespräche und Antworten, Bücher und Notizen, Aufgabenbeschreibungen</li>
+      <li>Namen und Beschreibungen von Gegenständen, Zaubern, Fertigkeiten, Eigenschaften und Kreaturen</li>
+      <li>Menüs, Schaltflächen, Tooltips, Kampfprotokoll und andere Bildschirmtexte</li>
+      <li>Städte und Gebiete, Schilder und die Texte beim Betreten eines Ortes</li>
+      <li>16 Bilder mit Schrift, etwa das Titelmenü und die Fenstertitel</li>
+      <li>Die Ortsnamen auf den Karten (passend zur Übersetzung neu beschriftet)</li>
+    </ul>
+    <p class="muted" style="margin-top:18px">
+      Eigennamen folgen einem gemeinsamen Glossar, die Sprechweise jeder Figur einer eigenen Notiz:
+      Die Erzählung spricht euch als <i>ihr</i> an, Hilfetexte duzen, und jede Figur bleibt bei ihrer Anrede (<i>du</i>, <i>ihr</i> oder <i>Ihr</i>).
+      Ä, Ö, Ü und ß werden passend zur Originalschrift des Spiels gezeichnet, deutsche Anführungszeichen („…“) inklusive.
+      Die Beschriftungen in den Bildern verwenden die freie Schrift IM FELL English (SIL Open Font License).
+    </p>
+  </section>
+
+  <section id="install">
+    <h2>Installation</h2>
+    <ol class="steps">
+      <li>
+        <h3>Herunterladen</h3>
+        <p>Ladet auf der <a href="https://github.com/higesho/avernum-efp-l10n/releases/tag/de-v0.1.0">Release-Seite</a> die Datei <code>AvernumEFP_DE_v0.1.0.zip</code> herunter und entpackt sie.</p>
+      </li>
+      <li>
+        <h3>In den Spielordner kopieren</h3>
+        <p>Kopiert <code>dsound.dll</code>, <code>avernum_l10n.ini</code> und den Ordner <code>avernum_l10n</code> in den Spielordner (den Ordner mit <code>Avernum.exe</code>).</p>
+        <p class="muted">Den Spielordner öffnet ihr in Steam mit Rechtsklick auf das Spiel → „Verwalten“ → „Lokale Dateien durchsuchen“.</p>
+      </li>
+      <li>
+        <h3>Über Steam starten</h3>
+        <p>Startet das Spiel wie gewohnt über Steam – es erscheint auf Deutsch. Beim ersten Start werden aus euren eigenen Spieldateien die deutschen Daten erzeugt.</p>
+      </li>
+    </ol>
+    <div class="note">
+      Die Originaldateien des Spiels werden nicht verändert. Der Patch enthält keine Spieldateien; die deutschen Daten werden aus euren eigenen Dateien
+      erzeugt und im Ordner <code>avernum_l10n</code> abgelegt.
+    </div>
+  </section>
+
+  <section id="more">
+    <h2>Deinstallation · Einstellungen · Hinweise</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>Deinstallation</h3>
+        <p>Löscht <code>dsound.dll</code>, <code>avernum_l10n.ini</code> und den Ordner <code>avernum_l10n</code> aus dem Spielordner – schon ist das Spiel wieder englisch.</p>
+      </div>
+      <div class="card">
+        <h3>Einstellungen</h3>
+        <p>In <code>avernum_l10n.ini</code> im Spielordner lassen sich die Schrift für ß und die Anführungszeichen, ihre Größe und Lage, die Lage der Umlautpunkte
+        und die Verkleinerung zu langer Texte anpassen.</p>
+      </div>
+    </div>
+    <div class="cols" style="margin-top:18px">
+      <div class="card">
+        <h3>Zur Testversion</h3>
+        <ul>
+          <li>Anfangsgespräche, Menüs, Charakterbogen, Einleitung und Tutorial wurden im Spiel geprüft.</li>
+          <li>Das Spiel wurde nicht vollständig bis zum Ende durchgespielt.</li>
+          <li>Wird ein Spielstand der englischen Version geladen, bleiben bereits gespeicherte Notizen und Einträge englisch. Ein neues Spiel wird empfohlen.</li>
+          <li>Das Fenster zur Auflösungswahl vor dem Spielstart (ein Windows-Fenster) bleibt englisch.</li>
+          <li>Passwörter, die im Gespräch eingetippt werden, vergleicht das Spiel auf Englisch; sie werden daher wie im Original angezeigt und eingegeben.</li>
+          <li>Texte, die nicht in ihr festes Feld passen (etwa in der Einleitung), werden mit einer kleineren Schrift des Spiels gezeichnet.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Fehler melden</h3>
+        <p>Darstellungsfehler, Übersetzungsfehler und holprige Stellen bitte über <a href="https://github.com/higesho/avernum-efp-l10n/issues">GitHub Issues</a> melden.
+        Angaben zur Stelle (Stadt, Gesprächspartner usw.) und ein Bildschirmfoto helfen sehr.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="history">
+    <h2>Versionsgeschichte</h2>
+    <ul>
+      <li>v0.1.0 (11.12.2026): Erste Testversion.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="../">Andere Sprachen / Other languages</a> · <a href="https://github.com/higesho/avernum-efp-l10n">GitHub-Repository</a></p>
+    <p>Dieser Patch ist eine inoffizielle Fan-Übersetzung ohne Verbindung zu Spiderweb Software. Die Nutzung erfolgt auf eigene Verantwortung.</p>
+    <p>Avernum ist eine Marke von Spiderweb Software. Die Rechte an den Spielgrafiken in den Bildschirmfotos liegen bei Spiderweb Software.
+    Schrift in den Bildern: IM FELL English von Igino Marini (SIL Open Font License 1.1).</p>
+  </div>
+</footer>
+
+</body>
+</html>

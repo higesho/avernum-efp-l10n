@@ -1,0 +1,23 @@
+{
+ "0": "In diesem abgeschiedenen Hain findet ihr ein Beet mit wunderschönen, angenehm duftenden, leuchtend orangefarbenen Pilzen. Ihr erkennt sie. Diese leicht magischen Pilze sind sehr nützlich für die Herstellung von Heiltränken.",
+ "1": "In diesem abgeschiedenen Hain findet ihr ein Beet mit wunderschönen, angenehm duftenden, leuchtend orangefarbenen Pilzen. Leider wisst ihr nicht, was für welche es sind. Ihr lasst sie in Ruhe, falls sie furchtbar giftig sind.",
+ "6": "Ihr findet ein Beet mit Heilpilzen, aber keiner davon ist reif zum Pflücken. Vielleicht, wenn ihr später wiederkommt.",
+ "12": "Unwahrscheinlicherweise steht hier mitten im Nirgendwo ein Kloster. Gelassene, lächelnde, bewaffnete Männer und Frauen lassen von der Pflege der Pilzbeete und Höhlenkühe ab, um euch zu begrüßen und zum Abendessen einzuladen.",
+ "14": "Dieser lange Tunnel ist ungewöhnlich feucht und kalt, und die leuchtenden Deckenpilze sind spärlich gesät.  Je weiter ihr nach Norden geht, desto kälter und unbehaglicher wird euch zumute.",
+ "18": "Die Geistlichen bewirten euch mit gutem, heißem Essen und Gesprächen. Die Pilzsuppe ist köstlich, und der Wein ist hervorragend.",
+ "19": "Ihr erfahrt, dass sie hierhergekommen sind, um Ruhe und Meditation zu finden, dem ständigen Krieg im Süden zu entkommen und vor allem, um ihre Heilkunst zu vervollkommnen. Es geht ihnen hier gut, denn die bösen Spinnen haben gelernt, sie in Ruhe zu lassen.",
+ "20": "Während ihr euch unterhaltet, merkt ihr, dass ihr euch voller Energie fühlt! Sie erklären, dass die Suppe diese Wirkung hat, denn sie enthält eine besondere Heilpilzmischung. Sie erläutern euch einige der anderen wunderbaren Heilverfahren, die sie entwickelt haben.",
+ "21": "Und das Beste: Sie sind bereit, ihr Wissen weiterzugeben, wenn man eine angemessene Spende dafür gibt.",
+ "24": "Ihr trefft auf eine große Gruppe Riesenspinnen. Ihr macht euch bereit, euch zu verteidigen. Doch statt Netze zu bauen oder euch anzugreifen, wie erwartet, rennen sie herum, spielen und schwatzen mit hohen Stimmen.",
+ "25": "Als sie euch sehen, hüpfen sie vor Schreck, kreischen, beruhigen sich und gehen davon, um das, was sie getan haben, wieder aufzunehmen. Das Wichtigste, was ihr über sie feststellen könnt, ist, dass sie sehr albern sind. Schließlich fassen sie sich wieder und ziehen davon.",
+ "28": "Zuerst dachtet ihr, dies sei eine Gruppe Avernum-Soldaten, die in dieser entlegenen Gegend patrouilliert. Doch als sie näher kommen und ihre Waffen ziehen, begreift ihr, dass ihr das Pech hattet, auf eine Bande Räuber zu treffen.",
+ "29": "„Seid gegrüßt, Abenteurer“, sagt einer von ihnen. „Ihr seht ziemlich wohlhabend aus. Wohlhabend genug, um uns fünfzig Münzen zu geben, da bin ich sicher. Zahlt, oder ihr werdet leiden.“",
+ "30": "Als sie sehen, dass ihre fünfzig Goldmünzen ausbleiben, greifen sie an.",
+ "31": "Das Geschäft ist schnell und einfach erledigt. Ihr bezahlt sie. Sie rennen davon. Ein blutiger Kampf wurde abgewendet.",
+ "32": "Das war keine besonders erfolgreiche Räuberbande. Ihr findet kein Geld, außer dem, was ihr schon aufgesammelt habt. Der Meuchelmörder, der sie anführte, hatte einen schönen Helm. Ihr behaltet ihn.",
+ "33": "Zuerst dachtet ihr, dies sei eine Gruppe Avernum-Soldaten, die in dieser entlegenen Gegend patrouilliert. Doch als sie näher kommen und ihre Waffen ziehen, begreift ihr, dass ihr das Pech hattet, auf eine Bande Räuber zu treffen.",
+ "34": "Als sie euch genauer ansehen, erkennen sie euch jedoch. Euer Ruf ist euch vorausgeeilt. Sie rennen sehr schnell davon.",
+ "_voices": {
+  "Räuber": "ihr zur Gruppe; scheinhöflich erpresserisch, sarkastisch; Gruppe antwortet nicht"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "0": "Dieser winzige, gut bewachte Raum scheint ein verstecktes Lager für Diebesgut zu sein. Die Wegelagerer haben hier hinten ihre gesamte Beute abgelegt.",
+ "1": "Mehrere Schädel liegen vor der Südtür auf dem Boden. Unheilvoll.",
+ "2": "Als ihr versucht, das Gefängnis zu betreten, hält euch die Wächterin an der Tür auf. „Tut mir leid, Leute. In das Gefängnis von Dharmon darf niemand außer Soldaten aus Dharmon. Mir ist egal, ob ihr Abenteurer seid oder nicht. Sucht euch was anderes.“",
+ "6": "Ihr habt einen ausgehöhlten Bereich im Zentrum eines riesigen Steinhügels betreten. Darin seht ihr gedrängte Gebäude und blasse Menschen, die ihrem Alltag nachgehen. Soldaten auf Urlaub zechen und genießen ihre freien Tage, bevor sie in den Kampf gegen die Slith ziehen.",
+ "7": "Dies ist Dharmon, eine große Stadt, die aus dem gewachsenen Fels von Avernum herausgehöhlt wurde.",
+ "9": "Ihr habt Mentta, einen armen Bettler aus Dharmon, tapfer erschlagen.",
+ "12": "Ihr habt den Müllhaufen der Stadt Dharmon gefunden. Abfall türmt sich an dieser Wand. Im Unrat sind ein paar frische Fußspuren, die nach Süden führen.",
+ "15": "„Oje. Nun, ich nehme an, ich sollte für diese Information bezahlen.“ Sie reicht euch einen kleinen Beutel mit Münzen. Nicht gerade die eindrucksvollste Belohnung. „Eigentlich habe ich mich wohl falsch erinnert. Ich glaube, das Bestiarium war in Patricks Turm.“",
+ "16": "„Er liegt im Süden, also ist er leicht zu erreichen. Es gibt einen Katalog für seine Bibliothek. Lest ihn und seht nach, ob das Bestiarium dort ist.“",
+ "18": "„Ich weiß. Das habt ihr mir schon gesagt. Ich glaube, es könnte in der Bibliothek von Patricks Turm sein. Prüft dort den Katalog und gebt mir Bescheid. Ich werde euch belohnen.“ Hoffentlich besser als beim ersten Mal.",
+ "20": "„Oje. Wieder einmal werden meine Wünsche vereitelt.“ Und wieder einmal zahlt sie euch einen winzigen Betrag als Lohn für eure Mühen. „Der einzige andere Ort, an dem der Wälzer sein könnte, ist, nun, bestenfalls schwer zu erreichen.“",
+ "21": "„Aber falls ihr je Gelegenheit habt, Erikas Turm zu besuchen, schaut in ihre Bücher und seht nach, ob ihr das Valorim-Bestiarium findet. Ich bezahle euch, wenn ihr mir sagen könnt, ob es dort ist oder nicht.“",
+ "23": "„Ich weiß. Der einzige andere Ort, an dem es sein könnte, ist Erikas Turm. Seht nach, ob es dort ist, und berichtet mir. Falls ihr je hineinkommt, versteht sich.“",
+ "25": "„Wunderbar! Ich werde sie besuchen, sobald ich kann!“ Sie will euch einen kleinen Beutel Münzen reichen, überlegt es sich dann aber anders. Sie zeigt auf ihr kleines Bücherregal. „Als Belohnung dürft ihr meine magischen Wälzer lesen.“",
+ "26": "„Manche davon sind sehr mächtig.“ Sie beginnt, Wege zu planen, wie sie Erikas Turm erreichen kann.",
+ "28": "Sobald ihr eine der Schriftrollen berührt, werden eure Finger taub. Ihr versucht, eine weitere Schriftrolle aufzunehmen, und die Taubheit kriecht eure Arme hinauf. Ihr weicht zurück. Die Schriftrollen müssen magisch gesichert sein.",
+ "29": "Schließlich kehrt das Gefühl in eure Finger zurück.",
+ "31": "Der Bürgermeister schüttelt zornig den Kopf. „Ich wusste es. Meena. Sie hat Spire in eine Brutstätte für allerlei Abschaum und Schurken verwandelt, und nun dehnt sie ihr Verbrecherimperium aus. Danke für diese Information. Wir werden uns um sie kümmern müssen.“",
+ "32": "Ihr steht herum und wartet auf eine Art Belohnung. DeBry blickt zu euch auf. „Ihr habt Avernum einen großen Dienst erwiesen. Ich bin sicher, Ihr seid sehr stolz auf Eure Bemühungen.“ Und es sieht aus, als wäre das Euer einziger Lohn.",
+ "_voices": {
+  "DeBry": "Ihr to the party (see dlg__02)",
+  "Witch (Erika in disguise)": "ihr to the party ('Ihr' not used)"
+ }
+}

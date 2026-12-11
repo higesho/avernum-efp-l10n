@@ -1,0 +1,9 @@
+{
+ "1": "steigert sich in einen Blutrausch. Seine Angriffe sind schneller!",
+ "2": "steigert sich in einen Blutrausch. Seine Angriffe sind stärker.",
+ "3": "ist erschöpft. Seine Angriffe werden für kurze Zeit langsamer.",
+ "4": "Gespräch: Es antwortet nicht.",
+ "_voices": {
+  "demon": "does not speak"
+ }
+}

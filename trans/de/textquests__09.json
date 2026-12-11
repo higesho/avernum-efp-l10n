@@ -1,0 +1,27 @@
+{
+ "490": "Räuber-Eindringlinge aus dem Abgrund wurden in der Großen Höhle gesichtet. Eine Gruppe von ihnen war auf den Straßen südöstlich von Dharmon aktiv. Dem Jäger, der sie aufspürt, steht ein Kopfgeld zu.",
+ "491": "Ist die Tat vollbracht, kann das Kopfgeld bei Bürgermeister DeBry von Dharmon abgeholt werden.",
+ "492": "Banditenfeste",
+ "493": "Eine neue Banditengruppe wurde in der Gegend der Ruinen nordwestlich von Fort Saffron gesichtet. Vogt Allison von der Festung Spire wurde beauftragt, sie zu jagen, bevor sie sich in den Ruinen niederlassen und Verteidigungsanlagen errichten können.",
+ "494": "Kann ein Kopfgeldjäger diese kleine Schar Schurken finden und ihren Anführer hart bestrafen, meldet euch bei Allison für ein Kopfgeld.",
+ "495": "Nachricht – Bargha",
+ "496": "Jemand hat ein Blatt Pergament an die Tafel genagelt. Darauf steht nur: „Calder von Bargha. Bezahlung bei Lieferung.“ Die Schriftrolle trägt keine weiteren Zeichen. Seltsam.",
+ "498": "Verlorene Lieferung",
+ "499": "Eine Karawane mit kostbaren Eisenstangen wurde auf dem Weg nach Süden von der Festung Spire von Räubern überfallen. Die Händler und Wachen durften fliehen, doch die Wagen gingen verloren.",
+ "500": "Jeder Reisende, der herausfindet, wohin die Wagen gebracht wurden, kann eine Belohnung erhalten, wenn er den Ort Clive von Dharmon meldet.",
+ "501": "Kopfgeld – Lord Chuckles",
+ "502": "Allzu lange schon werden unsere fleißigen Bauern von den grausamen Streichen und Possen des berüchtigten Gremlin-Narren Lord Chuckles gequält. Sein Unfug muss ein Ende haben!",
+ "503": "Lord Chuckles wurde zuletzt versteckt in den labyrinthartigen Tunneln von Gremlingold gesehen. Das von unseren Bauern gesparte Kopfgeld kann bei Leith von Blosk abgeholt werden.",
+ "504": "Erkundung des Slith-Forts",
+ "505": "Nachricht von Bürgermeisterin Vicky: Wir müssen herausfinden, welchen Unfug unsere Slith-Feinde planen. Unsere Not ist so groß, dass wir ausnahmsweise sogar Söldner anheuern.",
+ "506": "Mutige Plünderer werden zum Slith-Fort nördlich von Fort Emerald geschickt. Wenn ihr etwas über ihre Pläne in Erfahrung bringt, bringt es zu Hauptmann Scarlet von Fort Emerald und erhaltet eine Belohnung.",
+ "507": "Die wandelnden Toten",
+ "508": "Eine große und wachsende Ansammlung Wandelnder Toter wurde in den Geröllhöhlen nördlich von Blosk gesichtet. Diese scheußlichen Zombies fügen ihrer Zahl Tag für Tag Leichen hinzu und könnten jederzeit in die Große Höhle wandern.",
+ "509": "Jeder Kopfgeldjäger, der diese Kreaturen findet und vernichtet, kann ein Kopfgeld bei Bürgermeisterin Vicky von Blosk einlösen.",
+ "510": "Wilde Gärtnerei",
+ "511": "Bauern der Großen Höhle haben einen neuen Klumpen tödlichen Pilzes in der Wand der Großen Höhle südlich des Schlosses gemeldet. Wer sie mit Rache und Feuer ausrottet, dem wird ein Kopfgeld geboten. Andernfalls breiten sie sich aus.",
+ "512": "Sind sie vernichtet, kann die Zahlung bei Demel von Blosk eingeholt werden.",
+ "_voices": {
+  "Notice board": "notices to adventurers: ihr; community voice wir/unser"
+ }
+}

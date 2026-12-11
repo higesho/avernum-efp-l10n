@@ -1,0 +1,25 @@
+{
+ "12": "Das Betreten der Drachenhöhle heilt eure Wunden",
+ "13": "  und stellt deine Zauberenergie wieder her.",
+ "14": "Hier bin ich sicher.",
+ "15": "Wie interessant.",
+ "16": "Finger weg von meinem Hort.",
+ "17": "Ihr habt den Funken.",
+ "18": "Vertreibt meine Langeweile.",
+ "19": "Hütet euch vor dem Westtunnel.",
+ "20": "Ich grüße euch.",
+ "21": "Bleibt auf dem Pfad!",
+ "22": "Besucher müssen sich melden.",
+ "23": "Befolgt die Regeln.",
+ "24": "Hust.",
+ "25": "Zzzzzzz.",
+ "26": "Moment. Was?",
+ "27": "Hallo!",
+ "28": "Kommt! Schließt euch an!",
+ "29": "Schön, euch zu sehen.",
+ "30": "Ist Ko unterwegs?",
+ "_voices": {
+  "Motrax": "ihr to the party; ancient, courteous, hissing dragon, male. Party → Motrax: Ihr",
+  "text bubbles": "soldiers/greeters speak ihr"
+ }
+}

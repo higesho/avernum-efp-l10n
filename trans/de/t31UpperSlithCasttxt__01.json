@@ -1,0 +1,24 @@
+{
+ "0": "Als ihr die Mitte des Thronsaals erreicht, schlägt hinter euch das Fallgitter zu. Während ihr nach einem Fluchtweg sucht, öffnet sich im Osten ein Tor. Mehrere Slith-Krieger stehen auf der anderen Seite, begierig einzutreten und euch zu töten.",
+ "1": "Ein weiterer Slith-Krieger tritt an das Westtor. Er ist riesig, volle sieben Fuß groß, viel größer als jeder Slith, den ihr je gesehen habt. Er trägt einen goldenen Halsreif und führt einen Speer von ganzen sieben Fuß Länge. Er besteht nur aus Knochen und Muskeln.",
+ "2": "Dies ist der berüchtigte Fürst der barbarischen Slithzerikai, Sss-Thsss. Während ihr ihn anstarrt, hebt er seinen Speer und sagt: „Ahhh! Menschenssss, hier in meinem Bau. Ich habe auf euch gewartet, und nun sssseid ihr da.“",
+ "3": "„Nun kämpfen wirsss, und ich räche den Tod meiner Brüder und Schwesternsss. Ihr werdet euch mit Kriegernsss duellieren, die mich um das Recht anflehten, gegen euch zu kämpfen, um die Ehre eures Todesss zu erlangen.“ Er senkt seinen Speer und tritt vom Tor zurück. Seine Krieger beginnen, in die Kammer zu strömen.",
+ "4": "Dieses Buch ist voller grober Slith-Schrift und Diagramme. Es enthält Pläne und Karten, die vergangene Operationen und noch bevorstehende mögliche Angriffe beschreiben.",
+ "5": "Da ihr die barbarische Kritzelei nicht lesen könnt, werdet ihr aus ihren Vorhaben kaum schlau. Eines ist jedoch klar: Neue Angriffe stehen unmittelbar bevor.",
+ "6": "Hinter den Wänden hört ihr Rasseln und Klicken, aber ihr wisst nicht, was es bedeutet.",
+ "8": "Diese Schriftrollen auf dem Sockel behandeln alle religiöse Themen. Sie stammen aus verschiedenen Glaubensrichtungen. Sss-Thsss muss eine nachdenkliche Seite gehabt haben. Eine der Schriftrollen ist in eurer Sprache. Sie beschreibt ein interessantes Ritual ...",
+ "10": "Diese Halle ist ein Denkmal für im Kampf gefallene Slith-Krieger. Sie ist seltsam, unheimlich still.",
+ "12": "Ihr hört das Geräusch bewegter Ketten und von Metall, das über Stein kratzt.",
+ "19": "Als ihr euch dem Altar nähert, beginnt er sich zu erhitzen. Zuerst ist er warm. Dann glüht er rot. Eine Welle sengenden Windes will euch zurückwerfen, doch dann verebbt sie. Die Macht der barbarischen Geister der Slithzerikai reicht nicht aus, euch aufzuhalten.",
+ "25": "Diese schmutzigen, viel gelesenen Bücher und Schriftrollen wurden alle aus Siedlungen der Menschen geplündert. Die Slith haben sie gelesen, um mehr über die Menschheit zu erfahren.",
+ "26": "Da die meisten Bücher grobe Liebesromane und langweilige Abhandlungen über Astronomie sind, glaubt ihr nicht, dass sie viel Interessantes gelernt haben. Nun ja, aus den Liebesromanen haben sie wahrscheinlich ein paar interessante Häppchen aufgeschnappt, aber nichts, was ihnen helfen würde, einen Krieg zu gewinnen.",
+ "30": "Sss-Thsss kehrt zum Tor zurück und überblickt das Gemetzel. „Ahssss. Ich sagte ihnen, dasss sie euch nicht gewachsen sind. Sie bestanden darauf. Ihre Tapferkeit angesichts des Todes ehrt die Slithzerikai!“ Er schlägt sich mit der Klauenhand auf die Brust.",
+ "31": "„Nun werdet ihr einem wahren Feind begegnen. Ihr werdet denen begegnen, die alles riskieren, um euch zu opfern. Die sich von euren Herzenssss nähren, eure Macht nehmen und sie den Götternsss darbringen!“",
+ "32": "Sss-Thsss ruft das, aber sein Herz ist nicht dabei. Ihr bezweifelt, dass er optimistisch auf ihren Erfolg blickt. Er tritt vom Tor zurück. Es öffnet sich. Mehrere Schamanen treten in Sicht.",
+ "37": "Endlich habt ihr den Thronsaal von Sss-Thsss erreicht, das Nervenzentrum des Angriffs der barbarischen Slithzerikai auf Avernum.",
+ "38": "Er sieht genau so aus, wie ihr erwartet habt. Dies ist kein Ort für ruhige Zeremonien. Es gibt Folterwerkzeuge und eine freie Fläche in der Mitte für Duelle. Hier wird jeden Tag Blut vergossen, und niemand macht sich die Mühe, es aufzuwischen.",
+ "39": "Und doch fehlt hier etwas, das ihr erwartet hättet, auffällig: Wachen. Der Thronsaal ist ruhig und still. Er scheint darauf zu warten, dass ihr durch das offene Tor tretet und eure Herausforderung aussprecht.",
+ "_voices": {
+  "Sss-Thsss": "ihr to the party; huge slith lord, proud and formal, hisses (sss) where the English hisses"
+ }
+}

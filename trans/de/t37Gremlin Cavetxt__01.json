@@ -1,0 +1,20 @@
+{
+ "0": "Auf diesem rauen Granitsockel liegt ein großer Kristall. Er ist von einer Wolke dichten Nebels umgeben. Feine Runen sind über seine ganze Oberfläche geritzt. Ihr glaubt, verschwommene Gestalten im Inneren des Steins umherziehen zu sehen, doch der Nebel macht es schwer, Einzelheiten zu erkennen.",
+ "6": "Ihr starrt gebannt in den Kristall. Nach einigen Augenblicken verschwindet der Nebel, und ihr seht ...",
+ "7": "Ein Magier in einem hell erleuchteten Raum blickt auf euch herab. Sonnenlicht strömt durch ein großes Buntglasfenster hinter ihm. Er sagt: „Hier spricht Garzahd. Bericht. Wie steht es da unten?“",
+ "8": "Er beugt sich näher heran, um euch bei der Antwort zu beobachten. Bald merkt er, dass er euch nicht kennt. Erschrocken stößt er eine kurze magische Beschwörung aus. Der Nebel glüht einen Moment lang rot, und ihr riecht Schwefel.",
+ "10": "Ihr blickt erneut in die Kugel. Der Nebel ist undurchsichtig. Keine Visionen erscheinen euch.",
+ "12": "Mit einem kräftigen Schlag zerschmettert ihr den Kristall in tausend Stücke. Der Nebel verflüchtigt sich sofort. Während ihr zuseht, beginnen die kleinen Zeichen auf den Splittern zu glühen. Ihr riecht Schwefel.",
+ "13": "Mit einem kräftigen Schlag zerschmettert ihr den Kristall in tausend Stücke. Der Nebel verflüchtigt sich sofort.",
+ "18": "Auf der Tür vor euch ist ein Symbol. Ihr erkennt es sofort, und eine Kälte greift nach eurem Herzen.",
+ "19": "Es ist das Kronensymbol von Kaiser Hawthorne. Es ist das Zeichen des Imperiums. Hier. In Avernum.",
+ "20": "Während ihr es betrachtet, ertönt für einige Augenblicke ein kurzer, schriller Alarm. Hinter der Tür hört ihr aufgeregte Rufe.",
+ "24": "Dieser niedrige, neblige Tunnel ist erfüllt vom Klang irren Gelächters und vom Geruch verwesenden Fleisches. Das ständige Gackern (und das gelegentliche Geräusch von reißendem Fleisch) lässt euch eine Gänsehaut über den Rücken laufen.",
+ "27": "Ihr steht dem Kommandanten dieses geheimen Außenpostens des Imperiums gegenüber. Er verzieht höhnisch das Gesicht. „Erbärmliche Würmer! Ihr wagt es, Krieger des Imperiums zu erschlagen? Begreift ihr überhaupt, welche Rache über euch kommen wird?“",
+ "28": "Er beginnt zu singen. Es ist ein langes, tiefes Dröhnen, das aus der Tiefe seiner Brust kommt. Er fleht die dunklen Geister an, die er anbetet. Ihr könnt verstehen, warum das Imperium ihn lieber in die Unterwelt geschickt hat, statt ihn an der Oberfläche zu behalten.",
+ "31": "Ihr untersucht den Kristall. Er ist immer noch zerbrochen und nutzlos.",
+ "_voices": {
+  "Garzahd": "mage seen in the crystal, curt command voice; no address to party (mistakes them for his man)",
+  "Empire commander": "ihr (lowercase, contemptuous) to the party; party answers du/ihr"
+ }
+}

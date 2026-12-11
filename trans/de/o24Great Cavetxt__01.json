@@ -1,0 +1,28 @@
+{
+ "0": "In diesem kargen, öden Teil der Großen Höhle wächst nichts, nicht einmal Flechten oder der winzigste Pilz. Stattdessen dient er als riesiger Friedhof.",
+ "1": "Steinhügel säumen die Landschaft, jeder mit einer Tafel, die den Namen des Verstorbenen nennt, den Grund, warum er oder sie nach Avernum geschickt wurde, das Todesdatum und die Todesursache. Ihr bemerkt, dass viele der jüngeren Todesfälle auf das Konto der Slithzerikai gehen.",
+ "6": "Auf dieser Insel liegt ein kleines Fischerdorf, das dem See magere, aber ordentliche Fänge bleicher, schleimiger Fische abringt. Hier leben nicht nur Menschen, sondern auch eine kleine Zahl Slith, die in unruhigem Frieden mit ihren Nachbarn zusammenleben.",
+ "7": "Die Kunde von euren Heldentaten ist bis zu diesen einfachen Leuten gedrungen. Sie laden euch zu Fischeintopf ein und bitten euch, von euren Abenteuern zu erzählen. Schließlich zieht ihr, gewärmt und satt, weiter.",
+ "8": "Ihr trefft auf eine Gruppe sehr geschäftiger Händler, die eifrig dabei sind, sich zu bereichern, indem sie Waren zwischen den vielen Städten und Außenposten der Großen Höhle befördern.",
+ "9": "Als sie an euch vorbeikommen, versuchen diese emsigen Unternehmer, euch etwas von ihren Waren zu verkaufen.",
+ "12": "Hier steht ein Wachposten der Slith. Ihr nähert euch langsam, bereit für eine offene Schlacht, und seid überrascht, als sie zur Seite treten und euch durchlassen. Sie bewachen eine Steinbarriere, die errichtet wurde, um Plünderer aus dem Norden von Gnass fernzuhalten.",
+ "13": "Ihr geht friedlich an ihnen vorbei.",
+ "18": "Oben auf diesem Hügel steht ein kleiner Turm, der auf die schwefligen Sümpfe darunter hinabblickt. Ihn umgibt ein kleiner, gepflegter Pilzgarten. Flecken leuchtend bunten Schimmels und Flechten beleben die Mauern und Wege.",
+ "19": "Die Pflanzen gedeihen in dieser stinkenden, rauen Umgebung hervorragend.",
+ "21": "Niemand antwortet.",
+ "24": "Eine auffallende Frau mit breitem Lächeln und langem, geflochtenem, schneeweißem Haar öffnet die Tür. „Ah! Kundschaft! Das ist ja so lange her! Ich bin Silverlocke. Kommt herein auf einen Tee und probiert meine Waren! Ihr werdet nicht enttäuscht sein!“",
+ "26": "An dieser Kreuzung sitzt eine arme alte Bettlerin und hält eine Almosenschale hin. Als ihr vorbeigeht, sagt sie: „Seid gegrüßt, Helden! Könnt Ihr ein paar Münzen für eine Frau in tiefster Armut entbehren?“",
+ "27": "Ihr gebt ihr ein paar Münzen. „Habt Dank, Abenteurer! Ihr seid so gütig und weise, wie man es mir erzählt hat.“ Sie steht auf und geht in Richtung Blosk davon.",
+ "28": "Als ihr an ihr vorbeigeht, hört ihr sie leise ein paar hässliche Dinge über euch murmeln. Hoffentlich verbreiten sich ihre bösen Worte über eure mangelnde Großzügigkeit nicht.",
+ "30": "Die Bewohnerin des Turms schüttelt traurig den Kopf, verflucht euch und hebt eine Hand. Ein Stoß fauligen Windes schleudert euch aus ihrem Turm. Hinter euch fällt die Tür ins Schloss.",
+ "36": "Die Hexe setzt euch bei Tee und Keksen nieder und plaudert ein bis zwei Stunden fröhlich mit euch. Die Kekse bestehen aus zerstoßenen, getrockneten Pilzen, ganz ohne etwas, das nach Zucker aussieht. Igitt.",
+ "37": "Dann schleppt sie ihren Vorrat an Tränken heran und versucht, sie euch zu verkaufen. Sie blubbern und zischen in ihren Tongefäßen.",
+ "38": "Ihr kehrt zu Silverlockes Hütte zurück und klopft an die Tür. Nach ein paar Augenblicken öffnet sie sich knarrend. Sie ist immer noch da.",
+ "39": "Sie erinnert sich an euch und zeigt euch nach einer viel kürzeren Teerunde, in der sie euch Pilzkekse hinunterwürgen lässt, ihre Tränke.",
+ "42": "Dieser Hügel ist eine gigantische Fumarole. Kochendes, dampfendes, schwefliges Wasser schießt aus vielen schmalen Spalten und strömt nach Süden hinab. Der Boden ist mit dicken gelben Ablagerungen bedeckt.",
+ "43": "Die Luft stinkt nach faulen Eiern. Jemand hat oben auf diesem Hügel eine Hütte gebaut. Ihr fragt euch, wer sich freiwillig an einem solchen Ort niederlassen würde.",
+ "_voices": {
+  "Silverlocke": "Ihr to the party; cheerful, eager witch-shopkeeper; party → her: Ihr",
+  "Beggar woman": "Ihr to the party; humble, flattering; party → her: Ihr/du as chosen later"
+ }
+}

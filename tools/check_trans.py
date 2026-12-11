@@ -73,7 +73,7 @@ def check_unit(u, ja, gloss):
             errs.append(f'{u["id"]}: 長すぎる（{n}バイト、上限{lim}バイト＝全角{lim // 2}文字）')
     except UnicodeEncodeError as e:
         errs.append(f'{u["id"]}: {l10n.CHARSET}にない文字 {ja[e.start:e.end]!r}')
-    if re.search(r'[A-Za-z]{3}', en) and not l10n.NATIVE_RE.search(ja):
+    if re.search(r'[A-Za-z]{3}', en) and l10n.left_english(en, ja):
         warns.append(f'{u["id"]}: 英語のまま')
     if re.search(r'\b(feet|foot|inch|inches|miles?|yards?)\b', en) and re.search(l10n.METRIC, ja):
         warns.append(f'{u["id"]}: 単位を換算している（原文どおり feet/inches/miles のまま訳す）')
@@ -82,7 +82,7 @@ def check_unit(u, ja, gloss):
     for rx, ten, tja in gloss:
         if rx.search(used):
             used = rx.sub(' ', used)
-            if tja not in ja:
+            if not l10n.term_used(tja, ja):
                 warns.append(f'{u["id"]}: 対訳表の「{ten}」→「{tja}」が使われていない')
     return errs, warns
 

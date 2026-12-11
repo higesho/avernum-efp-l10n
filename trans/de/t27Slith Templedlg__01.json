@@ -1,0 +1,31 @@
+{
+ "0": "Mit einer schnellen, fließenden Bewegung zieht Nyryssa eine Kugel aus einem Gürtelbeutel und wirft sie auf den Steinboden. Sie zerplatzt, und übel riechender Rauch steigt auf. Er vermischt sich mit dem Weihrauchrauch und macht euch ganz schwindelig.",
+ "10": "Nyryssa",
+ "11": "Eine Slithzerikai-Kriegerin steht im Schatten. Sie hält ihren zweizackigen Speer bereit, unternimmt aber nichts, um anzugreifen. Sie mustert euch aufmerksam.",
+ "12": "Als sie sieht, dass ihr sie bemerkt habt, sagt sie: „Ahssss. Ich bin Nyryssa, eine Geißel des mächtigen Sss-Thsss. Ihr seid in einen heiligen Ort eingedrungen.“",
+ "13": "„Sss-Thsss?“",
+ "14": "„Unser mächtiger König, Herr der Slithzerikai, der euch winzigen, rosa Wesen den Tod bringt von ssseiner mächtigen Inselfestung aus.“",
+ "15": "„Was ist das für ein Ort?“",
+ "16": "„Ein heiliger Schrein, die Grabstätte mächtiger Slith-Krieger, die in den Zeiten verloren gingen, bevor unser Volk aus den Höhlen vertrieben wurde. Und nun sind wir zurückgekehrt, und diesssser Ort ist für immer unser.“",
+ "17": "„Nyryssa? Wir wurden ausgesandt, um dich zu jagen.“",
+ "18": "„Das dachte ich mir. Ich habe viele eurer Art getötet. Manche im Kampf. Manche im Schlaf. Wenn ich mit euch fertig bin, werde ich noch viele mehr töten.“",
+ "19": "Sie fletscht ein Maul voller Fangzähne. „Sagt mir also, Schwächlinge. Seid ihr bereit, gegen eine Geißel zu kämpfen, eine der tödlichsten unserer Art?“",
+ "20": "„Du könntest einfach aufgeben.“",
+ "21": "„Und dann mit dem Wissen um meine Schwäche leben? Eher würde ich mir mit meinen Klauen die Kehle herausreißen.“",
+ "22": "„Ihr beleidigt mich schon mit dem Vorschlag. Kein Verhandeln. Ich töte euch jetzt und fresse euer Herz.“ Sie tritt vor ...",
+ "23": "„Wir ... wir würden eigentlich lieber nicht kämpfen.“",
+ "24": "„Das dachte ich mir. Dann tue ich weiter, was ich tue, gehe, wohin ich will, und töte, wen ich will. Lebt wohl, Feiglinge.“",
+ "25": "Ihr versucht zu antworten, doch die Schatten scheinen tiefer zu werden und sie zu umhüllen. Dann lichten sie sich, und sie ist fort. Ihr könnt nur hoffen, dass sie, falls ihr je wieder Jagd auf sie machen wollt, in ihr Versteck hier zurückkehren wird.",
+ "26": "„Wir fordern dich heraus, Nyryssa.“ (Ihr greift an.)",
+ "27": "Sie grinst mit unverhohlenem Vergnügen. „Jessss. Ihr seid keine Bauern und keine quiekenden Kinder, sondern Feinde, die des Kampfes würdig sind.“",
+ "28": "„Ich töte euch jetzt und fresse euer Herz.“ Sie tritt vor ...",
+ "29": "Name",
+ "66": "Name",
+ "97": "Name",
+ "104": "Name",
+ "111": "Name",
+ "118": "Name",
+ "_voices": {
+  "Nyryssa": "ihr to the party; hissing, proud, deadly slith Scourge. Party -> her: du"
+ }
+}

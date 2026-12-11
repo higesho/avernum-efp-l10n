@@ -1,0 +1,24 @@
+{
+ "0": "Ein in Lumpen gekleidetes Skelett wartet oben auf diesem Podest. Seine Knochen sind von Staub und Spinnweben bedeckt, die sich langsam von ihm lösen, wenn es sich bewegt. Es wartet hier schon sehr, sehr lange.",
+ "1": "Als es auf euch zutorkelt, beginnt es zu leuchten. In seinen Augenhöhlen erscheinen winzige Punkte höllischen Lichts. Ihr spürt die eisige Macht, die von ihm ausgeht. Dies sind die Überreste von jemandem, der zu Lebzeiten ein überaus mächtiger Zauberer gewesen sein muss.",
+ "2": "Jetzt, da der Lich tot ist, betrachtet ihr ihn genauer. Sein Skelett ist nicht das eines Menschen. Es war ein viel größeres und dünneres Wesen mit einem riesigen, missgestalteten Schädel. So etwas habt ihr noch nie gesehen.",
+ "3": "Man fragt sich unwillkürlich: Was für Wesen bewohnten diese Höhlen, bevor die Menschen kamen? Ihr hofft irgendwie, es nie herauszufinden.",
+ "4": "Geist",
+ "5": "Hier schwebt ein Schatten. Es ist jedoch nicht der eines Menschen. Er stammt von einem Wesen einer Rasse, die ihr noch nie gesehen habt: groß und hager, mit einem kantigen Gesicht und durchdringenden Augen. Traurig starrt er euch an.",
+ "6": "„Was tut Ihr hier?“",
+ "7": "Eine Stimme hallt in euren Gedanken wider. „Spuken.“",
+ "8": "„Warum sucht Ihr diesen Ort heim?“",
+ "9": "Ihr hört weiter die sanfte, flüsternde Stimme in euren Gedanken. „Die einzigen Vahnatai, die ich noch irgendwo spüren kann, sind tot. Und doch lebendig. Wie ich. Viele sind in der Gruft.“",
+ "10": "„Wo ist diese Gruft?“",
+ "11": "„Ganz in der Nähe. Haltet Euch fern. Es sind jene, die die Lebenden hassen und danach gieren, sie zu verschlingen.“",
+ "12": "„Die Vahnatai? Wer sind sie?“",
+ "13": "Die Stimme wird traurig. „Wir sind ein Volk aus alter Zeit. Ich weiß nicht, was aus meinen Brüdern und Schwestern geworden ist, die flohen. Vielleicht sind sie tiefer hinabgestiegen. Ich bleibe nur hier. Und spüre die Ausschweifungen.“",
+ "14": "„Das gefällt uns nicht. Ausschweifungen?“",
+ "15": "„Die des Herrn der Gruft. Fürchtet ihn. Flieht vor ihm. Es dürstet ihn nach dem Blut allen Lebens. Ich werde ihm nicht dienen. Ich werde auf diesem Felsvorsprung warten, bis die Welt endet.“",
+ "16": "Ihr versucht, ihm eine Frage zu stellen, aber er reagiert nicht. Die Stimme in euren Gedanken ist verstummt.",
+ "17": "„Ihr müsst Euch keine Sorgen mehr machen. Wir haben den Herrn dieser Gruft getötet.“",
+ "18": "„Oh. Nun, dann nehme ich an, dass mich hier nichts mehr hält. Lebt wohl.“ Er verblasst.",
+ "_voices": {
+  "Ghost": "Ihr to the party; sad, archaic, whispery telepathic voice. Party → ghost: Ihr"
+ }
+}

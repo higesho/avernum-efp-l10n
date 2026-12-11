@@ -1,0 +1,13 @@
+{
+ "585": "Du kannst jede Aktion ausführen, solange du noch Aktionspunkte übrig hast (du kannst also einen Zauber wirken oder einen Trank trinken, auch wenn du nur noch einen Aktionspunkt hast). Die Zahl der verbleibenden Aktionspunkte wird in der Charakterliste angezeigt. Sind alle Aktionspunkte aufgebraucht, ist der nächste Charakter am Zug.",
+ "586": "Um den Zug eines Charakters vorzeitig zu beenden (wenn er nichts mehr tun soll), klicke ihn an oder drücke die Leertaste.",
+ "587": "Um einen Feind anzugreifen, wähle ihn aus. Du greifst dann mit deinem aktuellen Standardangriff an.",
+ "588": "Du kannst Charaktere auch mit der Tastatur angreifen. Drücke ‚a‘, um zu fragen/anzugreifen, und drücke dann den Buchstaben über dem Charakter, dem du schaden möchtest.",
+ "600": "  Bewegen, Standardangriffe",
+ "601": "$Standardangriffe",
+ "602": "Die beiden Tasten ganz links unten am Bildschirm bestimmen deinen Standardangriff. Wenn du die linke Taste drückst, benutzt du bei jedem Angriff deine ausgerüstete Nahkampfwaffe (Schwert oder Stangenwaffe). Wenn du die rechte Taste drückst, benutzt du bei jedem Angriff deine Fernkampfwaffe (Bogen, Wurfspeer usw.).",
+ "604": "$Im Kampf bewegen, Plätze tauschen",
+ "605": "Um einen Charakter im Kampf zu bewegen, klicke auf das Feld, zu dem er gehen soll. Wenn du dich entscheidest, einen Feind anzugreifen, klicke ihn an, und dein Charakter geht, sofern er eine Nahkampfwaffe führt, dorthin und greift an.",
+ "606": "Manchmal kann dieser Weg deinen Charakter jedoch weit vom Ziel wegführen. Das passiert besonders leicht in einem engen Durchgang, wo der einzige freie Weg zum Ziel ein Umweg ist.",
+ "607": "Damit ein Charakter direkt zum Kampfgeschehen gelangt, musst du ihn eventuell den Platz mit einem anderen deiner Charaktere tauschen lassen. Um den aktiven Charakter mit einem anderen den Platz tauschen zu lassen, klicke auf den Charakter, mit dem getauscht werden soll."
+}

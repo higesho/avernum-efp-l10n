@@ -1,0 +1,56 @@
+[
+ {
+  "en": "Church Of The All",
+  "de": "Kirche der allwissenden Güte",
+  "keep": false,
+  "g": "f"
+ },
+ {
+  "en": "Church Of The All-Knowing Goodness",
+  "de": "Kirche der allwissenden Güte",
+  "keep": true,
+  "g": "f"
+ },
+ {
+  "en": "Mayor Steele",
+  "de": "Bürgermeister Steele",
+  "keep": false,
+  "g": ""
+ },
+ {
+  "en": "Mayor Jonathan",
+  "de": "Bürgermeister Jonathan",
+  "keep": false,
+  "g": ""
+ },
+ {
+  "en": "Chief Tivn'Schah",
+  "de": "Häuptling Tivn'Schah",
+  "keep": false,
+  "g": ""
+ },
+ {
+  "en": "Vk'Arrr Split-Tail",
+  "de": "Vk'Arrr Spaltschwanz",
+  "keep": false,
+  "g": ""
+ },
+ {
+  "en": "Board",
+  "de": "Brett",
+  "keep": false,
+  "g": "n"
+ },
+ {
+  "en": "Emerald",
+  "de": "Smaragd",
+  "keep": false,
+  "g": "m"
+ },
+ {
+  "en": "Sharpshooter",
+  "de": "Meisterschütze",
+  "keep": true,
+  "g": "m"
+ }
+]

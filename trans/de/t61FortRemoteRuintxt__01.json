@@ -1,0 +1,19 @@
+{
+ "0": "Dies waren einst zwei schöne Süßwasserquellen. Die Angreifer des Forts haben sie verunreinigt. Ein fauliger Geruch steigt aus dem Wasser auf, und ringsum wachsen verkrümmte Giftpilze.",
+ "6": "Jemand hatte den guten Verstand, sich in diesem Raum einzuschließen, als das Fort angegriffen wurde. Dann schlug etwas ein Loch in die Westwand und schickte einen Schwall magischer Flammen in den Raum. Nicht einmal der Schimmel hat überlebt.",
+ "12": "Ihr findet eine verkohlte Leiche. Wer auch immer es war, hielt eine Art Zauberstab in der Hand. Er ist nun Schrott.",
+ "18": "Die früheren Bewohner dieses Forts liegen im Norden. Ihre Leichname wurden auf den kleineren Stalagmiten aufgespießt zurückgelassen. Ihr könnt sie nicht lange ansehen. Sie sind grauenvoll gestorben.",
+ "24": "Ihr steht vor den Ruinen von Fort Remote. Dieses Fort wurde grausam und erst vor Kurzem angegriffen. Eigentlich scheint ‚angegriffen‘ nicht das richtige Wort zu sein. ‚Verwüstet‘ trifft es besser. Magisches Feuer hat die Mauern zerschmettert und den Stein geschmolzen.",
+ "25": "Die Vordermauer wurde von drei mächtigen, feurigen Schlägen zerschmettert. Noch immer riecht ihr Rauch. Im Norden liegen Leichen in einem grausigen Anblick verstreut. Was auch immer hier geschah, es war nicht aufzuhalten und zweifellos tödlich.",
+ "26": "Im Inneren des Forts seht ihr einen Ring aus glühenden, grünen Runen. Während ihr zuseht, pulsieren sie sanft. Sie sind frische Schöpfungen, unberührt von Schmutz und Asche. Könnte eine Untersuchung wert sein.",
+ "30": "In der Mitte dieses seltsamen Runenkreises seht ihr einen glühenden roten Dunst. Als ihr näher herantretet, um genauer hinzusehen, dehnt er sich plötzlich zum Bild eines Dämons aus, doppelt so groß wie ihr. Er blickt auf euch herab und lacht.",
+ "31": "„Oh, was für ein Leckerbissen! Ich hatte darauf gewartet, dass Sterbliche hierherkommen, damit ich sie als Boten benutzen kann. Sie hätten euch Menschen von eurem Untergang berichten können. Aber nun bekomme ich euch! Die Mörder meines Dieners! Sss-Thsss war mein persönliches Haustier, und nun ist er fort.“",
+ "32": "„Hört mich jetzt an, ihr Insekten, ihr winzigen, nichtigen Wesen. Ich bin Grah-Hoth! Ich kehre zurück, ich schlage aus meinem Gefängnis zu, und ich werde meine Rache an euch haben, an euch allen! Es gibt keine Berufung. Es gibt keine Verteidigung. Es gibt keine Hoffnung!“",
+ "33": "„Aber nichts davon gilt für euch. Jemand anderes wird die Botschaft zurückbringen. Ihr seid dabei zu sterben. Doch bevor ihr geht, was habt ihr zu sagen, in der Hoffnung auf Gnade?“",
+ "36": "Grah-Hoth lacht über eure Herausforderung und verschwindet. Ihr hört ein tiefes Grollen, das von überall um euch herum kommt. Das sieht nicht gut aus.",
+ "38": "Ihr dreht euch um und rennt davon. Bevor ihr weit kommt, hört ihr ein tiefes Grollen, das von überall um euch herum kommt.",
+ "42": "„Ihr Würmer! Es macht keine Freude, so erbärmliche Wesen wie euch zu töten!“ Das Trugbild winkt mit der Hand, und Entsetzen erfüllt euch. Dann verschwindet es. Ihr hört ein tiefes Grollen, das von überall um euch herum kommt.",
+ "_voices": {
+  "Grah-Hoth": "ihr to the party; contemptuous, gloating demon lord"
+ }
+}

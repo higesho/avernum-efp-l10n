@@ -52,6 +52,10 @@ def main(argv):
         for t in json.load(open(gp, encoding='utf-8')):
             if t.get(l10n.L):
                 names[t['en']] = t[l10n.L]
+    # name fields have a byte limit: names_short_<lang>.json {"English": "short form"} (title dropped)
+    sp = l10n.path(tdir, 'names_short.json')
+    if os.path.exists(sp):
+        names.update(json.load(open(sp, encoding='utf-8')))
 
     problems = []
     n_files = n_lit = n_body = n_name = 0

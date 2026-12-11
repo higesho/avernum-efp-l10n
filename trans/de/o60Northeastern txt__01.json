@@ -1,0 +1,19 @@
+{
+ "0": "Diese riesige Höhle war einst eine Art Bergwerk. Überall liegt zerstörte Ausrüstung herum. Ihr durchsucht die Mine nach Brauchbarem und findet im Geröll einen kleinen, staubigen grünen Stein.",
+ "3": "Ihr betretet eine abgelegene Höhle und werdet von dichten Dampfwolken umhüllt. Man sieht kaum etwas, aber ihr erkennt mehrere natürliche heiße Quellen. Ihr prüft das Wasser. Es hat tatsächlich eine angenehme Temperatur.",
+ "4": "Nach einem langen, heißen Bad seid ihr sauber und erfrischt. Diese Quellen sind wunderbar. Ein unternehmungslustiger Avernianer sollte hier ein Heilbad eröffnen.",
+ "6": "Diese riesige Höhle war einst ein riesiges Bergwerk. Überall liegt zerstörte Ausrüstung herum.",
+ "8": "Ihr begegnet einer Gruppe Soldaten Avernums, die in diesen Höhlen nach gefährlichen Eindringlingen Ausschau hält. Sie nicken euch knapp zu und gehen rasch vorbei. Sie haben kein Interesse an einem Gespräch mit euch.",
+ "12": "Dieser Gang beginnt, steil anzusteigen. Ihr klettert weiter und schöpft allmählich Hoffnung. Langsam glaubt ihr, den Weg nach draußen gefunden zu haben.",
+ "13": "Der Gang endet zwei Meilen weiter oben in einem Einsturz. Unzählige Tonnen Gestein versperren den Ausgang. Brandspuren an der Decke machen klar, dass hier Menschen am Werk waren, nicht die Natur. Das Imperium hat diesen Gang versiegelt. Eure Suche nach einem Weg aus der Unterwelt muss weitergehen.",
+ "15": "Ihr betretet eine staubige, abgeschiedene Höhle, und euch schlägt der stechende Geruch riesiger Echsen entgegen. Das sind nicht die entkrallten, entzahnten Exemplare, die man in der Stadt findet. Diese hier sind sehr wild und sehr gefährlich.",
+ "16": "Sie sind überall in der Höhle vor euch. Zum Glück haben sie euch noch nicht gewittert. Ihr könntet euch davonstehlen, wenn ihr wolltet.",
+ "18": "Der Boden im Osten ist übersät mit winzigen Rüstungsfetzen, Metallstücken und Knochensplittern. Die Brandspuren von Drachenfeuer zeichnen die Wände. Hier hat einst eine schwere Schlacht getobt. Die Höhle hat etwas Unheimliches. Ihr habt das Gefühl, nicht allein zu sein, als beobachte euch jemand.",
+ "24": "Ihr findet einen großen Haufen Unrat, ein Überbleibsel der Schlacht. Ihr durchwühlt Fetzen und rostiges Metall, aber alles ist verstreut und schon gründlich durchsucht worden. Ihr findet nichts von Wert.",
+ "25": "Natürlich ist dies eine große Höhle. Vielleicht gibt es hier etwas Nützliches, und ihr wisst nur nicht, wo ihr suchen sollt.",
+ "30": "Ihr durchsucht die Überreste einer längst vergangenen Schlacht. Dabei seht ihr etwas, das euch nicht aufgefallen wäre, hätte Motrax euch nicht davon erzählt.",
+ "31": "Es ist ein kleiner Schlüssel aus glattem, grauem Material. Er steckt in den knöchernen Überresten eines Arms, eingeklemmt zwischen zwei Felsen. Bei genauerem Hinsehen erkennt ihr, dass der Schlüssel aus Stein geschnitzt ist.",
+ "_voices": {
+  "Avernum soldiers": "no speech; brusque"
+ }
+}

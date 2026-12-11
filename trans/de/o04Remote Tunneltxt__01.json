@@ -1,0 +1,23 @@
+{
+ "0": "Dieses verschlungene Netz aus Gängen bereitet euch Unbehagen. Sie sind zu still und zu kalt. Die Feuchtigkeit und Wärme des größten Teils von Avernum fehlen hier, und die leuchtenden Pilze an der Decke sind sehr spärlich.",
+ "1": "Während ihr durch diese gewundenen Gänge wandert und euch bemüht, die Orientierung zu behalten, habt ihr das Gefühl, beobachtet zu werden. Sogar gejagt. Etwas hier macht Jagd auf euch.",
+ "6": "In dieser kleinen Seitenhöhle hat jemand einen kleinen Turm gebaut. Ein Schild davor besagt: „Sathis – Allerlei. Besucher willkommen.“",
+ "10": "Ihr kehrt zum Turm von Sathis zurück. Er ist noch da und noch immer bereit, euch seine Waren zu zeigen.",
+ "12": "Im vollgestopften Turm werkelt ein uralter, grünlichgrauer Slith herum. Er begrüßt euch jedoch nicht feindselig, sondern mit einer Freundlichkeit, die an Unterwürfigkeit grenzt.",
+ "13": "„Ahsss ... Willkommen! Willkommen! Ich bin Sathis! Es ist ssso schön, Kundensss zu haben. Nun ja, außer meiner Hauptkundin. Aber kommt herein! Lasst mich Euch meine Waren zeigen!“",
+ "14": "Ihr betrachtet seine Tränke und die anderen Dinge, die er hergestellt hat. Es ist bemerkenswerte Arbeit. Ihr fragt, wer seine Hauptkundin ist. Er sagt nur, dass sie Sulfras heißt.",
+ "15": "Bevor ihr geht, habt ihr die Gelegenheit, seine Waren zu begutachten ...",
+ "18": "Der Gang nach Westen wird sehr gerade und steigt steil an. Die Temperatur ändert sich. Je weiter ihr euch von den natürlichen Dampfschloten Avernums entfernt, desto kälter wird die Luft. Die leuchtenden Deckenpilze fehlen hier fast völlig. Es ist sehr dunkel.",
+ "20": "Diese Untoten gehen roboterhaft auf euch zu, bewegen sich zügig in geraden Linien und werden von einer unsichtbaren Hand gelenkt. Jemand hat sie ausgesandt, um euch zur Strecke zu bringen. Ihr versucht zu fliehen, aber sie sind mühelos schneller als ihr.",
+ "21": "Diese Gruppe wandelnder Statuen umringt einen seltsamen, gebückten alten Mann. Seine Augen sind glasig, und er bewegt sich mit merkwürdig steifen Bewegungen. Er scheint nicht zu wissen, wer oder wo er ist.",
+ "22": "Dennoch scheint er genau zu wissen, wozu er hier ist. Er führt die Hand in einer hackenden Bewegung, und die Statuen gehen zum Angriff über.",
+ "24": "Eine schmale, natürliche Steinbrücke überspannt diesen Abgrund. Tief unten hört ihr das ferne Echo schnellen, reißenden Wassers. Eisige Winde streichen an euch vorbei, und die Brücke ist vom Nebel glitschig.",
+ "25": "Als ihr die Mitte erreicht habt, fliegt ein Schwarm unheimlicher, grinsender Kugeln unter der Brücke hervor und greift euch an. Sie haben hier schon eine Weile auf Beute gewartet.",
+ "27": "Hier liegt ein Skelett. Es trägt noch die zerstörte Rüstung eines Soldaten des Imperiums. Die Leiche liegt erst ein oder zwei Jahre hier. Ihr müsst euch wundern. Wie kam ein Soldat von der Oberfläche erst so kürzlich hierher?",
+ "30": "Ihr untersucht die Leiche des toten Zauberers. In seinem Beutel findet ihr einen Pergamentfetzen. Beim Lesen entdeckt ihr euren Namen und eine grobe Beschreibung von euch.",
+ "31": "Ihr findet keine weiteren Hinweise darauf, wer diesen mächtigen Meuchelmörder ausgesandt hat, um euch aufzuspüren. Die Hautfarbe des Mannes verrät euch jedoch deutlich, dass er bis vor Kurzem an der Oberfläche war. Interessant.",
+ "33": "Ihr stochert in den Trümmern des Schlachtfelds herum und sucht nach einem Hinweis, warum diese Kreaturen euch gejagt haben. Ihr findet nichts.",
+ "_voices": {
+  "Sathis": "slith merchant, servile; Ihr to the party (hisses ss only where the English hisses)"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "0": "Mitten im Raum findet ihr auf einem sorgfältig gemeißelten Marmorsockel einen großen Kristall. Leuchtende Energie wirbelt in seinem Inneren.",
+ "4": "Ihr starrt tief in die Nebel. Sie wirbeln in kunstvollen, zufälligen Mustern. Sonst geschieht nichts.",
+ "6": "Ihr starrt tief in die Nebel. Sie beginnen schneller zu wirbeln und die Farbe zu wechseln. Bald formen sie ein Bild.",
+ "7": "Ihr seht einen alten Zauberer in einer prächtigen schwarzen Robe, der einen Stab aus schwarzem Holz trägt. Er blickt aus der Kugel zu euch heraus und mustert euch aufmerksam. Nach einem Moment spricht er.",
+ "8": "„Ah. Ich fragte mich, wann ich von dieser Kugel wieder hören würde. Es scheint, der Verlust dieses Forts ist vollständig. Genießt euren Sieg. Er wird kurz sein, das verspreche ich euch.“",
+ "9": "„Hört mich an, Gewürm. Ich bin Garzahd. Merkt euch meinen Namen. Eines Tages wird Krieg zwischen uns und euch herrschen, und ich werde das Heer führen, das euch zerstreut und zermalmt. Denkt daran, was ihr angerichtet habt. Es wird Krieg geben.“",
+ "10": "Garzahd winkt mit der Hand, und die Kristallkugel zerspringt. Der Nebel löst sich langsam in der Luft auf.",
+ "12": "Ihr zerschmettert den Kristall. Der Nebel steigt auf und löst sich in der Luft auf.",
+ "18": "Einst stand hier ein Fort. Es war ein beeindruckendes Bauwerk, aus dem gewachsenen Fels gehauen und von gewaltigen Steinmauern geschützt.",
+ "19": "Dann kam ein Wesen von unglaublicher Macht hierher und machte es dem Erdboden gleich. Riesige Klauenspuren, verkohlte Wände und geschmolzener Stein zeugen vom Zorn einer mächtigen Bestie.",
+ "24": "Dies war das größte Gebäude des Forts. Was auch immer diesen Ort verwüstet hat, brach es auf, legte systematisch jeden Raum frei und verbrannte alles darin mit gewaltigem Feuer.",
+ "30": "In diesem Schreibtisch liegt eine Pergamentrolle. Sie ist trotz der Verwüstung erstaunlich gut erhalten. Es ist ein Plan für eine Art unterirdisches Fort. Es scheint unmittelbar westlich einer großen Kluft zu liegen.",
+ "31": "Dem Plan ist eine interessante Notiz beigefügt. Ihr lest sie. „Wir müssen uns vor den Riesen in Acht nehmen. Ihre Burg ist gefährlich nah. Zum Glück können sie die Kluft nicht überqueren.“",
+ "32": "„Bringt die Schriftrolle des Drachen so bald wie möglich dorthin. Die Magier dort haben vielleicht mehr Glück beim Entziffern. Sie könnte Auskunft über das im Kristall gefangene Wesen enthalten. – Elith“",
+ "33": "Burg der Riesen? Schriftrolle des Drachen? Ein im Kristall gefangenes Wesen? Sehr interessant.",
+ "_voices": {
+  "Garzahd": "ihr to the party (seen in the crystal, contemptuous, menacing)"
+ }
+}

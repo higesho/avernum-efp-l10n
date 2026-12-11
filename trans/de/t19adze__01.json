@@ -1,0 +1,8 @@
+{
+ "1": "Adze-Haakai legt einen Todesfluch auf euch!",
+ "2": "Adze-Haakai gelingt es nicht, einen Todesfluch auf euch zu legen!",
+ "3": "Adze-Haakai verschwindet!",
+ "_voices": {
+  "Adze-Haakai": "demon; no speech in this chunk"
+ }
+}

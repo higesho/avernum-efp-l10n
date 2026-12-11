@@ -1,0 +1,25 @@
+{
+ "0": "Ihr steht am Fuß eines gigantischen Schachts, der weit über die Reichweite eures Lichts hinaus nach oben ragt. Eine schmale Rampe windet sich spiralförmig an seinen Wänden empor. Sie ist offensichtlich uralt. Sie ist so abgenutzt, dass sich nicht sagen lässt, ob sie natürlich entstanden oder von Menschenhand gebaut ist.",
+ "2": "Als ihr euch dieser schmalen Landbrücke nähert, erhebt sich vor euch eine Schar von Geistern, die aus dem massiven Stein des Höhlenbodens emporschweben. Jeder von ihnen sieht aus wie ein Abenteurer, der vor langer, langer Zeit grausam getötet wurde. Sie beobachten euch und warten darauf, dass ihr handelt.",
+ "3": "Untote? Dafür gibt es nur ein Mittel. Ihr zieht eure Waffen und greift an.",
+ "4": "Ihr tretet an die Schatten heran. Einer von ihnen sagt: „Wir sind die Türhüter Khoths. Der mächtige Drache dort drüben wird erwägen, euch vor sich zu lassen. Geht weiter, damit ihr geprüft werden könnt.“",
+ "5": "„Und stehlt nicht, wie wir es in unserem törichten Leben getan haben, sonst wird euer Schicksal das unsere sein.“ Die Schatten sinken zurück in den Stein. Ihr könnt passieren.",
+ "6": "Ihr bahnt euch vorsichtig einen Weg durch das wüste Felsgewirr der Höhle und versucht, möglichst vielen Gruppen von Lindwürmern aus dem Weg zu gehen. Viele von ihnen scheinen sich nicht für euch zu interessieren.",
+ "7": "Plötzlich werden ein paar der Reptilien auf euch aufmerksam. Ihr versucht, ihnen auszuweichen, aber vergeblich.",
+ "9": "Ihr tretet an die Schatten heran. Einer von ihnen sagt: „Wir sind die Türhüter Khoths. Der mächtige Drache dort drüben hält euch nicht für würdig, ihn zu sehen. Eure Taten genügen noch nicht.“",
+ "10": "Mehr sagen sie nicht. Sie weichen nicht zur Seite, sondern stehen reglos da und versperren euch den Weg.",
+ "12": "Am entlegensten Winkel dieser großen Lindwurmhöhle entdeckt ihr einen riesigen Turm, grob aus Basaltplatten errichtet. Vielleicht haben ihn die Lindwürmer gebaut, vielleicht jemand oder etwas anderes. ",
+ "13": "Seine Türen stehen euch offen. Ihr bemerkt, dass keine der Echsen in seine Nähe kommt. Ihr könnt ungehindert eintreten.",
+ "18": "Die riesige Halle im Inneren wird von der grob gehauenen Statue eines Drachen beherrscht, übersät mit Klauenspuren. Die Lindwürmer haben sie vor langer, langer Zeit geformt und mühsam aus dem lebenden Fels herausgegraben.",
+ "19": "Als Abenteurer fällt euch natürlich auf, dass die Augen und Fangzähne der Statue große, wertvoll aussehende Smaragde sind.",
+ "24": "Ihr erklettert die Statue und holt euch die Edelsteine. Als ihr nach draußen tretet, stellt ihr schnell fest, dass nicht nur keine der Echsen sich dem Tempel nähert, sondern dass es ihnen auch gar nicht gefällt, wenn jemand anderes hineingeht ...",
+ "30": "Diese abgelegene, heiße, feuchte Höhle ist erfüllt vom Geruch der Verwesung und stickig vom Moschus, den Riesenechsen gern verströmen.",
+ "31": "Als ihr um die Ecke biegt, wisst ihr, woher der Geruch kommt. Diese von Geröll und Stalagmiten verstopfte Höhle ist voller Riesenechsen, Feuerechsen und vereinzelter Lindwürmer.",
+ "32": "Zum Glück scheinen sie damit zufrieden zu sein, auf flachen Felsen zu ruhen, kleinere Echsen zu jagen und sich gelegentlich gegenseitig anzugreifen. Obwohl viele von ihnen euch sehen können, wirken sie nicht angriffslustig.",
+ "36": "Ihr klettert und klettert und wagt zu hoffen, dass ihr endlich einen Ausgang aus Avernum gefunden habt.",
+ "37": "Eure Hoffnung zerschlägt sich, als ihr zu einer Stelle gelangt, an der der Stein des Schachts getropft und zusammengeschmolzen zu sein scheint und euch unter Millionen Tonnen Fels einschließt. Ihr klettert wieder hinab.",
+ "42": "Ihr durchsucht den Tempel noch einmal, stellt aber fest, dass ihr beim letzten Mal schon alles Wertvolle mitgenommen habt.",
+ "_voices": {
+  "Schatten (Khoths Türhüter)": "sagen ihr zur Gruppe; feierlich, mahnend. Gruppe → sie: keine direkte Rede"
+ }
+}

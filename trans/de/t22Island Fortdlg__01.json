@@ -1,0 +1,18 @@
+{
+ "0": "Vor euch steht der Herr dieser Festung, ein massiger, furchterregend muskulöser Slithzerikai-Krieger. Er richtet seinen zweizinkigen Speer auf euch und brüllt: „Ich bin Tassik-Schai, treuer Krieger von Sss-Thsss. Mächtiger Kriegsherr und König gibt mir diesse Festung, und ich bewache sie mit meinem Leben!“",
+ "1": "„Kommt, Menschen. Ihr habt schwache Dienersss abgeschlachtet. Jetzt seht, wie ein wahrer Krieger der Slithzerikai kämpft!“",
+ "2": "Tassik-Schai lässt ein wildes Gebrüll hören und rammt das Ende seines Speers in den Boden. Hinter euch hört ihr Stein bersten. Der essigartige Geruch des Schleims wird viel stärker.",
+ "3": "Tassik-Schai stürzt tödlich verwundet zu Boden. Er keucht: „Sss-Thsss, ich habe dich enttäuscht. Rächt ... Rächt mich!“ Dann stirbt der Kommandant dieser Feste.",
+ "4": "Ihr habt den Avernianern in dieser Gegend einen großen Dienst erwiesen. Fort Dranlon und Cotra werden nun weit weniger Überfälle erleben.",
+ "5": "Und natürlich ist die Wahrscheinlichkeit, dass Sss-Thsss ihn rächt, sehr, sehr gering.",
+ "13": "Name",
+ "59": "Name",
+ "96": "Name",
+ "127": "Name",
+ "134": "Name",
+ "141": "Name",
+ "148": "Name",
+ "_voices": {
+  "Tassik-Schai": "ihr to the party (hissing slith warlord, sss only where English hisses); party → him: ihr/du (enemy)"
+ }
+}

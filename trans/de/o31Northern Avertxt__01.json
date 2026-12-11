@@ -1,0 +1,28 @@
+{
+ "0": "Dies ist ein riesiger Steinbruch, von Riesen aus dem Fels gegraben. Am Grund einer gewaltigen Grube behauen viele Riesen Steinblöcke. Zum Glück haben sie euch wohl noch nicht gesehen.",
+ "1": "In eurer Nähe am Rand des Steinbruchs seht ihr einen kleinen Haufen farbiger Steine. Aus dieser Entfernung sehen sie aus wie ungeschliffene Edelsteine.",
+ "3": "Ihr betrachtet den Felsvorsprung an der Quelle dieses Flusses. Er ist mit großen Flecken flauschigen Schimmels überzogen. Er ist grün, hat aber einen merkwürdigen, gräulichen Stich.",
+ "6": "Ihr schleicht euch heran und sammelt die Steine ein. Es handelt sich tatsächlich um eine beeindruckende Auswahl roher, ungeschliffener Edelsteine.",
+ "7": "Als ihr euch davonstehlen wollt, sehen euch die Riesen und stürmen herbei, um sie zurückzufordern. Ihr hattet zu wenig Erfahrung mit dem Reisen durch Höhlen, um unbemerkt zu entkommen.",
+ "8": "Dank eurer gründlichen Kenntnis des Reisens durch Höhlen könnt ihr mit den Edelsteinen unbemerkt verschwinden. ",
+ "12": "Ihr findet große Flecken eines süß duftenden, gräulich grünen Schimmels. Das ist Graumoder, eine der seltensten und nützlichsten Zutaten für Tränke.",
+ "14": "Beim großen Höhleneingang im Norden wurden viele Opfergaben hinterlassen. Es gibt Reste faulenden Essens, alte Waffen, grobe Steinschnitzereien und andere jämmerliche Geschenke. ",
+ "15": "Es sieht aus, als hätte jemand alles durchwühlt. Alles Wertvolle wurde mitgenommen, der Rest blieb zum Verrotten liegen. In der Luft liegt ein schwerer Schwefelgeruch.",
+ "18": "Ihr findet die verwüsteten Überreste eines Graumoder-Beetes. Vielleicht wächst eines Tages wieder etwas davon nach.",
+ "22": "Ihr durchsucht das Heim der Riesenfischer. Ihr findet eine Handvoll Kupfermünzen und ein paar schöne, frische Höhlenfische. Sonst nichts von Wert.",
+ "24": "Am Ufer steht eine riesige Steinhütte, in der ein paar Riesenfischer leben. Eifrig ziehen sie lange, bleiche Fische in groben Netzen aus langen Flechtensträngen ein.",
+ "25": "Riesen sind zwar dumme, gewalttätige Geschöpfe, doch diese hier sind nichts weiter als Fischer. Sie wollen nicht mit euch kämpfen. Sie beobachten euch und warten ab, was ihr tut.",
+ "26": "Sie wollen nicht mit euch kämpfen, aber sie wollen auch nicht mit euch plaudern. Sie brüllen euch an, bis ihr zurückweicht.",
+ "29": "Ihr begegnet einem Riesenhirten. Er treibt sein Vieh mit einem gewaltigen Stab voran, der grob aus dem Stamm eines Höhlenholzbaums gehauen ist.",
+ "30": "Seine Tiere sind keine Schafe oder Höhlenkühe, sondern riesige, bösartige Echsen. Der Riese trägt die Narben und Brandmale all der Male, die seine Schützlinge ihn angegriffen haben.",
+ "31": "Solche gefräßigen Geschöpfe zu füttern muss sehr schwierig sein. Zweifellos treibt er sie deshalb auf euch zu, sobald er euch sieht. Er will sie an euch ‚weiden‘ lassen.",
+ "32": "Ihr steht am Rand eines Riesendorfes. Grobe Steinhäuser, jedes mehrfach so hoch wie ihr, ragen über euch auf. Die Riesen haben sich in der Dorfmitte um eine Riesenechse versammelt, die an einem Spieß brät.",
+ "33": "Ihr hattet keine Chance, euch ihrer Siedlung unbemerkt zu nähern. Sie haben euch schon von weitem kommen sehen. Es war ihnen nur egal. Sie scheinen euch kaum zu beachten.",
+ "34": "Als ihr näher kommt, tritt ihr Häuptling aus der Menge und geht auf euch zu. Er knurrt: „Ihr Menschen. Menschen schlecht. Menschen Essen. Ihr jetzt gehen. Gehen!“ Ihr tut, was er sagt, und schätzt euch glücklich, dass die Kreaturen nicht stattdessen ihre berüchtigte hirnlose Gewalt walten ließen.",
+ "35": "Ihr greift an. Einige Riesen ziehen ihre Waffen. Andere rennen aus den Steinhütten, um euch anzugreifen. Selbst die Frauen und Kinder schnappen sich Keulen und Messer und wollen unbedingt am Gemetzel teilhaben.",
+ "36": "Das Dorf liegt nun in Trümmern. Ihr durchsucht die Hütten und findet mehrere Menschenschädel und die zerfetzten, durcheinandergeworfenen Rüstungen von mindestens sechs avernianischen Soldaten.",
+ "37": "Eure Mühen gegen diese Feinde Avernums werden mit einem ordentlichen Haufen Münzen und Tauschwaren belohnt. Außerdem findet ihr an der Wand einer ihrer Hütten einen Bogen. Er ist von Menschenhand gemacht, aber sehr alt. Er sieht aus, als könnte er noch brauchbar sein, also nehmt ihr ihn mit.",
+ "_voices": {
+  "Giant chief": "broken German, ihr to the party (English is broken: Humans bad. Humans food.)"
+ }
+}

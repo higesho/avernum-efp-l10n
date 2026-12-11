@@ -52,8 +52,8 @@ def main(argv):
             for u in src['units']:
                 if u['en'] in allk:
                     known[u['en']] = allk[u['en']]
-    os.makedirs(os.path.join(tdir, 'jobs'), exist_ok=True)
-    with open(os.path.join(tdir, 'jobs', job + '.json'), 'w', encoding='utf-8') as f:
+    os.makedirs(os.path.join(tdir, l10n.JOBS), exist_ok=True)
+    with open(os.path.join(tdir, l10n.JOBS, job + '.json'), 'w', encoding='utf-8') as f:
         json.dump({'chunks': chunks, 'glossary': gloss, 'voices': voices, 'known': known}, f,
                   ensure_ascii=False, indent=0)
     print(f'{job}: {len(chunks)} chunks, {len(gloss)} glossary terms, {len(voices)} voices, {len(known)} known')

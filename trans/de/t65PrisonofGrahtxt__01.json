@@ -1,0 +1,24 @@
+{
+ "0": "Ihr findet einen glühenden Kristall, umgeben von einem Ring aus eingeritzten Runen. Als ihr euch dem Kristall nähert, beginnt er rot zu glühen. Die Luft wird wärmer.",
+ "6": "Als ihr euch dem Kristall nähert, hört er auf zu glühen. Die Luft wird wieder kühl. Sonst geschieht nichts, was ihr sehen könntet.",
+ "12": "Vielleicht war es Einbildung, aber ihr würdet schwören, soeben ein kurzes Summen aus der Steinspitze neben euch gehört zu haben.",
+ "15": "Ihr findet einen Bleibottich, etwa hüfthoch, umgeben von einem Ring aus eingeritzten Runen. Schon aus der Entfernung erkennt ihr, dass der Bottich unglaublich heiß ist. Seltsamerweise ist er heiß genug, um das Blei zu schmelzen, und doch bleibt er heil.",
+ "16": "Der Deckel des Bottichs wird von einem Wachssiegel verschlossen gehalten (das, wieder einmal, von der großen Hitze unberührt bleibt). Im Siegel ist ein kleiner Riss, ansonsten ist es weitgehend intakt. Es trägt das Sonnensiegel von Avernum.",
+ "17": "Als ihr euch dem Bottich nähert, beginnt er euch zu verbrennen. Nicht nur mit seiner Hitze, sondern mit einem mächtigen Gefühl reiner Bosheit. Darin ist etwas, etwas Mächtiges. Es spürt eure Anwesenheit, und ihr fühlt seinen abgrundtiefen Hass.",
+ "24": "Hier steht ein Marmorsockel. Darauf steht ein schlichtes Tongefäß. Es ist von oben bis unten mit winzigen, kunstvollen Silberrunen bedeckt, und der Korken trägt ein großes Bleisiegel.",
+ "26": "Ihr versucht, das Gefäß zu verrücken, aber es ist unglaublich schwer. Wie sehr ihr euch auch anstrengt, ihr bekommt es nicht von der Stelle.",
+ "30": "Eure Kenntnisse der Magierlehre reichen aus, um die Runen auf dem Gefäß als Runen der Bindung und Einkerkerung zu erkennen. Das Bleisiegel ist schmucklos und wirkt eher unscheinbar.",
+ "31": "Das Siegel wirkt magisch. Ihr braucht ein mächtig verzaubertes Messer, um es zu durchtrennen. Vielleicht hat der Turm der Magier oder eine andere Quelle magischer Forschung in Avernum eines.",
+ "36": "Das Siegel sah ziemlich weich und zerbrechlich aus. Als ihr es jedoch mit einer eurer Waffen durchtrennt, verschließt es sich sofort wieder.",
+ "37": "Ihr versucht es mit Feuer, Klingen, Schlägen und Zaubern. Nichts bringt das Gefäß auf. Ihr habt keine Klinge, die dieses Siegel öffnen kann.",
+ "42": "Ihr nehmt vorsichtig den Gesegneten Athame und schneidet das Siegel ab. Zunächst geschieht nichts. Dann folgt eine plötzliche, mächtige Explosion, die euch gegen die Wände schleudert. Üble Gase strömen aus dem Gefäß und lassen euch würgen.",
+ "43": "Dann erscheint mit einem durch Mark und Bein gehenden Kreischen eine riesige, krallenbewehrte, flammende Monstrosität und schwebt über dem Gefäß. Das höllische Biest ist eine massive, zwanzig Fuß hohe Säule aus Muskeln und Klauen. Es streckt die Arme aus, offenkundig froh, aus seinem Gefängnis befreit zu sein.",
+ "44": "Etwa als ihr langsam wieder zu Sinnen kommt, beginnt er, seine Umgebung zu studieren. Er blickt voll Verachtung und Belustigung auf euch. „Habt Dank, Sterbliche. Von dort drinnen konnte ich großes Unheil anrichten, aber nur wahllos. Ich konnte um mich schlagen, ohne wirklich zu wissen, wer meine Opfer waren. Das war nichts im Vergleich zu dem, was ich jetzt vermag!“",
+ "45": "„Ich werde euch noch nicht töten, nicht bevor ich meine Macht zurückgewonnen habe. Aber eines Tages, glaube ich, werdet ihr zu mir kommen. Und wenn ihr das tut, werde ich euch für euren Dienst in voller Höhe entlohnen!“ Dann brüllt er, zerschmettert das Gefäß mit einem achtlos geworfenen Blitz und verschwindet.",
+ "46": "Nun, da er fort ist, herrscht Stille. Ihr habt Grah-Hoth auf die Welt losgelassen. Solange er nicht vernichtet ist, ist niemand in Avernum sicher.",
+ "48": "An der Seite der Säule findet ihr einen kleinen roten Knopf. Er ist matt und undurchsichtig.",
+ "54": "An der Seite der Säule findet ihr einen kleinen roten Knopf. Er ist durchscheinend und glüht.",
+ "_voices": {
+  "Grah-Hoth": "ihr to the party; contemptuous, gloating demon lord"
+ }
+}

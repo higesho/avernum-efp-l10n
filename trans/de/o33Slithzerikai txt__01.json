@@ -1,0 +1,20 @@
+{
+ "0": "In der Wand hier befindet sich eine große steinerne Grufttür. Darin ist das Bild eines mächtigen, speertragenden Slith eingemeißelt. Ihr glaubt, die Tür vielleicht aufbekommen zu können.",
+ "2": "Ihr versucht, die Tür zu öffnen, aber euch fehlt die Kraft. Nach viel Schweiß und Anstrengung gebt ihr schließlich auf.",
+ "5": "Ihr öffnet die Tür und findet, wenig überraschend, die Gruft eines bedeutenden, toten Slith.",
+ "6": "Im Inneren findet ihr auf einer Bahre den mumifizierten Leichnam eines gigantischen Slith. Die Speiseopfer sind längst verrottet, und der riesige zweizinkige Speer, den der Leichnam hält, ist weggerostet.",
+ "7": "Der Silberring am Finger des Slith ist jedoch noch immer schön und glänzend.",
+ "12": "Ihr verlasst die Gruft, erfreut über euer neues Stück. Dann beginnt der Fluch der Gruft auf euch zu wirken. Ihr fühlt euch langsam und benommen.",
+ "13": "Und zu allem Überfluss tritt hinter euch ein leuchtender Slith aus der Gruft. Er ist sehr groß und sehr wütend.",
+ "17": "Ihr öffnet die Tür und findet, wenig überraschend, die Gruft von zwei bedeutenden, toten Slith.",
+ "18": "Ein Slith-Paar liegt in der Gruft, auf zwei gleichen Bahren. Das Männchen trägt nichts als Grabbinden. Das Weibchen hingegen trägt einen kunstvoll geschnitzten Brustpanzer. Er ist aus dem Chitin eines großen Käfers der Unterwelt geschnitzt.",
+ "24": "Hier liegt ein kleines Dorf voller barbarischer Slithzerikai. Es ist klein, aber stark bewacht. Sie haben euch bei eurer Annäherung mühelos gesehen.",
+ "25": "Als ihr näher kommt, treten die Verteidiger des Dorfes hervor und stellen sich euch entgegen. Jeder hält einen der traditionellen zweizinkigen Slith-Speere. Sie wirken nicht, als wollten sie mit euch kämpfen, aber sie sind bereit, sich zu verteidigen.",
+ "27": "Diese Slithzerikai waren sehr arm. In den Ruinen ihres Dorfes findet ihr nichts außer Steinwerkzeug und getrocknetem Fisch.",
+ "30": "Irgendein elender Schuft hat hier einen wahren Grabraubzug veranstaltet. Ihr findet nichts von Wert.",
+ "32": "Ihr befindet euch nahe einer kleinen Insel, die von einem gewaltigen Turm aus schwarzem Stein beherrscht wird. In die Seiten des Turms sind Tore eingelassen, und Slith-Krieger gehen ein und aus. An der Südseite ragt ein Steg ins Wasser.",
+ "33": "Das muss der Kern des Slith-Landes sein, das Zentrum der grausamen Slith-Armee, die einen Großteil Avernums in Angst und Schrecken versetzt hat. Wenn ihr dort eindringen und lebend wieder herauskommen wollt, müsst ihr sehr, sehr vorsichtig sein.",
+ "_voices": {
+  "Slith": "no speech in this chunk"
+ }
+}

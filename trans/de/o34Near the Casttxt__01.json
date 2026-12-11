@@ -1,0 +1,22 @@
+{
+ "0": "Ihr seht am Ufer einige Leute bei der Arbeit und geht hinüber, um nachzusehen. Leider habt ihr einen Slith-Trupp entdeckt, der gerade an Land geht. Ihr habt den Farmen der Großen Höhle einen großen Dienst erwiesen: Ihr habt sie vor einem Überraschungsangriff der Slith bewahrt.",
+ "1": "Leider erweist ihr diesen Dienst, indem ihr ihren Angriff auf euer eigenes Haupt lenkt.",
+ "2": "Ihr dreht euch um und rennt, so schnell ihr könnt. Schließlich blickt ihr zurück und seht, dass die Slith-Räuber eure Feigheit genutzt haben, um in die Tunnel zu verschwinden. Ihr schaut euch um. Zum Glück hat niemand euer feiges Verhalten gesehen.",
+ "6": "Ihr stoßt auf einen stark besetzten Wachposten, der die Straße hinauf zum Schloss überwacht. Bewaffnete Truppen kommen heran, um sich zu vergewissern, dass man euch durchlassen kann. Als ihr vorbeigeht, sagen sie: „Habt gefälligst einen triftigen Grund, da hinaufzugehen. Sonst gibt es einen Tritt in den Hintern!“",
+ "7": "Ihr stoßt auf einen sehr stark besetzten Wachposten, der die Straße hinauf zum Schloss überwacht. Leider eilt euch euer schlechter Ruf voraus. Die Wachen weigern sich, euch durchzulassen.",
+ "8": "Ihr stoßt auf einen stark besetzten Wachposten, der die Straße hinauf zum Schloss überwacht. Zum Glück ist euch euer Ruf vorausgeeilt. Die Wachen grinsen euch an und lassen euch gern passieren.",
+ "12": "Ihr befindet euch auf einem schmalen, gewundenen Pfad, der hinauf zum Gipfel des Plateaus führt. In der Ferne im Süden seht ihr ein großes Steingebäude mit Türmen.",
+ "13": "Dies ist das Schloss, das größte Bauwerk in Avernum und der Sitz der Macht dieser kleinen, bedrängten Nation. Von hier aus tut der weise König Micah, was er kann, damit nicht alles auseinanderfällt.",
+ "18": "Ihr steht am Nordende eines gewaltigen Felsvorsprungs am Rand des Plateaus, von dem aus sich ein atemberaubender Blick auf die Große Höhle bietet. ",
+ "19": "Am Südrand des Plateaus bietet sich ein erstaunlicher Anblick. Es ist ein richtiges Schloss, errichtet aus riesigen Steinplatten. Diese gewaltigen Blöcke müssen durch reine Magie aus dem Boden gerufen worden sein.",
+ "20": "Wachen beobachten euch von den Zinnen, und eine Zugbrücke hängt offen über einer riesigen Kluft.",
+ "24": "Hier standen einst mehrere Farmen. Jetzt sind nur noch verwüstete Ruinen übrig. Brandnarben von Feuerbällen bedecken den Boden, und die essbaren Pilze sind von Giftpilzen überwuchert worden.",
+ "25": "Ihr wisst nicht, wer dieses Dorf ausgelöscht hat, aber ein zerbrochener Slith-Speer, den ihr im Schutt findet, gibt euch einen Hinweis.",
+ "27": "Ihr trefft auf eine der großen Gruppen von Avernum-Soldaten, die ständig die Gegend rund um das Schloss abpatrouillieren. Sie halten euch an und befragen euch eingehend. In diesen gewalttätigen Zeiten ist die Armee äußerst argwöhnisch.",
+ "28": "Zum Glück sind sie bald überzeugt, dass ihr keine gefährlichen Verbrecher und keine verkleideten Slith seid, und lassen euch gehen.",
+ "30": "In dieser Gegend liegen mehrere Farmen dicht beieinander, um sich gegenseitig zu schützen. Bauern und Wachen beobachten euch genau, während ihr vorbeigeht. Keiner von ihnen will mit euch handeln.",
+ "33": "Der Trupp ist vernichtet. Einer der Schamanen trug ein Schultertuch aus ungeschickt zusammengenähten Rattenfellen. Es ist ein sehr seltsames (und ekelhaftes) Kleidungsstück, aber irgendetwas daran fesselt euren Blick. Ihr nehmt es mit.",
+ "_voices": {
+  "Wachen am Posten": "ihr zur Gruppe; derb, drohend; Gruppe schweigt/antwortet nicht"
+ }
+}

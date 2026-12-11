@@ -1,0 +1,28 @@
+{
+ "0": "special",
+ "1": "Ihr öffnet die Kiste und findet ein Durcheinander zerrissener Schriftrollen. Manche sind aus Papyrus, manche aus feinem Pergament, von der Oberfläche heruntergebracht. Alle wurden von den Goblins zerfetzt, missbraucht und (auf ekelhafte Weise) beschmutzt.",
+ "2": "Ihr erinnert euch an das, was ihr am Aushang in Silvar erfahren habt, und wühlt tief in dem Durcheinander. Ganz unten findet ihr einige Schriftrollen, die den Vandalismus der Goblins irgendwie überstanden haben.",
+ "3": "Die Schriftrollen sind mit seltsamen Runen und Diagrammen bedeckt. Ihr wischt sie ab, rollt sie zusammen und verstaut sie.",
+ "4": "Name",
+ "5": "Ein junger Magier tritt aus seinen Gemächern, um sich euch entgegenzustellen, und murmelt die Anfänge eines Schutzzaubers. Ein kurzer Blick genügt, um zu erkennen, dass er nur ein unerfahrener Lehrling ist. Unter diesen bescheidenen Banditen hat ihm seine bescheidene Macht jedoch eine Führungsposition eingebracht.",
+ "6": "Während er euch mustert, kräuselt sich seine Lippe zu einem arroganten Hohnlächeln. „Wieder ein Tag. Wieder eine Gruppe avernianischer Abenteurer. Wieder ein paar Schätze für unsere Vorräte. Ich bin Arkanist Perigin, und ihr habt euer Verderben verdient!“",
+ "7": "„Arkanist? Ihr seid kein Zauberer, Junge.“",
+ "8": "Peregin ist klug genug, um zu zaubern, aber zu dumm, um seine eigenen Grenzen zu erkennen. Und die sind beträchtlich. „Ihr wagt es, meine Fähigkeiten anzuzweifeln? Dafür werdet ihr im Feuer sterben!“",
+ "9": "„Sagt, ein Bandit namens Lagran hat uns überfallen. Habt Ihr ihn je gesehen?“",
+ "10": "Perigin wirkt überrascht. „Ja, Lagran kam hierher. Wollte sich uns anschließen. Ich habe ihn abgewiesen. Ich konnte die nackte Ehrsucht in seinen Augen sehen. Er ging nach Süden. Wahrscheinlich ist er inzwischen tot.“",
+ "11": "„Wir werden Avernum von Eurer verderblichen Gegenwart befreien!“ (Angreifen.)",
+ "12": "Peregin hebt die Hände, und zwischen ihnen erscheint ein Feuerball. „Gebt euer Schlimmstes!“",
+ "13": "„Es muss kein weiteres Blut vergossen werden.“",
+ "14": "Peregin ist belustigt. Ohne seine Deckung zu senken, sagt er: „Dann verhandelt ruhig. Es würde mich interessieren, ob ihr etwas sagen könnt, was meine Opfer noch nicht gesagt haben. Nur zu.“",
+ "15": "„Bitte! Habt Erbarmen mit uns!“",
+ "16": "Peregin schüttelt den Kopf. „Nein, nein. Das habe ich schon oft gehört. Uninteressant. Sterbt.“ Er hebt die Hände, und zwischen ihnen erscheint ein Feuerball.",
+ "17": "„Wir bezahlen Euch gut, wenn Ihr uns gehen lasst.“",
+ "18": "Peregin schüttelt den Kopf. „Äußerst einfallslos. Und unglaubwürdig dazu. Ihr werdet uns alle bezahlen, und zwar jetzt gleich. Sterbt.“ Er hebt die Hände, und zwischen ihnen erscheint ein Feuerball.",
+ "19": "„Wir sind gekommen, um uns Euch anzuschließen.“",
+ "20": "„Das ist eigentlich das, was ich am häufigsten höre. Manchmal lasse ich es sogar zu. Ihr aber habt den Gestank der Tugend an euch, also sterbt ihr.“ Er hebt die Hände, und zwischen ihnen erscheint ein Feuerball.",
+ "21": "„Nein. Wir haben es uns anders überlegt. Wir töten Euch jetzt.“ (Angreifen.)",
+ "22": "Peregin sieht überrascht aus. „Wirklich? Ihr bettelt nicht und feilscht nicht? Das ist ziemlich neuartig. Ich könnte tatsächlich ... Aaaahhhhh!“ Als er begreift, dass ihr ihn tatsächlich angreift, ist er ehrlich bestürzt.",
+ "_voices": {
+  "Peregin/Perigin": "ihr (lowercase) to the party; arrogant young mage; party → him: Ihr (per known line)"
+ }
+}

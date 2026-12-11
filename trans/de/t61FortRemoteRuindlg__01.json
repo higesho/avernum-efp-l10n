@@ -1,0 +1,23 @@
+{
+ "0": "Der dämonische Schatten flüstert: „Näher ... Kommt näher ...“",
+ "1": "Geist",
+ "2": "Der Schatten einer jungen Frau kauert erbärmlich in der Ecke. Sie liegt zusammengerollt am Boden und wimmert. Zuerst glaubt ihr nicht, dass sie bemerkt hat, dass ihr hier seid. Dann blickt sie zu euch auf.",
+ "3": "„Was ist hier geschehen?“",
+ "4": "„Beschützt mich!“",
+ "5": "„Euch beschützen? Vor wem?“",
+ "6": "„Vor den Dämonen!“",
+ "7": "„Hier sind keine Dämonen.“",
+ "8": "Sie stößt einen Schrei aus, ein langes, jämmerliches, entsetztes Kreischen. „Sie hörten nicht auf! Wir sahen sie kommen! Wir hatten Zeit. Wir waren vorbereitet, aber sie rissen die Mauern ein! Was konnten wir tun? Dann das Morden!“",
+ "9": "„Wie wurden alle getötet?“",
+ "10": "Sie schluchzt. „Der arme, arme Mick. Wir alle. Wir konnten nicht bis zum Tod kämpfen. Sie haben sie eingefroren. Sie haben sie weggeschafft, und oh, was sie ihnen angetan haben! Aber ich war in Sicherheit!“",
+ "11": "„Wie seid Ihr in Sicherheit geblieben?“",
+ "12": "„Ich habe mich hier versteckt. Sie haben mich nicht gesehen. So konnte ich mich selbst töten, statt von ihnen getötet zu werden. Mir ist so kalt. Helft mir. Bitte helft mir.“",
+ "13": "„Gut, beruhigt Euch, wir helfen Euch.“",
+ "14": "Sie heult auf. „Helft mir!“ Während ihr zuseht, beginnt sie langsam zu verblassen.",
+ "15": "„Wartet! Geht nicht!“",
+ "16": "„Bitte! Helft mir!“ Sie verblasst und ist verschwunden.",
+ "_voices": {
+  "Ghost": "Ihr to the party; terrified, whispery, sobbing. Party -> ghost: Ihr",
+  "Demonic shade": "ihr to the party (whispering)"
+ }
+}

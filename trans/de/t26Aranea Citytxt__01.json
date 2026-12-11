@@ -1,0 +1,19 @@
+{
+ "0": "Diese lange Höhle ist mit Netzen ausgekleidet. Sie scheinen jedoch weder zum Schlafen noch zum Beutefang gedacht zu sein. Stattdessen sind feine Runen hineingewoben. Diese Netze müssen Aranea-Bücher sein!",
+ "2": "Als ihr auf diese Rune tretet, löst sich die Netzwand im Süden auf.",
+ "4": "Als ihr in diesen Kreis tretet, leuchtet der Runenkreis hellgrün auf. Die Runen in den Netzen vor euch flimmern, und der Raum wird sehr warm.",
+ "6": "Hier sind feine Runen in den Boden geritzt. In der Mitte des Kreises seht ihr ein niedriges Steinpodest. Es scheint darauf zu warten, dass jemand es betritt.",
+ "9": "Am Ende dieses Gangs liegt ein verstecktes Skelett. Es ist sehr alt und ganz sicher nicht menschlich. Es gehört zu einem großen, sehr dürren Wesen von humanoider Gestalt mit einem riesigen Schädel.",
+ "10": "Ihr habt nie zuvor eine solche Kreatur gesehen, und die Knochen sind so alt, dass sie euch praktisch vor den Augen zu Staub zerfallen. Sehr seltsam.",
+ "12": "Hier sind feine Runen in den Boden geritzt.",
+ "13": "Im Süden liegen verschiedene Leichen, jede in einen dicken Kokon aus Netz gehüllt. Ein grausiger Anblick.",
+ "15": "Die Rune glüht auf, als ihr darauf tretet. Lange, klebrige Netzfäden schießen aus dem Boden und umhüllen euch.",
+ "16": "Das muss eine Art Mechanismus sein, mit dem die Aranea das Mumifizieren ihrer Opfer beschleunigen.",
+ "18": "In dieser Zelle war eine Riesenspinne eingesperrt, etwas kleiner als eine durchschnittliche Aranea. Als sie euch sieht, hüpft sie auf und ab und beginnt fröhlich zu schnattern.",
+ "19": "„Jaaaaa! Ich bin gerettet! Toll! Diese Aranea waren gemein! Sie wollten mich opfern! Oder so was. Ich sage meinen Freunden, dass ihr nett zu mir wart! Danke!“",
+ "20": "Sie rennt auf euch zu, gibt euch einen Spinnenkuss aufs Bein und stürmt jubelnd und selig aus der Höhle.",
+ "21": "Einen Moment lang wisst ihr nicht, ob ihr zufrieden mit euch sein oder euch befremdet fühlen sollt.",
+ "_voices": {
+  "gerettete Spinne": "ihr to the party; cheerful, childlike chatter"
+ }
+}

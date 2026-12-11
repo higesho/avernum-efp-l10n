@@ -29,3 +29,8 @@ trans_scen/jobs/
 trans_scen/units.json
 trans/known_*.json
 trans/check_report.json
+
+# per-language translation jobs (contain the English source)
+trans/jobs_*/
+trans_exe/jobs_*/
+trans_scen/jobs_*/

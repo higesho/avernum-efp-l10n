@@ -1,0 +1,23 @@
+{
+ "196": "Bertraud",
+ "197": "Ihr entdeckt einen Mann, der sich hier hinten versteckt. Er hat sichtlich große Angst vor euch. Es dauert ein paar Minuten, bis ihr ihn beruhigt und davon überzeugt habt, dass ihr ihn nicht ermorden wollt.",
+ "198": "„Ich ... ich bin Bertrand. Was ... was wollt ihr?“",
+ "199": "Ihr sprecht noch einmal mit Bertrand. Zum Glück erinnert er sich an euch und daran, dass ihr ihm nichts Böses wollt.",
+ "200": "„Was machst du hier?“",
+ "201": "„Ich verstecke mich. Sagt niemandem etwas von mir.“",
+ "202": "„Warum versteckst du dich?“",
+ "203": "„Ich sollte mit einer Karawane zurück zur Großen Höhle. Aber die Untoten sind zu viel für mich! Die sind furchtbar! Die Knopfaugen und so! Ich bleibe hier, wo es sicher ist! Und jetzt verschwindet.“",
+ "204": "„Hast du Eldins Brosche?“",
+ "205": "Er jault entsetzt auf. „Sie gehört mir, nicht Eldin! Was er auch behauptet! Sie gehört mir!“ Er mustert euch und lächelt verschlagen. „Aber ihr könntet sie kaufen. Nur hundert Gold.“",
+ "206": "„Schon gut, beruhige dich, wir kaufen deine Brosche.“ (Ihr zahlt ihm 100 Münzen.)",
+ "207": "Ihr zahlt ihm das Geld, und er reicht euch ein winziges, kunstvoll gearbeitetes Amulett aus Platin. „Danke. Ich hatte es satt, das Ding mit mir herumzuschleppen. Es hat mir nichts genützt. Aber Geld! Das ist nützlich! Ich muss jetzt weg. Lasst mich in Ruhe!“",
+ "208": "Er schüttelt den Kopf. „Ihr habt das Geld nicht. Verschwindet!“",
+ "209": "Ihr habt diesen Gegenstand bereits.",
+ "210": "Ihr lasst ihn in Ruhe.",
+ "211": "„Wem sollten wir es erzählen?“",
+ "212": "„Na ja, ich hatte einen Freund namens Eldin. Als ich ihn zuletzt sah, war er in Dharmon. Und ihn will ich ganz bestimmt nicht wiedersehen, vielen Dank auch. Verschwindet! Lasst mich in Ruhe!“",
+ "213": "Ihr lasst ihn in Ruhe.",
+ "_voices": {
+  "Bertraud": "ihr to the party; terrified, stammering hider (Bertrand in text, Bertraud as topic name). Party → him: du"
+ }
+}

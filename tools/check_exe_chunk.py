@@ -55,13 +55,13 @@ def check(u, ja, gloss):
             errs.append(f'{k}: 長すぎる（{n}バイト、上限{u["max_bytes"]}＝全角{u["max_bytes"] // 2}文字）')
     except UnicodeEncodeError as e:
         errs.append(f'{k}: {l10n.CHARSET}にない文字 {ja[e.start:e.end]!r}')
-    if re.search(r'[A-Za-z]{3}', en) and not l10n.NATIVE_RE.search(ja) and not DEBUG.search(en):
+    if re.search(r'[A-Za-z]{3}', en) and l10n.left_english(en, ja) and not DEBUG.search(en):
         warns.append(f'{k}: 英語のまま')
     used = en
     for rx, ten, tja in gloss:
         if rx.search(used):
             used = rx.sub(' ', used)
-            if tja not in ja and not DEBUG.search(en):
+            if not l10n.term_used(tja, ja) and not DEBUG.search(en):
                 warns.append(f'{k}: 対訳表の「{ten}」→「{tja}」が使われていない')
     return errs, warns
 
@@ -75,7 +75,7 @@ def main(argv):
     ne = nw = 0
     for name in names:
         src = json.load(open(os.path.join(out, 'chunks', name + '.json'), encoding='utf-8'))['units']
-        job = json.load(open(os.path.join(out, 'jobs', name + '.json'), encoding='utf-8'))
+        job = json.load(open(os.path.join(out, l10n.JOBS, name + '.json'), encoding='utf-8'))
         gloss = sorted(((re.compile(r'\b' + re.escape(e) + r'\b'), e, j) for e, j in job['glossary'].items()),
                        key=lambda x: -len(x[1]))
         try:

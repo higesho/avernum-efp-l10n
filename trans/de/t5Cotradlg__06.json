@@ -1,0 +1,26 @@
+{
+ "236": "Statue",
+ "237": "Dies ist die Statue eines gebeugten alten Mannes. Betrachtet ihr sie genau, seht ihr, dass sie euch ansieht. ",
+ "238": "„Statue, könnt Ihr uns einen Rat geben?“",
+ "239": "Sie grinst höhnisch. „Ich weiß etwas. Ganz in der Nähe liegt eine verborgene Kristallhöhle mit magischen Heilkräften. Doch jemand hat sie verwüstet, und sie wartet auf Reparatur.“ Wieder grinst sie höhnisch. Mehr hat sie nicht zu berichten.",
+ "240": "„Äh ... Hallo, Statue.“",
+ "241": "Ihr versucht, die Statue zu einer Antwort zu bewegen, aber ihr wisst nicht, was ihr sagen sollt. Schließlich werdet ihr frustriert und gebt auf.",
+ "242": "Als ihr diese kleine Werkstatt betretet, seht ihr am anderen Ende der Kammer einen steinernen Pylon. Er glüht schwach, hoch aufgeladen mit Energie. Er lenkt so sehr ab, dass ihr geradewegs in den jungen Lehrling hineinlauft, der gerade aus dem Raum kommt.",
+ "243": "Er ist erschrocken, euch zu sehen. Er sagt: „Ich ... ich ... ich bin Tamus. Ich glaube nicht, dass Ihr hier sein solltet.“",
+ "244": "„Wer bist du?“",
+ "245": "„Ich bin Tamus. Hab ich das nicht gesagt?“",
+ "246": "„Warum sollten wir nicht hier sein?“",
+ "247": "„Weil der Pylon ... Er kann gefährlich sein. Magie. Nur wer ausgebildet ist, sollte daran herumhantieren.“",
+ "248": "„Was ist dieser Pylon?“",
+ "249": "„Es ist ... Es ist etwas Gefährliches. Nichts, womit Ihr herumstochern solltet. Nicht ohne Ausbildung.“",
+ "250": "„Was macht er?“",
+ "251": "„Er versetzt Euch. Durch ganz Avernum. Sehr schnell. Portalmagie. Ich ... Vielleicht sollte ich Euch das nicht erzählen.“",
+ "252": "„Wo können wir eine Ausbildung bekommen?“",
+ "253": "„Im Turm der Magier. Im Süden. Wenn sie Euch unterrichten. Wahrscheinlich tun sie es nicht. Nichts für ungut.“",
+ "254": "„Auf Wiedersehen.“",
+ "255": "„Ich ... Was? Oh. Ja. Auf Wiedersehen.“ Er geht nach Süden davon.",
+ "_voices": {
+  "Statue": "Ihr to the party (never directly speaks to them by form); archaic, smirking, cryptic. Party → it: du (singular statue, 'Statue, kannst du...')",
+  "Tamus": "Ihr to the party; nervous, stammering apprentice. Party → him: du"
+ }
+}

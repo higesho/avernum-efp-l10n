@@ -1,0 +1,24 @@
+{
+ "0": "Ihr schildert in allen Einzelheiten eure Abenteuer in der Grube im Nordosten. Elmer klopft euch auf die Schulter. „Gut gemacht. Selbst eine Atempause vor den Angriffen ist wertvoll. Ihr habt Leben gerettet. Ich sorge dafür, dass die Leute von Eurer Tat hier erfahren.“",
+ "1": "Wenige Minuten später hat sich die Kunde von euren Taten in der kleinen Stadt verbreitet, und man überreicht euch einen Beutel mit einem Ring und einem schweren Stapel Silbermünzen. Ihr fühlt euch sehr geschätzt.",
+ "2": "„Im Moment suche ich Energiekräuter. Leider scheint Ihr gerade keine zu haben.“",
+ "3": "Sie nimmt die Energiekräuter und gibt euch dafür einen Trank. „Danke für Eure Hilfe. Nun, ich könnte auch Spirituelle Kräuter gebrauchen. Bringt mir ein paar schöne Exemplare, dann belohne ich Euch.“",
+ "4": "„Im Moment suche ich Spirituelle Kräuter. Leider scheint Ihr gerade keine zu haben.“",
+ "5": "Sie nimmt die Spirituellen Kräuter und gibt euch dafür eine Schriftrolle. „Danke für Eure Hilfe. Nun, ich könnte auch Graumoder gebrauchen. Bringt mir ein schönes Büschel, dann belohne ich Euch.“",
+ "6": "„Im Moment suche ich Graumoder. Leider scheint Ihr gerade keinen zu haben. Er ist schwer zu finden. Gebt nicht auf.“",
+ "7": "Sie nimmt den Graumoder. „Ausgezeichnet! Ihr wart mir eine große Hilfe! Zum Dank verrate ich Euch eines meiner Geheimnisse.“ Sie erklärt euch die Eigenheiten von Schimmel und Pilzen, wo man sie findet und mit welchen Kniffen man sie aufspürt.",
+ "8": "„Wenn Ihr Euer neues Wissen nun nutzen könnt, um mir einen Zweig Alraune zu bringen, stehe ich tief in Eurer Schuld.“ (Ihr habt Kenntnisse in Höhlenkunde erworben.)",
+ "9": "„Im Moment suche ich Alraune. Leider scheint Ihr gerade keine zu haben. Sie ist schwer zu finden. Gebt nicht auf.“",
+ "10": "Stolz überreicht ihr ihr einen Zweig Alraune. Sie grinst. „Endlich. Nun kann ich damit beginnen, wirklich mächtige Tränke zu brauen. Als Dank für Eure Hilfe gebe ich Euch eine echte Belohnung.“",
+ "11": "Sie lehrt euch viel von dem, was sie über die Heilkunst gelernt hat. Das wird euch bei der Ersten Hilfe unterwegs sehr nützlich sein.",
+ "12": "„Was soll ich sagen? Ihr habt Eure Sache besser gemacht, als ich je für möglich gehalten hätte. Nun brauche ich aber keine Zutaten mehr. Nochmals vielen Dank für Eure Hilfe.“",
+ "13": "Dies ist ein Silo. Es ist gefüllt mit getrockneten Pilzen, Säcken voll Pilzmehl, essbaren Flechten und einer Menge anderer Pilzerzeugnisse. Alles trägt Spuren davon, von Ratten angenagt worden zu sein.",
+ "14": "Alles zusammen ist wenig appetitlich, aber davon lebt man in Avernum. Damit müsst ihr euch abfinden.",
+ "19": "Auf diesem offenen Platz drängen sich Riesenechsen, alle an große Felsen am Boden gekettet. Allen wurden die Krallen und Zähne gezogen. Sie warten hier darauf, von ihren Besitzern, den Händlern, vor Steinschlitten gespannt zu werden.",
+ "20": "Überall rennen Händler umher, laden Waren auf und ab und versuchen dabei, nicht von den Echsen gebissen zu werden. Sie sind ein bleiches, raues, narbiges Völkchen, abgehärtet von unzähligen Reisen quer durch Avernum.",
+ "25": "Dies ist die Küche des Gasthauses. Sie ist sauber, gut ausgestattet, frei von Ungeziefer und voller Köstlichkeiten, bei denen einem das Wasser im Mund zusammenläuft. Dieses Gasthaus ist einer der behaglichsten Orte, die ihr in ganz Avernum gefunden habt.",
+ "_voices": {
+  "Elmer": "Ihr to the party",
+  "Ether": "Ihr to the party; party → her: Ihr"
+ }
+}

@@ -27,7 +27,7 @@ def main(argv):
     for fn in sorted(os.listdir(os.path.join(out, 'chunks'))):
         name = fn[:-5]
         units = json.load(open(os.path.join(out, 'chunks', fn), encoding='utf-8'))['units']
-        job = json.load(open(os.path.join(out, 'jobs', fn), encoding='utf-8'))
+        job = json.load(open(os.path.join(out, l10n.JOBS, fn), encoding='utf-8'))
         tr.update(job.get('known', {}))
         try:
             ja = json.load(open(os.path.join(out, l10n.L, fn), encoding='utf-8'))

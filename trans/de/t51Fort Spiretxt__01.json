@@ -1,0 +1,22 @@
+{
+ "0": "Ihr tretet an das Rad, das das Tor steuert, doch eine der Wachen hält euch auf. „Ihr wollt durch? Geht zum Tor draußen, dann lassen wir euch durch.“",
+ "1": "Ihr dreht das Rad. Draußen am Tor ertönt ein Klappern.",
+ "2": "Als ihr das Tor passieren wollt, leuchtet die große grüne Rune auf. Die Kiste, die ihr in Almaria bekommen habt, wird plötzlich unglaublich schwer. Ihr stolpert und bleibt stehen. Wenn ihr zurückweicht, wird die Kiste wieder leicht.",
+ "3": "Seltsam. Solange ihr diese Kiste bei euch habt, könnt ihr das Tor nicht passieren.",
+ "4": "Dieses Fenster bietet einen atemberaubenden Blick auf die Schlucht und die Spire, auf der das Fort steht und die unter euch in die Tiefe abfällt. Fledermäuse fliegen durch den Nebel draußen.",
+ "5": "Das Fenster bietet eine malerische Aussicht, doch die Bewohner des Forts nutzen es für einen weit alltäglicheren Zweck, wie ein Nachttopf in der Nähe verrät.",
+ "10": "Ihr nennt der Wache auf der anderen Seite des schmalen, vergitterten Fensters eure Namen. Nach einigen Augenblicken gleitet das Fallgitter auf. Der Weg in den Abgrund ist frei.",
+ "11": "Ihr nennt der Wache auf der anderen Seite des schmalen, vergitterten Fensters eure Namen. Nach einigen Augenblicken gleitet das Fallgitter auf. Ihr dürft den Abgrund verlassen.",
+ "16": "Ein großes, geschlossenes Fallgitter versperrt euch den Weg. Die Wachen im Turm fragen nach euren Namen. Als ihr antwortet, sagt die Wache: „Wer aus dem Abgrund kommt, darf nicht durch. Tut mir leid.“",
+ "17": "„Ihr bleibt in eurem Loch. Avernum hat keine Verwendung für Leute wie euch.“ Das Fallgitter bleibt geschlossen.",
+ "22": "Eine Wache sieht durch das Fenster und erblickt euch. Sie blättert in einem großen Buch und sagt: „Ihr müsst euch anmelden, bevor ihr in den Abgrund geht! Sonst können wir euch nicht wieder herauslassen.“",
+ "23": "„Kommt herein und sprecht mit Bohman. Er hilft euch.“",
+ "25": "Bohman nimmt die Kiste. „Nun, das ist eine Kuriersendung. Und jemand hat Euch gebeten, sie in den Abgrund zu bringen? Das enthält fragwürdige Ware. Da bin ich mir sicher. Geht nicht weg.“ Er reicht sie einer Wache und verlässt den Raum.",
+ "26": "Ihr wartet eine Stunde. Schließlich kehrt er zurück. „Verbotene Ware, in der Tat. Unerlaubte Kräuter. Wir glauben, Ihr seid nur ein ahnungsloser Mittäter, also dürft Ihr gehen. Ihr habt richtig gehandelt, uns die Kiste zu übergeben.“",
+ "27": "„Wirklich? Das würde den Rückgang der Banditenüberfälle in letzter Zeit erklären. Gut gemacht.“ Er verlässt den Raum und kehrt mit einem Sack Silbermünzen zurück. „Vielen Dank für Eure Hilfe. Die Händler der Großen Höhle stehen tief in Eurer Schuld.“",
+ "_voices": {
+  "Wache (Tor)": "ihr zur Gruppe; knapp, gelangweilt",
+  "Bohman": "Ihr zur Gruppe; höflicher, gewissenhafter Beamter",
+  "Wache (Fenster)": "ihr zur Gruppe; knapp"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "76": "Cheeseball",
+ "77": "Ihr seht eine große, träge Calico-Katze. Sie mustert euch voller Verachtung.",
+ "78": "„Ich ...“, sagt sie majestätisch, „... bin Cheeseball.“",
+ "79": "Cheeseball streift durch die Gänge dieses höllisch heißen Turms und sucht nach passender Beute. Sein Fell steht ständig auf unvorteilhafte Weise ab.",
+ "80": "„Du kannst sprechen?“",
+ "81": "„Ja, natürlich, Mensch. Erkennt ihr einen Vertrauten nicht, wenn ihr einen seht?“",
+ "82": "„Was ist ein Vertrauter?“",
+ "83": "„Ich bin Solbergs treuer Diener. Ich stehe ihm bei, wache über ihn und begleite ihn, selbst wenn er mich in die tiefste Grube der Hölle mitnimmt.“",
+ "84": "„Du warst in der tiefsten Grube der Hölle?“",
+ "85": "Er hustet und schüttelt Ruß aus dem Fell. „Was glaubt ihr, was dieser Ort ist? Man kommt nie hier raus. Keine Mäuse. Keine Würde. Wenn ich nicht magisch verpflichtet wäre, bei Glatzkopf zu bleiben, wäre ich längst weg. Der Turm dagegen – das war ein Ort für eine Katze.“",
+ "86": "„Du meinst den Turm der Magier?“",
+ "87": "Er schnurrt. „Und ob! Das war der Ort für eine Katze! Ansehen! Aufregung! Mäuse! Mutantenkatzenminze! Andere Katzen, manche sogar vom anderen Geschlecht als ich! Was macht es schon, dass es dort Dämonen gab? Mit denen wurde ich fertig! Ich will nach Hause. Das steht mir zu.“ ",
+ "88": "Cheeseball zappelt herum, in einer wenig einschüchternden Zurschaustellung von Wut. Dann stolziert er davon, ohne Zeit mit einem Abschied zu verschwenden.",
+ "_voices": {
+  "Cheeseball": "ihr to the party (haughty cat, calls them Mensch); party → him: du (single listener)"
+ }
+}

@@ -40,7 +40,9 @@ def main(argv):
                            os.path.join(data, 'l10n_patch.bin')])
     shutil.copy2(os.path.join(MOD, 'dsound.dll'), os.path.join(stage, 'dsound.dll'))
     shutil.copy2(os.path.join(SRC, 'avernum_l10n.ini'), os.path.join(stage, 'avernum_l10n.ini'))
-    shutil.copy2(os.path.join(MOD, 'exe_strings.tsv'), os.path.join(data, 'avernum_l10n_exe.tsv'))
+    shutil.copy2(os.path.join(MOD, l10n.EXE_TSV), os.path.join(data, 'avernum_l10n_exe.tsv'))
+    if os.path.exists(os.path.join(SRC, 'OFL.txt')):   # font license for text drawn into images
+        shutil.copy2(os.path.join(SRC, 'OFL.txt'), os.path.join(data, 'OFL.txt'))
     t = open(os.path.join(SRC, README), encoding='utf-8').read()
     t = t.replace('__VERSION__', version).replace('__PAGE_URL__', page).replace('\r\n', '\n').replace('\n', '\r\n')
     with open(os.path.join(data, README), 'w', encoding='utf-8-sig', newline='') as fh:

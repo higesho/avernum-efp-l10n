@@ -1,0 +1,16 @@
+{
+ "0": "Das Buch selbst ist unlesbar. Die Feuchtigkeit der Kammer hat die Seiten verschmiert. Hinten sind allerdings mehrere interessante Papiere versteckt.",
+ "1": "Es sind Briefe von einer gewissen Meena, mit Anweisungen an die Diebe, die dort leben. Sie sollen so viele Vorräte wie möglich aus der Großen Höhle rauben und sie in den Abgrund im Norden bringen.",
+ "2": "Aus den Briefen geht hervor, dass sie auf ihren Reisen kein Leben nehmen sollen, aber wenn jemand getötet wird, ist das nicht weiter schlimm. Eine interessante Information. Ihr merkt sie euch.",
+ "4": "Die Seiten dieses Buches sind unlesbar. Die Feuchtigkeit in dieser Kammer hat die meisten Worte verschmiert.",
+ "5": "Vielleicht könnt ihr etwas tun, um die Worte lesbar zu machen. Ihr wisst nur nicht, was.",
+ "7": "Dieser brutale, vernarbte Mann war der Anführer der Räuber. Nun, da er tot ist, kann diese Bande ihre Überfälle auf die Höhlen im Süden vielleicht nicht fortsetzen. Gut gemacht.",
+ "10": "Ihr schleicht in das Versteck einer Gruppe von Banditen. Erstaunlicherweise ist es euch gelungen, unbemerkt hineinzugelangen. Gleich um die Ecke hört ihr eine Gruppe Schurken trinken und ein derbes Banditenlied singen.",
+ "13": "Die Anführerin dieser Banditen tritt aus ihren privaten Gemächern, um euch entgegenzutreten. Ihre Rüstung ist zerrissen und zerbeult, und ihr bemerkt, dass sie das Kronenabzeichen des Imperiums auf die Schulter genäht hat.",
+ "14": "„Ich bin Alera, Kriegerin des Imperiums! Ich kämpfe für unseren mächtigen Kaiser, ob er es will oder nicht!“",
+ "15": "„Ihr Würmer seid zu stark geworden, und ich habe getan, was ich konnte, um euch schwach zu halten. Endlich kann ich euch persönlich erschlagen. Dann verlassen wir diesen Ort und setzen unser großes Werk fort!“",
+ "18": "Die Anführerin dieses Banditenstamms ist gefallen. Ihr belangloser, wahnhafter Guerillakrieg gegen Avernum hat ein Ende gefunden.",
+ "_voices": {
+  "Alera": "ihr to the party; fanatical, boastful Imperial warrior turned bandit; party → her: none"
+ }
+}

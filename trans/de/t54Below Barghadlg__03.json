@@ -1,0 +1,27 @@
+{
+ "98": "Vennel",
+ "99": "In einer Zelle sitzt ein zerlumpter Mann und kaut an einem Stück trockenem Brot. Als ihr durch das Fenster späht, fährt sein Kopf hoch, und ihr seht, dass er vor Angst starr ist.",
+ "100": "„Ich bin Vennel. Soldat des Imperiums. Seid Ihr hier, um mich zu befreien? Bitte? Ich weiß nichts.“",
+ "101": "Vennel sitzt noch immer in seiner Zelle und wartet auf das düstere Schicksal, das ihn erwartet.",
+ "102": "„Warum bist du eingesperrt?“",
+ "103": "„Ich bin Euer Gefangener. Nun ja, der Gefangene des Krummsäbels. Also wohl auch Euer Gefangener.“",
+ "104": "„Weißt du viel über den Krummsäbel?“",
+ "105": "„Oh, davon weiß ich nichts! Ich weiß nichts über irgendeinen von Euch oder irgendetwas, was Ihr tut, gar nichts! Tötet mich nicht!“",
+ "106": "„Was hast du getan, dass du eingesperrt wurdest?“",
+ "107": "„Ich glaube, weil ich Soldat des Imperiums bin. Kein Derwisch oder so. Nur ein einfacher Fußsoldat. Ihr Leute habt mich gefangen, als ich von meiner Gruppe getrennt wurde. Ich habe ihnen schon alles gesagt, was ich weiß. Jetzt habe ich nur noch Heimweh.“",
+ "108": "„Ein Derwisch?“",
+ "109": "„Die stärksten und treuesten Soldaten des Imperiums sind die Derwische. Ich bin keiner, und ich werde nie einer sein. Ich will nur nach Hause.“",
+ "110": "„Wo ist dein Zuhause?“",
+ "111": "„Oh, kein Ort, von dem Ihr je gehört habt, da bin ich sicher. Ich gehörte zu einer Gruppe, die man hierher teleportiert hat, um Euch alle zu beobachten, aber ich habe mich in all diesen Tunneln verirrt. Ich habe ihnen schon von dem Fort erzählt. Mehr habe ich nicht zu sagen. Bitte tötet mich nicht.“",
+ "112": "„Ganz ruhig, wir werden dich nicht töten.“",
+ "113": "Er fängt an zu zucken. „Das wird doch geschehen, oder? Man hat mir gesagt, Ihr wärt alle harmlos, und ich wäre nur sechs Monate von meiner Familie getrennt. Jetzt werde ich in dieser Grube sterben!“ Er wird hysterisch, fängt sich dann aber wieder.",
+ "114": "„Erzähl uns von diesem Fort.“",
+ "115": "„Ach, na gut. In der Höhle der Geister gibt es ein verstecktes Fort. Dort bewahren wir die Kugel auf, mit der wir mit der Oberfläche sprechen. Das habe ich ihnen alles schon erzählt. Sie hätten mich dafür nicht foltern müssen. Ihr werdet mich doch nicht foltern, oder?“",
+ "116": "„Keine Folter.“",
+ "117": "„Puh. Ich wollte nur sichergehen. Ich hoffe, Ihr verschont mich. Ich bin wirklich harmlos. Ich wollte gar nicht hierher kommen. Ich will nur nach Hause.“ Ihr lasst ihn allein in der Zelle.",
+ "118": "„Wir könnten dich foltern, wenn es nötig ist.“",
+ "119": "Er gerät in Panik. Es ist ein erbärmlicher Anblick. Wenn alle Soldaten des Imperiums so schwach sind, wird Avernum keine Probleme haben.",
+ "_voices": {
+  "Vennel": "Ihr to the party; terrified, babbling Empire grunt prisoner. Party → him: du"
+ }
+}

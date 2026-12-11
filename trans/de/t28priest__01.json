@@ -1,0 +1,8 @@
+{
+ "1": "Priesterin Puruass bannt euch!",
+ "2": "Die Priesterin verschwindet!",
+ "3": "reagiert nicht.",
+ "_voices": {
+  "Priestess Puruass": "monster/priestess; no dialogue here"
+ }
+}

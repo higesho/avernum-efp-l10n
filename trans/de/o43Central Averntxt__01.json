@@ -1,0 +1,27 @@
+{
+ "0": "In dieser winzigen verborgenen Höhle findet ihr eine Leiche in verrosteter Rüstung. Sie ist schon lange tot. Es könnte ein Mensch sein. Nahe ihrer Hand liegt ein großer Kristall, der an einem Ende gebrochen ist.",
+ "2": "Diese Gruppe Avernum-Soldaten hat den Auftrag, diese Straße frei von marodierenden Slith-Patrouillen zu halten. Sie machen ihre Sache nicht besonders gut und sind offensichtlich völlig erschöpft. Sie nicken euch zu und schleppen sich weiter.",
+ "3": "Ihr trefft auf eine laute, ausgelassene Truppe Avernianer-Soldaten. Ihre Rüstungen und Waffen sehen aus, als wären sie in letzter Zeit stark beansprucht worden, aber ihre Körper sind unverletzt. Es ist ein wilder, lauter und tödlich fähiger Haufen von Kämpfern.",
+ "4": "Als sie euch sehen, begrüßen sie euch mit großem Jubel. Nachdem sie euch etwas von ihrem herben Pilzwein angeboten haben, fragen sie, ob ihr etwas von der Beute kaufen wollt, die sie toten Slith abgenommen haben.",
+ "6": "Von dieser Halbinsel aus seht ihr im Süden eine kleine Insel. Durch die dichte Nebelschicht auf dem Wasser ist es schwer zu erkennen, aber ihr meint, humanoide Gestalten darauf hin und her laufen zu sehen, die am Fuß einer hohen Steinspitze Befestigungen errichten.",
+ "8": "Ihr starrt hier in eine tiefe Senke und seht viele riesige Schlangen, die über den Schutt gleiten. Es sind schöne Geschöpfe in satten Smaragd- und Scharlachtönen, aber alles andere als zahm.",
+ "9": "Außerdem spürt ihr, dass hier noch eine andere Präsenz ist, etwas Finsteres und Mächtiges, das irgendwo über euch aufragt. Das Gefühl der Furcht ist überwältigend.",
+ "10": "Der Kampf ist vorbei, und ihr durchsucht die Senke. Ihr findet viele humanoide Knochen, von Menschen, Slith und Nephilim. Viele Wesen wurden hierher gelockt und fanden den Tod. Ihr findet auch allerlei Münzen und Wertgegenstände sowie eine gut gearbeitete Lederkappe.",
+ "12": "Ihr entdeckt an der Höhlenwand eine kleine Behausung. Als ihr euch nähert, kriecht ein Lindwurm heraus. Ihr seht, dass er ein altes, gebrechliches Wesen ist, offenbar keine Bedrohung für euch.",
+ "13": "Als er nahe herankommt, sagt er mit zittriger Stimme: „Seid gegrüßt, Menschen.“ Er wirkt schwach, aber der Schein kann trügen, besonders bei einem magischen Wesen wie diesem.",
+ "18": "Ihr stürmt vor und erschlagt das Wesen mühelos. Es war so alt und schwach, wie es aussah. In seiner Behausung findet ihr eine Handvoll angelaufener Silbermünzen! Wahrlich ein guter Tagesverdienst!",
+ "24": "Er unterhält sich eine Weile fröhlich mit euch, offenbar begeistert, intelligente Gesellschaft zu haben. Nach einer Weile sagt er: „Es ist eine Ewigkeit her, dass ich richtiges Essen hatte. Ich habe nur Mäuse gegessen.“",
+ "25": "Das muss für einen Lindwurm, normalerweise ein stolzes Geschöpf, schwer gewesen sein. „Wenn ihr mir frisches Fleisch gäbt, würde ich es euch gern vergelten.“ Gebt ihr ihm Essen?",
+ "26": "Er beginnt zu fressen, aber ihr habt nicht genug Essen, um ihn zu sättigen. Traurig schleicht er zurück in seine Behausung.",
+ "30": "Er verschlingt einen ganzen Haufen eures Essens und dankt euch. Dann holt er aus einem Versteck in seinem Nest einen kleinen, glänzenden Quarzkristall hervor. „Ich weiß nicht, was das ist, aber ich spüre, dass es wertvoll ist. Nun gehört es euch.“",
+ "31": "Glücklich kehrt er in seine Behausung zurück. Ihr könnt euch nicht vorstellen, dass er noch lange leben wird. Zumindest habt ihr seinen letzten Tagen etwas Frieden gebracht.",
+ "34": "Ihr befindet euch in einem Gebiet, um das Menschen und Slithzerikai erbittert kämpfen. Umso überraschender ist es, hier eine Gruppe Nephilim anzutreffen, die Angriffe von beiden Seiten herausfordern. Es sind viele. Wahrscheinlich der einzige Grund, warum überhaupt noch welche von ihnen hier sind.",
+ "35": "Als ihr in Sichtweite kommt, greifen mehrere ihrer Bogenschützen sofort zu den Waffen. Ihr Anführer tritt vor. „Ahrrrr! Wir sind Krieger des Spaltschwanz-Clans! Dieses Land gehört jetzt uns! Verschwindet, oder ihr werdet von Pfeilen durchbohrt!“",
+ "38": "Ihr zieht euch zurück. Die Nephilim, erleichtert, einem Angriff entgangen zu sein, kehren zu ihren Kochfeuern zurück. Hoffentlich vertreibt sie jemand, bevor ihre Gefährten zu ihnen stoßen und sie Zeit haben, Befestigungen zu errichten.",
+ "40": "Ihr überblickt die Verwüstung des Schlachtfelds. Der Spaltschwanz-Clan ist aus diesen Landen vertrieben worden.",
+ "41": "Ihr durchsucht ihr Lager und findet mehrere Beutel mit Münzen und Halbedelsteinen, die die Nephilim vorbeiziehenden Karawanen abgepresst haben. Im Zelt ihres Häuptlings findet ihr außerdem eine schöne, gebogene Klinge.",
+ "_voices": {
+  "Drache/Lindwurm (alt)": "alter Lindwurm; ihr zur Gruppe (Plural: Menschen), schwach, höflich; Party antwortet nicht direkt",
+  "Nephilim-Anführer": "ihr zur Gruppe; drohend, großspurig (Englisch nicht gebrochen)"
+ }
+}

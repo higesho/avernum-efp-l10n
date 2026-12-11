@@ -1,0 +1,10 @@
+{
+ "0": "Ihr findet das Wrack eines alten Menschenbootes, um das ein paar Skelette verstreut liegen. Es sieht aus, als hätten die gekenterten Seelen das Boot hierher geschleppt, es nicht reparieren können und wären verhungert.",
+ "1": "Eine der Leichen trägt eine Schriftrollenhülle bei sich, kaum vom Verfall berührt. Eine andere hat einen Beutel mit Münzen. Die Münzen stammen von der Oberfläche und sind alle weit über hundert Jahre alt.",
+ "6": "Hier wurde eine verzweifelte Nachricht in die Wand geritzt. Das meiste ist durch das unablässige Tropfen des Wassers unkenntlich geworden, aber ein paar Worte sind geblieben:",
+ "7": "„(unleserlich) in den Stromschnellen getrennt. Thralnis Gruppe folgte den Kristallen. Wir fuhren durch die Mitte, (unleserlich) ging die riesigen Fälle hinab, und Thralni und seine Männer (unleserlich) Die Geister mögen uns helfen. Verdammt, Thr (unleserlich) Kugel wird sie retten, und wir (unleserlich).“",
+ "10": "Der Fluss strömt hier nach Westen, und die Strömung wird langsam, aber merklich schneller. Im Westen hört ihr ein Rauschen. Es wird immer lauter. Vor euch liegen gewaltige Stromschnellen.",
+ "_voices": {
+  "Carved message": "no addressee; terse, desperate sailor's note"
+ }
+}

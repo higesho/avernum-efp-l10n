@@ -1,0 +1,24 @@
+{
+ "0": "Ihr steigt auf einer riesigen, zerklüfteten Felsnadel empor, die dieses Ende der gewaltigen Höhle beherrscht. Eine alte Straße aus dicken Pflastersteinen führt an ihrer Flanke hinauf.",
+ "1": "Oben auf dem Hügel seht ihr eine verfallene Festung. Sie überblickt die gewaltige Höhle im Westen. Das Fort liegt in Trümmern, doch ihr seht Rauch von Feuern im Inneren. Er steigt in die reglose Luft und hüllt die Feste in einen üblen grauen Dunst.",
+ "6": "Ihr findet die Ruinen eines ehemaligen Hofs oder Anwesens. Jetzt ist es ein ausgebrannter Rest, offenkundig das Opfer eines Überfalls.",
+ "10": "Ihr begegnet einer Bande umherziehender Briganten. Sie scheinen euch für leichte Beute zu halten. Ihr Anführer ruft euch an: „Halt, wartet mal!“",
+ "11": "„Das hier sind unsere Höhlen. Wenn ihr durchwollt, müsst ihr uns fünfzig Goldmünzen geben. Wenn nicht, dann könnt ihr sicher sein, dass wir sofort und gewalttätig werden.“",
+ "12": "Ihr zahlt ihnen die fünfzig Goldmünzen. Ihr Anführer verbeugt sich, und sie rennen in die Hügel davon. Zweifellos werden sie bald zu diesem Durchgang zurückkehren, um die Falle erneut aufzustellen.",
+ "13": "Als sie sehen, dass ihr nicht einmal fünfzig Goldmünzen besitzt, lachen sie euch aus. „Na, mit so armen Leuten wie euch müssen wir wohl Mitleid haben!“ Sie rennen in die Hügel. Zweifellos werden sie bald zu diesem Durchgang zurückkehren, um die Falle erneut aufzustellen.",
+ "14": "Ihr habt die Banditen besiegt. Bei ihnen findet ihr keine Beute. Ihr müsst ihre ersten Opfer des Tages gewesen sein. Fort Duvno wird euch für eure Hilfe sehr dankbar sein.",
+ "18": "Vor euch liegt ein Gehöft an einem kleinen See. Rauch steigt davon auf. Von hier aus lässt sich nicht erkennen, ob er von einem Lagerfeuer oder von einem brennenden Haus stammt.",
+ "24": "Ihr nähert euch dem Hof und findet eine Ruine. Mehr noch, sie ist schon seit Längerem eine Ruine. Der Rauch kam von einem unbewachten Lagerfeuer, das dort brannte, um euch anzulocken. Als ihr euch zum Gehen wendet, seht ihr die Banditen herannahen.",
+ "26": "Ihr betretet das Haus und durchsucht es, voller Angst vor dem, was ihr finden könntet. Zum Glück gibt es drinnen keine Anzeichen von Gewalt. Die Bewohner müssen geflohen sein, bevor die Banditen kamen.",
+ "30": "Ihr findet die Überreste eines Lagerfeuers. Eine Gruppe von Leuten, wahrscheinlich Menschen, hat hier vor Kurzem gelagert.",
+ "31": "Im Osten seht ihr, dass die Höhlenwand stark zerklüftet ist. Vielleicht könnte jemand mit etwas Vorsicht durch eine dieser Spalten schlüpfen. Das könnte eine genauere Untersuchung wert sein.",
+ "36": "Hier lagern viele Vorräte, aufgehäuft um ein kaltes, verlassenes Lager. Es gibt etwas Wasser und Tauschwaren und auch ein paar schöne Wurfspeere. Ihr könntet die Säcke mühelos durchsuchen und alles Brauchbare mitnehmen.",
+ "42": "Die ohnehin feuchten und schwefelhaltigen Tunnel Avernums werden in dieser Richtung noch schwüler. Ihr vermutet, dass ihr euch einer Fumarole oder einem anderen vulkanisch aktiven Ort nähert.",
+ "43": "Als ihr nach Osten geht, seht ihr viele große Fledermäuse unter der Decke der Östlichen Galerie fliegen. Als würden sie euch folgen. Oder euch jagen.",
+ "46": "Ihr begegnet einer einzelnen Kreatur, verloren und verzweifelt. Es ist ein reptilienartiger Humanoider, so groß wie ein erwachsener Mensch, mit einem großen zweizackigen Speer. Das muss einer der berüchtigten und gefährlichen Slithzerikai sein. Als er euch sieht, verliert er kein Wort. Stattdessen stößt er ein bösartiges Zischen aus und stürmt auf euch zu.",
+ "47": "Eine Gruppe Avernum-Truppen aus Fort Duvno nähert sich euch. Als sie sehen, dass ihr keine Banditen seid, warnen sie euch, vorsichtig zu sein. „In dieser Gegend treiben sich Banditen und tollwütige Nephilim herum“, sagt der Hauptmann. Dann ziehen sie weiter.",
+ "_voices": {
+  "Brigand leader": "ihr to the party; menacing, mocking",
+  "Captain of Fort Duvno troops": "ihr to the party; curt, helpful"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "0": "In dieser abgeschiedenen Höhle findet ihr ein großes Polster süß duftenden Schimmels. Als ihr an seinen Sporen riecht, werdet ihr friedlich und leicht benommen. Einiges davon könnte für die Herstellung von Tränken sehr nützlich sein.",
+ "2": "Das Tor zum Dorf Mertis wird von mehreren großen, schwer bewaffneten Wachen versperrt. Sie halten euch auf. „Halt, Freunde“, sagt einer von ihnen. „Wir müssen mit Fremden hier vorsichtig sein.“",
+ "3": "„Ihr müsst uns eure Namen nennen, bevor ihr durchdürft. Los jetzt. Wir haben nicht den ganzen Tag Zeit.“",
+ "4": "„Na schön.“ Sie versperren weiter den Weg. Da ihr keinen großen Kampf mit Soldaten Avernums anfangen wollt, weicht ihr zurück.",
+ "6": "Ihr kehrt zu dem angenehmen Sporenschimmel zurück. Nichts davon ist schon reif für Tränke. Vielleicht ist ein Teil des Schimmels reif, wenn ihr in einer Weile wiederkommt.",
+ "7": "Ihr nennt ihnen euren Namen. „Danke für eure Mitarbeit. Wir müssen im Auge behalten, wer wohin geht.“ Sie treten vom Weg zurück. „Noch eine Warnung.“",
+ "8": "„Mertis wird seit einigen Monaten von Untoten heimgesucht. Seid auf der Hut. Wir wissen nicht, woher die bösen Kreaturen kommen, aber sie sind ziemlich gefährlich.“ Sie verabschieden sich von euch.",
+ "12": "Hier steht ein verlassenes Lager. An einer Wand hat jemand eine Truhe zurückgelassen oder fallen lassen. Darin findet ihr ein Fläschchen mit einer Flüssigkeit. Sie ist durchscheinend, grün und riecht sehr süß.",
+ "13": "Ihr seht eine Gruppe grauenhafter untoter Kreaturen. Sie streifen über die Wege rund um Mertis, offenbar auf der Suche nach Beute. Sie sind langsam und unbeholfen und wirken etwas verwirrt.",
+ "14": "Ihr könntet ihnen leicht ausweichen, aber dann würden sie weiter umherziehen und Schaden anrichten. Oder ihr greift sie an und versucht, Mertis von dieser Bedrohung zu befreien.",
+ "15": "Ihr habt die Untoten erschlagen, die um die Höfe von Mertis wanderten. Obwohl das zweifellos eine sehr hilfreiche Tat war, fürchtet ihr, dass bestimmt noch mehr Untote unterwegs sind.",
+ "18": "Nicht weit voraus sprudelt eine gewaltige natürliche Quelle aus dem Boden und speist den großen See. Von hier aus könnt ihr am Ostufer gerade noch ein Dorf aus Steinhütten erkennen.",
+ "19": "Dies ist eindeutig eine fruchtbare Gegend. Überall wachsen große, lecker aussehende Pilze, auf denen bleiche Höhlenkühe grasen. Große, blasse Fische tummeln sich im See.",
+ "20": "Und doch liegt eine ungewöhnliche Kälte in der Luft, und seltsame, unmenschliche Laute hallen euch durch die Schatten entgegen. Obwohl dies einst eine angenehme, fruchtbare Gegend war, steht jetzt nicht alles zum Besten.",
+ "24": "Ihr findet einen kleinen, aber erfolgreichen Hof. Fleißige Höhlenbewohner begrüßen euch, führen euch stolz herum und fragen gelegentlich nach dem Leben in den anderen Höhlen.",
+ "28": "Ihr verlasst die Östliche Galerie und reist auf der Straße in den Süden Avernums. Fast sofort wird die Luft kälter. Wachen und Reisende auf den Straßen werden seltener. Angeblich liegen die größten Siedlungen Avernums im Süden, doch der Weg dorthin ist gefährlich.",
+ "29": "(Je weiter ihr nach Süden reist, desto gefährlicher werden die Kreaturen, die euch begegnen. Wenn ihr euch überfordert fühlt, solltet ihr vielleicht zuerst noch etwas im Norden auf Abenteuer ziehen.)",
+ "33": "Der Gang vor euch ist von gewaltigen Geröllhaufen versperrt, die ein Höhlenbeben vor Kurzem von der Decke gelöst hat. Ihr kommt nicht weiter, bis jemand das Geröll weggeräumt hat.",
+ "34": "(Weiter könnt ihr in der Demo in dieser Richtung nicht gehen. Sobald ihr Avernum: Escape From the Pit registriert habt, schickt das Schloss Arbeiter aus, die diese lästige Blockade beseitigen.)",
+ "42": "Nahe der Südwand der Höhle liegt ein großer Tümpel mit abgestandenem Wasser. Schon von hier riecht ihr die dicke Schicht verfaulender Algen, die von der Hitze natürlicher Dampfschlote zum Wuchern angeregt wird. Igitt.",
+ "_voices": {
+  "Mertis guards": "ihr to the party; gruff, procedural; party: ihr"
+ }
+}

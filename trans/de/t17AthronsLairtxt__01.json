@@ -1,0 +1,18 @@
+{
+ "0": "Hier wird der Gang von einer gewaltigen Mauer versperrt. Sie besteht aus reinem Marmor, ist dreißig Fuß hoch und mit allerlei rostigen Stacheln und unheilvoll aussehenden Runen besetzt.",
+ "1": "Diese Mauer ist ein sicheres Zeichen dafür, dass der Bewohner nicht gestört werden will. Ihr müsst einen Weg darum herum finden.",
+ "3": "Athron lächelt kurz. „Ich lebe abgeschieden, aber nicht uninformiert. Eure Taten sind beachtlich, für Menschen, und sie schaden dem Imperium. Das erfreut mich. Auch müssen selbst Drachen von Zeit zu Zeit die Gunst bedeutender Wesen suchen. Darum werde ich euch belohnen.“",
+ "4": "Athron murmelt ein einzelnes Machtwort. Euch wird für einen Moment schwindlig. Als ihr euch umseht, erkennt ihr, dass sich der Raum verändert hat.",
+ "6": "Ihr steht am Eingang einer riesigen Galerie. Der Pfad wird von vielen Statuen gesäumt, manche von Menschen, manche von Slithzerikai, manche von fremdartigen Wesen, die ihr nie zuvor gesehen habt.",
+ "7": "Aus dem Inneren hört ihr lange, langsame, zischende Laute. Die Luft hier ist noch wärmer und stickiger als draußen.",
+ "11": "Hinter euch ertönt das Brüllen eines zornigen Reptils. Athron ist über euer Eindringen ganz und gar nicht erfreut. Ganz und gar nicht.",
+ "13": "Mit einem letzten Schlag fällt das gewaltige Wesen tot um. Der Aufprall ihres Körpers auf den Boden lässt den Stein erbeben. Die Welt hat einen Drachen weniger.",
+ "17": "Ihr steht am Ostende eines langen, schmalen Steinkamms, der durch ein tiefes Wasserbecken führt. Eine Reihe von Schädeln auf dem Boden versperrt euch den Weg. Sieht gefährlich aus. Als ihr nach Westen blickt, hört ihr Athron sagen: „Geht weiter, und ihr bekommt meinen Zorn zu spüren.“",
+ "18": "Es ist eine sehr aufrichtige und unmissverständliche Warnung.",
+ "23": "Ihr betretet eine riesige, kuppelförmige Kammer und seht zum ersten Mal die Drachin Athron. Sie ein ehrfurchtgebietendes Ungetüm zu nennen, wäre keine Übertreibung.",
+ "24": "Sie ist fünfzig Fuß lang, von der Nase bis zur Schwanzspitze, und alles an ihr besteht aus Muskeln, rüstungsgleichen Schuppen und gewaltigen Klauen und Zähnen. Zum Glück hat sie, obwohl euer Eindringen ihr eindeutig missfällt, noch nicht beschlossen, euch anzugreifen.",
+ "25": "Stattdessen wirkt sie neugierig. Sie scheint bereit zu sein, wenigstens ein wenig mit euch zu sprechen. Vielleicht hat ihre tiefe Einsamkeit sie ermüdet.",
+ "_voices": {
+  "Athron": "ihr to the party; see dlg chunk"
+ }
+}

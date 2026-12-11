@@ -1,0 +1,28 @@
+{
+ "0": "Am Ufer dieses abgelegenen Sees findet ihr einen uralten Steinturm. Im Inneren steht ein schimmeliger Altar. Seltsame Zeichen bedecken seine Oberfläche.",
+ "1": "Ihr erkennt keines der Zeichen. Sie sehen nicht aus, als stammten sie von Menschen, Nephilim oder einem anderen Volk, von dem ihr je gehört habt.",
+ "3": "Ihr begegnet mehreren ruhelosen Geistern, den zornigen Gespenstern einiger Siedler, die hier vor langer Zeit ein grausiges Ende fanden.",
+ "6": "Als ihr den seltsamen Altar zertrümmert, spürt ihr einen wunderbaren Energieschub. Dann wird die Luft um euch heiß und beginnt nach verfaultem Fleisch zu stinken. Die Wächter des Altars erscheinen, um Rache zu nehmen.",
+ "8": "Ihr trefft auf ein großes Rudel Echsen und Würmer. Sie sind lang, schuppig und grün und schnüffeln hungrig an euch. Ihr Geifer klatscht auf den Steinboden.",
+ "9": "Ihr werft ihnen etwas zu essen hin. Während sie es wild verschlingen, schleicht ihr davon.",
+ "10": "Als die hungrigen Kreaturen merken, dass kein Futter mehr kommt, greifen sie an.",
+ "12": "Ihr kniet nieder und betet an. Einen Augenblick lang spürt ihr einen seltsamen Schwindel, doch dann vergeht er. Ihr fühlt euch erfrischt!",
+ "18": "In dieser kleinen, abgeschiedenen Bucht findet ihr einen runden Steinturm. Er ist sehr sauber und ordentlich und etwa zwei Stockwerke hoch. Rauchfäden steigen aus dem Schornstein, und in der Nähe wächst ein gesunder Pilzgarten.",
+ "24": "In der Hütte findet ihr eine junge menschliche Magierin, die sitzt und meditiert. Sie scheint nicht zu bemerken, dass ihr da seid.",
+ "26": "In der Hütte findet ihr Aimee wieder. Sie befindet sich in Trance. Diesmal erwacht sie nicht daraus. Sie muss ferne Reiche erkunden und reist, ohne je ihr Zuhause zu verlassen.",
+ "27": "Nach einer Weile habt ihr es satt, eine bewusstlose Frau anzustarren. Ihr geht.",
+ "30": "Ihr tippt ihr auf die Schulter, und sie erwacht sofort. Sie steht auf, und ihr seht, dass sie eine sehr kleine Frau mit sehr hellen Augen ist. „Willkommen in meinem Heim“, sagt sie, „ich bin Aimee Weitreisende. Es ist wahrlich selten, dass freundliche Besucher hierherkommen.“",
+ "31": "Sie fragt euch, wer ihr seid und warum ihr hier seid. Als sie von euren Reisen erfährt und davon, wie ihr nach Avernum gekommen seid, sagt sie: „Ich kam hierher, um nahe und ferne Ebenen ohne menschliche Störung zu bereisen. Ich hatte großen Erfolg.“",
+ "32": "„Ich habe Anblicke von erhabenem Grauen und überirdischer Schönheit gesehen. Ich habe vieles gelernt. Ich habe darauf gewartet, dass Avernianer zu mir kommen, damit ich es mit ihnen teilen kann.“ ",
+ "33": "„Ich weiß, dass manche Menschen diese Höhlen verlassen wollen. Wenn dem so ist, sollt Ihr wissen, dass ich auf meinen Astralreisen einen Teil des Passworts für den verborgenen Ausgang aufgeschnappt habe. Die zweite Silbe lautet ‚Bas‘. Tragt dieses Wissen zurück in die Welt.“",
+ "34": "„Ich weiß nicht, wo der Fluchtweg aus Avernum liegt. Doch dieser Teil des Passworts könnte Euch helfen, Avernum zu verlassen.“ Ihr dankt ihr überschwänglich und brecht auf.",
+ "36": "Ihr zieht eure Waffen und versucht, euch ihr zu nähern. Ihr macht einen einzigen Schritt. Sie öffnet die Augen und hebt eine Hand. Ihr kommt nicht einmal in ihre Nähe.",
+ "37": "Einen Augenblick später steht ihr vor ihrem Turm. Ihr wisst nicht, was geschehen ist. Ihr fühlt euch jedoch merkwürdig verwirrt. Ihr glaubt, dass die Verwirrung mit der Zeit nachlassen wird. Das tut sie nicht.",
+ "42": "Aus einem kleinen Riss in dieser Höhlenwand fließt eine frische, funkelnde Quelle.",
+ "48": "Energie durchströmt euch! Ihr fühlt euch gesünder, und eure Haut nimmt eine seltsame, ledrige Beschaffenheit an. Ein mächtiges Verlangen nach Kampf erfüllt euch!",
+ "54": "Das Wasser ist kühl und angenehm. Ihr trinkt, bis ihr genug habt. Dann, als ihr weggeht, wird es euch im Magen sauer. Ihr taumelt davon, entsetzlich krank.",
+ "60": "Vor langer Zeit hat jemand einen Riesen an diesem Lagerplatz angekettet und dem Tod überlassen. Die Höhlenechsen haben nur ein Skelett übrig gelassen. Um seinen Hals hängt eine Halskette. Dem Skelett war sie sehr eng, euch passt sie genau.",
+ "_voices": {
+  "Aimee": "Ihr to the party; calm, otherworldly, courteous mage (Aimee Far-Traveler -> Aimee Weitreisende); party → her: Ihr"
+ }
+}

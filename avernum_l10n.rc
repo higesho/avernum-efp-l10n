@@ -1,22 +1,36 @@
 #pragma code_page(65001)
 #include <winver.h>
 
-// Version information (release and test builds)
+// Version information (release and test builds). build.bat passes /dL10N_DE etc. from L10N_LANG.
+#ifdef L10N_DE
+#define V_BIN 0,1,0,0
+#define V_STR "0.1.0"
+#define V_BLOCK "040704B0"
+#define V_LANG 0x0407
+#define V_NAME "Avernum: Escape From the Pit – Deutsche Übersetzung (inoffiziell)"
+#else
+#define V_BIN 0,1,0,0
+#define V_STR "0.1.0"
+#define V_BLOCK "041204B0"
+#define V_LANG 0x0412
+#define V_NAME "Avernum: Escape From the Pit 한국어 패치 (비공식)"
+#endif
+
 1 VERSIONINFO
-FILEVERSION 0,1,0,0
-PRODUCTVERSION 0,1,0,0
+FILEVERSION V_BIN
+PRODUCTVERSION V_BIN
 FILEOS 0x40004L
 FILETYPE VFT_DLL
 BEGIN
   BLOCK "StringFileInfo"
   BEGIN
-    BLOCK "041204B0"
+    BLOCK V_BLOCK
     BEGIN
       VALUE "CompanyName", "higesho"
-      VALUE "ProductName", "Avernum: Escape From the Pit 한국어 패치 (비공식)"
-      VALUE "FileDescription", "Avernum: Escape From the Pit 한국어 패치 (비공식)"
-      VALUE "FileVersion", "0.1.0.0"
-      VALUE "ProductVersion", "0.1.0"
+      VALUE "ProductName", V_NAME
+      VALUE "FileDescription", V_NAME
+      VALUE "FileVersion", V_STR ".0"
+      VALUE "ProductVersion", V_STR
       VALUE "InternalName", "AvernumEFP_L10N"
       VALUE "OriginalFilename", "dsound.dll"
       VALUE "Comments", "https://higesho.github.io/avernum-efp-l10n/"
@@ -24,6 +38,6 @@ BEGIN
   END
   BLOCK "VarFileInfo"
   BEGIN
-    VALUE "Translation", 0x0412, 1200
+    VALUE "Translation", V_LANG, 1200
   END
 END

@@ -1,0 +1,32 @@
+{
+ "0": "Ihr befindet euch in einem lichten Wald aus den struppigen, verdrehten Bäumen, die in Avernum wachsen. Zusammen mit den giftigen Pilzen, die überall wuchern, ergeben sie eine düstere, feindselige Landschaft.",
+ "1": "Es gibt viele Baumstümpfe. Viele der Bäume wurden gefällt. Das ist wahrscheinlich die wichtigste Holzquelle der Gegend. Zum Glück wachsen diese Pilz-‚Bäume‘ schnell nach.",
+ "6": "Diese ganze Gegend ist eine einzige riesige Ruine. Offenbar haben hier einmal Leute versucht, eine Stadt zu bauen. Ihr findet zerfallene Steinhütten, Gerippe von Höfen und zerzauste Beete essbarer Pilze, erstickt von den wuchernden Giftpilzen.",
+ "7": "Es sieht aus, als sei alles Wertvolle vermutlich schon vor langer Zeit geräumt worden. Ihr habt nicht die Zeit, die ganze Ruine zu durchsuchen.",
+ "9": "Ihr seid mitten in eine Bande Gremlins gestolpert. Sie sind vier Fuß groß, bunt, muskulös und nach jedem Maßstab, der euch einfällt, wahnsinnig. Die Wesen stürmen mit gebleckten Klauen auf euch los und lachen irre.",
+ "12": "Während ihr den Tunnel entlanggeht, hört ihr irres, hohes Gelächter, das durch die engen Gänge hin und her hallt. Ihr habt das Gefühl, bei jedem Schritt beobachtet zu werden.",
+ "14": "Ihr trefft auf eine Patrouille von Soldaten aus Avernum, die die Straßen in dieser öden, verlassenen Gegend bewachen. Sie grüßen euch. Ihr Befehlshaber sagt: „Willkommen, Freunde. Es ist immer schön, hier draußen freundliche Gesichter zu sehen.“",
+ "15": "„Wenn ihr eine Mahlzeit und ein gutes Bett braucht: Fort Remote liegt im Südwesten. Dort helfen sie Reisenden in Not immer gern.“",
+ "18": "Hier liegt ein verfallener Hof. Die lange vernachlässigten Pilzfelder haben sich in einen übel riechenden Morast verwandelt.",
+ "19": "Beim zerfallenen Bauernhaus brennt ein kleines, rauchendes Feuer. Ein einsamer Mann sitzt auf einer Schlafrolle am Feuer. ",
+ "21": "Ihr trefft auf eine Patrouille von Soldaten aus Avernum, die die Straßen in dieser öden, verlassenen Gegend bewachen. Sie sind sichtlich aufgewühlt. Ihr Befehlshaber sagt: „Willkommen, Freunde. Ihr solltet auf der Hut sein.“",
+ "22": "„Fort Remote im Südwesten wurde zerstört. Höchstwahrscheinlich von Dämonen. Wir beobachten diese Straßen weiter, aber wir haben den Befehl, sofort zum Schloss zurückzufliehen, sobald wir irgendetwas sehen.“",
+ "23": "„Viel Glück. Wir wollen nirgends verweilen.“ Er schüttelt den Kopf, und sie ziehen ab.",
+ "24": "Er springt auf, als er euch kommen sieht, die Hand am Bogen. Als er erkennt, dass ihr weder Banditen noch Gremlins seid, beruhigt er sich und lädt euch ein, euch an sein Feuer zu setzen",
+ "25": "„Willkommen! Ich bin Alexi! Es ist so schön, ein menschliches Gesicht zu sehen! Ich bin seit einer Woche hier draußen, und das Essen ging langsam zur Neige. Ich hatte viel, aber hier treiben sich Gremlins herum. Oh, was ich alles durchgemacht habe!“",
+ "26": "Ihr setzt euch und redet eine Weile mit ihm. Schließlich erklärt er, worin seine Schwierigkeiten bestehen. „Ich bin Bote. Ich trage wichtige Nachrichten von Fort zu Fort. Ich trug ein wertvolles Schreiben von Fort Remote zum Schloss.“",
+ "27": "„Dann kam das Unglück! Gremlins haben mich und die Wachen, die bei mir waren, angegriffen. Wir sind entkommen, aber die Nachricht war weg. Wenn sie herausfinden, dass ich sie verloren habe, komme ich ins Gefängnis! Die Wachen haben mir einen Haufen Essen dagelassen, und ich bin auf die Suche gegangen.“",
+ "28": "„Die Gremlins haben im Süden ein Versteck. Ich glaube, sie haben sie dorthin gebracht. Gremlins sind nicht stark. Wenn ihr dorthin gehen und mir die Nachricht holen könntet, würde ich euch gut belohnen! Das kann ich, glaubt mir! Aber bitte helft mir!“",
+ "30": "Ihr zieht eure Waffen und greift an. Leider hat er euch kommen sehen und war zur Flucht bereit. Er lässt seine Sachen zurück und rennt davon.",
+ "31": "Er entkommt euch mühelos. Ihr durchsucht seine Vorräte. Leider hat er nichts Wertvolles zurückgelassen. Nur einen Haufen leerer Säcke und Brotkrumen.",
+ "36": "Ihr kehrt zu Alexis Lager zurück. Er ist noch da. Er rennt auf euch zu. „Habt ihr meine Nachricht gefunden?“ Ihr sagt, dass ihr sie nicht gefunden habt. „Oh, na ja“, sagt er. „Es ist ja nicht so, dass mein Leben davon abhängt. Obwohl es das tut.“",
+ "37": "„Sie ist immer noch im Gremlin-Versteck im Süden. Wisst ihr, ich glaube, sie haben dort auch noch anderen Schatz. Bitte helft mir.“ Ihr geht.",
+ "42": "Ihr kehrt mit der Nachricht zu Alexis Lager zurück. Er nimmt sie euch eifrig ab. „Und hier ist eure Belohnung! Ich habe kein Geld, aber ich habe das hier ...“ Er zieht ein Paar Panzerhandschuhe hervor. ",
+ "43": "„Die habe ich bei einem Kartenspiel gewonnen. Der Kerl hat Stein und Bein geschworen, sie seien magisch. Nun, selbst wenn nicht, sind sie sehr schön. Nehmt sie mit meinen besten Empfehlungen!“",
+ "44": "„Oh“, fügt er hinzu, „danke, dass ihr mir das Leben gerettet habt!“ Er packt schnell sein Lager zusammen und zieht nach Osten davon.",
+ "47": "In den Trümmern des Gremlin-Lagers findet ihr ein paar angelaufene Münzen und eine Keramikflasche.",
+ "_voices": {
+  "Alexi": "ihr zur Gruppe; nervös, überschwänglich, geschwätzig. Gruppe → ihn: keine direkte Rede",
+  "Soldaten-Befehlshaber": "ihr zur Gruppe; freundlich, in einem Fall besorgt"
+ }
+}

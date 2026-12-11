@@ -1,0 +1,20 @@
+{
+ "142": "Ein stiller Mann sitzt am Tisch und nippt an einem Tee.",
+ "143": "„Hallo.“",
+ "144": "Er nickt.",
+ "145": "„Wer seid Ihr?“",
+ "146": "Er schweigt. Dann blickt er zu euch auf. „Kämpft Ihr für Avernum?“",
+ "147": "„Nur, wenn wir dazu gezwungen sind.“",
+ "148": "Er nickt. „Eine verbreitete Haltung. Verständlich. Klug. Ich beglückwünsche Euch zu Eurer Klugheit.“ Er nippt wieder an seinem Tee. Er sagt nichts weiter.",
+ "149": "„Wann immer wir können.“",
+ "150": "„Und wenn das bedeutete, gegen das Imperium zu kämpfen?“",
+ "151": "„Nein. Wir sind mutig. Wir sind nicht verrückt.“",
+ "152": "Er nickt. „Ihr seid weise und klug. Dazu beglückwünsche ich Euch. Entschuldigt mich. Ich muss mich auf die Weiterreise vorbereiten.“ Er nippt wieder an seinem Tee. Er sagt nichts weiter.",
+ "153": "„Ja. Wir sehnen uns nach Rache.“",
+ "154": "„Dann seid Ihr töricht. Aber vielleicht seid Ihr meine Art von Narr. Wenn Ihr jene treffen wollt, die Euren Wahnsinn teilen, die den Krummsäbel mit Mut führen, fragt den Wirt in Bargha.“",
+ "155": "„Wir würden gern mehr erfahren.“",
+ "156": "„Das glaube ich. Doch das ist alles, was ich sagen werde. Entschuldigt mich. Ich muss mich auf die Weiterreise vorbereiten.“ Er nippt wieder an seinem Tee. Er sagt nichts weiter.",
+ "_voices": {
+  "quiet man (Scimitar contact)": "Ihr to the party; calm, cryptic, formal. Party -> him: Ihr"
+ }
+}

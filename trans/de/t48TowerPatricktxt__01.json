@@ -1,0 +1,29 @@
+{
+ "0": "Diese Bibliothek ist voller Schriftrollen. Alle sind auf Leder und grobem Papier der Art geschrieben, wie man es hier unten herstellt, die Worte mühsam mit Tinte aus Moos und Holzkohle geformt. So grob sie auch sind: Dass sie überhaupt hier sind, und das in solcher Menge, ist erstaunlich.",
+ "2": "Der Wälzer ist ein recht schlichtes Zauberbuch. Er dient vor allem dazu, in die einfacheren magischen Rituale einzuführen. Ihr könnt mit einiger Genugtuung feststellen, wie weit ihr über diese Grundlagen hinaus seid.",
+ "6": "Hier steht eine Reihe kleiner Bücherregale, geschützt durch dünne Glasscheiben. Das Glas muss von der Oberfläche heruntergebracht worden sein. ",
+ "7": "Echte Bücher wieder zu sehen, ist ein überraschend bewegender Anblick. Hier unten sind sie unglaublich selten.",
+ "12": "Der Schreibtisch enthält das übliche Schreibzeug, Federn und dergleichen. Ihr sucht gründlicher und findet unter einem der Regalbretter einen Knopf. ",
+ "14": "Patrick grinst. „Ja, ich weiß, und ich bin Euch unendlich dankbar. Zum Dank will ich Euch etwas verraten, das Ihr, wie ich spüre, wissen müsst. Weit östlich von hier liegt eine verfallene, lavagefüllte Festung. Dort birgt sich Wichtiges.“",
+ "15": "„Durchsucht meinen Schreibtisch, und Ihr findet den Weg zu einem Bücherregal. Dort liegt ein purpurnes Notizbuch. Auf der Innenseite des hinteren Einbands steht ein Satz. Mit diesem Satz bekommt Ihr im Schloss einen goldenen Schlüssel. Sucht in den Zellen. Eines Tages wird er Euch sehr nützlich sein.“",
+ "16": "Ihr reibt ihr etwas von der heilenden Salbe auf Gesicht und Arme. Dann flößt ihr ihr ein wenig vom Rest ein. Und dann wartet ihr. Bald kehrt Farbe in ihre Wangen zurück, ihr Murmeln verstummt, und ihre Augen öffnen sich.",
+ "17": "Sie blickt überrascht zu euch auf. „Ich ... ich ... Ihr habt mich geheilt. Ich danke Euch, Fremde. Ich bin Hathwisa.“ Ihr stellt euch vor. „Sagt meinem Mann Patrick, dass es mir gut geht. Er wird Euch gewiss belohnen.“",
+ "18": "Als ihr den Knopf drückt, gleitet ein schmaler Streifen Stein in der Westwand beiseite.",
+ "19": "Klick. Nichts geschieht.",
+ "20": "Diese großen Bücher sind Kataloge, die ziemlich genau den Inhalt von Patricks Bibliotheken beschreiben. Da ihr keine bestimmten Bücher sucht, nützen sie euch nicht viel.",
+ "21": "Diese großen Bücher sind Kataloge, die ziemlich genau den Inhalt von Patricks Bibliotheken beschreiben. Ihr seht nach, ob es hier ein Exemplar des Valorim-Bestiariums gibt. Leider nicht.",
+ "24": "Auf diesem Sockel liegen mehrere staubige Bücher. Ihr werdet aus ihrem Inhalt aber nicht schlau. Es sind größtenteils undurchsichtige Notizen zu undurchsichtigen Experimenten. Nichts, was euch helfen könnte.",
+ "30": "Dann sucht ihr, Patricks Worte im Sinn, das purpurne Notizbuch. Als ihr es findet, blickt ihr in den hinteren Einband. Dort steht der Satz ‚Das Fort ruft aufs Neue.‘ Ihr prägt ihn euch ein.",
+ "32": "Dieser Wälzer ist ein Werk in Arbeit. Er handelt von der Herrschaft König Micahs, des weisen und beliebten ersten Königs von Avernum.",
+ "33": "Er beschreibt, wie er die Dämonen aus Avernum vertrieb und es für die Besiedlung durch Menschen freimachte. Er zählt seine Verdienste auf, die Menschen zu einen und sie zu beflügeln, aus der Dunkelheit eine Nation zu errichten.",
+ "34": "Er umfasst die vierzig Jahre von Micahs Herrschaft, und da Micah natürlich noch lebt, ist er noch nicht fertig. ",
+ "35": "Das Buch wirkt überraschend ehrlich und stellenweise sogar kritisch. Wenn man nur die Bücher kennt, die Kaiser Hawthorne an der Oberfläche zulässt, ist das sehr überraschend.",
+ "37": "Das Buch ist ein schmales Tagebuch mit dem Titel „Über meine Suche nach Thralnis Kugel“. Ein kurzer Abschnitt:",
+ "38": "Ich wusste also, dass die Kugel mich tatsächlich fliegen lassen konnte. Nur die mächtigsten Schluchten und Flüsse wären nicht mit überheblicher Leichtigkeit zu überqueren gewesen. Aber wo war sie?",
+ "39": "Meine beste Vermutung war der Wasserfallbau, ein gefährliches Nest aus Stromschnellen westlich von Fort Dranlon. Leider endete meine Suche hier. Meine geringen Mittel hätten gegen die dortigen Kreaturen nichts ausgerichtet.",
+ "40": "Also zog ich weiter. Ich setzte mir ein viel leichter erreichbares Ziel: die verlorene Klinge Dämonentöter. Ich glaube, ich werde sie mühelos finden.",
+ "_voices": {
+  "Patrick": "Ihr to the party; wise, warm, grateful old mage. Party → him: Ihr",
+  "Hathwisa": "Ihr to the party; weak, then grateful and polite. Party → her: Ihr"
+ }
+}

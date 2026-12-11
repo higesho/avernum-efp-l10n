@@ -1,0 +1,29 @@
+{
+ "214": "Grant",
+ "215": "Vor euch sitzt eine alte Frau in zerlumpten schwarzen Roben. Sie nimmt an der Bar einen Drink und etwas Brot zu sich, schaut aber ständig über die Schulter. Sie scheint etwas zu beobachten.",
+ "216": "Abgelenkt sagt sie: „Ich bin Grant. Weise auf Wanderschaft. Kann jetzt nicht reden.“",
+ "217": "Grant sitzt noch immer an der Bar. Sie schaut ständig über die Schulter.",
+ "218": "„Ihr seid eine Weise?“",
+ "219": "„Ja. Und nicht von der Sorte, also fragt gar nicht erst. Ich kann euch weder Zauber beibringen noch, wie man Kräuter findet, noch, wie man effizienter zusticht, noch dergleichen.“",
+ "220": "„Wenn ihr danach sucht, und das tut ihr bestimmt, geht nach Osten nach Formello.“",
+ "221": "„Wonach sucht Ihr?“",
+ "222": "„Ich suche gerade meinen Vertrauten. Er ist sehr unartig. Danach wollen wir den Drachen besuchen.“",
+ "223": "„Ein Drache? Wo?“",
+ "224": "„Der mächtige, uralte Motrax lebt in einer Höhle im Osten. Er heißt alle Menschen willkommen. Er mag uns sogar. Magier von überall her gehen zu ihm, um zu lernen. Ich bin jetzt auf dem Weg, wenn ich nur diesen unartigen, unartigen Vertrauten finde.“ Sie dreht sich um und sucht weiter.",
+ "225": "Sie entdeckt unter einem Tisch eine Echse und springt ihr nach. Sie entkommt.",
+ "226": "„Ihr versucht, Euren Vertrauten zu finden?“",
+ "227": "„Ja, meine kleine Echse! Mein Freund! Und Gehilfe! Den ich fürs Verstecken nicht bestrafen werde! Überhaupt nicht!“ Sie beginnt schneller zu suchen, während sie schreit. ",
+ "228": "Hinter euch sagt etwas: „Jaja. Klar.“ Sie springt auf und rennt dem Geräusch hinterher.",
+ "229": "Kluge Echse",
+ "230": "Vor euch sitzt eine kleine grüne Echse. Sie trägt ein Band um den Schwanz und eine Glocke um den Hals.",
+ "231": "„Äh, hallo. Echse. Was bist du?“",
+ "232": "„Zisch. Ich bin ein Vertrauter. Zisch. Zisch.“ Sie versucht, das Band abzuschütteln.",
+ "233": "„Du bist ein Vertrauter? Von welchem Zauberer?“",
+ "234": "„Zisch. Von Ihrer Hoheit Grant. Derjenigen, die mein Leben zu einer einzigen Kette von Qualen und Demütigungen macht. Zisch. Ich sage, zisch. Zisch?“",
+ "235": "„Zisch?“",
+ "236": "„Ja. Meinetwegen.“ Sie geht davon.",
+ "_voices": {
+  "Grant": "ihr to the party; distracted, fussy old sage. Party → her: Ihr",
+  "Smart Lizard": "ihr to the party; sarcastic, hisses. Party → it: du"
+ }
+}

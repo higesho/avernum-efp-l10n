@@ -1,0 +1,26 @@
+{
+ "0": "Ihr findet ein winziges Büschel purpurfarbenen Schimmels. Das muss die Zutat sein, um die die Hexe euch gebeten hat.",
+ "2": "Ihr kehrt zur Hütte zurück. Sie ist immer noch verfallen und verlassen.",
+ "4": "Hier steht eine kleine Steinhütte. Sie ist eine Ruine. Sie ist schon lange verlassen.",
+ "6": "Ihr kehrt zur Hütte zurück, doch sie ist nun verfallen und verlassen. Von der Alten findet ihr keine Spur, nur eine kleine Notiz. Darauf steht: „Da ihr meinen Turm betreten habt, müsst ihr meine Prüfung nicht bestehen. Der Schimmel ist unwichtig. – Erika“",
+ "12": "Merkwürdigerweise hat jemand in diesem abgelegenen, feindlichen Land eine Hütte gebaut. Ihr nähert euch und werdet von ihrer Besitzerin empfangen: einer uralten, verhutzelten Frau, ganz allein, die in einem Kessel rührt, der über einem Feuer aus brennenden Flechten brodelt.",
+ "13": "Als sie euch sieht, winkt sie euch näher heran.",
+ "18": "Ihr wollt vortreten, doch dann steigen euch die Dämpfe aus dem Kessel in die Nase. Euch wird schwindlig. Ihr bleibt stehen.",
+ "19": "Die Hexe sagt: „Das ist weit genug, meine Püppchen. Ich brauche einen Gefallen.“ Sie hält ein Büschel purpurfarbenen Schimmels hoch. „Ich brauche sechs weitere Büschel von diesem Zeug, um das besondere Gebräu zu vollenden, das ich ansetze. Wenn ihr es mir beschafft, gewähre ich euch eine Gunst!“",
+ "20": "„In der Nähe gibt es sechs Büschel. Ich kann sie spüren. Nun geht.“ Sie scheucht euch fort, und ihr taumelt benommen davon. Als ihr euch in sicherem Abstand zur Hütte befindet, lässt das Schwindelgefühl nach.",
+ "24": "Als ihr näher kommt, überwältigen euch die Dämpfe erneut. Die Hexe sagt: „Nein, meine kleinen Lieblinge, ihr seid noch nicht fertig. Ich sagte sechs Büschel!“ Sie scheucht euch fort, und ihr gehorcht stumm.",
+ "30": "Ihr nähert euch der Hexe, und wieder überwältigen euch die Dämpfe aus ihrem Kessel. Die Hexe tritt vor, nimmt euch das Moos ab, kehrt zu ihrem Kessel zurück und wirft es hinein.",
+ "31": "Dabei steigt eine Rauchwolke auf und hüllt sie ein. Als sie sich lichtet, seht ihr eine große Frau mittleren Alters von furchteinflößender Strenge und Schönheit.",
+ "32": "Sie mustert euch langsam und sagt: „Seid gegrüßt, Reisende. Ich bin Erika, Meisterin der Zauberformeln in Avernum. Eure Reisen haben euch endlich hierhergeführt, und nun habt ihr euch bewährt. Ich kann euch bei dem helfen, was ihr sucht, was auch immer es sein mag.“",
+ "33": "„Mein Turm liegt in der Nähe, im Westen. Einige der Tore darin werden sich nun für euch öffnen. Damit kommt ihr an manch unerfreulichem Wächter vorbei.“",
+ "34": "Damit verschwinden sie und der Kessel, ohne eine Spur ihrer Anwesenheit zu hinterlassen. Die Illusionen, die die Hütte verhüllten, sind fort. Ihr seht, dass es eine Ruine ist. Ein Haufen bröckelnder Steine, seit Langem verlassen.",
+ "36": "Als diese Leute näher kommen, erkennt ihr, dass es ein ungewöhnlich großer Haufen Banditen ist. Sie sind nicht erfreut, euch in ihrem Gebiet zu sehen. ",
+ "37": "Zum Glück greifen sie nicht sofort an. Ihr Anführer verlangt 100 Goldmünzen von euch für sicheres Geleit.",
+ "39": "Ihr zahlt ihnen die 100 Goldmünzen. Der Anführer sagt: „Und nun verlasst unser Land, oder ihr zahlt uns bei unserer nächsten Begegnung erneut.“ Sie ziehen ab.",
+ "41": "Da ihr keine 100 Goldmünzen habt, nehmen sie euch euer gesamtes Geld ab. Der Anführer sagt: „Und nun verlasst unser Land, oder ihr zahlt uns bei unserer nächsten Begegnung erneut.“ Sie ziehen ab.",
+ "43": "Ein schwerer Kampf. Avernum ist eine weitere Horde Banditen los. Ihr Anführer trug einen prächtigen Stahlhelm. Ihr nehmt ihn mit.",
+ "_voices": {
+  "Witch (Erika in disguise)": "ihr to the party; mocking-sweet as witch, then haughty as Erika. Party → her: Ihr",
+  "Bandit leader": "ihr to the party; gruff"
+ }
+}
