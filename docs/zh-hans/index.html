@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avernum: Escape From the Pit 简体中文汉化补丁（试用版）</title>
+<meta name="description" content="非官方汉化补丁：用简体中文游玩 Spiderweb Software 的角色扮演游戏《Avernum: Escape From the Pit》（Steam 版）——对话、书籍、物品、界面文字和地图全部汉化。">
+<meta property="og:title" content="Avernum: Escape From the Pit 简体中文汉化补丁（试用版）">
+<meta property="og:description" content="地下世界阿弗纳姆，现在可以用简体中文冒险了：对话、书籍、物品、界面文字和地图的非官方汉化补丁。">
+<meta property="og:image" content="https://higesho.github.io/avernum-efp-l10n/zh-hans/img/worldmap.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&family=Noto+Serif+SC:wght@700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #120f0c;
+  --bg2: #1b1712;
+  --panel: #231d16;
+  --line: #3a3026;
+  --text: #e9e1d2;
+  --muted: #b3a690;
+  --gold: #d9b26a;
+  --gold2: #f0d79c;
+  --accent: #7fb7a4;
+  --danger: #e48a6d;
+  --radius: 10px;
+  --serif: "Noto Serif SC", "Source Han Serif SC", "SimSun", serif;
+  --sans: "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  line-height: 1.85;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--gold2); }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+/* hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(180deg, rgba(18,15,12,.55) 0%, rgba(18,15,12,.82) 60%, var(--bg) 100%),
+    url("img/worldmap.jpg") center 30% / cover no-repeat;
+}
+.hero .wrap { padding-top: 88px; padding-bottom: 72px; }
+.eyebrow {
+  display: inline-block;
+  font-size: 13px;
+  letter-spacing: .12em;
+  color: var(--accent);
+  border: 1px solid rgba(127,183,164,.45);
+  border-radius: 999px;
+  padding: 2px 12px;
+  margin-bottom: 18px;
+  background: rgba(18,15,12,.5);
+}
+h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(30px, 5.4vw, 54px);
+  line-height: 1.25;
+  margin: 0 0 6px;
+  color: var(--gold2);
+  text-shadow: 0 2px 18px rgba(0,0,0,.7);
+}
+h1 small {
+  display: block;
+  font-size: .5em;
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: .04em;
+  margin-top: 6px;
+}
+.lead {
+  max-width: 640px;
+  font-size: 17px;
+  color: var(--text);
+  text-shadow: 0 1px 8px rgba(0,0,0,.8);
+  margin: 20px 0 30px;
+}
+.cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: var(--radius);
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 17px;
+  transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+.btn-primary {
+  background: linear-gradient(180deg, #e7c47c, #c8974a);
+  color: #23170a;
+  box-shadow: 0 6px 24px rgba(217,178,106,.25), inset 0 1px 0 rgba(255,255,255,.4);
+}
+.btn-primary:hover { transform: translateY(-1px); box-shadow: 0 10px 30px rgba(217,178,106,.35), inset 0 1px 0 rgba(255,255,255,.4); }
+.btn-ghost { color: var(--text); border: 1px solid var(--line); background: rgba(35,29,22,.7); }
+.btn-ghost:hover { border-color: var(--gold); }
+.btn svg { width: 20px; height: 20px; }
+.meta { font-size: 13px; color: var(--muted); margin-top: 14px; }
+
+/* sections */
+section { padding: 64px 0 8px; }
+h2 {
+  font-family: var(--serif);
+  font-size: 28px;
+  color: var(--gold2);
+  margin: 0 0 22px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--line), transparent); }
+h3 { font-size: 18px; margin: 0 0 6px; color: var(--text); }
+p { margin: 0 0 14px; }
+.muted { color: var(--muted); }
+
+/* gallery */
+.gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.shot { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.shot a { display: block; background: #000; }
+.shot img { width: 100%; aspect-ratio: 16 / 11; object-fit: cover; object-position: center; transition: opacity .15s; }
+.shot a:hover img { opacity: .9; }
+.shot figcaption { padding: 10px 14px 12px; font-size: 14px; color: var(--muted); }
+.shot figcaption b { color: var(--text); font-weight: 700; }
+
+/* stats */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 26px; }
+.stat { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+.stat .num { font-family: var(--serif); font-size: 30px; font-weight: 800; color: var(--gold2); line-height: 1.2; font-variant-numeric: tabular-nums; }
+.stat .lbl { font-size: 13px; color: var(--muted); }
+
+.features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 28px; list-style: none; padding: 0; margin: 0; }
+.features li { padding-left: 22px; position: relative; }
+.features li::before { content: ""; position: absolute; left: 2px; top: .78em; width: 8px; height: 8px; border-radius: 2px; background: var(--gold); transform: rotate(45deg); }
+
+/* steps */
+.steps { counter-reset: step; list-style: none; padding: 0; margin: 0 0 20px; display: grid; gap: 14px; }
+.steps li {
+  counter-increment: step;
+  position: relative;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px 14px 64px;
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute; left: 18px; top: 16px;
+  width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center;
+  font-family: var(--serif); font-weight: 800;
+  background: var(--gold); color: #23170a;
+}
+.steps li p:last-child { margin-bottom: 0; }
+code, kbd {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: .9em;
+  background: #2e261d;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 1px 6px;
+}
+.note {
+  border-left: 3px solid var(--accent);
+  background: rgba(127,183,164,.08);
+  padding: 12px 16px;
+  border-radius: 0 var(--radius) var(--radius) 0;
+  margin: 0 0 14px;
+}
+.note.warn { border-left-color: var(--danger); background: rgba(228,138,109,.08); }
+
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+.card p:last-child, .card ul:last-child { margin-bottom: 0; }
+.card ul { padding-left: 1.2em; margin: 0 0 12px; }
+
+footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 28px 0 40px; font-size: 13px; color: var(--muted); }
+footer p { margin: 0 0 6px; }
+
+@media (max-width: 760px) {
+  .hero .wrap { padding-top: 56px; padding-bottom: 48px; }
+  .gallery, .features, .cols { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .wrap { padding: 0 16px; }
+  .btn { width: 100%; justify-content: center; }
+}
+.parent-link {
+  display: inline-block;
+  margin: 0 0 18px;
+  font-size: 13px;
+  opacity: .85;
+  text-decoration: none;
+}
+.parent-link:hover { opacity: 1; text-decoration: underline; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <a class="parent-link" href="../">← Avernum: Escape From the Pit — Translations / 其他语言 / 翻訳</a><br>
+    <span class="eyebrow">非官方爱好者汉化 · 试用版 v0.1.0</span>
+    <h1>Avernum: Escape From the Pit<small>简体中文汉化补丁</small></h1>
+    <p class="lead">
+      被流放到地下世界阿弗纳姆——在幽暗的洞穴中求生，寻找重返地表的道路。
+      这个补丁让 Spiderweb Software 的经典角色扮演游戏说起了简体中文：对话、书籍、物品、界面文字，连地图上的地名也一并汉化。
+    </p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://github.com/higesho/avernum-efp-l10n/releases/tag/zh-hans-v0.1.0">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        下载补丁
+      </a>
+      <a class="btn btn-ghost" href="#install">安装方法</a>
+    </div>
+    <p class="meta">Windows 版（已在 Steam 版上测试；GOG 等版本未测试）· 不包含游戏原始文件</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="note warn" style="margin-top:36px">
+    <b>这是试用版。</b>译文借助 AI 完成，只在游戏开头部分实际检查过显示效果。
+    如果发现生硬的句子、误译或显示问题，欢迎通过 <a href="https://github.com/higesho/avernum-efp-l10n/issues">GitHub Issues</a> 反馈——用中文写就可以。
+  </div>
+
+  <section id="screens">
+    <h2>游戏截图</h2>
+    <div class="gallery">
+      <figure class="shot">
+        <a href="img/title.jpg"><img src="img/title.jpg" alt="中文标题菜单" loading="lazy"></a>
+        <figcaption><b>标题画面</b>——菜单也是中文</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/intro.jpg"><img src="img/intro.jpg" alt="中文开场故事" loading="lazy"></a>
+        <figcaption><b>开场</b>——你们为何被流放到地下</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/party.jpg"><img src="img/party.jpg" alt="中文的队伍创建画面" loading="lazy"></a>
+        <figcaption><b>创建队伍</b>——职业名与说明文字</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/character.jpg"><img src="img/character.jpg" alt="中文的角色属性窗口" loading="lazy"></a>
+        <figcaption><b>角色属性</b>——属性、抗性与技能</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/tutorial.jpg"><img src="img/tutorial.jpg" alt="阿弗纳姆堡的中文教学提示" loading="lazy"></a>
+        <figcaption><b>教学</b>——在阿弗纳姆堡迈出第一步</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/worldmap.jpg"><img src="img/worldmap.jpg" alt="标注中文地名的世界地图" loading="lazy"></a>
+        <figcaption><b>世界地图</b>——地名重新标注为中文</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>汉化范围</h2>
+    <div class="stats">
+      <div class="stat"><div class="num">11,978</div><div class="lbl">对话、书籍与事件文本</div></div>
+      <div class="stat"><div class="num">1,685</div><div class="lbl">人物、物品、法术名称</div></div>
+      <div class="stat"><div class="num">1,121</div><div class="lbl">地名、告示牌、地点描述</div></div>
+      <div class="stat"><div class="num">934</div><div class="lbl">界面与战斗信息</div></div>
+    </div>
+    <ul class="features">
+      <li>所有对话与选项、书籍与笔记、任务说明</li>
+      <li>物品、法术、技能、特性和生物的名称与说明</li>
+      <li>菜单、按钮、提示框、战斗记录等界面文字</li>
+      <li>城镇与区域名称、告示牌、进入地点时的描述</li>
+      <li>16 张带文字的图片，如标题菜单和窗口标题</li>
+      <li>地图上的地名（按译名重新标注）</li>
+    </ul>
+    <p class="muted" style="margin-top:18px">
+      专有名词按统一的译名表翻译。每个角色都有自己的说话方式：
+      叙述称玩家队伍为“你们”，官员、商人等有礼貌的人物称“各位”或“您”，士兵、盗匪和怪物则说得直白粗犷。
+      中文文字使用 Windows 自带的微软雅黑显示；图片中的文字使用开源字体 Noto Sans CJK SC（SIL Open Font License）。
+    </p>
+  </section>
+
+  <section id="install">
+    <h2>安装方法</h2>
+    <ol class="steps">
+      <li>
+        <h3>下载</h3>
+        <p>在 <a href="https://github.com/higesho/avernum-efp-l10n/releases/tag/zh-hans-v0.1.0">发布页面</a> 下载 <code>AvernumEFP_ZH-HANS_v0.1.0.zip</code> 并解压。</p>
+      </li>
+      <li>
+        <h3>复制到游戏文件夹</h3>
+        <p>把 <code>dsound.dll</code>、<code>avernum_l10n.ini</code> 和 <code>avernum_l10n</code> 文件夹复制到游戏文件夹（<code>Avernum.exe</code> 所在的文件夹）。</p>
+        <p class="muted">在 Steam 中右键点击游戏 →“管理”→“浏览本地文件”即可打开游戏文件夹。</p>
+      </li>
+      <li>
+        <h3>从 Steam 启动</h3>
+        <p>照常从 Steam 启动游戏，就会显示为简体中文。首次启动时，补丁会根据你自己的游戏文件生成中文数据。</p>
+      </li>
+    </ol>
+    <div class="note">
+      游戏的原始文件不会被修改。补丁不包含任何游戏文件；中文数据由你自己的游戏文件生成，保存在 <code>avernum_l10n</code> 文件夹中。
+    </div>
+  </section>
+
+  <section id="more">
+    <h2>卸载 · 设置 · 注意事项</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>卸载</h3>
+        <p>从游戏文件夹中删除 <code>dsound.dll</code>、<code>avernum_l10n.ini</code> 和 <code>avernum_l10n</code> 文件夹，游戏就会恢复英文。</p>
+      </div>
+      <div class="card">
+        <h3>设置</h3>
+        <p>在游戏文件夹的 <code>avernum_l10n.ini</code> 中可以更改中文字体、粗细、大小、位置和行距。</p>
+      </div>
+    </div>
+    <div class="cols" style="margin-top:18px">
+      <div class="card">
+        <h3>关于试用版</h3>
+        <ul>
+          <li>已在游戏中检查过菜单、角色属性、开场、教学、日志、帮助和地图的显示。</li>
+          <li>尚未完整通关测试。</li>
+          <li>读取英文版的存档时，已经保存的笔记和记录等会保持英文。建议开始新游戏。</li>
+          <li>游戏启动前选择分辨率的窗口（Windows 窗口）保持英文。</li>
+          <li>对话中需要键盘输入的口令由游戏按英文比对，因此显示和输入都与原版相同。</li>
+          <li>开场等固定大小的文本框中，文字行距较紧。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>反馈问题</h3>
+        <p>显示问题、误译或不通顺的地方，请通过 <a href="https://github.com/higesho/avernum-efp-l10n/issues">GitHub Issues</a> 反馈。
+        注明位置（城镇、对话对象等）并附上截图，会非常有帮助。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="history">
+    <h2>更新记录</h2>
+    <ul>
+      <li>v0.1.0（2026-12-11）：第一个试用版。</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="../">其他语言 / Other languages</a> · <a href="https://github.com/higesho/avernum-efp-l10n">GitHub 仓库</a></p>
+    <p>本补丁是与 Spiderweb Software 无关的非官方爱好者汉化。使用风险自负。</p>
+    <p>Avernum 是 Spiderweb Software 的商标。截图中游戏画面的版权归 Spiderweb Software 所有。
+    图片中的字体：Noto Sans CJK SC（SIL Open Font License 1.1）。</p>
+  </div>
+</footer>
+
+</body>
+</html>

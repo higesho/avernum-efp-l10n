@@ -473,12 +473,12 @@ va	sink	refs	english	zh-hans
 0x5d2070	message	1	Save: Game saved.	保存：游戏已保存。
 0x5d2084	float	1	Game saved.	游戏已保存。
 0x5d2634	sprintf	1	FPS: %d	帧率：%d
-0x5d2644	sprintf	1	Draw All Graphics (Default)	绘制全部图形（默认）
-0x5d2660	sprintf	1	Partial Graphics	部分图形
-0x5d2674	sprintf	1	Minimum Graphics (Old Machines)	最低图形（旧机器）
+0x5d2644	sprintf	1	Draw All Graphics (Default)	
+0x5d2660	sprintf	1	Partial Graphics	
+0x5d2674	sprintf	1	Minimum Graphics (Old Machines)	
 0x5d2694	eax	2	Avernum: Escape From the Pit	阿弗纳姆：逃离深坑
-0x5d26cc	sprintf	1	Pg Up	上翻页
-0x5d26d4	sprintf	1	Pg Dn	下翻页
+0x5d26cc	sprintf	1	Pg Up	
+0x5d26d4	sprintf	1	Pg Dn	
 0x5d26e4	sprintf	1	Shift+	
 0x5d26ec	sprintf	1	Cntrl+	Ctrl+
 0x5d26f4	sprintf	1	Alt+	

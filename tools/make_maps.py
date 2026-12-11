@@ -41,6 +41,8 @@ LABELS = [
 ]
 # G200 -> image affine (scale, tx, ty)
 MAPS = {'G200.jpg': (1.0, 0.0, 0.0), 'G176.jpg': (1.303, 12.2, -0.5), 'G177.jpg': (1.3044, -656.0, 4.2)}
+SEAM = ('G176.jpg', 'G177.jpg')
+SEAM_X = ((700 - 12.2) / 1.303 + 656.0 / 1.3044) / 2   # middle of the strip both halves show
 
 # Other languages: LABELS above are the Japanese names; trans/images_<lang>.json "_maps"
 # gives each one in the target language, drawn with an OFL font. Vertical labels are drawn
@@ -57,7 +59,7 @@ if LANG != 'ja':
         raise SystemExit('images_%s.json _maps is missing: %s' % (LANG, ' | '.join(_missing)))
     # null: the name is the same as in the English map, so its original lettering is kept
     LABELS = [(lab[0], _map[lab[1]]) + tuple(lab[2:]) for lab in LABELS if _map[lab[1]] is not None]
-    if LANG != 'ko':  # Latin-script names are never written vertically
+    if LANG not in ('ko', 'zh-hans', 'zh-hant'):  # Latin-script names are never written vertically
         LABELS = [lab[:2] + (False,) + tuple(lab[3:]) for lab in LABELS]
 
 
@@ -139,10 +141,19 @@ def main(argv):
             b, t, v = lab[:3]
             eb = tbox(b, tr, w, h)
             if eb:
-                placed.append((eb, tbox(lab[3], tr, w, h) if len(lab) > 3 else eb, t, v))
+                g = lab[3] if len(lab) > 3 else b
+                placed.append((eb, tbox(g, tr, w, h) if len(lab) > 3 else eb, t, v, (g[0] + g[2]) / 2))
         rgb = erase(np.array(im), [p[0] for p in placed], int(round(8 * tr[0])))
         img = Image.fromarray(rgb)
-        for eb, db, t, v in placed:
+        for eb, db, t, v, cx in placed:
+            # G176/G177 are shown side by side and overlap a little at the seam (G200 x 503-528):
+            # a label that crosses an image edge would show up twice. Draw it whole in one half,
+            # chosen by its centre, and only erase the old lettering in the other half.
+            if name in SEAM and (db[0] < 0 or db[2] > w):
+                if (cx < SEAM_X) != (name == 'G176.jpg'):
+                    continue
+                shift = -db[0] if db[0] < 0 else w - db[2]
+                db = [db[0] + shift, db[1], db[2] + shift, db[3]]
             draw_label(img, db, t, v, tr[0])
         img.save(os.path.join(out, name), quality=95)
         if preview:
