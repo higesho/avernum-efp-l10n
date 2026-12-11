@@ -1,13 +1,25 @@
 #pragma code_page(65001)
 #include <winver.h>
 
-// Version information (release and test builds). build.bat passes /dL10N_DE etc. from L10N_LANG.
+// Version information (release and test builds). build.bat passes /dL10N_DE, /dL10N_ZH_HANT etc. from L10N_LANG.
 #ifdef L10N_DE
 #define V_BIN 0,1,0,0
 #define V_STR "0.1.0"
 #define V_BLOCK "040704B0"
 #define V_LANG 0x0407
 #define V_NAME "Avernum: Escape From the Pit – Deutsche Übersetzung (inoffiziell)"
+#elif defined(L10N_ZH_HANS)
+#define V_BIN 0,1,0,0
+#define V_STR "0.1.0"
+#define V_BLOCK "080404B0"
+#define V_LANG 0x0804
+#define V_NAME "Avernum: Escape From the Pit 简体中文汉化补丁（非官方）"
+#elif defined(L10N_ZH_HANT)
+#define V_BIN 0,1,0,0
+#define V_STR "0.1.0"
+#define V_BLOCK "040404B0"
+#define V_LANG 0x0404
+#define V_NAME "Avernum: Escape From the Pit 繁體中文化修正檔（非官方）"
 #else
 #define V_BIN 0,1,0,0
 #define V_STR "0.1.0"

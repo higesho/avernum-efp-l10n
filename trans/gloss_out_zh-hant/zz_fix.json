@@ -1,0 +1,112 @@
+[
+ {
+  "en": "Mold",
+  "zh-hant": "黴菌",
+  "keep": false
+ },
+ {
+  "en": "Quickghast",
+  "zh-hant": "疾行屍魔",
+  "keep": true
+ },
+ {
+  "en": "Almarian Wine",
+  "zh-hant": "阿爾馬里亞酒",
+  "keep": true
+ },
+ {
+  "en": "Curing Elixir",
+  "zh-hant": "治癒靈藥",
+  "keep": true
+ },
+ {
+  "en": "Curing Potion",
+  "zh-hant": "治癒藥水",
+  "keep": true
+ },
+ {
+  "en": "Church Of The All",
+  "zh-hant": "全知至善教會",
+  "keep": false
+ },
+ {
+  "en": "Church Of The All-Knowing Goodness",
+  "zh-hant": "全知至善教會",
+  "keep": true
+ },
+ {
+  "en": "Goodness",
+  "zh-hant": "至善",
+  "keep": false
+ },
+ {
+  "en": "Anastasia's Armor",
+  "zh-hant": "阿納斯塔西婭盔甲鋪",
+  "keep": true
+ },
+ {
+  "en": "Bernie's Brews",
+  "zh-hant": "伯尼藥劑鋪",
+  "keep": true
+ },
+ {
+  "en": "Bernie's Papers",
+  "zh-hant": "伯尼紙品店",
+  "keep": true
+ },
+ {
+  "en": "Jen's Rations",
+  "zh-hant": "詹口糧店",
+  "keep": true
+ },
+ {
+  "en": "Sue",
+  "zh-hant": "蘇",
+  "keep": true
+ },
+ {
+  "en": "Sue's Supplies",
+  "zh-hant": "蘇補給店",
+  "keep": true
+ },
+ {
+  "en": "Almarian",
+  "zh-hant": "阿爾馬里亞",
+  "keep": false
+ },
+ {
+  "en": "Almarian Inn",
+  "zh-hant": "阿爾馬里亞旅店",
+  "keep": true
+ },
+ {
+  "en": "Hedge Wizard",
+  "zh-hant": "野法師",
+  "keep": true
+ },
+ {
+  "en": "Gremlin",
+  "zh-hant": "小妖精",
+  "keep": true
+ },
+ {
+  "en": "Gremlins",
+  "zh-hant": "小妖精",
+  "keep": true
+ },
+ {
+  "en": "Sss-Thsss",
+  "zh-hant": "斯斯·特斯斯",
+  "keep": true
+ },
+ {
+  "en": "Gymnastics",
+  "zh-hant": "身法",
+  "keep": true
+ },
+ {
+  "en": "Release Grah-Hoth",
+  "zh-hant": "釋放格拉霍特",
+  "keep": true
+ }
+]

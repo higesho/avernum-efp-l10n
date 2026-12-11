@@ -1,0 +1,1707 @@
+[
+ {
+  "en": "Energy Potion",
+  "zh-hant": "能量藥水",
+  "keep": true
+ },
+ {
+  "en": "Ensnaring Wand",
+  "zh-hant": "纏縛魔杖",
+  "keep": true
+ },
+ {
+  "en": "Ever-Rotting Bow",
+  "zh-hant": "永腐之弓",
+  "keep": true
+ },
+ {
+  "en": "Eyestalks",
+  "zh-hant": "眼柄",
+  "keep": true
+ },
+ {
+  "en": "Farsight Band",
+  "zh-hant": "遠視臂環",
+  "keep": true
+ },
+ {
+  "en": "Farsight Longbow",
+  "zh-hant": "遠視長弓",
+  "keep": true
+ },
+ {
+  "en": "Fibrous Breastplate",
+  "zh-hant": "纖維胸甲",
+  "keep": true
+ },
+ {
+  "en": "Fiery Wand",
+  "zh-hant": "烈焰魔杖",
+  "keep": true
+ },
+ {
+  "en": "Fine Cloak",
+  "zh-hant": "精良斗篷",
+  "keep": true
+ },
+ {
+  "en": "Fine Leather",
+  "zh-hant": "精良皮甲",
+  "keep": true
+ },
+ {
+  "en": "Fine Razordisk",
+  "zh-hant": "精良刃盤",
+  "keep": true
+ },
+ {
+  "en": "Fine Robe",
+  "zh-hant": "精良長袍",
+  "keep": true
+ },
+ {
+  "en": "Fine Slith Spear",
+  "zh-hant": "精良斯利斯長矛",
+  "keep": true
+ },
+ {
+  "en": "Fine Steel",
+  "zh-hant": "精良鋼材",
+  "keep": true
+ },
+ {
+  "en": "Fine Steel Bracers",
+  "zh-hant": "精良鋼護腕",
+  "keep": true
+ },
+ {
+  "en": "Fine Steel Dagger",
+  "zh-hant": "精良鋼匕首",
+  "keep": true
+ },
+ {
+  "en": "Fine Steel Gauntlets",
+  "zh-hant": "精良鋼護手",
+  "keep": true
+ },
+ {
+  "en": "Fine Steel Waveblade",
+  "zh-hant": "精良鋼波刃",
+  "keep": true
+ },
+ {
+  "en": "First Expedition Boots",
+  "zh-hant": "第一遠征隊靴子",
+  "keep": true
+ },
+ {
+  "en": "First Expedition Bow",
+  "zh-hant": "第一遠征隊弓",
+  "keep": true
+ },
+ {
+  "en": "First Expedition Greaves",
+  "zh-hant": "第一遠征隊護脛",
+  "keep": true
+ },
+ {
+  "en": "First Expedition Ring",
+  "zh-hant": "第一遠征隊戒指",
+  "keep": true
+ },
+ {
+  "en": "First Expedition Vest",
+  "zh-hant": "第一遠征隊背心",
+  "keep": true
+ },
+ {
+  "en": "Fish",
+  "zh-hant": "魚",
+  "keep": false
+ },
+ {
+  "en": "Fishing Pole",
+  "zh-hant": "釣竿",
+  "keep": true
+ },
+ {
+  "en": "Flawed Crystal",
+  "zh-hant": "瑕疵水晶",
+  "keep": true
+ },
+ {
+  "en": "Flawless Crystal",
+  "zh-hant": "無瑕水晶",
+  "keep": true
+ },
+ {
+  "en": "Focusing Crystal",
+  "zh-hant": "聚能水晶",
+  "keep": true
+ },
+ {
+  "en": "Fork",
+  "zh-hant": "叉子",
+  "keep": false
+ },
+ {
+  "en": "Fruit",
+  "zh-hant": "水果",
+  "keep": false
+ },
+ {
+  "en": "Gazerskin Sandals",
+  "zh-hant": "凝視者皮涼鞋",
+  "keep": true
+ },
+ {
+  "en": "Girdle of Avoidance",
+  "zh-hant": "閃避束帶",
+  "keep": true
+ },
+ {
+  "en": "Girdle of Endurance",
+  "zh-hant": "耐力束帶",
+  "keep": true
+ },
+ {
+  "en": "Girdle of Genius",
+  "zh-hant": "天才束帶",
+  "keep": true
+ },
+ {
+  "en": "Girdle of Insight",
+  "zh-hant": "洞察束帶",
+  "keep": true
+ },
+ {
+  "en": "Girdle of Life",
+  "zh-hant": "生命束帶",
+  "keep": true
+ },
+ {
+  "en": "Girdle of Might",
+  "zh-hant": "威能束帶",
+  "keep": true
+ },
+ {
+  "en": "Girdle of Nimbleness",
+  "zh-hant": "靈巧束帶",
+  "keep": true
+ },
+ {
+  "en": "Girdle of Strength",
+  "zh-hant": "力量束帶",
+  "keep": true
+ },
+ {
+  "en": "Goblet",
+  "zh-hant": "高腳杯",
+  "keep": false
+ },
+ {
+  "en": "Gold Bar",
+  "zh-hant": "金條",
+  "keep": true
+ },
+ {
+  "en": "Gold Coins",
+  "zh-hant": "金幣",
+  "keep": true
+ },
+ {
+  "en": "Gold Necklace",
+  "zh-hant": "金項鍊",
+  "keep": true
+ },
+ {
+  "en": "Gold Ring",
+  "zh-hant": "金戒指",
+  "keep": true
+ },
+ {
+  "en": "Golden Goblet",
+  "zh-hant": "黃金高腳杯",
+  "keep": true
+ },
+ {
+  "en": "Graymold",
+  "zh-hant": "灰黴",
+  "keep": true
+ },
+ {
+  "en": "Graymold Salve UNUSED",
+  "zh-hant": "未用灰黴藥膏",
+  "keep": true
+ },
+ {
+  "en": "Grounded Boots",
+  "zh-hant": "接地靴子",
+  "keep": true
+ },
+ {
+  "en": "Grounded Cloak",
+  "zh-hant": "接地斗篷",
+  "keep": true
+ },
+ {
+  "en": "Hammer",
+  "zh-hant": "錘子",
+  "keep": false
+ },
+ {
+  "en": "Hatchet",
+  "zh-hant": "手斧",
+  "keep": false
+ },
+ {
+  "en": "Healing Elixir",
+  "zh-hant": "治療靈藥",
+  "keep": true
+ },
+ {
+  "en": "Healing Potion",
+  "zh-hant": "治療藥水",
+  "keep": true
+ },
+ {
+  "en": "Heavy Boots",
+  "zh-hant": "重靴",
+  "keep": true
+ },
+ {
+  "en": "Heavy Iron Cleaver",
+  "zh-hant": "沉重鐵劈刀",
+  "keep": true
+ },
+ {
+  "en": "Helm of Khar",
+  "zh-hant": "卡爾之盔",
+  "keep": true
+ },
+ {
+  "en": "Helm of Klin",
+  "zh-hant": "克林之盔",
+  "keep": true
+ },
+ {
+  "en": "Hero's Necklace",
+  "zh-hant": "英雄項鍊",
+  "keep": true
+ },
+ {
+  "en": "Ice Hydra Helm",
+  "zh-hant": "冰九頭蛇頭盔",
+  "keep": true
+ },
+ {
+  "en": "Icedrake Greaves",
+  "zh-hant": "冰亞龍護脛",
+  "keep": true
+ },
+ {
+  "en": "Incantor's Ring",
+  "zh-hant": "咒術師戒指",
+  "keep": true
+ },
+ {
+  "en": "Incense",
+  "zh-hant": "薰香",
+  "keep": false
+ },
+ {
+  "en": "Inertial Shield",
+  "zh-hant": "慣性盾牌",
+  "keep": true
+ },
+ {
+  "en": "Invulnerability Elixir",
+  "zh-hant": "無敵靈藥",
+  "keep": true
+ },
+ {
+  "en": "Invulnerability Potion",
+  "zh-hant": "無敵藥水",
+  "keep": true
+ },
+ {
+  "en": "Iron Bracers",
+  "zh-hant": "鐵護腕",
+  "keep": true
+ },
+ {
+  "en": "Iron Breastplate",
+  "zh-hant": "鐵胸甲",
+  "keep": true
+ },
+ {
+  "en": "Iron Broadsword",
+  "zh-hant": "鐵闊劍",
+  "keep": true
+ },
+ {
+  "en": "Iron Dagger",
+  "zh-hant": "鐵匕首",
+  "keep": true
+ },
+ {
+  "en": "Iron Gauntlets",
+  "zh-hant": "鐵護手",
+  "keep": true
+ },
+ {
+  "en": "Iron Greaves",
+  "zh-hant": "鐵護脛",
+  "keep": true
+ },
+ {
+  "en": "Iron Halberd",
+  "zh-hant": "鐵長戟",
+  "keep": true
+ },
+ {
+  "en": "Iron Helmet",
+  "zh-hant": "鐵頭盔",
+  "keep": true
+ },
+ {
+  "en": "Iron Javelin",
+  "zh-hant": "鐵標槍",
+  "keep": true
+ },
+ {
+  "en": "Iron Shield",
+  "zh-hant": "鐵盾牌",
+  "keep": true
+ },
+ {
+  "en": "Iron Shortsword",
+  "zh-hant": "鐵短劍",
+  "keep": true
+ },
+ {
+  "en": "Iron Spear",
+  "zh-hant": "鐵長矛",
+  "keep": true
+ },
+ {
+  "en": "Ivory Band",
+  "zh-hant": "象牙臂環",
+  "keep": true
+ },
+ {
+  "en": "Jade-Studded Chain",
+  "zh-hant": "鑲玉鎖子甲",
+  "keep": true
+ },
+ {
+  "en": "Kabob",
+  "zh-hant": "烤肉串",
+  "keep": true
+ },
+ {
+  "en": "Knife",
+  "zh-hant": "小刀",
+  "keep": false
+ },
+ {
+  "en": "Lab Equipment",
+  "zh-hant": "實驗器材",
+  "keep": true
+ },
+ {
+  "en": "Lantern",
+  "zh-hant": "提燈",
+  "keep": false
+ },
+ {
+  "en": "Lava-Fired Spear",
+  "zh-hant": "熔岩淬火長矛",
+  "keep": true
+ },
+ {
+  "en": "Leather Armor",
+  "zh-hant": "皮甲",
+  "keep": true
+ },
+ {
+  "en": "Leather Bracers",
+  "zh-hant": "皮護腕",
+  "keep": true
+ },
+ {
+  "en": "Leather Greaves",
+  "zh-hant": "皮護脛",
+  "keep": true
+ },
+ {
+  "en": "Leather Helmet",
+  "zh-hant": "皮頭盔",
+  "keep": true
+ },
+ {
+  "en": "Leather Pants",
+  "zh-hant": "皮長褲",
+  "keep": true
+ },
+ {
+  "en": "Lemonwood Bow",
+  "zh-hant": "檸檬木弓",
+  "keep": true
+ },
+ {
+  "en": "Lemonwood Longbow",
+  "zh-hant": "檸檬木長弓",
+  "keep": true
+ },
+ {
+  "en": "Lightstep Band",
+  "zh-hant": "輕步臂環",
+  "keep": true
+ },
+ {
+  "en": "Limb",
+  "zh-hant": "肢體",
+  "keep": false
+ },
+ {
+  "en": "Lodestone Bracers",
+  "zh-hant": "磁石護腕",
+  "keep": true
+ },
+ {
+  "en": "Lost Mage's Robe",
+  "zh-hant": "失蹤法師長袍",
+  "keep": true
+ },
+ {
+  "en": "Lovely Crystal",
+  "zh-hant": "迷人水晶",
+  "keep": true
+ },
+ {
+  "en": "Magestone Band",
+  "zh-hant": "法師石臂環",
+  "keep": true
+ },
+ {
+  "en": "Magical Notes",
+  "zh-hant": "魔法筆記",
+  "keep": true
+ },
+ {
+  "en": "Mandrake Root",
+  "zh-hant": "曼德拉草根",
+  "keep": true
+ },
+ {
+  "en": "Mandrake Tincture",
+  "zh-hant": "曼德拉草酊劑",
+  "keep": true
+ },
+ {
+  "en": "Marksman Vest",
+  "zh-hant": "神射手背心",
+  "keep": true
+ },
+ {
+  "en": "Mauler's Ring",
+  "zh-hant": "重擊者戒指",
+  "keep": true
+ },
+ {
+  "en": "Meat",
+  "zh-hant": "肉",
+  "keep": false
+ },
+ {
+  "en": "Medic's Shield",
+  "zh-hant": "醫師盾牌",
+  "keep": true
+ },
+ {
+  "en": "Mercuric Chain",
+  "zh-hant": "水銀鎖子甲",
+  "keep": true
+ },
+ {
+  "en": "Mercuric Leather",
+  "zh-hant": "水銀皮甲",
+  "keep": true
+ },
+ {
+  "en": "Mercuric Plate",
+  "zh-hant": "水銀板甲",
+  "keep": true
+ },
+ {
+  "en": "Metal Bowl",
+  "zh-hant": "金屬碗",
+  "keep": true
+ },
+ {
+  "en": "Mica Band",
+  "zh-hant": "雲母臂環",
+  "keep": true
+ },
+ {
+  "en": "Missionary Cloak",
+  "zh-hant": "傳教士斗篷",
+  "keep": true
+ },
+ {
+  "en": "Molten Halberd",
+  "zh-hant": "熔融長戟",
+  "keep": true
+ },
+ {
+  "en": "Momentum Gauntlets",
+  "zh-hant": "動量護手",
+  "keep": true
+ },
+ {
+  "en": "Mooneye Girdle",
+  "zh-hant": "月眼束帶",
+  "keep": true
+ },
+ {
+  "en": "Mop",
+  "zh-hant": "拖把",
+  "keep": false
+ },
+ {
+  "en": "Mortar and Pestle",
+  "zh-hant": "研缽和研杵",
+  "keep": true
+ },
+ {
+  "en": "Mug",
+  "zh-hant": "大酒杯",
+  "keep": false
+ },
+ {
+  "en": "Mushroom",
+  "zh-hant": "蘑菇",
+  "keep": false
+ },
+ {
+  "en": "Mushrooms",
+  "zh-hant": "蘑菇",
+  "keep": false
+ },
+ {
+  "en": "Nephil Warblade",
+  "zh-hant": "奈菲爾戰刃",
+  "keep": true
+ },
+ {
+  "en": "Nimble Chain",
+  "zh-hant": "靈巧鎖子甲",
+  "keep": true
+ },
+ {
+  "en": "Nimble Sandals",
+  "zh-hant": "靈巧涼鞋",
+  "keep": true
+ },
+ {
+  "en": "Nullity Shield",
+  "zh-hant": "虛無盾牌",
+  "keep": true
+ },
+ {
+  "en": "Old Records",
+  "zh-hant": "舊記錄",
+  "keep": true
+ },
+ {
+  "en": "Oozing Wand",
+  "zh-hant": "滲液魔杖",
+  "keep": true
+ },
+ {
+  "en": "PLACEHODLER SCROLL",
+  "zh-hant": "佔位卷軸",
+  "keep": true
+ },
+ {
+  "en": "Pants",
+  "zh-hant": "長褲",
+  "keep": false
+ },
+ {
+  "en": "Pen and Ink",
+  "zh-hant": "筆墨",
+  "keep": true
+ },
+ {
+  "en": "Pick",
+  "zh-hant": "鶴嘴鋤",
+  "keep": false
+ },
+ {
+  "en": "Piercing Crystal",
+  "zh-hant": "穿透水晶",
+  "keep": true
+ },
+ {
+  "en": "Pillow",
+  "zh-hant": "枕頭",
+  "keep": false
+ },
+ {
+  "en": "Pincers",
+  "zh-hant": "鉗子",
+  "keep": false
+ },
+ {
+  "en": "Pipe",
+  "zh-hant": "菸斗",
+  "keep": false
+ },
+ {
+  "en": "Pitcher",
+  "zh-hant": "大水罐",
+  "keep": false
+ },
+ {
+  "en": "Plate",
+  "zh-hant": "盤子",
+  "keep": false
+ },
+ {
+  "en": "Platinum Ring",
+  "zh-hant": "鉑金戒指",
+  "keep": true
+ },
+ {
+  "en": "Polar Fur Cloak",
+  "zh-hant": "極地毛皮斗篷",
+  "keep": true
+ },
+ {
+  "en": "Poor Leather Helmet",
+  "zh-hant": "劣質皮頭盔",
+  "keep": true
+ },
+ {
+  "en": "Possessed Bow",
+  "zh-hant": "附魂弓",
+  "keep": true
+ },
+ {
+  "en": "Pot",
+  "zh-hant": "鍋",
+  "keep": false
+ },
+ {
+  "en": "Potted Plant",
+  "zh-hant": "盆栽",
+  "keep": true
+ },
+ {
+  "en": "Purging Crystal",
+  "zh-hant": "淨化水晶",
+  "keep": true
+ },
+ {
+  "en": "Pustulant Greaves",
+  "zh-hant": "膿皰護脛",
+  "keep": true
+ },
+ {
+  "en": "Putrified Gauntlets",
+  "zh-hant": "腐敗護手",
+  "keep": true
+ },
+ {
+  "en": "Quicksilver Bulwark",
+  "zh-hant": "流銀壁壘",
+  "keep": true
+ },
+ {
+  "en": "Quicksilver Sandals",
+  "zh-hant": "流銀涼鞋",
+  "keep": true
+ },
+ {
+  "en": "Radiant Belt",
+  "zh-hant": "輝光腰帶",
+  "keep": true
+ },
+ {
+  "en": "Radiant Boots",
+  "zh-hant": "輝光靴子",
+  "keep": true
+ },
+ {
+  "en": "Radiant Gauntlets",
+  "zh-hant": "輝光護手",
+  "keep": true
+ },
+ {
+  "en": "Radiant Greaves",
+  "zh-hant": "輝光護脛",
+  "keep": true
+ },
+ {
+  "en": "Radiant Plate",
+  "zh-hant": "輝光板甲",
+  "keep": true
+ },
+ {
+  "en": "Radiant Shortblade",
+  "zh-hant": "輝光短刃",
+  "keep": true
+ },
+ {
+  "en": "Radiant Soulblade",
+  "zh-hant": "輝光魂刃",
+  "keep": true
+ },
+ {
+  "en": "Rat Tail Band",
+  "zh-hant": "鼠尾臂環",
+  "keep": true
+ },
+ {
+  "en": "Ratskin Helmet",
+  "zh-hant": "鼠皮頭盔",
+  "keep": true
+ },
+ {
+  "en": "Ratskin Shawl",
+  "zh-hant": "鼠皮披肩",
+  "keep": true
+ },
+ {
+  "en": "Reflecting Shield",
+  "zh-hant": "反射盾牌",
+  "keep": true
+ },
+ {
+  "en": "Reflective Pants",
+  "zh-hant": "反光長褲",
+  "keep": true
+ },
+ {
+  "en": "Robe",
+  "zh-hant": "長袍",
+  "keep": false
+ },
+ {
+  "en": "Robe of the Magi",
+  "zh-hant": "法師之袍",
+  "keep": true
+ },
+ {
+  "en": "Rock",
+  "zh-hant": "石頭",
+  "keep": false
+ },
+ {
+  "en": "Rod of Alacrity",
+  "zh-hant": "迅捷權杖",
+  "keep": true
+ },
+ {
+  "en": "Rod of Battle",
+  "zh-hant": "戰鬥權杖",
+  "keep": true
+ },
+ {
+  "en": "Rod of Defense",
+  "zh-hant": "防禦權杖",
+  "keep": true
+ },
+ {
+  "en": "Rod of Succor",
+  "zh-hant": "救援權杖",
+  "keep": true
+ },
+ {
+  "en": "Roll",
+  "zh-hant": "麵包卷",
+  "keep": false
+ },
+ {
+  "en": "Rolling Pin",
+  "zh-hant": "擀麵杖",
+  "keep": true
+ },
+ {
+  "en": "Rope",
+  "zh-hant": "繩索",
+  "keep": false
+ },
+ {
+  "en": "Ruby",
+  "zh-hant": "紅寶石",
+  "keep": false
+ },
+ {
+  "en": "Ruby Breastplate",
+  "zh-hant": "紅寶石胸甲",
+  "keep": true
+ },
+ {
+  "en": "Ruby Chain",
+  "zh-hant": "紅寶石鎖子甲",
+  "keep": true
+ },
+ {
+  "en": "Ruby Necklace",
+  "zh-hant": "紅寶石項鍊",
+  "keep": true
+ },
+ {
+  "en": "Runed Greaves",
+  "zh-hant": "符文護脛",
+  "keep": true
+ },
+ {
+  "en": "Runed Helm",
+  "zh-hant": "符文頭盔",
+  "keep": true
+ },
+ {
+  "en": "Runed Jade Necklace",
+  "zh-hant": "符文玉項鍊",
+  "keep": true
+ },
+ {
+  "en": "Runed Plate",
+  "zh-hant": "符文板甲",
+  "keep": true
+ },
+ {
+  "en": "Rusty Helmet",
+  "zh-hant": "生鏽頭盔",
+  "keep": true
+ },
+ {
+  "en": "Sage's Longbow",
+  "zh-hant": "賢者長弓",
+  "keep": true
+ },
+ {
+  "en": "Samaritan Sandals",
+  "zh-hant": "善人涼鞋",
+  "keep": true
+ },
+ {
+  "en": "Sandals",
+  "zh-hant": "涼鞋",
+  "keep": false
+ },
+ {
+  "en": "Saw",
+  "zh-hant": "鋸子",
+  "keep": false
+ },
+ {
+  "en": "Scales",
+  "zh-hant": "天平",
+  "keep": false
+ },
+ {
+  "en": "Scalpel",
+  "zh-hant": "手術刀",
+  "keep": false
+ },
+ {
+  "en": "Scissors",
+  "zh-hant": "剪刀",
+  "keep": false
+ },
+ {
+  "en": "Scroll - Acid Shower",
+  "zh-hant": "酸雨卷軸",
+  "keep": true
+ },
+ {
+  "en": "Scroll - Domination",
+  "zh-hant": "支配卷軸",
+  "keep": true
+ },
+ {
+  "en": "Scroll - Group Heal",
+  "zh-hant": "群體治療術卷軸",
+  "keep": true
+ },
+ {
+  "en": "Scroll - Lightning",
+  "zh-hant": "閃電卷軸",
+  "keep": true
+ },
+ {
+  "en": "Scroll - Powerlash",
+  "zh-hant": "強擊卷軸",
+  "keep": true
+ },
+ {
+  "en": "Scroll - Radiate Ice",
+  "zh-hant": "寒冰輻射卷軸",
+  "keep": true
+ },
+ {
+  "en": "Scroll - Recovery",
+  "zh-hant": "恢復卷軸",
+  "keep": true
+ },
+ {
+  "en": "Scroll - Return Life",
+  "zh-hant": "復生術卷軸",
+  "keep": true
+ },
+ {
+  "en": "Scroll - Speed Burst",
+  "zh-hant": "速度爆發卷軸",
+  "keep": true
+ },
+ {
+  "en": "Scroll - Spellward",
+  "zh-hant": "法術結界卷軸",
+  "keep": true
+ },
+ {
+  "en": "Scroll - Spineshield",
+  "zh-hant": "脊刺盾卷軸",
+  "keep": true
+ },
+ {
+  "en": "Scroll - Steelward",
+  "zh-hant": "鋼鐵結界卷軸",
+  "keep": true
+ },
+ {
+  "en": "Seeking Rapier",
+  "zh-hant": "追蹤刺劍",
+  "keep": true
+ },
+ {
+  "en": "Serpentskin Helmet",
+  "zh-hant": "蛇皮頭盔",
+  "keep": true
+ },
+ {
+  "en": "Shackles",
+  "zh-hant": "鐐銬",
+  "keep": false
+ },
+ {
+  "en": "Shadow Band",
+  "zh-hant": "暗影臂環",
+  "keep": true
+ },
+ {
+  "en": "Shadowstep Chitin",
+  "zh-hant": "影步甲殼",
+  "keep": true
+ },
+ {
+  "en": "Sheet of Papyrus",
+  "zh-hant": "莎草紙",
+  "keep": true
+ },
+ {
+  "en": "Shield Ring",
+  "zh-hant": "護盾戒指",
+  "keep": true
+ },
+ {
+  "en": "Shielding Knife",
+  "zh-hant": "護盾小刀",
+  "keep": true
+ },
+ {
+  "en": "Shielding Potion",
+  "zh-hant": "護盾藥水",
+  "keep": true
+ },
+ {
+  "en": "Shining Golden Band",
+  "zh-hant": "閃亮金臂環",
+  "keep": true
+ },
+ {
+  "en": "Shining Silk Robe",
+  "zh-hant": "閃亮絲綢長袍",
+  "keep": true
+ },
+ {
+  "en": "Shining Silver Band",
+  "zh-hant": "閃亮銀臂環",
+  "keep": true
+ },
+ {
+  "en": "Shovel",
+  "zh-hant": "鏟子",
+  "keep": false
+ },
+ {
+  "en": "Silk-Woven Cord",
+  "zh-hant": "絲編繩",
+  "keep": true
+ },
+ {
+  "en": "Silver Coins",
+  "zh-hant": "銀幣",
+  "keep": true
+ },
+ {
+  "en": "Silver Necklace",
+  "zh-hant": "銀項鍊",
+  "keep": true
+ },
+ {
+  "en": "Singing Rapier",
+  "zh-hant": "鳴唱刺劍",
+  "keep": true
+ },
+ {
+  "en": "Skull",
+  "zh-hant": "頭骨",
+  "keep": false
+ },
+ {
+  "en": "Slime-Stained Tunic",
+  "zh-hant": "史萊姆汙漬短袍",
+  "keep": true
+ },
+ {
+  "en": "Slith Bloodspear",
+  "zh-hant": "斯利斯血矛",
+  "keep": true
+ },
+ {
+  "en": "Slith Spear",
+  "zh-hant": "斯利斯長矛",
+  "keep": true
+ },
+ {
+  "en": "Slith Warspear",
+  "zh-hant": "斯利斯戰矛",
+  "keep": true
+ },
+ {
+  "en": "Sniper's Vest",
+  "zh-hant": "狙擊手背心",
+  "keep": true
+ },
+ {
+  "en": "Spear of the Fen",
+  "zh-hant": "沼澤長矛",
+  "keep": true
+ },
+ {
+  "en": "Spectral Boots",
+  "zh-hant": "幽魂靴子",
+  "keep": true
+ },
+ {
+  "en": "Spectral Falchion",
+  "zh-hant": "幽魂彎刃劍",
+  "keep": true
+ },
+ {
+  "en": "Spectral Gloves",
+  "zh-hant": "幽魂手套",
+  "keep": true
+ },
+ {
+  "en": "Spectral Robe",
+  "zh-hant": "幽魂長袍",
+  "keep": true
+ },
+ {
+  "en": "Speed Elixir",
+  "zh-hant": "速度靈藥",
+  "keep": true
+ },
+ {
+  "en": "Speed Potion",
+  "zh-hant": "速度藥水",
+  "keep": true
+ },
+ {
+  "en": "Spiritual Herbs",
+  "zh-hant": "靈性草藥",
+  "keep": true
+ },
+ {
+  "en": "Spoon",
+  "zh-hant": "勺子",
+  "keep": false
+ },
+ {
+  "en": "Stability Bauble",
+  "zh-hant": "穩定小飾物",
+  "keep": true
+ },
+ {
+  "en": "Stability Girdle",
+  "zh-hant": "穩定束帶",
+  "keep": true
+ },
+ {
+  "en": "Starlight Greaves",
+  "zh-hant": "星光護脛",
+  "keep": true
+ },
+ {
+  "en": "Static Band",
+  "zh-hant": "靜電臂環",
+  "keep": true
+ },
+ {
+  "en": "Steel Breastplate",
+  "zh-hant": "鋼胸甲",
+  "keep": true
+ },
+ {
+  "en": "Steel Broadsword",
+  "zh-hant": "鋼闊劍",
+  "keep": true
+ },
+ {
+  "en": "Steel Greaves",
+  "zh-hant": "鋼護脛",
+  "keep": true
+ },
+ {
+  "en": "Steel Halberd",
+  "zh-hant": "鋼長戟",
+  "keep": true
+ },
+ {
+  "en": "Steel Helmet",
+  "zh-hant": "鋼頭盔",
+  "keep": true
+ },
+ {
+  "en": "Steel Javelin",
+  "zh-hant": "鋼標槍",
+  "keep": true
+ },
+ {
+  "en": "Steel Shield",
+  "zh-hant": "鋼盾牌",
+  "keep": true
+ },
+ {
+  "en": "Steel Shortsword",
+  "zh-hant": "鋼短劍",
+  "keep": true
+ },
+ {
+  "en": "Steel Spear",
+  "zh-hant": "鋼長矛",
+  "keep": true
+ },
+ {
+  "en": "Stein",
+  "zh-hant": "啤酒杯",
+  "keep": false
+ },
+ {
+  "en": "Stick",
+  "zh-hant": "木棍",
+  "keep": false
+ },
+ {
+  "en": "Stone Blocks",
+  "zh-hant": "石塊",
+  "keep": true
+ },
+ {
+  "en": "Stone Crescent",
+  "zh-hant": "石質新月",
+  "keep": true
+ },
+ {
+  "en": "Stone Limb",
+  "zh-hant": "石肢",
+  "keep": true
+ },
+ {
+  "en": "Stout Oak Shield",
+  "zh-hant": "結實橡木盾",
+  "keep": true
+ },
+ {
+  "en": "Strange Cloak",
+  "zh-hant": "奇怪斗篷",
+  "keep": true
+ },
+ {
+  "en": "Studded Belt",
+  "zh-hant": "鉚釘腰帶",
+  "keep": true
+ },
+ {
+  "en": "Suede Gloves",
+  "zh-hant": "麂皮手套",
+  "keep": true
+ },
+ {
+  "en": "Swamp Boots",
+  "zh-hant": "沼澤靴子",
+  "keep": true
+ },
+ {
+  "en": "Swampwalker Leather",
+  "zh-hant": "沼行者皮甲",
+  "keep": true
+ },
+ {
+  "en": "Symbiotic Cloak",
+  "zh-hant": "共生斗篷",
+  "keep": true
+ },
+ {
+  "en": "Talisman of Might",
+  "zh-hant": "威能靈符",
+  "keep": true
+ },
+ {
+  "en": "Tarnished Chain",
+  "zh-hant": "失澤鎖子甲",
+  "keep": true
+ },
+ {
+  "en": "Teacup",
+  "zh-hant": "茶杯",
+  "keep": false
+ },
+ {
+  "en": "Teapot",
+  "zh-hant": "茶壺",
+  "keep": false
+ },
+ {
+  "en": "Temperate Necklace",
+  "zh-hant": "溫和項鍊",
+  "keep": true
+ },
+ {
+  "en": "Ten Blessings Band",
+  "zh-hant": "十福臂環",
+  "keep": true
+ },
+ {
+  "en": "Terror Wand",
+  "zh-hant": "恐懼魔杖",
+  "keep": true
+ },
+ {
+  "en": "Thick Leather Gloves",
+  "zh-hant": "厚皮手套",
+  "keep": true
+ },
+ {
+  "en": "Thick Wool Tunic",
+  "zh-hant": "厚羊毛短袍",
+  "keep": true
+ },
+ {
+  "en": "Thread",
+  "zh-hant": "線",
+  "keep": false
+ },
+ {
+  "en": "Thrice-Blessed Shield",
+  "zh-hant": "三重祝福盾",
+  "keep": true
+ },
+ {
+  "en": "Thug's Cap",
+  "zh-hant": "惡棍便帽",
+  "keep": true
+ },
+ {
+  "en": "Tinker's Bauble",
+  "zh-hant": "工匠小飾物",
+  "keep": true
+ },
+ {
+  "en": "Tinker's Gloves",
+  "zh-hant": "工匠手套",
+  "keep": true
+ },
+ {
+  "en": "Tongs",
+  "zh-hant": "火鉗",
+  "keep": false
+ },
+ {
+  "en": "Tools",
+  "zh-hant": "工具",
+  "keep": false
+ },
+ {
+  "en": "Towel",
+  "zh-hant": "毛巾",
+  "keep": false
+ },
+ {
+  "en": "Trash",
+  "zh-hant": "垃圾",
+  "keep": false
+ },
+ {
+  "en": "Treated Carapace",
+  "zh-hant": "加工甲殼",
+  "keep": true
+ },
+ {
+  "en": "Treated Leather",
+  "zh-hant": "鞣製皮甲",
+  "keep": true
+ },
+ {
+  "en": "Tribal Symbol",
+  "zh-hant": "部族標誌",
+  "keep": true
+ },
+ {
+  "en": "Trowel",
+  "zh-hant": "泥鏟",
+  "keep": false
+ },
+ {
+  "en": "Tunic",
+  "zh-hant": "短袍",
+  "keep": false
+ },
+ {
+  "en": "UNUSED Gremlin Wine",
+  "zh-hant": "未用小妖精酒",
+  "keep": true
+ },
+ {
+  "en": "UNUSED Knowledge Brew",
+  "zh-hant": "未用知識藥劑",
+  "keep": true
+ },
+ {
+  "en": "UNUSED Knowledge Elixir",
+  "zh-hant": "未用知識靈藥",
+  "keep": true
+ },
+ {
+  "en": "UNUSED Skribbane",
+  "zh-hant": "未用斯克裡班",
+  "keep": true
+ },
+ {
+  "en": "UNUSED Tinker's Crystal",
+  "zh-hant": "未用工匠水晶",
+  "keep": true
+ },
+ {
+  "en": "Unused",
+  "zh-hant": "未使用",
+  "keep": false
+ },
+ {
+  "en": "Vampiric Knife",
+  "zh-hant": "吸血小刀",
+  "keep": true
+ },
+ {
+  "en": "Vase",
+  "zh-hant": "花瓶",
+  "keep": false
+ },
+ {
+  "en": "Venomous Blade",
+  "zh-hant": "毒刃",
+  "keep": true
+ },
+ {
+  "en": "Viperskin Boots",
+  "zh-hant": "蝰蛇皮靴",
+  "keep": true
+ },
+ {
+  "en": "Wand of Carrunos",
+  "zh-hant": "卡魯諾斯魔杖",
+  "keep": true
+ },
+ {
+  "en": "Wand of Death",
+  "zh-hant": "死亡魔杖",
+  "keep": true
+ },
+ {
+  "en": "Wand of the Inferno",
+  "zh-hant": "煉獄魔杖",
+  "keep": true
+ },
+ {
+  "en": "Warmth Ring",
+  "zh-hant": "溫暖戒指",
+  "keep": true
+ },
+ {
+  "en": "Warrior's Cloak",
+  "zh-hant": "戰士斗篷",
+  "keep": true
+ },
+ {
+  "en": "Warrior's Greaves",
+  "zh-hant": "戰士護脛",
+  "keep": true
+ },
+ {
+  "en": "Waveblade",
+  "zh-hant": "波刃",
+  "keep": true
+ },
+ {
+  "en": "Whip",
+  "zh-hant": "鞭子",
+  "keep": false
+ },
+ {
+  "en": "Wine",
+  "zh-hant": "酒",
+  "keep": false
+ },
+ {
+  "en": "Wisdom Crystal",
+  "zh-hant": "智慧水晶",
+  "keep": true
+ },
+ {
+  "en": "Wooden Shield",
+  "zh-hant": "木盾牌",
+  "keep": true
+ },
+ {
+  "en": "Worgskin Cloak",
+  "zh-hant": "座狼皮斗篷",
+  "keep": true
+ },
+ {
+  "en": "Woven Golden Chain",
+  "zh-hant": "編金鎖子甲",
+  "keep": true
+ },
+ {
+  "en": "Woven Silver Chain",
+  "zh-hant": "編銀鎖子甲",
+  "keep": true
+ },
+ {
+  "en": "Yew Bow",
+  "zh-hant": "紫杉弓",
+  "keep": true
+ },
+ {
+  "en": "Yew Longbow",
+  "zh-hant": "紫杉長弓",
+  "keep": true
+ },
+ {
+  "en": "Anvil ND",
+  "zh-hant": "鐵砧 ND",
+  "keep": true
+ },
+ {
+  "en": "Armor D",
+  "zh-hant": "盔甲 D",
+  "keep": true
+ },
+ {
+  "en": "Art",
+  "zh-hant": "藝術品",
+  "keep": false
+ },
+ {
+  "en": "Bale of Hay",
+  "zh-hant": "乾草捆",
+  "keep": true
+ },
+ {
+  "en": "Barrel C D",
+  "zh-hant": "木桶 C D",
+  "keep": true
+ },
+ {
+  "en": "Barrel ND NC",
+  "zh-hant": "木桶 ND NC",
+  "keep": true
+ },
+ {
+  "en": "Basin of Water DS",
+  "zh-hant": "水盆 DS",
+  "keep": true
+ },
+ {
+  "en": "Basket D NC",
+  "zh-hant": "籃子 D NC",
+  "keep": true
+ },
+ {
+  "en": "Basket ND NC",
+  "zh-hant": "籃子 ND NC",
+  "keep": true
+ },
+ {
+  "en": "Bed D",
+  "zh-hant": "床 D",
+  "keep": true
+ },
+ {
+  "en": "Blue Box",
+  "zh-hant": "藍箱子",
+  "keep": true
+ },
+ {
+  "en": "Boat",
+  "zh-hant": "船",
+  "keep": false
+ },
+ {
+  "en": "Book Stand S",
+  "zh-hant": "書檯 S",
+  "keep": true
+ },
+ {
+  "en": "Bookshelves D",
+  "zh-hant": "書架 D",
+  "keep": true
+ },
+ {
+  "en": "Boom Barrier",
+  "zh-hant": "路障欄",
+  "keep": true
+ },
+ {
+  "en": "Brazier D",
+  "zh-hant": "火盆 D",
+  "keep": true
+ },
+ {
+  "en": "Bush D",
+  "zh-hant": "灌木 D",
+  "keep": true
+ },
+ {
+  "en": "Caldera S",
+  "zh-hant": "火山口 S",
+  "keep": true
+ },
+ {
+  "en": "Candles",
+  "zh-hant": "蠟燭",
+  "keep": false
+ },
+ {
+  "en": "Case",
+  "zh-hant": "箱匣",
+  "keep": false
+ },
+ {
+  "en": "Chair D",
+  "zh-hant": "椅子 D",
+  "keep": true
+ },
+ {
+  "en": "Chair ND",
+  "zh-hant": "椅子 ND",
+  "keep": true
+ },
+ {
+  "en": "Clay Jar D C",
+  "zh-hant": "陶罐 D C",
+  "keep": true
+ },
+ {
+  "en": "Cloaks on Wall D",
+  "zh-hant": "牆上斗篷 D",
+  "keep": true
+ },
+ {
+  "en": "Closed Gate",
+  "zh-hant": "緊閉大門",
+  "keep": true
+ },
+ {
+  "en": "Coffin ND",
+  "zh-hant": "棺材 ND",
+  "keep": true
+ },
+ {
+  "en": "Control Panel S",
+  "zh-hant": "控制檯 S",
+  "keep": true
+ },
+ {
+  "en": "Crate D",
+  "zh-hant": "板條箱 D",
+  "keep": true
+ },
+ {
+  "en": "Crossed Swords ND",
+  "zh-hant": "交叉雙劍 ND",
+  "keep": true
+ },
+ {
+  "en": "Crys No Use S",
+  "zh-hant": "無用水晶 S",
+  "keep": true
+ },
+ {
+  "en": "Crystal Formation S",
+  "zh-hant": "水晶簇 S",
+  "keep": true
+ },
+ {
+  "en": "Curtain D",
+  "zh-hant": "簾子 D",
+  "keep": true
+ },
+ {
+  "en": "Desk C",
+  "zh-hant": "書桌 C",
+  "keep": true
+ },
+ {
+  "en": "Dock Post ND",
+  "zh-hant": "碼頭樁 ND",
+  "keep": true
+ },
+ {
+  "en": "Door 1 N",
+  "zh-hant": "門 1 N",
+  "keep": true
+ },
+ {
+  "en": "Door 1 W",
+  "zh-hant": "門 1 W",
+  "keep": true
+ },
+ {
+  "en": "Door 2 N",
+  "zh-hant": "門 2 N",
+  "keep": true
+ },
+ {
+  "en": "Door 2 W",
+  "zh-hant": "門 2 W",
+  "keep": true
+ },
+ {
+  "en": "Egg Sac S",
+  "zh-hant": "卵囊 S",
+  "keep": true
+ },
+ {
+  "en": "Fence D",
+  "zh-hant": "柵欄 D",
+  "keep": true
+ }
+]

@@ -1,0 +1,1502 @@
+[
+ {
+  "en": "Avernum",
+  "zh-hant": "阿弗納姆",
+  "keep": true
+ },
+ {
+  "en": "Empire",
+  "zh-hant": "帝國",
+  "keep": true
+ },
+ {
+  "en": "Abyss",
+  "zh-hant": "深淵",
+  "keep": true
+ },
+ {
+  "en": "Grah",
+  "zh-hant": "格拉",
+  "keep": true
+ },
+ {
+  "en": "Castle",
+  "zh-hant": "城堡",
+  "keep": true
+ },
+ {
+  "en": "Great Cave",
+  "zh-hant": "大洞穴",
+  "keep": true
+ },
+ {
+  "en": "Kyass",
+  "zh-hant": "凱亞斯",
+  "keep": true
+ },
+ {
+  "en": "Tower of Magi",
+  "zh-hant": "法師之塔",
+  "keep": true
+ },
+ {
+  "en": "Formello",
+  "zh-hant": "福爾梅洛",
+  "keep": true
+ },
+ {
+  "en": "Sss",
+  "zh-hant": "斯斯",
+  "keep": true
+ },
+ {
+  "en": "Avernites",
+  "zh-hant": "阿弗納姆人",
+  "keep": false
+ },
+ {
+  "en": "Erika",
+  "zh-hant": "埃麗卡",
+  "keep": true
+ },
+ {
+  "en": "Scimitar",
+  "zh-hant": "彎刀",
+  "keep": true
+ },
+ {
+  "en": "Avernite",
+  "zh-hant": "阿弗納姆人",
+  "keep": false
+ },
+ {
+  "en": "Freehold",
+  "zh-hant": "自由領",
+  "keep": true
+ },
+ {
+  "en": "Motrax",
+  "zh-hant": "莫特拉克斯",
+  "keep": true
+ },
+ {
+  "en": "Emperor Hawthorne",
+  "zh-hant": "霍索恩皇帝",
+  "keep": true
+ },
+ {
+  "en": "Spider",
+  "zh-hant": "蜘蛛",
+  "keep": true
+ },
+ {
+  "en": "Hawthorne",
+  "zh-hant": "霍索恩",
+  "keep": true
+ },
+ {
+  "en": "Bargha",
+  "zh-hant": "巴爾加",
+  "keep": true
+ },
+ {
+  "en": "Dharmon",
+  "zh-hant": "達蒙",
+  "keep": true
+ },
+ {
+  "en": "Silvar",
+  "zh-hant": "西爾瓦",
+  "keep": true
+ },
+ {
+  "en": "First Expedition",
+  "zh-hant": "第一遠征隊",
+  "keep": true
+ },
+ {
+  "en": "Khoth",
+  "zh-hant": "科特",
+  "keep": true
+ },
+ {
+  "en": "Cotra",
+  "zh-hant": "科特拉",
+  "keep": true
+ },
+ {
+  "en": "Door",
+  "zh-hant": "門",
+  "keep": false
+ },
+ {
+  "en": "Pyrog",
+  "zh-hant": "派羅格",
+  "keep": true
+ },
+ {
+  "en": "Spire",
+  "zh-hant": "尖塔",
+  "keep": true
+ },
+ {
+  "en": "Demonslayer",
+  "zh-hant": "屠魔者",
+  "keep": true
+ },
+ {
+  "en": "Fort Draco",
+  "zh-hant": "德拉科堡",
+  "keep": true
+ },
+ {
+  "en": "Drath",
+  "zh-hant": "德拉斯",
+  "keep": true
+ },
+ {
+  "en": "Fort Avernum",
+  "zh-hant": "阿弗納姆堡",
+  "keep": true
+ },
+ {
+  "en": "Almaria",
+  "zh-hant": "阿爾馬里亞",
+  "keep": true
+ },
+ {
+  "en": "Patrick",
+  "zh-hant": "帕特里克",
+  "keep": true
+ },
+ {
+  "en": "King Micah",
+  "zh-hant": "米卡國王",
+  "keep": true
+ },
+ {
+  "en": "Spell",
+  "zh-hant": "法術",
+  "keep": false
+ },
+ {
+  "en": "Haakai",
+  "zh-hant": "哈凱",
+  "keep": true
+ },
+ {
+  "en": "Sulfras",
+  "zh-hant": "蘇弗拉斯",
+  "keep": true
+ },
+ {
+  "en": "Fort Duvno",
+  "zh-hant": "杜夫諾堡",
+  "keep": true
+ },
+ {
+  "en": "Fort Remote",
+  "zh-hant": "偏遠堡",
+  "keep": true
+ },
+ {
+  "en": "Micah",
+  "zh-hant": "米卡",
+  "keep": true
+ },
+ {
+  "en": "Eastern Gallery",
+  "zh-hant": "東部長廊",
+  "keep": true
+ },
+ {
+  "en": "Fort Dranlon",
+  "zh-hant": "德蘭隆堡",
+  "keep": true
+ },
+ {
+  "en": "Solberg",
+  "zh-hant": "索爾伯格",
+  "keep": true
+ },
+ {
+  "en": "Fort Emerald",
+  "zh-hant": "翡翠堡",
+  "keep": true
+ },
+ {
+  "en": "Ghost",
+  "zh-hant": "鬼魂",
+  "keep": true
+ },
+ {
+  "en": "Lagran",
+  "zh-hant": "拉格蘭",
+  "keep": true
+ },
+ {
+  "en": "Meena",
+  "zh-hant": "米娜",
+  "keep": true
+ },
+ {
+  "en": "Triad",
+  "zh-hant": "三人議會",
+  "keep": true
+ },
+ {
+  "en": "Emperor",
+  "zh-hant": "皇帝",
+  "keep": true
+ },
+ {
+  "en": "Mertis",
+  "zh-hant": "梅爾蒂斯",
+  "keep": true
+ },
+ {
+  "en": "Patrick's Tower",
+  "zh-hant": "帕特里克之塔",
+  "keep": true
+ },
+ {
+  "en": "Aydin",
+  "zh-hant": "艾登",
+  "keep": true
+ },
+ {
+  "en": "Blosk",
+  "zh-hant": "布洛斯克",
+  "keep": true
+ },
+ {
+  "en": "Gnass",
+  "zh-hant": "格納斯",
+  "keep": true
+ },
+ {
+  "en": "Ward",
+  "zh-hant": "衛長",
+  "keep": false
+ },
+ {
+  "en": "Adze",
+  "zh-hant": "阿茲",
+  "keep": true
+ },
+ {
+  "en": "Athron",
+  "zh-hant": "阿斯龍",
+  "keep": true
+ },
+ {
+  "en": "Cloak",
+  "zh-hant": "斗篷",
+  "keep": false
+ },
+ {
+  "en": "Dexter",
+  "zh-hant": "德克斯特",
+  "keep": true
+ },
+ {
+  "en": "Akhronath",
+  "zh-hant": "阿克羅納斯",
+  "keep": true
+ },
+ {
+  "en": "Bill",
+  "zh-hant": "比爾",
+  "keep": true
+ },
+ {
+  "en": "Rone",
+  "zh-hant": "羅恩",
+  "keep": true
+ },
+ {
+  "en": "Split",
+  "zh-hant": "裂",
+  "keep": false
+ },
+ {
+  "en": "Statue",
+  "zh-hant": "雕像",
+  "keep": false
+ },
+ {
+  "en": "Tool Use",
+  "zh-hant": "工具使用",
+  "keep": true
+ },
+ {
+  "en": "Box",
+  "zh-hant": "箱子",
+  "keep": false
+ },
+ {
+  "en": "Linda",
+  "zh-hant": "琳達",
+  "keep": true
+ },
+ {
+  "en": "Tower",
+  "zh-hant": "塔",
+  "keep": false
+ },
+ {
+  "en": "Ur-Basilisk",
+  "zh-hant": "始祖蛇怪",
+  "keep": true
+ },
+ {
+  "en": "Valorim Bestiary",
+  "zh-hant": "瓦洛裡姆圖鑑",
+  "keep": true
+ },
+ {
+  "en": "Zemera",
+  "zh-hant": "澤梅拉",
+  "keep": true
+ },
+ {
+  "en": "Claudette",
+  "zh-hant": "克勞黛特",
+  "keep": true
+ },
+ {
+  "en": "Crown Token",
+  "zh-hant": "王冠信物",
+  "keep": true
+ },
+ {
+  "en": "Garzahd",
+  "zh-hant": "加爾扎德",
+  "keep": true
+ },
+ {
+  "en": "Houghton",
+  "zh-hant": "霍頓",
+  "keep": true
+ },
+ {
+  "en": "Key",
+  "zh-hant": "鑰匙",
+  "keep": false
+ },
+ {
+  "en": "Leith",
+  "zh-hant": "利思",
+  "keep": true
+ },
+ {
+  "en": "Lethem",
+  "zh-hant": "萊瑟姆",
+  "keep": true
+ },
+ {
+  "en": "Mentta",
+  "zh-hant": "門塔",
+  "keep": true
+ },
+ {
+  "en": "Thantria",
+  "zh-hant": "桑特里亞",
+  "keep": true
+ },
+ {
+  "en": "Anastasia",
+  "zh-hant": "阿納斯塔西婭",
+  "keep": true
+ },
+ {
+  "en": "Andrew",
+  "zh-hant": "安德魯",
+  "keep": true
+ },
+ {
+  "en": "Archmage Erika",
+  "zh-hant": "大法師埃麗卡",
+  "keep": true
+ },
+ {
+  "en": "Curing",
+  "zh-hant": "治癒術",
+  "keep": true
+ },
+ {
+  "en": "Fort Spire",
+  "zh-hant": "尖塔堡",
+  "keep": true
+ },
+ {
+  "en": "Royal Seal",
+  "zh-hant": "王室印章",
+  "keep": true
+ },
+ {
+  "en": "Spider Hatchling",
+  "zh-hant": "蜘蛛幼崽",
+  "keep": true
+ },
+ {
+  "en": "Spider Lord",
+  "zh-hant": "蜘蛛領主",
+  "keep": true
+ },
+ {
+  "en": "Chance",
+  "zh-hant": "機緣",
+  "keep": true
+ },
+ {
+  "en": "Chevyn",
+  "zh-hant": "謝文",
+  "keep": true
+ },
+ {
+  "en": "Chuckles",
+  "zh-hant": "查克爾斯",
+  "keep": true
+ },
+ {
+  "en": "Clan",
+  "zh-hant": "氏族",
+  "keep": false
+ },
+ {
+  "en": "Council",
+  "zh-hant": "議會",
+  "keep": true
+ },
+ {
+  "en": "Dispel Barrier",
+  "zh-hant": "驅散屏障",
+  "keep": true
+ },
+ {
+  "en": "Eduardo",
+  "zh-hant": "愛德華多",
+  "keep": true
+ },
+ {
+  "en": "Elixir",
+  "zh-hant": "靈藥",
+  "keep": false
+ },
+ {
+  "en": "Hathwisa",
+  "zh-hant": "哈思維薩",
+  "keep": true
+ },
+ {
+  "en": "Heal",
+  "zh-hant": "治療術",
+  "keep": true
+ },
+ {
+  "en": "Kai",
+  "zh-hant": "凱",
+  "keep": true
+ },
+ {
+  "en": "Lava Lizard",
+  "zh-hant": "熔岩蜥蜴",
+  "keep": true
+ },
+ {
+  "en": "Lost Bahssikava",
+  "zh-hant": "失落的巴西卡瓦",
+  "keep": true
+ },
+ {
+  "en": "Orb of Thralni",
+  "zh-hant": "斯拉爾尼法球",
+  "keep": true
+ },
+ {
+  "en": "Royal Seal of the Empire",
+  "zh-hant": "帝國王室印章",
+  "keep": true
+ },
+ {
+  "en": "Slavering Imp",
+  "zh-hant": "流涎小惡魔",
+  "keep": true
+ },
+ {
+  "en": "Tor",
+  "zh-hant": "托爾",
+  "keep": true
+ },
+ {
+  "en": "Walner",
+  "zh-hant": "沃爾納",
+  "keep": true
+ },
+ {
+  "en": "Arachnid Servitor",
+  "zh-hant": "蛛形僕從",
+  "keep": true
+ },
+ {
+  "en": "Bahssikava",
+  "zh-hant": "巴西卡瓦",
+  "keep": true
+ },
+ {
+  "en": "Bohman",
+  "zh-hant": "博曼",
+  "keep": true
+ },
+ {
+  "en": "Captain Johnson",
+  "zh-hant": "約翰遜隊長",
+  "keep": true
+ },
+ {
+  "en": "Control",
+  "zh-hant": "Ctrl",
+  "keep": false
+ },
+ {
+  "en": "Damage Dealt",
+  "zh-hant": "造成傷害",
+  "keep": true
+ },
+ {
+  "en": "Damage Taken",
+  "zh-hant": "承受傷害",
+  "keep": true
+ },
+ {
+  "en": "Drake",
+  "zh-hant": "亞龍",
+  "keep": true
+ },
+ {
+  "en": "Efram",
+  "zh-hant": "埃夫拉姆",
+  "keep": true
+ },
+ {
+  "en": "Eldin",
+  "zh-hant": "埃爾丁",
+  "keep": true
+ },
+ {
+  "en": "Elizabeth",
+  "zh-hant": "伊麗莎白",
+  "keep": true
+ },
+ {
+  "en": "Fort Saffron",
+  "zh-hant": "藏紅花堡",
+  "keep": true
+ },
+ {
+  "en": "Gilbert",
+  "zh-hant": "吉爾伯特",
+  "keep": true
+ },
+ {
+  "en": "Legare",
+  "zh-hant": "勒加雷",
+  "keep": true
+ },
+ {
+  "en": "Matthias",
+  "zh-hant": "馬蒂亞斯",
+  "keep": true
+ },
+ {
+  "en": "Merchant",
+  "zh-hant": "商人",
+  "keep": true
+ },
+ {
+  "en": "Miles",
+  "zh-hant": "邁爾斯",
+  "keep": true
+ },
+ {
+  "en": "Nephilim",
+  "zh-hant": "奈菲林",
+  "keep": true
+ },
+ {
+  "en": "Paul",
+  "zh-hant": "保羅",
+  "keep": true
+ },
+ {
+  "en": "Quickghast",
+  "zh-hant": "疾行食屍鬼",
+  "keep": true
+ },
+ {
+  "en": "Skarragath",
+  "zh-hant": "斯卡拉加斯",
+  "keep": true
+ },
+ {
+  "en": "Archmage Solberg",
+  "zh-hant": "大法師索爾伯格",
+  "keep": true
+ },
+ {
+  "en": "Arena",
+  "zh-hant": "競技場",
+  "keep": true
+ },
+ {
+  "en": "Blessed Athame",
+  "zh-hant": "祝福祭刀",
+  "keep": true
+ },
+ {
+  "en": "Blow",
+  "zh-hant": "打擊",
+  "keep": false
+ },
+ {
+  "en": "Boutell",
+  "zh-hant": "布泰爾",
+  "keep": true
+ },
+ {
+  "en": "Carol",
+  "zh-hant": "卡羅爾",
+  "keep": true
+ },
+ {
+  "en": "Cave Lore",
+  "zh-hant": "洞穴學識",
+  "keep": true
+ },
+ {
+  "en": "Cenac",
+  "zh-hant": "塞納克",
+  "keep": true
+ },
+ {
+  "en": "Cliff Imp",
+  "zh-hant": "崖棲小惡魔",
+  "keep": true
+ },
+ {
+  "en": "Combat",
+  "zh-hant": "戰鬥",
+  "keep": false
+ },
+ {
+  "en": "Draco",
+  "zh-hant": "德拉科",
+  "keep": true
+ },
+ {
+  "en": "Endurance",
+  "zh-hant": "耐力",
+  "keep": true
+ },
+ {
+  "en": "Freehold of Kyass",
+  "zh-hant": "凱亞斯自由領",
+  "keep": true
+ },
+ {
+  "en": "Gremlin's Gold",
+  "zh-hant": "小妖精的黃金",
+  "keep": true
+ },
+ {
+  "en": "Hero",
+  "zh-hant": "英雄",
+  "keep": false
+ },
+ {
+  "en": "Hodgson",
+  "zh-hant": "霍奇森",
+  "keep": true
+ },
+ {
+  "en": "Huge Basilisk",
+  "zh-hant": "巨型蛇怪",
+  "keep": true
+ },
+ {
+  "en": "Intelligence",
+  "zh-hant": "智力",
+  "keep": true
+ },
+ {
+  "en": "Items",
+  "zh-hant": "物品",
+  "keep": false
+ },
+ {
+  "en": "Johnson",
+  "zh-hant": "約翰遜",
+  "keep": true
+ },
+ {
+  "en": "Josie",
+  "zh-hant": "喬西",
+  "keep": true
+ },
+ {
+  "en": "Kelner",
+  "zh-hant": "凱爾納",
+  "keep": true
+ },
+ {
+  "en": "Konig",
+  "zh-hant": "柯尼格",
+  "keep": true
+ },
+ {
+  "en": "Lizard",
+  "zh-hant": "蜥蜴",
+  "keep": true
+ },
+ {
+  "en": "Mage",
+  "zh-hant": "法師",
+  "keep": true
+ },
+ {
+  "en": "Mairwen",
+  "zh-hant": "邁爾文",
+  "keep": true
+ },
+ {
+  "en": "Mick",
+  "zh-hant": "米克",
+  "keep": true
+ },
+ {
+  "en": "Minor Heal",
+  "zh-hant": "次級治療術",
+  "keep": true
+ },
+ {
+  "en": "Nyryssa",
+  "zh-hant": "尼裡莎",
+  "keep": true
+ },
+ {
+  "en": "Quick Spell",
+  "zh-hant": "快速法術",
+  "keep": true
+ },
+ {
+  "en": "Scab",
+  "zh-hant": "斯卡布",
+  "keep": true
+ },
+ {
+  "en": "Scree Caves",
+  "zh-hant": "碎石洞穴",
+  "keep": true
+ },
+ {
+  "en": "Settings",
+  "zh-hant": "設定",
+  "keep": false
+ },
+ {
+  "en": "Shedding Mass",
+  "zh-hant": "蛻皮肉團",
+  "keep": true
+ },
+ {
+  "en": "Slithzerikai",
+  "zh-hant": "斯利澤裡凱人",
+  "keep": true
+ },
+ {
+  "en": "Smite",
+  "zh-hant": "懲擊",
+  "keep": true
+ },
+ {
+  "en": "Spells",
+  "zh-hant": "法術",
+  "keep": false
+ },
+ {
+  "en": "Spouting Slime",
+  "zh-hant": "噴湧史萊姆",
+  "keep": true
+ },
+ {
+  "en": "Thairl",
+  "zh-hant": "塞爾",
+  "keep": true
+ },
+ {
+  "en": "Third Circle",
+  "zh-hant": "第三環",
+  "keep": true
+ },
+ {
+  "en": "Thralni",
+  "zh-hant": "斯拉爾尼",
+  "keep": true
+ },
+ {
+  "en": "Tyoarik",
+  "zh-hant": "提奧裡克",
+  "keep": true
+ },
+ {
+  "en": "Warrick",
+  "zh-hant": "沃裡克",
+  "keep": true
+ },
+ {
+  "en": "Arrival Caves",
+  "zh-hant": "抵達洞穴",
+  "keep": true
+ },
+ {
+  "en": "Ashworth",
+  "zh-hant": "阿什沃思",
+  "keep": true
+ },
+ {
+  "en": "Barrier",
+  "zh-hant": "屏障",
+  "keep": false
+ },
+ {
+  "en": "Bertrand",
+  "zh-hant": "伯特蘭",
+  "keep": true
+ },
+ {
+  "en": "Brooch",
+  "zh-hant": "胸針",
+  "keep": false
+ },
+ {
+  "en": "Caius",
+  "zh-hant": "凱厄斯",
+  "keep": true
+ },
+ {
+  "en": "Clive",
+  "zh-hant": "克萊夫",
+  "keep": true
+ },
+ {
+  "en": "Curse",
+  "zh-hant": "詛咒",
+  "keep": false
+ },
+ {
+  "en": "Dexterity",
+  "zh-hant": "敏捷",
+  "keep": true
+ },
+ {
+  "en": "Droknarr",
+  "zh-hant": "德羅克納爾",
+  "keep": true
+ },
+ {
+  "en": "Elspeth",
+  "zh-hant": "埃爾斯佩思",
+  "keep": true
+ },
+ {
+  "en": "Empire Infiltrator",
+  "zh-hant": "帝國滲透者",
+  "keep": true
+ },
+ {
+  "en": "Ethridge",
+  "zh-hant": "埃思裡奇",
+  "keep": true
+ },
+ {
+  "en": "Gad",
+  "zh-hant": "加德",
+  "keep": true
+ },
+ {
+  "en": "Gap Drake",
+  "zh-hant": "峽口亞龍",
+  "keep": true
+ },
+ {
+  "en": "Gary",
+  "zh-hant": "加里",
+  "keep": true
+ },
+ {
+  "en": "Haakai Lord",
+  "zh-hant": "哈凱領主",
+  "keep": true
+ },
+ {
+  "en": "Helena",
+  "zh-hant": "海倫娜",
+  "keep": true
+ },
+ {
+  "en": "Hrethra",
+  "zh-hant": "赫雷思拉",
+  "keep": true
+ },
+ {
+  "en": "Icy Rain",
+  "zh-hant": "冰雨",
+  "keep": true
+ },
+ {
+  "en": "Jasmine",
+  "zh-hant": "茉莉",
+  "keep": true
+ },
+ {
+  "en": "Julio",
+  "zh-hant": "胡里奧",
+  "keep": true
+ },
+ {
+  "en": "Ko",
+  "zh-hant": "科",
+  "keep": true
+ },
+ {
+  "en": "Mage Spells",
+  "zh-hant": "法師法術",
+  "keep": true
+ },
+ {
+  "en": "Malville",
+  "zh-hant": "馬爾維爾",
+  "keep": true
+ },
+ {
+  "en": "Mandvi",
+  "zh-hant": "曼德維",
+  "keep": true
+ },
+ {
+  "en": "Mayor Evelyn",
+  "zh-hant": "伊芙琳鎮長",
+  "keep": true
+ },
+ {
+  "en": "Mother Claudette",
+  "zh-hant": "克勞黛特嬤嬤",
+  "keep": true
+ },
+ {
+  "en": "Nizzrek",
+  "zh-hant": "尼茲雷克",
+  "keep": true
+ },
+ {
+  "en": "Phyllea",
+  "zh-hant": "菲莉婭",
+  "keep": true
+ },
+ {
+  "en": "Priest",
+  "zh-hant": "牧師",
+  "keep": true
+ },
+ {
+  "en": "Priest Spells",
+  "zh-hant": "牧師禱言",
+  "keep": true
+ },
+ {
+  "en": "Prynne",
+  "zh-hant": "普林",
+  "keep": true
+ },
+ {
+  "en": "Rogow",
+  "zh-hant": "羅戈",
+  "keep": true
+ },
+ {
+  "en": "Rosie",
+  "zh-hant": "羅西",
+  "keep": true
+ },
+ {
+  "en": "Ruby Skeleton",
+  "zh-hant": "紅玉骷髏",
+  "keep": true
+ },
+ {
+  "en": "Shaynee",
+  "zh-hant": "謝妮",
+  "keep": true
+ },
+ {
+  "en": "Spiral Pit",
+  "zh-hant": "螺旋深坑",
+  "keep": true
+ },
+ {
+  "en": "Starcap",
+  "zh-hant": "星帽",
+  "keep": true
+ },
+ {
+  "en": "Trained Basilisk",
+  "zh-hant": "馴養蛇怪",
+  "keep": true
+ },
+ {
+  "en": "Vermeers",
+  "zh-hant": "弗米爾",
+  "keep": true
+ },
+ {
+  "en": "Watchlizard",
+  "zh-hant": "守望蜥蜴",
+  "keep": true
+ },
+ {
+  "en": "Ach",
+  "zh-hant": "阿赫",
+  "keep": true
+ },
+ {
+  "en": "Adam",
+  "zh-hant": "亞當",
+  "keep": true
+ },
+ {
+  "en": "Aid",
+  "zh-hant": "急救",
+  "keep": false
+ },
+ {
+  "en": "Aife",
+  "zh-hant": "艾菲",
+  "keep": true
+ },
+ {
+  "en": "Aimee",
+  "zh-hant": "艾米",
+  "keep": true
+ },
+ {
+  "en": "Alexi",
+  "zh-hant": "亞歷克西",
+  "keep": true
+ },
+ {
+  "en": "Ambrin",
+  "zh-hant": "安布林",
+  "keep": true
+ },
+ {
+  "en": "Aranea Watcher",
+  "zh-hant": "阿拉尼亞哨兵",
+  "keep": true
+ },
+ {
+  "en": "Arcane",
+  "zh-hant": "奧術",
+  "keep": false
+ },
+ {
+  "en": "Arcane Lore",
+  "zh-hant": "奧術學識",
+  "keep": true
+ },
+ {
+  "en": "Asp",
+  "zh-hant": "阿斯普",
+  "keep": true
+ },
+ {
+  "en": "Avernite Prisoner",
+  "zh-hant": "囚犯",
+  "keep": true
+ },
+ {
+  "en": "Belinda",
+  "zh-hant": "貝琳達",
+  "keep": true
+ },
+ {
+  "en": "Bench ND",
+  "zh-hant": "長凳 ND",
+  "keep": true
+ },
+ {
+  "en": "Benth",
+  "zh-hant": "本斯",
+  "keep": true
+ },
+ {
+  "en": "Bestiary",
+  "zh-hant": "怪物圖鑑",
+  "keep": false
+ },
+ {
+  "en": "Bolt of Fire",
+  "zh-hant": "火焰箭",
+  "keep": true
+ },
+ {
+  "en": "Brandon",
+  "zh-hant": "布蘭登",
+  "keep": true
+ },
+ {
+  "en": "Brantford",
+  "zh-hant": "布蘭特福德",
+  "keep": true
+ },
+ {
+  "en": "Calder",
+  "zh-hant": "考爾德",
+  "keep": true
+ },
+ {
+  "en": "Character Editor",
+  "zh-hant": "角色編輯器",
+  "keep": true
+ },
+ {
+  "en": "Chasm Drake",
+  "zh-hant": "裂谷亞龍",
+  "keep": true
+ },
+ {
+  "en": "Church Of The All",
+  "zh-hant": "全知教會",
+  "keep": true
+ },
+ {
+  "en": "Cleese",
+  "zh-hant": "克利斯",
+  "keep": true
+ },
+ {
+  "en": "Cloak of Blades",
+  "zh-hant": "刀刃斗篷",
+  "keep": true
+ },
+ {
+  "en": "Cloak of Bolts",
+  "zh-hant": "魔彈斗篷",
+  "keep": true
+ },
+ {
+  "en": "Cloak of Curses",
+  "zh-hant": "詛咒斗篷",
+  "keep": true
+ },
+ {
+  "en": "Cloak of the Arcane",
+  "zh-hant": "奧術斗篷",
+  "keep": true
+ },
+ {
+  "en": "Commander Rosie",
+  "zh-hant": "羅西指揮官",
+  "keep": true
+ },
+ {
+  "en": "Cortath",
+  "zh-hant": "科爾薩斯",
+  "keep": true
+ },
+ {
+  "en": "Darklake Pub",
+  "zh-hant": "暗湖酒館",
+  "keep": true
+ },
+ {
+  "en": "Darklings",
+  "zh-hant": "暗裔",
+  "keep": true
+ },
+ {
+  "en": "Daze",
+  "zh-hant": "眩暈術",
+  "keep": true
+ },
+ {
+  "en": "Death Curse",
+  "zh-hant": "死亡詛咒",
+  "keep": true
+ },
+ {
+  "en": "Demel",
+  "zh-hant": "德梅爾",
+  "keep": true
+ },
+ {
+  "en": "Draconic Sentinel",
+  "zh-hant": "龍族哨兵",
+  "keep": true
+ },
+ {
+  "en": "Dread Curse",
+  "zh-hant": "恐怖詛咒",
+  "keep": true
+ },
+ {
+  "en": "Dunbar",
+  "zh-hant": "鄧巴",
+  "keep": true
+ },
+ {
+  "en": "Ellen",
+  "zh-hant": "埃倫",
+  "keep": true
+ },
+ {
+  "en": "Elmer",
+  "zh-hant": "埃爾默",
+  "keep": true
+ },
+ {
+  "en": "Empire Dervish",
+  "zh-hant": "帝國托缽僧",
+  "keep": true
+ },
+ {
+  "en": "Entwhistle",
+  "zh-hant": "恩特惠斯爾",
+  "keep": true
+ },
+ {
+  "en": "Evysss",
+  "zh-hant": "埃維斯斯",
+  "keep": true
+ },
+ {
+  "en": "Fire",
+  "zh-hant": "火焰",
+  "keep": false
+ },
+ {
+  "en": "Fireblast",
+  "zh-hant": "烈焰衝擊",
+  "keep": true
+ },
+ {
+  "en": "Focus",
+  "zh-hant": "專注",
+  "keep": false
+ },
+ {
+  "en": "Frenzied Spider",
+  "zh-hant": "狂暴蜘蛛",
+  "keep": true
+ },
+ {
+  "en": "Garthass",
+  "zh-hant": "加薩斯",
+  "keep": true
+ },
+ {
+  "en": "Goodness",
+  "zh-hant": "至善",
+  "keep": true
+ },
+ {
+  "en": "Grant",
+  "zh-hant": "格蘭特",
+  "keep": true
+ },
+ {
+  "en": "Healing Herbs",
+  "zh-hant": "療傷草藥",
+  "keep": true
+ },
+ {
+  "en": "Hrror of the Fang",
+  "zh-hant": "尖牙赫羅爾",
+  "keep": true
+ },
+ {
+  "en": "Inventory",
+  "zh-hant": "物品欄",
+  "keep": false
+ },
+ {
+  "en": "Jay",
+  "zh-hant": "傑伊",
+  "keep": true
+ },
+ {
+  "en": "Jen",
+  "zh-hant": "詹",
+  "keep": true
+ },
+ {
+  "en": "Jenny",
+  "zh-hant": "詹妮",
+  "keep": true
+ },
+ {
+  "en": "Junk Bag",
+  "zh-hant": "雜物袋",
+  "keep": false
+ },
+ {
+  "en": "Ken",
+  "zh-hant": "肯",
+  "keep": true
+ },
+ {
+  "en": "Lamp",
+  "zh-hant": "燈",
+  "keep": false
+ },
+ {
+  "en": "Matt",
+  "zh-hant": "馬特",
+  "keep": true
+ },
+ {
+  "en": "Mayor Steele",
+  "zh-hant": "斯蒂爾鎮長",
+  "keep": true
+ },
+ {
+  "en": "Mertis Arms",
+  "zh-hant": "梅爾蒂斯旅店",
+  "keep": true
+ },
+ {
+  "en": "Part",
+  "zh-hant": "部分",
+  "keep": false
+ },
+ {
+  "en": "Path of the True Way",
+  "zh-hant": "真道",
+  "keep": true
+ },
+ {
+  "en": "Portal Guard",
+  "zh-hant": "傳送門守衛",
+  "keep": true
+ },
+ {
+  "en": "Protection",
+  "zh-hant": "防護術",
+  "keep": true
+ },
+ {
+  "en": "Punishment Golem",
+  "zh-hant": "懲戒魔像",
+  "keep": true
+ },
+ {
+  "en": "Quicksave",
+  "zh-hant": "快速存檔",
+  "keep": false
+ },
+ {
+  "en": "Remote",
+  "zh-hant": "偏遠",
+  "keep": false
+ },
+ {
+  "en": "Return Life",
+  "zh-hant": "復生術",
+  "keep": true
+ },
+ {
+  "en": "Rita",
+  "zh-hant": "麗塔",
+  "keep": true
+ },
+ {
+  "en": "Sabrina",
+  "zh-hant": "薩布麗娜",
+  "keep": true
+ },
+ {
+  "en": "Shelves D",
+  "zh-hant": "貨架 D",
+  "keep": true
+ },
+ {
+  "en": "Silverio",
+  "zh-hant": "西爾韋里奧",
+  "keep": true
+ },
+ {
+  "en": "Skatha",
+  "zh-hant": "斯卡莎",
+  "keep": true
+ },
+ {
+  "en": "Smith",
+  "zh-hant": "鐵匠",
+  "keep": false
+ },
+ {
+  "en": "Speakers of Holy Chance",
+  "zh-hant": "聖機緣宣講者",
+  "keep": true
+ },
+ {
+  "en": "Spellbook",
+  "zh-hant": "法術書",
+  "keep": false
+ },
+ {
+  "en": "Summon",
+  "zh-hant": "召喚",
+  "keep": false
+ },
+ {
+  "en": "Throndell",
+  "zh-hant": "索恩德爾",
+  "keep": true
+ },
+ {
+  "en": "Tina",
+  "zh-hant": "蒂娜",
+  "keep": true
+ },
+ {
+  "en": "Toddric",
+  "zh-hant": "託德里克",
+  "keep": true
+ },
+ {
+  "en": "Vennel",
+  "zh-hant": "文內爾",
+  "keep": true
+ },
+ {
+  "en": "Wall Hanging D",
+  "zh-hant": "掛毯 D",
+  "keep": true
+ },
+ {
+  "en": "Ward of Elements",
+  "zh-hant": "元素結界",
+  "keep": true
+ },
+ {
+  "en": "Ward of Steel",
+  "zh-hant": "鋼鐵結界",
+  "keep": true
+ },
+ {
+  "en": "Ward of Thoughts",
+  "zh-hant": "思想結界",
+  "keep": true
+ }
+]

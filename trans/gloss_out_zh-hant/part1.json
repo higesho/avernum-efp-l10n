@@ -1,0 +1,1707 @@
+[
+ {
+  "en": "Acid Mist",
+  "zh-hant": "酸霧",
+  "keep": true
+ },
+ {
+  "en": "Adrenaline Rush",
+  "zh-hant": "腎上腺素",
+  "keep": true
+ },
+ {
+  "en": "Arcane Blow",
+  "zh-hant": "奧術重擊",
+  "keep": true
+ },
+ {
+  "en": "Arcane Summon",
+  "zh-hant": "奧術召喚",
+  "keep": true
+ },
+ {
+  "en": "Assassin's Blade",
+  "zh-hant": "刺客之刃",
+  "keep": true
+ },
+ {
+  "en": "Basilisk Gaze",
+  "zh-hant": "蛇怪凝視",
+  "keep": true
+ },
+ {
+  "en": "Battle Blessing",
+  "zh-hant": "戰鬥祝福",
+  "keep": true
+ },
+ {
+  "en": "Battle Frenzy",
+  "zh-hant": "戰鬥狂熱",
+  "keep": true
+ },
+ {
+  "en": "Befuddling Breath",
+  "zh-hant": "迷亂吐息",
+  "keep": true
+ },
+ {
+  "en": "Berserk Leap",
+  "zh-hant": "狂暴跳躍",
+  "keep": true
+ },
+ {
+  "en": "Berserker Slash",
+  "zh-hant": "狂戰斬擊",
+  "keep": true
+ },
+ {
+  "en": "Big Club",
+  "zh-hant": "大棒",
+  "keep": true
+ },
+ {
+  "en": "Bite",
+  "zh-hant": "咬",
+  "keep": true
+ },
+ {
+  "en": "Biting Frenzy",
+  "zh-hant": "狂咬",
+  "keep": true
+ },
+ {
+  "en": "Blade Sweep",
+  "zh-hant": "刀鋒橫掃",
+  "keep": true
+ },
+ {
+  "en": "Bladeshield",
+  "zh-hant": "刃盾",
+  "keep": true
+ },
+ {
+  "en": "Blinding Arrow",
+  "zh-hant": "致盲之箭",
+  "keep": true
+ },
+ {
+  "en": "Blinding Shot",
+  "zh-hant": "致盲射擊",
+  "keep": true
+ },
+ {
+  "en": "Blinding Throw",
+  "zh-hant": "致盲投擲",
+  "keep": true
+ },
+ {
+  "en": "Blink",
+  "zh-hant": "閃現",
+  "keep": true
+ },
+ {
+  "en": "Bow",
+  "zh-hant": "弓",
+  "keep": true
+ },
+ {
+  "en": "Bow of Dark Rot",
+  "zh-hant": "暗腐之弓",
+  "keep": true
+ },
+ {
+  "en": "Bow of Thunder",
+  "zh-hant": "雷霆之弓",
+  "keep": true
+ },
+ {
+  "en": "Broadsword",
+  "zh-hant": "闊劍",
+  "keep": true
+ },
+ {
+  "en": "Brutal Blow",
+  "zh-hant": "殘暴一擊",
+  "keep": true
+ },
+ {
+  "en": "Bubbling Slime",
+  "zh-hant": "冒泡史萊姆",
+  "keep": true
+ },
+ {
+  "en": "Call Beast",
+  "zh-hant": "召喚野獸",
+  "keep": true
+ },
+ {
+  "en": "Call Infernal",
+  "zh-hant": "召喚煉獄魔",
+  "keep": true
+ },
+ {
+  "en": "Call the Storm",
+  "zh-hant": "召喚風暴",
+  "keep": true
+ },
+ {
+  "en": "Chaotic Halberd",
+  "zh-hant": "混沌長戟",
+  "keep": true
+ },
+ {
+  "en": "Claw",
+  "zh-hant": "爪",
+  "keep": true
+ },
+ {
+  "en": "Claws of Grah-Hoth",
+  "zh-hant": "格拉霍特爪",
+  "keep": true
+ },
+ {
+  "en": "Cleaving Blade",
+  "zh-hant": "劈裂之刃",
+  "keep": true
+ },
+ {
+  "en": "Cleaving Claw",
+  "zh-hant": "劈裂之爪",
+  "keep": true
+ },
+ {
+  "en": "Cone of Acid",
+  "zh-hant": "酸液錐",
+  "keep": true
+ },
+ {
+  "en": "Cone of Fire",
+  "zh-hant": "火焰錐",
+  "keep": true
+ },
+ {
+  "en": "Cone of Ice",
+  "zh-hant": "寒冰錐",
+  "keep": true
+ },
+ {
+  "en": "Cone of Lightning",
+  "zh-hant": "閃電錐",
+  "keep": true
+ },
+ {
+  "en": "Cone of Webs",
+  "zh-hant": "蛛網錐",
+  "keep": true
+ },
+ {
+  "en": "Corrupting Bite",
+  "zh-hant": "腐化撕咬",
+  "keep": true
+ },
+ {
+  "en": "Crushing Bite",
+  "zh-hant": "碾碎撕咬",
+  "keep": true
+ },
+ {
+  "en": "Cure",
+  "zh-hant": "治癒",
+  "keep": true
+ },
+ {
+  "en": "Curse of Carrunos",
+  "zh-hant": "卡魯諾斯詛咒",
+  "keep": true
+ },
+ {
+  "en": "Dagger",
+  "zh-hant": "匕首",
+  "keep": true
+ },
+ {
+  "en": "Divine Fire",
+  "zh-hant": "神聖之火",
+  "keep": true
+ },
+ {
+  "en": "Divine Host",
+  "zh-hant": "神聖天軍",
+  "keep": true
+ },
+ {
+  "en": "Divine Restoration",
+  "zh-hant": "神聖復原",
+  "keep": true
+ },
+ {
+  "en": "Divine Retribution",
+  "zh-hant": "神聖懲戒",
+  "keep": true
+ },
+ {
+  "en": "Domination",
+  "zh-hant": "支配",
+  "keep": true
+ },
+ {
+  "en": "Doubleshot Bow",
+  "zh-hant": "雙發弓",
+  "keep": true
+ },
+ {
+  "en": "Dragon's Ice",
+  "zh-hant": "巨龍寒冰",
+  "keep": true
+ },
+ {
+  "en": "Dragonfire",
+  "zh-hant": "龍焰",
+  "keep": true
+ },
+ {
+  "en": "Eat Food",
+  "zh-hant": "進食",
+  "keep": true
+ },
+ {
+  "en": "Explosion of Goo",
+  "zh-hant": "黏液爆炸",
+  "keep": true
+ },
+ {
+  "en": "Fire Breath",
+  "zh-hant": "火焰吐息",
+  "keep": true
+ },
+ {
+  "en": "Flaming Sword",
+  "zh-hant": "烈焰劍",
+  "keep": true
+ },
+ {
+  "en": "Flawless Shot",
+  "zh-hant": "完美射擊",
+  "keep": true
+ },
+ {
+  "en": "Flawless Throw",
+  "zh-hant": "完美投擲",
+  "keep": true
+ },
+ {
+  "en": "Flying",
+  "zh-hant": "飛行",
+  "keep": true
+ },
+ {
+  "en": "Focus Spirit",
+  "zh-hant": "凝神",
+  "keep": true
+ },
+ {
+  "en": "Frozen Blade",
+  "zh-hant": "冰封之刃",
+  "keep": true
+ },
+ {
+  "en": "Gain Knowledge",
+  "zh-hant": "取得知識",
+  "keep": true
+ },
+ {
+  "en": "Gaze of Terror",
+  "zh-hant": "恐怖凝視",
+  "keep": true
+ },
+ {
+  "en": "Ghost Claws",
+  "zh-hant": "鬼魂之爪",
+  "keep": true
+ },
+ {
+  "en": "Ghostly Blade",
+  "zh-hant": "幽魂之刃",
+  "keep": true
+ },
+ {
+  "en": "Ghostly Blades",
+  "zh-hant": "幽魂群刃",
+  "keep": true
+ },
+ {
+  "en": "Ghoul Claw",
+  "zh-hant": "食屍鬼爪",
+  "keep": true
+ },
+ {
+  "en": "Giant Bash",
+  "zh-hant": "巨人猛擊",
+  "keep": true
+ },
+ {
+  "en": "Giant Club",
+  "zh-hant": "巨人大棒",
+  "keep": true
+ },
+ {
+  "en": "Giant Stomp",
+  "zh-hant": "巨人踐踏",
+  "keep": true
+ },
+ {
+  "en": "Gleaming Blade",
+  "zh-hant": "閃亮之刃",
+  "keep": true
+ },
+ {
+  "en": "Graymold Salve",
+  "zh-hant": "灰黴藥膏",
+  "keep": true
+ },
+ {
+  "en": "Halberd",
+  "zh-hant": "長戟",
+  "keep": true
+ },
+ {
+  "en": "Haste",
+  "zh-hant": "加速",
+  "keep": true
+ },
+ {
+  "en": "Healing",
+  "zh-hant": "治療",
+  "keep": true
+ },
+ {
+  "en": "Heartstriker Bow",
+  "zh-hant": "擊心之弓",
+  "keep": true
+ },
+ {
+  "en": "Howl of Terror",
+  "zh-hant": "恐怖嚎叫",
+  "keep": true
+ },
+ {
+  "en": "Hurl Thunder",
+  "zh-hant": "擲雷",
+  "keep": true
+ },
+ {
+  "en": "Icy Claws",
+  "zh-hant": "寒冰之爪",
+  "keep": true
+ },
+ {
+  "en": "Icy Spray",
+  "zh-hant": "寒冰噴射",
+  "keep": true
+ },
+ {
+  "en": "Imp Teleport",
+  "zh-hant": "小惡魔傳送",
+  "keep": true
+ },
+ {
+  "en": "Invulnerability",
+  "zh-hant": "無敵",
+  "keep": true
+ },
+ {
+  "en": "Jade Halberd",
+  "zh-hant": "翡翠長戟",
+  "keep": true
+ },
+ {
+  "en": "Javelin",
+  "zh-hant": "標槍",
+  "keep": true
+ },
+ {
+  "en": "Kill",
+  "zh-hant": "殺死",
+  "keep": true
+ },
+ {
+  "en": "Leg Sweep",
+  "zh-hant": "掃腿",
+  "keep": true
+ },
+ {
+  "en": "Lethal Slash",
+  "zh-hant": "致命斬擊",
+  "keep": true
+ },
+ {
+  "en": "Light Source",
+  "zh-hant": "光源",
+  "keep": true
+ },
+ {
+  "en": "Lightning Rain",
+  "zh-hant": "閃電雨",
+  "keep": true
+ },
+ {
+  "en": "Lightning Spray",
+  "zh-hant": "閃電噴射",
+  "keep": true
+ },
+ {
+  "en": "Longbow",
+  "zh-hant": "長弓",
+  "keep": true
+ },
+ {
+  "en": "Mass Curing",
+  "zh-hant": "群體治癒術",
+  "keep": true
+ },
+ {
+  "en": "Mass Healing",
+  "zh-hant": "群體治療",
+  "keep": true
+ },
+ {
+  "en": "Mighty Blow",
+  "zh-hant": "強力一擊",
+  "keep": true
+ },
+ {
+  "en": "Minor Summon",
+  "zh-hant": "次級召喚",
+  "keep": true
+ },
+ {
+  "en": "Oozing Sword",
+  "zh-hant": "滲液之劍",
+  "keep": true
+ },
+ {
+  "en": "Poison Bite",
+  "zh-hant": "毒咬",
+  "keep": true
+ },
+ {
+  "en": "Poison Mist",
+  "zh-hant": "毒霧",
+  "keep": true
+ },
+ {
+  "en": "Powerlash",
+  "zh-hant": "強擊",
+  "keep": true
+ },
+ {
+  "en": "Punch",
+  "zh-hant": "拳擊",
+  "keep": true
+ },
+ {
+  "en": "Radiate Acid",
+  "zh-hant": "輻射酸液",
+  "keep": true
+ },
+ {
+  "en": "Radiate Fire",
+  "zh-hant": "輻射火焰",
+  "keep": true
+ },
+ {
+  "en": "Radiate Ice",
+  "zh-hant": "輻射寒冰",
+  "keep": true
+ },
+ {
+  "en": "Radiate Lightning",
+  "zh-hant": "輻射閃電",
+  "keep": true
+ },
+ {
+  "en": "Razor Spray",
+  "zh-hant": "利刃噴射",
+  "keep": true
+ },
+ {
+  "en": "Razordisk",
+  "zh-hant": "刃盤",
+  "keep": true
+ },
+ {
+  "en": "Regenerate",
+  "zh-hant": "再生",
+  "keep": true
+ },
+ {
+  "en": "Restore Energy",
+  "zh-hant": "恢復能量",
+  "keep": true
+ },
+ {
+  "en": "Savage Pounce",
+  "zh-hant": "兇猛撲擊",
+  "keep": true
+ },
+ {
+  "en": "Searing Spark",
+  "zh-hant": "灼熱火花",
+  "keep": true
+ },
+ {
+  "en": "Searing Spray",
+  "zh-hant": "灼熱噴射",
+  "keep": true
+ },
+ {
+  "en": "Searing Thorn",
+  "zh-hant": "灼熱刺",
+  "keep": true
+ },
+ {
+  "en": "Sharpshooter Spray",
+  "zh-hant": "神射連發",
+  "keep": true
+ },
+ {
+  "en": "Shattering Blow",
+  "zh-hant": "粉碎重擊",
+  "keep": true
+ },
+ {
+  "en": "Shield Breaker",
+  "zh-hant": "破盾",
+  "keep": true
+ },
+ {
+  "en": "Shielding",
+  "zh-hant": "護盾",
+  "keep": true
+ },
+ {
+  "en": "Slime",
+  "zh-hant": "史萊姆",
+  "keep": true
+ },
+ {
+  "en": "Slow",
+  "zh-hant": "減速",
+  "keep": true
+ },
+ {
+  "en": "Spear",
+  "zh-hant": "長矛",
+  "keep": true
+ },
+ {
+  "en": "Speed",
+  "zh-hant": "速度",
+  "keep": true
+ },
+ {
+  "en": "Speed Burst",
+  "zh-hant": "速度爆發",
+  "keep": true
+ },
+ {
+  "en": "Spray Acid",
+  "zh-hant": "噴射酸液",
+  "keep": true
+ },
+ {
+  "en": "Stinking Gas",
+  "zh-hant": "惡臭毒氣",
+  "keep": true
+ },
+ {
+  "en": "Stunning Blow",
+  "zh-hant": "眩暈重擊",
+  "keep": true
+ },
+ {
+  "en": "Stunning Claw",
+  "zh-hant": "眩暈之爪",
+  "keep": true
+ },
+ {
+  "en": "Summon Aid",
+  "zh-hant": "召喚援軍",
+  "keep": true
+ },
+ {
+  "en": "Summon Shade",
+  "zh-hant": "召喚暗影",
+  "keep": true
+ },
+ {
+  "en": "Sword",
+  "zh-hant": "劍",
+  "keep": true
+ },
+ {
+  "en": "Thorn",
+  "zh-hant": "刺",
+  "keep": true
+ },
+ {
+  "en": "Thornshield",
+  "zh-hant": "荊棘盾",
+  "keep": true
+ },
+ {
+  "en": "Thrown Rock",
+  "zh-hant": "投石",
+  "keep": true
+ },
+ {
+  "en": "Unshackle Mind",
+  "zh-hant": "解放心智",
+  "keep": true
+ },
+ {
+  "en": "Use Bandage",
+  "zh-hant": "使用繃帶",
+  "keep": true
+ },
+ {
+  "en": "Venom Thorn",
+  "zh-hant": "毒刺",
+  "keep": true
+ },
+ {
+  "en": "War Blessing",
+  "zh-hant": "戰爭祝福",
+  "keep": true
+ },
+ {
+  "en": "Wave of Corruption",
+  "zh-hant": "腐化之浪",
+  "keep": true
+ },
+ {
+  "en": "Well-Aimed Blow",
+  "zh-hant": "精準一擊",
+  "keep": true
+ },
+ {
+  "en": "Accessory Restored",
+  "zh-hant": "配飾已修復",
+  "keep": true
+ },
+ {
+  "en": "Acid Damage Dealt",
+  "zh-hant": "造成酸蝕傷害",
+  "keep": true
+ },
+ {
+  "en": "Acid Damage Taken",
+  "zh-hant": "承受酸蝕傷害",
+  "keep": true
+ },
+ {
+  "en": "Acolyte",
+  "zh-hant": "侍僧",
+  "keep": true
+ },
+ {
+  "en": "Arch-Mage",
+  "zh-hant": "大法師",
+  "keep": true
+ },
+ {
+  "en": "Caches Found",
+  "zh-hant": "發現的藏寶處",
+  "keep": true
+ },
+ {
+  "en": "Captain of Avernum",
+  "zh-hant": "阿弗納姆隊長",
+  "keep": true
+ },
+ {
+  "en": "Characters Fallen",
+  "zh-hant": "角色陣亡",
+  "keep": true
+ },
+ {
+  "en": "Cleric",
+  "zh-hant": "教士",
+  "keep": true
+ },
+ {
+  "en": "Cold Damage Dealt",
+  "zh-hant": "造成寒冷傷害",
+  "keep": true
+ },
+ {
+  "en": "Cold Damage Taken",
+  "zh-hant": "承受寒冷傷害",
+  "keep": true
+ },
+ {
+  "en": "Commander of Avernum",
+  "zh-hant": "阿弗納姆指揮官",
+  "keep": true
+ },
+ {
+  "en": "Crime and Atonement",
+  "zh-hant": "罪與贖",
+  "keep": true
+ },
+ {
+  "en": "Far Caves of Avernum",
+  "zh-hant": "阿弗納姆遠洞",
+  "keep": true
+ },
+ {
+  "en": "Fire Damage Dealt",
+  "zh-hant": "造成火焰傷害",
+  "keep": true
+ },
+ {
+  "en": "Fire Damage Taken",
+  "zh-hant": "承受火焰傷害",
+  "keep": true
+ },
+ {
+  "en": "Foes Slain",
+  "zh-hant": "斬殺敵人",
+  "keep": true
+ },
+ {
+  "en": "Halls Of Power",
+  "zh-hant": "權力殿堂",
+  "keep": true
+ },
+ {
+  "en": "Herbal Adept",
+  "zh-hant": "草藥行家",
+  "keep": true
+ },
+ {
+  "en": "Herbal Master",
+  "zh-hant": "草藥大師",
+  "keep": true
+ },
+ {
+  "en": "High Priest",
+  "zh-hant": "高階牧師",
+  "keep": true
+ },
+ {
+  "en": "Locations Discovered",
+  "zh-hant": "發現地點",
+  "keep": true
+ },
+ {
+  "en": "Magic Damage Dealt",
+  "zh-hant": "造成魔法傷害",
+  "keep": true
+ },
+ {
+  "en": "Magic Damage Taken",
+  "zh-hant": "承受魔法傷害",
+  "keep": true
+ },
+ {
+  "en": "Master of Magery",
+  "zh-hant": "魔法大師",
+  "keep": true
+ },
+ {
+  "en": "Mighty Hunter",
+  "zh-hant": "強大獵手",
+  "keep": true
+ },
+ {
+  "en": "Parties Lost",
+  "zh-hant": "隊伍覆沒",
+  "keep": true
+ },
+ {
+  "en": "Physical Damage Dealt",
+  "zh-hant": "造成物理傷害",
+  "keep": true
+ },
+ {
+  "en": "Physical Damage Taken",
+  "zh-hant": "承受物理傷害",
+  "keep": true
+ },
+ {
+  "en": "Poison Damage Dealt",
+  "zh-hant": "造成毒素傷害",
+  "keep": true
+ },
+ {
+  "en": "Poison Damage Taken",
+  "zh-hant": "承受毒素傷害",
+  "keep": true
+ },
+ {
+  "en": "Potions Made",
+  "zh-hant": "製成藥水",
+  "keep": true
+ },
+ {
+  "en": "Proper Infrastructure",
+  "zh-hant": "完善的基礎設施",
+  "keep": true
+ },
+ {
+  "en": "Quests Completed",
+  "zh-hant": "完成任務",
+  "keep": true
+ },
+ {
+  "en": "Reached Civilization",
+  "zh-hant": "重返文明",
+  "keep": true
+ },
+ {
+  "en": "Road To Rebellion",
+  "zh-hant": "反叛之路",
+  "keep": true
+ },
+ {
+  "en": "Roads of Avernum",
+  "zh-hant": "阿弗納姆之路",
+  "keep": true
+ },
+ {
+  "en": "Scourge of the Underworld",
+  "zh-hant": "冥界之災",
+  "keep": true
+ },
+ {
+  "en": "Shovel Adept",
+  "zh-hant": "鐵鏟行家",
+  "keep": true
+ },
+ {
+  "en": "Shovel Master",
+  "zh-hant": "鐵鏟大師",
+  "keep": true
+ },
+ {
+  "en": "Student of Magery",
+  "zh-hant": "魔法學徒",
+  "keep": true
+ },
+ {
+  "en": "The Blade Reforged",
+  "zh-hant": "重鑄之刃",
+  "keep": true
+ },
+ {
+  "en": "The Great Foe Falls",
+  "zh-hant": "大敵隕落",
+  "keep": true
+ },
+ {
+  "en": "The Tower Is Safe Forever",
+  "zh-hant": "高塔永遠安全",
+  "keep": true
+ },
+ {
+  "en": "Valuable Ally",
+  "zh-hant": "寶貴盟友",
+  "keep": true
+ },
+ {
+  "en": "Ward of Avernum",
+  "zh-hant": "阿弗納姆衛長",
+  "keep": true
+ },
+ {
+  "en": "Adze-Haakai",
+  "zh-hant": "阿茲哈凱",
+  "keep": true
+ },
+ {
+  "en": "Altered Giant",
+  "zh-hant": "變異巨人",
+  "keep": true
+ },
+ {
+  "en": "Apprentice",
+  "zh-hant": "學徒",
+  "keep": true
+ },
+ {
+  "en": "Aranea",
+  "zh-hant": "阿拉尼亞",
+  "keep": true
+ },
+ {
+  "en": "Aranea Hivemaster",
+  "zh-hant": "阿拉尼亞巢主",
+  "keep": true
+ },
+ {
+  "en": "Aranea Queen",
+  "zh-hant": "阿拉尼亞女王",
+  "keep": true
+ },
+ {
+  "en": "Aranea Seer",
+  "zh-hant": "阿拉尼亞先知",
+  "keep": true
+ },
+ {
+  "en": "Arcanist Lethem",
+  "zh-hant": "奧術師萊瑟姆",
+  "keep": true
+ },
+ {
+  "en": "Arcanist Perigin",
+  "zh-hant": "奧術師佩裡金",
+  "keep": true
+ },
+ {
+  "en": "Archer",
+  "zh-hant": "弓箭手",
+  "keep": true
+ },
+ {
+  "en": "Archer Mage",
+  "zh-hant": "弓箭手法師",
+  "keep": true
+ },
+ {
+  "en": "Assassin",
+  "zh-hant": "刺客",
+  "keep": true
+ },
+ {
+  "en": "Astha Apprentice",
+  "zh-hant": "阿斯塔學徒",
+  "keep": true
+ },
+ {
+  "en": "Bandit",
+  "zh-hant": "強盜",
+  "keep": true
+ },
+ {
+  "en": "Bandit Archer",
+  "zh-hant": "強盜弓箭手",
+  "keep": true
+ },
+ {
+  "en": "Bandit Chief Alera",
+  "zh-hant": "強盜阿勒拉",
+  "keep": true
+ },
+ {
+  "en": "Banshee",
+  "zh-hant": "女妖",
+  "keep": true
+ },
+ {
+  "en": "Barrow Wight",
+  "zh-hant": "古冢屍妖",
+  "keep": true
+ },
+ {
+  "en": "Basilisk",
+  "zh-hant": "蛇怪",
+  "keep": true
+ },
+ {
+  "en": "Bat",
+  "zh-hant": "蝙蝠",
+  "keep": true
+ },
+ {
+  "en": "Bhalor",
+  "zh-hant": "巴洛爾",
+  "keep": true
+ },
+ {
+  "en": "Bladed Sentinel",
+  "zh-hant": "利刃哨兵",
+  "keep": true
+ },
+ {
+  "en": "Blademaster",
+  "zh-hant": "劍刃大師",
+  "keep": true
+ },
+ {
+  "en": "Bladeward Construct",
+  "zh-hant": "刃衛構裝體",
+  "keep": true
+ },
+ {
+  "en": "Boatmaster Wurga",
+  "zh-hant": "船主沃爾加",
+  "keep": true
+ },
+ {
+  "en": "Bound Haakai",
+  "zh-hant": "被縛哈凱",
+  "keep": true
+ },
+ {
+  "en": "Brain Rat",
+  "zh-hant": "腦鼠",
+  "keep": true
+ },
+ {
+  "en": "Brigand Tellamer",
+  "zh-hant": "劫匪特拉默",
+  "keep": true
+ },
+ {
+  "en": "Brissa",
+  "zh-hant": "布里薩",
+  "keep": true
+ },
+ {
+  "en": "Bulging Slime",
+  "zh-hant": "鼓脹史萊姆",
+  "keep": true
+ },
+ {
+  "en": "Burning Fungus",
+  "zh-hant": "燃燒真菌",
+  "keep": true
+ },
+ {
+  "en": "Burning Wight",
+  "zh-hant": "燃燒屍妖",
+  "keep": true
+ },
+ {
+  "en": "Burrowing Crawler",
+  "zh-hant": "掘地爬蟲",
+  "keep": true
+ },
+ {
+  "en": "Cat",
+  "zh-hant": "貓",
+  "keep": true
+ },
+ {
+  "en": "Cave Cow",
+  "zh-hant": "洞穴牛",
+  "keep": true
+ },
+ {
+  "en": "Cave Crawler",
+  "zh-hant": "洞穴爬蟲",
+  "keep": true
+ },
+ {
+  "en": "Cave Demon",
+  "zh-hant": "洞穴惡魔",
+  "keep": true
+ },
+ {
+  "en": "Cave Giant",
+  "zh-hant": "洞穴巨人",
+  "keep": true
+ },
+ {
+  "en": "Cave Giant Diviner",
+  "zh-hant": "巨人占卜師",
+  "keep": true
+ },
+ {
+  "en": "Cave Giant Overseer",
+  "zh-hant": "巨人監工",
+  "keep": true
+ },
+ {
+  "en": "Cave Giant Slinger",
+  "zh-hant": "巨人投石手",
+  "keep": true
+ },
+ {
+  "en": "Cave Slime",
+  "zh-hant": "洞穴史萊姆",
+  "keep": true
+ },
+ {
+  "en": "Cave Widow",
+  "zh-hant": "洞穴黑寡婦",
+  "keep": true
+ },
+ {
+  "en": "Cave Wolf",
+  "zh-hant": "洞穴狼",
+  "keep": true
+ },
+ {
+  "en": "Cave Worm",
+  "zh-hant": "洞穴蠕蟲",
+  "keep": true
+ },
+ {
+  "en": "Chained Drake",
+  "zh-hant": "鎖鏈亞龍",
+  "keep": true
+ },
+ {
+  "en": "Champion Bejar",
+  "zh-hant": "勇士貝哈爾",
+  "keep": true
+ },
+ {
+  "en": "Champion Dahle",
+  "zh-hant": "勇士達勒",
+  "keep": true
+ },
+ {
+  "en": "Champion Neko",
+  "zh-hant": "勇士內科",
+  "keep": true
+ },
+ {
+  "en": "Champion Newman",
+  "zh-hant": "勇士紐曼",
+  "keep": true
+ },
+ {
+  "en": "Chef Tiresia",
+  "zh-hant": "廚師蒂雷西婭",
+  "keep": true
+ },
+ {
+  "en": "Chief Arr'Eh",
+  "zh-hant": "阿爾埃酋長",
+  "keep": true
+ },
+ {
+  "en": "Chief Charrar",
+  "zh-hant": "查拉爾酋長",
+  "keep": true
+ },
+ {
+  "en": "Chief Tivn'Schah",
+  "zh-hant": "提夫恩沙赫",
+  "keep": true
+ },
+ {
+  "en": "Chieftain's Escort",
+  "zh-hant": "酋長護衛",
+  "keep": true
+ },
+ {
+  "en": "Child",
+  "zh-hant": "孩子",
+  "keep": false
+ },
+ {
+  "en": "Chitrach",
+  "zh-hant": "契特拉克",
+  "keep": true
+ },
+ {
+  "en": "Chompy Gremlin",
+  "zh-hant": "貪嘴小妖精",
+  "keep": true
+ },
+ {
+  "en": "Commander Bhaoul",
+  "zh-hant": "巴烏爾指揮官",
+  "keep": true
+ },
+ {
+  "en": "Commander Vyela",
+  "zh-hant": "維耶拉指揮官",
+  "keep": true
+ },
+ {
+  "en": "Consort of Tassik",
+  "zh-hant": "塔西克的伴侶",
+  "keep": true
+ },
+ {
+  "en": "Cormac",
+  "zh-hant": "科馬克",
+  "keep": true
+ },
+ {
+  "en": "Corrupted Imp",
+  "zh-hant": "墮落小惡魔",
+  "keep": true
+ },
+ {
+  "en": "Corrupted Lizard",
+  "zh-hant": "墮落蜥蜴",
+  "keep": true
+ },
+ {
+  "en": "Crocolisk",
+  "zh-hant": "鱷蜥",
+  "keep": true
+ },
+ {
+  "en": "Crown Worshipper",
+  "zh-hant": "王冠崇拜者",
+  "keep": true
+ },
+ {
+  "en": "Crumbling Lich",
+  "zh-hant": "崩解巫妖",
+  "keep": true
+ },
+ {
+  "en": "Cryodrake",
+  "zh-hant": "冰霜亞龍",
+  "keep": true
+ },
+ {
+  "en": "Cryos Demon",
+  "zh-hant": "克里奧斯惡魔",
+  "keep": true
+ },
+ {
+  "en": "Cryos Golem",
+  "zh-hant": "克里奧斯魔像",
+  "keep": true
+ },
+ {
+  "en": "Cryossa Bluefang",
+  "zh-hant": "克里奧莎青牙",
+  "keep": true
+ },
+ {
+  "en": "Crypt Demon",
+  "zh-hant": "墓穴惡魔",
+  "keep": true
+ },
+ {
+  "en": "Crystal Sentinel",
+  "zh-hant": "水晶哨兵",
+  "keep": true
+ },
+ {
+  "en": "Cultist",
+  "zh-hant": "邪教徒",
+  "keep": true
+ },
+ {
+  "en": "Cultist Gyusshara",
+  "zh-hant": "邪教徒久沙拉",
+  "keep": true
+ },
+ {
+  "en": "Cultist Mandvi",
+  "zh-hant": "邪教徒曼德維",
+  "keep": true
+ },
+ {
+  "en": "Cultist Vysyla",
+  "zh-hant": "邪教徒維西拉",
+  "keep": true
+ },
+ {
+  "en": "Cultist Yssra",
+  "zh-hant": "邪教徒伊斯拉",
+  "keep": true
+ },
+ {
+  "en": "Cunning Mung Rat",
+  "zh-hant": "狡猾蒙格鼠",
+  "keep": true
+ },
+ {
+  "en": "Daniel Third-Circle",
+  "zh-hant": "第三環丹尼爾",
+  "keep": true
+ },
+ {
+  "en": "Dark Cultist",
+  "zh-hant": "黑暗邪教徒",
+  "keep": true
+ },
+ {
+  "en": "Darkcaller Nuassa",
+  "zh-hant": "喚暗者努阿薩",
+  "keep": true
+ },
+ {
+  "en": "Darkhaz",
+  "zh-hant": "達克哈茲",
+  "keep": true
+ },
+ {
+  "en": "Darkling Wight",
+  "zh-hant": "暗裔屍妖",
+  "keep": true
+ },
+ {
+  "en": "Deathless Sentinel",
+  "zh-hant": "不死哨兵",
+  "keep": true
+ },
+ {
+  "en": "Deathtouch Horror",
+  "zh-hant": "死觸恐魔",
+  "keep": true
+ },
+ {
+  "en": "Defender Ssss'Ato",
+  "zh-hant": "斯斯阿託",
+  "keep": true
+ },
+ {
+  "en": "Delicious Basilisk",
+  "zh-hant": "美味蛇怪",
+  "keep": true
+ },
+ {
+  "en": "Delta",
+  "zh-hant": "德爾塔",
+  "keep": true
+ },
+ {
+  "en": "Demon Golem",
+  "zh-hant": "惡魔魔像",
+  "keep": true
+ },
+ {
+  "en": "Demonic Reaver",
+  "zh-hant": "惡魔掠奪者",
+  "keep": true
+ },
+ {
+  "en": "Dhoul of the Circle",
+  "zh-hant": "環之多爾",
+  "keep": true
+ },
+ {
+  "en": "Dire Wolf",
+  "zh-hant": "恐狼",
+  "keep": true
+ },
+ {
+  "en": "Divine Shade",
+  "zh-hant": "神聖暗影",
+  "keep": true
+ },
+ {
+  "en": "Dizzy Gremlin",
+  "zh-hant": "眩暈小妖精",
+  "keep": true
+ },
+ {
+  "en": "Doomguard",
+  "zh-hant": "末日守衛",
+  "keep": true
+ },
+ {
+  "en": "Dragon",
+  "zh-hant": "巨龍",
+  "keep": true
+ },
+ {
+  "en": "Draining Slime",
+  "zh-hant": "吸取史萊姆",
+  "keep": true
+ },
+ {
+  "en": "Drake Valush",
+  "zh-hant": "亞龍瓦盧什",
+  "keep": true
+ },
+ {
+  "en": "Drath's Shade",
+  "zh-hant": "德拉斯暗影",
+  "keep": true
+ },
+ {
+  "en": "Elite Archer",
+  "zh-hant": "精英弓箭手",
+  "keep": true
+ },
+ {
+  "en": "Elite Warrior",
+  "zh-hant": "精英戰士",
+  "keep": true
+ },
+ {
+  "en": "Ember Golem",
+  "zh-hant": "餘燼魔像",
+  "keep": true
+ },
+ {
+  "en": "Empire Inquisitor",
+  "zh-hant": "帝國審判官",
+  "keep": true
+ },
+ {
+  "en": "Empire Torturer",
+  "zh-hant": "帝國拷問官",
+  "keep": true
+ },
+ {
+  "en": "Enduring Golem",
+  "zh-hant": "不朽魔像",
+  "keep": true
+ },
+ {
+  "en": "Enormous Cavebat",
+  "zh-hant": "龐大洞蝠",
+  "keep": true
+ },
+ {
+  "en": "Epsilon",
+  "zh-hant": "艾普西隆",
+  "keep": true
+ },
+ {
+  "en": "Escaped Experiment",
+  "zh-hant": "逃脫實驗體",
+  "keep": true
+ },
+ {
+  "en": "Evhyor the Sighted",
+  "zh-hant": "明眼埃弗爾",
+  "keep": true
+ },
+ {
+  "en": "Expedition Revenant",
+  "zh-hant": "遠征亡魂",
+  "keep": true
+ },
+ {
+  "en": "Expedition Spirit",
+  "zh-hant": "遠征靈體",
+  "keep": true
+ },
+ {
+  "en": "Experimental Rat",
+  "zh-hant": "實驗鼠",
+  "keep": true
+ },
+ {
+  "en": "Exploding Imp",
+  "zh-hant": "爆裂小惡魔",
+  "keep": true
+ },
+ {
+  "en": "Explorer's Ghost",
+  "zh-hant": "探險者鬼魂",
+  "keep": true
+ },
+ {
+  "en": "Eyebeast",
+  "zh-hant": "眼獸",
+  "keep": true
+ },
+ {
+  "en": "Fallen Slith",
+  "zh-hant": "墮落斯利斯",
+  "keep": true
+ },
+ {
+  "en": "Fierce Rat",
+  "zh-hant": "兇鼠",
+  "keep": true
+ },
+ {
+  "en": "Fiery Demon",
+  "zh-hant": "烈焰惡魔",
+  "keep": true
+ },
+ {
+  "en": "Fiery Sentinel",
+  "zh-hant": "烈焰哨兵",
+  "keep": true
+ },
+ {
+  "en": "Fiery Wardbeast",
+  "zh-hant": "烈焰守護獸",
+  "keep": true
+ },
+ {
+  "en": "Fifth-Circle Mage",
+  "zh-hant": "第五環法師",
+  "keep": true
+ },
+ {
+  "en": "Fire Lizard",
+  "zh-hant": "火蜥蜴",
+  "keep": true
+ },
+ {
+  "en": "Flaming Banshee",
+  "zh-hant": "燃燒女妖",
+  "keep": true
+ },
+ {
+  "en": "Flickering Sentinel",
+  "zh-hant": "閃爍哨兵",
+  "keep": true
+ },
+ {
+  "en": "Formellan Bilge-Rat",
+  "zh-hant": "福爾梅洛臭鼠",
+  "keep": true
+ },
+ {
+  "en": "Freehold Defender",
+  "zh-hant": "自由領衛士",
+  "keep": true
+ },
+ {
+  "en": "Freehold Merchant",
+  "zh-hant": "自由領商人",
+  "keep": true
+ },
+ {
+  "en": "Frenzied Apprentice",
+  "zh-hant": "狂暴學徒",
+  "keep": true
+ },
+ {
+  "en": "Frenzied Drake",
+  "zh-hant": "狂暴亞龍",
+  "keep": true
+ },
+ {
+  "en": "Frenzied Imp",
+  "zh-hant": "狂暴小惡魔",
+  "keep": true
+ },
+ {
+  "en": "Frenzied Infernal",
+  "zh-hant": "狂暴煉獄魔",
+  "keep": true
+ },
+ {
+  "en": "Frothing Rat",
+  "zh-hant": "狂沫鼠",
+  "keep": true
+ },
+ {
+  "en": "Frozen Worm",
+  "zh-hant": "冰凍蠕蟲",
+  "keep": true
+ },
+ {
+  "en": "GREMLIN",
+  "zh-hant": "小妖精",
+  "keep": true
+ },
+ {
+  "en": "Gazer",
+  "zh-hant": "凝視者",
+  "keep": true
+ },
+ {
+  "en": "Ghast",
+  "zh-hant": "屍魔",
+  "keep": true
+ },
+ {
+  "en": "Ghoul",
+  "zh-hant": "食屍鬼",
+  "keep": true
+ },
+ {
+  "en": "Ghyt Diamond-Eye",
+  "zh-hant": "鑽石眼吉特",
+  "keep": true
+ },
+ {
+  "en": "Giant Cavebat",
+  "zh-hant": "巨型洞蝠",
+  "keep": true
+ },
+ {
+  "en": "Giant Lizard",
+  "zh-hant": "巨型蜥蜴",
+  "keep": true
+ },
+ {
+  "en": "Giant Rat",
+  "zh-hant": "巨鼠",
+  "keep": true
+ },
+ {
+  "en": "Giant Spider",
+  "zh-hant": "巨型蜘蛛",
+  "keep": true
+ },
+ {
+  "en": "Gnawing Stoneworm",
+  "zh-hant": "啃石蠕蟲",
+  "keep": true
+ },
+ {
+  "en": "Gnawing Worm",
+  "zh-hant": "啃咬蠕蟲",
+  "keep": true
+ },
+ {
+  "en": "Goblin",
+  "zh-hant": "哥布林",
+  "keep": true
+ },
+ {
+  "en": "Goblin Bandit",
+  "zh-hant": "哥布林強盜",
+  "keep": true
+ },
+ {
+  "en": "Goblin Chief",
+  "zh-hant": "哥布林首領",
+  "keep": true
+ },
+ {
+  "en": "Goblin Flinger",
+  "zh-hant": "哥布林投手",
+  "keep": true
+ },
+ {
+  "en": "Goblin Shaman",
+  "zh-hant": "哥布林薩滿",
+  "keep": true
+ },
+ {
+  "en": "Goblin Trashhauler",
+  "zh-hant": "哥布林拾荒者",
+  "keep": true
+ },
+ {
+  "en": "Goblin Warrior",
+  "zh-hant": "哥布林戰士",
+  "keep": true
+ },
+ {
+  "en": "Golem",
+  "zh-hant": "魔像",
+  "keep": true
+ },
+ {
+  "en": "Grah-Hoth",
+  "zh-hant": "格拉霍特",
+  "keep": true
+ },
+ {
+  "en": "Greater Shade",
+  "zh-hant": "高階暗影",
+  "keep": true
+ },
+ {
+  "en": "Gremlin",
+  "zh-hant": "小妖精",
+  "keep": true
+ },
+ {
+  "en": "Grrres Split-Tail",
+  "zh-hant": "格雷斯裂尾",
+  "keep": true
+ },
+ {
+  "en": "Guard",
+  "zh-hant": "守衛",
+  "keep": true
+ }
+]

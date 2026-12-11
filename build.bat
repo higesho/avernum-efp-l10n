@@ -3,7 +3,7 @@ call "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliar
 cd /d "%~dp0"
 rem build.bat      : release dsound.dll (here)
 rem build.bat test : test build build\test\dsound.dll ([debug] in the ini works; do not distribute)
-rem L10N_LANG (ko, de) picks the version information; the code is the same for every language
+rem L10N_LANG (ko, de, zh-hans, zh-hant) picks the version information; the code is the same for every language
 if "%L10N_LANG%"=="" set L10N_LANG=ko
 set O=build\release
 set OUT=dsound.dll
@@ -14,6 +14,9 @@ if "%1"=="test" (
   set DEF=/DAVL10N_TEST
 )
 if not exist %O% mkdir %O%
-rc /nologo /dL10N_%L10N_LANG% /fo %O%\avernum_l10n.res avernum_l10n.rc || exit /b 1
+rem rc macro names: upper case, "-" -> "_" (zh-hant -> L10N_ZH_HANT)
+set RCL=%L10N_LANG:-=_%
+for %%U in (KO DE ZH_HANS ZH_HANT) do if /i "%RCL%"=="%%U" set RCL=%%U
+rc /nologo /dL10N_%RCL% /fo %O%\avernum_l10n.res avernum_l10n.rc || exit /b 1
 cl /nologo /O2 /W3 /D_CRT_SECURE_NO_WARNINGS /utf-8 /LD /MT %DEF% /Fo%O%\ avernum_l10n.c %O%\avernum_l10n.res /link /DEF:dsound.def /OUT:%OUT% /IMPLIB:%O%\dsound.lib || exit /b 1
 echo BUILD OK %OUT%

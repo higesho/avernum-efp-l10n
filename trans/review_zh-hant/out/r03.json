@@ -1,0 +1,23 @@
+[
+{"id":3269,"old":"勉強粘合","new":"勉強黏合","why":"粘→黏 (Taiwan usage)"},
+{"id":3409,"old":"幹蝙蝠翼","new":"乾蝙蝠翼","why":"幹→乾 (dry)"},
+{"id":3411,"old":"巖臺","new":"岩臺","why":"巖→岩"},
+{"id":3430,"old":"石制碼頭","new":"石製碼頭","why":"制→製"},
+{"id":3450,"old":"隧道里","new":"隧道裡","why":"里→裡"},
+{"id":3692,"old":"隧道里","new":"隧道裡","why":"里→裡"},
+{"id":3474,"old":"酣睡計程車兵","new":"酣睡的士兵","why":"的士→計程車 conversion garbage"},
+{"id":3507,"old":"看守傳送門計程車兵","new":"看守傳送門的士兵","why":"的士→計程車 conversion garbage"},
+{"id":3571,"old":"堡壘裡計程車兵","new":"堡壘裡的士兵","why":"的士→計程車 conversion garbage"},
+{"id":4007,"old":"前哨計程車兵們","new":"前哨的士兵們","why":"的士→計程車 conversion garbage"},
+{"id":4168,"old":"我們計程車兵","new":"我們的士兵","why":"的士→計程車 conversion garbage"},
+{"id":3573,"old":"一杆那種","new":"一桿那種","why":"杆→桿"},
+{"id":3461,"old":"都不白給","new":"都不白送","why":"mainland slang 白給"},
+{"id":3553,"old":"「不白給。」","new":"「不白送。」","why":"mainland slang 白給"},
+{"id":3818,"old":"制箭工具","new":"製箭工具","why":"制→製"},
+{"id":3947,"old":"制箭匠","new":"製箭匠","why":"制→製"},
+{"id":4079,"old":"扎穿敵人","new":"刺穿敵人","why":"扎穿 mainland usage"},
+{"id":4120,"old":"幹嗎不也這樣","new":"幹嘛不也這樣","why":"幹嗎→幹嘛 (Taiwan)"},
+{"id":4251,"old":"人類所制","new":"人類所製","why":"制→製"},
+{"id":4273,"old":"巖架","new":"岩架","why":"巖→岩"},
+{"id":4399,"old":"明智慧幹","new":"明智能幹","why":"conversion garbage 慧"}
+]

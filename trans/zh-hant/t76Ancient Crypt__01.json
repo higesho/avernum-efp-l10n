@@ -1,0 +1,12 @@
+{
+ "5": "該死的門。",
+ "6": "什麼都打不開。",
+ "7": "我感到裡面有邪惡。",
+ "8": "磨，磨。",
+ "9": "攪，攪。",
+ "10": "嗯，這樣就行。",
+ "_voices": {
+  "Gooley": "polite sage-monk, 各位 to the party. Party → him: 您",
+  "Yong-Mi": "brusque, plain; 你們 to the party. Party → her: 你"
+ }
+}

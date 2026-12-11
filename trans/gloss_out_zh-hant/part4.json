@@ -1,0 +1,1707 @@
+[
+ {
+  "en": "Glow Stand S",
+  "zh-hant": "發光臺 S",
+  "keep": false
+ },
+ {
+  "en": "Glowing Crystal S",
+  "zh-hant": "發光水晶 S",
+  "keep": false
+ },
+ {
+  "en": "Gong S",
+  "zh-hant": "銅鑼 S",
+  "keep": false
+ },
+ {
+  "en": "Humanoid Body ND",
+  "zh-hant": "人形屍體 ND",
+  "keep": false
+ },
+ {
+  "en": "Job Board S",
+  "zh-hant": "告示板 S",
+  "keep": false
+ },
+ {
+  "en": "Ladder",
+  "zh-hant": "梯子",
+  "keep": false
+ },
+ {
+  "en": "Lava Vat ND",
+  "zh-hant": "熔岩大桶 ND",
+  "keep": false
+ },
+ {
+  "en": "Lever S",
+  "zh-hant": "拉桿 S",
+  "keep": false
+ },
+ {
+  "en": "Locked Lever S",
+  "zh-hant": "上鎖拉桿 S",
+  "keep": false
+ },
+ {
+  "en": "Machinery S",
+  "zh-hant": "機械裝置 S",
+  "keep": false
+ },
+ {
+  "en": "Mage Body ND",
+  "zh-hant": "法師屍體 ND",
+  "keep": false
+ },
+ {
+  "en": "Magic Barrier S",
+  "zh-hant": "魔法屏障 S",
+  "keep": false
+ },
+ {
+  "en": "Magic Brazier D",
+  "zh-hant": "魔法火盆 D",
+  "keep": false
+ },
+ {
+  "en": "Magic Lamppost",
+  "zh-hant": "魔法燈柱",
+  "keep": false
+ },
+ {
+  "en": "Magic Portal S",
+  "zh-hant": "傳送門 S",
+  "keep": false
+ },
+ {
+  "en": "Meat on Hooks ND",
+  "zh-hant": "掛鉤肉塊 ND",
+  "keep": false
+ },
+ {
+  "en": "Metal Lamppost",
+  "zh-hant": "金屬燈柱",
+  "keep": false
+ },
+ {
+  "en": "Metal Totem S",
+  "zh-hant": "金屬圖騰 S",
+  "keep": false
+ },
+ {
+  "en": "Obelisk D",
+  "zh-hant": "方尖碑 D",
+  "keep": false
+ },
+ {
+  "en": "Odd Box",
+  "zh-hant": "怪箱子",
+  "keep": false
+ },
+ {
+  "en": "Oven D",
+  "zh-hant": "烤爐 D",
+  "keep": false
+ },
+ {
+  "en": "Painting ND",
+  "zh-hant": "油畫 ND",
+  "keep": false
+ },
+ {
+  "en": "Peasant Body ND",
+  "zh-hant": "農夫屍體 ND",
+  "keep": false
+ },
+ {
+  "en": "Pedestal ND",
+  "zh-hant": "基座 ND",
+  "keep": false
+ },
+ {
+  "en": "Pile of Eggs D",
+  "zh-hant": "蛋堆 D",
+  "keep": false
+ },
+ {
+  "en": "Pit",
+  "zh-hant": "深坑",
+  "keep": false
+ },
+ {
+  "en": "Pot C ND",
+  "zh-hant": "罐子 C ND",
+  "keep": false
+ },
+ {
+  "en": "Pot ND",
+  "zh-hant": "罐子 ND",
+  "keep": false
+ },
+ {
+  "en": "Pot ND NC",
+  "zh-hant": "罐子 ND NC",
+  "keep": false
+ },
+ {
+  "en": "Pot of coals ND",
+  "zh-hant": "炭盆 ND",
+  "keep": false
+ },
+ {
+  "en": "Pots 2 D",
+  "zh-hant": "罐子 2 D",
+  "keep": false
+ },
+ {
+  "en": "Pots D",
+  "zh-hant": "罐子 D",
+  "keep": false
+ },
+ {
+  "en": "Potted Plant D",
+  "zh-hant": "盆栽 D",
+  "keep": false
+ },
+ {
+  "en": "Produce D",
+  "zh-hant": "農產品 D",
+  "keep": false
+ },
+ {
+  "en": "Produce DAlt",
+  "zh-hant": "農產品 DAlt",
+  "keep": false
+ },
+ {
+  "en": "Pylon S",
+  "zh-hant": "傳送塔 S",
+  "keep": false
+ },
+ {
+  "en": "Sacks C ND",
+  "zh-hant": "麻袋 C ND",
+  "keep": false
+ },
+ {
+  "en": "Sacks of Meal D",
+  "zh-hant": "糧袋 D",
+  "keep": false
+ },
+ {
+  "en": "Sarcophagus D",
+  "zh-hant": "石棺 D",
+  "keep": false
+ },
+ {
+  "en": "Scroll Rack ND",
+  "zh-hant": "卷軸架 ND",
+  "keep": false
+ },
+ {
+  "en": "Sealed Vat S",
+  "zh-hant": "密封大桶 S",
+  "keep": false
+ },
+ {
+  "en": "Shelves Cloth DAlt",
+  "zh-hant": "布料貨架 DAlt",
+  "keep": false
+ },
+ {
+  "en": "Shelves Jars D",
+  "zh-hant": "罐子貨架 D",
+  "keep": false
+ },
+ {
+  "en": "Shelves Tools D",
+  "zh-hant": "工具貨架 D",
+  "keep": false
+ },
+ {
+  "en": "Skulls C ND",
+  "zh-hant": "頭骨 C ND",
+  "keep": false
+ },
+ {
+  "en": "Soldier Body ND",
+  "zh-hant": "士兵屍體 ND",
+  "keep": false
+ },
+ {
+  "en": "Stairs",
+  "zh-hant": "樓梯",
+  "keep": false
+ },
+ {
+  "en": "Stone Chair D",
+  "zh-hant": "石椅 D",
+  "keep": false
+ },
+ {
+  "en": "Stone Marker ND",
+  "zh-hant": "石碑 ND",
+  "keep": false
+ },
+ {
+  "en": "Stone Nest ND",
+  "zh-hant": "石巢 ND",
+  "keep": false
+ },
+ {
+  "en": "Stone Post ND",
+  "zh-hant": "石柱 ND",
+  "keep": false
+ },
+ {
+  "en": "Stone Shelves D",
+  "zh-hant": "石貨架 D",
+  "keep": false
+ },
+ {
+  "en": "Straw Nest ND",
+  "zh-hant": "草巢 ND",
+  "keep": false
+ },
+ {
+  "en": "Stretched Skin D",
+  "zh-hant": "撐開的獸皮 D",
+  "keep": false
+ },
+ {
+  "en": "Switch S",
+  "zh-hant": "開關 S",
+  "keep": false
+ },
+ {
+  "en": "Symbol",
+  "zh-hant": "符號",
+  "keep": false
+ },
+ {
+  "en": "Torch",
+  "zh-hant": "火把",
+  "keep": false
+ },
+ {
+  "en": "Torture D",
+  "zh-hant": "刑具 D",
+  "keep": false
+ },
+ {
+  "en": "Totem ND",
+  "zh-hant": "圖騰 ND",
+  "keep": false
+ },
+ {
+  "en": "Trap S",
+  "zh-hant": "陷阱 S",
+  "keep": false
+ },
+ {
+  "en": "Trapdoor",
+  "zh-hant": "活板門",
+  "keep": false
+ },
+ {
+  "en": "Trophy ND",
+  "zh-hant": "戰利品 ND",
+  "keep": false
+ },
+ {
+  "en": "UNUSED Crystal",
+  "zh-hant": "未使用水晶",
+  "keep": false
+ },
+ {
+  "en": "Vahnatai Case C ND",
+  "zh-hant": "瓦納泰櫃 C ND",
+  "keep": false
+ },
+ {
+  "en": "Vat D",
+  "zh-hant": "大桶 D",
+  "keep": false
+ },
+ {
+  "en": "Wall Shelves D",
+  "zh-hant": "壁架 D",
+  "keep": false
+ },
+ {
+  "en": "Wall Shield ND",
+  "zh-hant": "掛牆盾牌 ND",
+  "keep": false
+ },
+ {
+  "en": "Wall1 Stair D East",
+  "zh-hant": "牆1樓梯 D東",
+  "keep": false
+ },
+ {
+  "en": "Wall1 Stair D North",
+  "zh-hant": "牆1樓梯 D北",
+  "keep": false
+ },
+ {
+  "en": "Wall1 Stair D South",
+  "zh-hant": "牆1樓梯 D南",
+  "keep": false
+ },
+ {
+  "en": "Wall1 Stair D West",
+  "zh-hant": "牆1樓梯 D西",
+  "keep": false
+ },
+ {
+  "en": "Wall1 Stair East",
+  "zh-hant": "牆1樓梯東",
+  "keep": false
+ },
+ {
+  "en": "Wall1 Stair North",
+  "zh-hant": "牆1樓梯北",
+  "keep": false
+ },
+ {
+  "en": "Wall1 Stair South",
+  "zh-hant": "牆1樓梯南",
+  "keep": false
+ },
+ {
+  "en": "Wall1 Stair West",
+  "zh-hant": "牆1樓梯西",
+  "keep": false
+ },
+ {
+  "en": "Weapon Rack D",
+  "zh-hant": "武器架 D",
+  "keep": false
+ },
+ {
+  "en": "Webs ND",
+  "zh-hant": "蛛網 ND",
+  "keep": false
+ },
+ {
+  "en": "Wheel S",
+  "zh-hant": "輪盤 S",
+  "keep": false
+ },
+ {
+  "en": "Wood Chair D",
+  "zh-hant": "木椅 D",
+  "keep": false
+ },
+ {
+  "en": "Wood Shelves D",
+  "zh-hant": "木貨架 D",
+  "keep": false
+ },
+ {
+  "en": "Wooden Lamppost",
+  "zh-hant": "木製燈柱",
+  "keep": false
+ },
+ {
+  "en": "Acacia",
+  "zh-hant": "阿卡西婭",
+  "keep": true
+ },
+ {
+  "en": "Ach-Schah",
+  "zh-hant": "阿赫·沙",
+  "keep": true
+ },
+ {
+  "en": "Ahss",
+  "zh-hant": "阿斯",
+  "keep": true
+ },
+ {
+  "en": "Alice",
+  "zh-hant": "愛麗絲",
+  "keep": true
+ },
+ {
+  "en": "Anji",
+  "zh-hant": "安吉",
+  "keep": true
+ },
+ {
+  "en": "Aspa",
+  "zh-hant": "阿斯帕",
+  "keep": true
+ },
+ {
+  "en": "Bahk-Shah",
+  "zh-hant": "巴克·沙",
+  "keep": true
+ },
+ {
+  "en": "Bantam",
+  "zh-hant": "班塔姆",
+  "keep": true
+ },
+ {
+  "en": "Bartholomew",
+  "zh-hant": "巴託洛繆",
+  "keep": true
+ },
+ {
+  "en": "Bass-Astha",
+  "zh-hant": "巴斯·阿斯莎",
+  "keep": true
+ },
+ {
+  "en": "Bela",
+  "zh-hant": "貝拉",
+  "keep": true
+ },
+ {
+  "en": "Bernie",
+  "zh-hant": "伯尼",
+  "keep": true
+ },
+ {
+  "en": "Bertraud",
+  "zh-hant": "伯特勞德",
+  "keep": true
+ },
+ {
+  "en": "Bevan",
+  "zh-hant": "貝文",
+  "keep": true
+ },
+ {
+  "en": "Brith",
+  "zh-hant": "布里斯",
+  "keep": true
+ },
+ {
+  "en": "Bronwen",
+  "zh-hant": "布朗文",
+  "keep": true
+ },
+ {
+  "en": "Bruce",
+  "zh-hant": "布魯斯",
+  "keep": true
+ },
+ {
+  "en": "Cabanero",
+  "zh-hant": "卡巴涅羅",
+  "keep": true
+ },
+ {
+  "en": "Captain Granby",
+  "zh-hant": "格蘭比隊長",
+  "keep": true
+ },
+ {
+  "en": "Captain Houghton",
+  "zh-hant": "霍頓隊長",
+  "keep": true
+ },
+ {
+  "en": "Captain Scarlet",
+  "zh-hant": "斯嘉麗隊長",
+  "keep": true
+ },
+ {
+  "en": "Carlos",
+  "zh-hant": "卡洛斯",
+  "keep": true
+ },
+ {
+  "en": "Cheeseball",
+  "zh-hant": "奶酪球",
+  "keep": true
+ },
+ {
+  "en": "Chevyn the Lizard",
+  "zh-hant": "蜥蜴謝文",
+  "keep": true
+ },
+ {
+  "en": "Chuck",
+  "zh-hant": "查克",
+  "keep": true
+ },
+ {
+  "en": "Cliff",
+  "zh-hant": "克利夫",
+  "keep": true
+ },
+ {
+  "en": "Commander Novak",
+  "zh-hant": "諾瓦克指揮官",
+  "keep": true
+ },
+ {
+  "en": "Cynthia",
+  "zh-hant": "辛西婭",
+  "keep": true
+ },
+ {
+  "en": "Demon",
+  "zh-hant": "惡魔",
+  "keep": false
+ },
+ {
+  "en": "Diane",
+  "zh-hant": "黛安",
+  "keep": true
+ },
+ {
+  "en": "Dilbert",
+  "zh-hant": "迪爾伯特",
+  "keep": true
+ },
+ {
+  "en": "Doc",
+  "zh-hant": "醫生",
+  "keep": false
+ },
+ {
+  "en": "Eath",
+  "zh-hant": "伊思",
+  "keep": true
+ },
+ {
+  "en": "Eleanor",
+  "zh-hant": "埃莉諾",
+  "keep": true
+ },
+ {
+  "en": "Erik Threescars",
+  "zh-hant": "埃裡克·三疤",
+  "keep": true
+ },
+ {
+  "en": "Ether",
+  "zh-hant": "伊瑟",
+  "keep": true
+ },
+ {
+  "en": "Eunice",
+  "zh-hant": "尤妮斯",
+  "keep": true
+ },
+ {
+  "en": "Eustace",
+  "zh-hant": "尤斯塔斯",
+  "keep": true
+ },
+ {
+  "en": "Evelyn",
+  "zh-hant": "伊芙琳",
+  "keep": true
+ },
+ {
+  "en": "Frank",
+  "zh-hant": "弗蘭克",
+  "keep": true
+ },
+ {
+  "en": "Giant",
+  "zh-hant": "巨人",
+  "keep": false
+ },
+ {
+  "en": "Glenda",
+  "zh-hant": "格倫達",
+  "keep": true
+ },
+ {
+  "en": "Glogroth Von Bloov",
+  "zh-hant": "格洛格羅斯",
+  "keep": true
+ },
+ {
+  "en": "Golizar",
+  "zh-hant": "戈利扎爾",
+  "keep": true
+ },
+ {
+  "en": "Good Witch Marian",
+  "zh-hant": "女巫瑪麗安",
+  "keep": true
+ },
+ {
+  "en": "Gooley",
+  "zh-hant": "古利",
+  "keep": true
+ },
+ {
+  "en": "Grimmet",
+  "zh-hant": "格里梅特",
+  "keep": true
+ },
+ {
+  "en": "Groovilla Dar Trog",
+  "zh-hant": "格魯維拉",
+  "keep": true
+ },
+ {
+  "en": "Gypsy",
+  "zh-hant": "吉普賽人",
+  "keep": false
+ },
+ {
+  "en": "Harry",
+  "zh-hant": "哈里",
+  "keep": true
+ },
+ {
+  "en": "Hestia",
+  "zh-hant": "赫斯提亞",
+  "keep": true
+ },
+ {
+  "en": "Imprisoned Human",
+  "zh-hant": "被囚禁的人類",
+  "keep": false
+ },
+ {
+  "en": "J.R.",
+  "zh-hant": "J.R.",
+  "keep": true
+ },
+ {
+  "en": "Janice",
+  "zh-hant": "賈尼斯",
+  "keep": true
+ },
+ {
+  "en": "Jason",
+  "zh-hant": "傑森",
+  "keep": true
+ },
+ {
+  "en": "Jeff",
+  "zh-hant": "傑夫",
+  "keep": true
+ },
+ {
+  "en": "Johnston",
+  "zh-hant": "約翰斯頓",
+  "keep": true
+ },
+ {
+  "en": "Jonnhalyn",
+  "zh-hant": "喬恩哈林",
+  "keep": true
+ },
+ {
+  "en": "Josh",
+  "zh-hant": "喬希",
+  "keep": true
+ },
+ {
+  "en": "Kathy",
+  "zh-hant": "凱西",
+  "keep": true
+ },
+ {
+  "en": "Kell",
+  "zh-hant": "凱爾",
+  "keep": true
+ },
+ {
+  "en": "Kneedler",
+  "zh-hant": "尼德勒",
+  "keep": true
+ },
+ {
+  "en": "Krantz",
+  "zh-hant": "克蘭茨",
+  "keep": true
+ },
+ {
+  "en": "Liaison Randall",
+  "zh-hant": "蘭德爾聯絡官",
+  "keep": true
+ },
+ {
+  "en": "Living Statue",
+  "zh-hant": "活雕像",
+  "keep": false
+ },
+ {
+  "en": "Malka",
+  "zh-hant": "馬爾卡",
+  "keep": true
+ },
+ {
+  "en": "Marco",
+  "zh-hant": "馬可",
+  "keep": true
+ },
+ {
+  "en": "Mark",
+  "zh-hant": "馬克",
+  "keep": true
+ },
+ {
+  "en": "Marlowe",
+  "zh-hant": "馬洛",
+  "keep": true
+ },
+ {
+  "en": "Mayor DeBry",
+  "zh-hant": "德布里鎮長",
+  "keep": true
+ },
+ {
+  "en": "Mayor Jonathan",
+  "zh-hant": "喬納森鎮長",
+  "keep": true
+ },
+ {
+  "en": "Mayor Maher",
+  "zh-hant": "馬赫鎮長",
+  "keep": true
+ },
+ {
+  "en": "Moe",
+  "zh-hant": "莫",
+  "keep": true
+ },
+ {
+  "en": "Molly",
+  "zh-hant": "莫莉",
+  "keep": true
+ },
+ {
+  "en": "Mona",
+  "zh-hant": "莫娜",
+  "keep": true
+ },
+ {
+  "en": "Nance",
+  "zh-hant": "南斯",
+  "keep": true
+ },
+ {
+  "en": "Nephil Prisoner",
+  "zh-hant": "奈菲爾囚犯",
+  "keep": false
+ },
+ {
+  "en": "Nixa",
+  "zh-hant": "妮克莎",
+  "keep": true
+ },
+ {
+  "en": "Prince Chevyn",
+  "zh-hant": "謝文王子",
+  "keep": true
+ },
+ {
+  "en": "Prisoner",
+  "zh-hant": "囚犯",
+  "keep": false
+ },
+ {
+  "en": "Ramirez",
+  "zh-hant": "拉米雷斯",
+  "keep": true
+ },
+ {
+  "en": "Ramone",
+  "zh-hant": "拉蒙",
+  "keep": true
+ },
+ {
+  "en": "Renee",
+  "zh-hant": "蕾妮",
+  "keep": true
+ },
+ {
+  "en": "Renn",
+  "zh-hant": "倫恩",
+  "keep": true
+ },
+ {
+  "en": "Reynold",
+  "zh-hant": "雷諾",
+  "keep": true
+ },
+ {
+  "en": "Rhiannon",
+  "zh-hant": "裡安農",
+  "keep": true
+ },
+ {
+  "en": "Rosemary",
+  "zh-hant": "羅斯瑪麗",
+  "keep": true
+ },
+ {
+  "en": "Royce",
+  "zh-hant": "羅伊斯",
+  "keep": true
+ },
+ {
+  "en": "Scott",
+  "zh-hant": "斯科特",
+  "keep": true
+ },
+ {
+  "en": "Sianonn",
+  "zh-hant": "西安農",
+  "keep": true
+ },
+ {
+  "en": "Slith Prisoner",
+  "zh-hant": "斯利斯囚犯",
+  "keep": false
+ },
+ {
+  "en": "Smart Lizard",
+  "zh-hant": "聰明蜥蜴",
+  "keep": false
+ },
+ {
+  "en": "Sss-Bahss",
+  "zh-hant": "斯斯·巴斯",
+  "keep": true
+ },
+ {
+  "en": "Sss-Hass",
+  "zh-hant": "斯斯·哈斯",
+  "keep": true
+ },
+ {
+  "en": "Sss-Kass",
+  "zh-hant": "斯斯·卡斯",
+  "keep": true
+ },
+ {
+  "en": "Sss-Schai",
+  "zh-hant": "斯斯·柴",
+  "keep": true
+ },
+ {
+  "en": "Sss-Tass",
+  "zh-hant": "斯斯·塔斯",
+  "keep": true
+ },
+ {
+  "en": "Sss-Voss",
+  "zh-hant": "斯斯·沃斯",
+  "keep": true
+ },
+ {
+  "en": "Sthah",
+  "zh-hant": "斯塔",
+  "keep": true
+ },
+ {
+  "en": "Sue",
+  "zh-hant": "休",
+  "keep": true
+ },
+ {
+  "en": "Sylow",
+  "zh-hant": "西洛",
+  "keep": true
+ },
+ {
+  "en": "Tara",
+  "zh-hant": "塔拉",
+  "keep": true
+ },
+ {
+  "en": "Terri",
+  "zh-hant": "特麗",
+  "keep": true
+ },
+ {
+  "en": "Tesik",
+  "zh-hant": "泰西克",
+  "keep": true
+ },
+ {
+  "en": "Twink",
+  "zh-hant": "特溫克",
+  "keep": true
+ },
+ {
+  "en": "Undead Wizard",
+  "zh-hant": "亡靈法師",
+  "keep": false
+ },
+ {
+  "en": "Vicky",
+  "zh-hant": "維姬",
+  "keep": true
+ },
+ {
+  "en": "Ward Allison",
+  "zh-hant": "艾莉森衛長",
+  "keep": true
+ },
+ {
+  "en": "Ward Renee",
+  "zh-hant": "蕾妮衛長",
+  "keep": true
+ },
+ {
+  "en": "Ward Sylow",
+  "zh-hant": "西洛衛長",
+  "keep": true
+ },
+ {
+  "en": "Ward Tesik",
+  "zh-hant": "泰西克衛長",
+  "keep": true
+ },
+ {
+  "en": "Wendy",
+  "zh-hant": "溫迪",
+  "keep": true
+ },
+ {
+  "en": "William",
+  "zh-hant": "威廉",
+  "keep": true
+ },
+ {
+  "en": "Windell",
+  "zh-hant": "溫德爾",
+  "keep": true
+ },
+ {
+  "en": "Witch",
+  "zh-hant": "女巫",
+  "keep": false
+ },
+ {
+  "en": "X",
+  "zh-hant": "X",
+  "keep": false
+ },
+ {
+  "en": "Yong-Mi",
+  "zh-hant": "永美",
+  "keep": true
+ },
+ {
+  "en": "Zagat",
+  "zh-hant": "扎加特",
+  "keep": true
+ },
+ {
+  "en": "Zanthia",
+  "zh-hant": "贊西婭",
+  "keep": true
+ },
+ {
+  "en": "Zed",
+  "zh-hant": "澤德",
+  "keep": true
+ },
+ {
+  "en": "Zeld",
+  "zh-hant": "澤爾德",
+  "keep": true
+ },
+ {
+  "en": "A Tuft of Graymold.",
+  "zh-hant": "一簇灰黴",
+  "keep": true
+ },
+ {
+  "en": "Abyss Delivery.",
+  "zh-hant": "深淵遞送",
+  "keep": true
+ },
+ {
+  "en": "Aid To Kyass",
+  "zh-hant": "援助凱亞斯",
+  "keep": true
+ },
+ {
+  "en": "Alequest.",
+  "zh-hant": "尋找麥酒",
+  "keep": true
+ },
+ {
+  "en": "Alexi's Message",
+  "zh-hant": "亞歷克西的口信",
+  "keep": true
+ },
+ {
+  "en": "Anti-Poison Brew.",
+  "zh-hant": "解毒藥劑",
+  "keep": true
+ },
+ {
+  "en": "Aranea Fangs.",
+  "zh-hant": "阿拉尼亞尖牙",
+  "keep": true
+ },
+ {
+  "en": "Bandit Irritation.",
+  "zh-hant": "惱人的強盜",
+  "keep": true
+ },
+ {
+  "en": "Bandit Keep.",
+  "zh-hant": "強盜要塞",
+  "keep": true
+ },
+ {
+  "en": "Bandit Raiders.",
+  "zh-hant": "強盜劫掠者",
+  "keep": true
+ },
+ {
+  "en": "Banish Adze-Haakai.",
+  "zh-hant": "放逐阿茲哈凱",
+  "keep": true
+ },
+ {
+  "en": "Bargha's Library.",
+  "zh-hant": "巴爾加的圖書館",
+  "keep": true
+ },
+ {
+  "en": "Barghan Diplomacy.",
+  "zh-hant": "巴爾加外交",
+  "keep": true
+ },
+ {
+  "en": "Bars & Hammers.",
+  "zh-hant": "鐵條與錘子",
+  "keep": true
+ },
+ {
+  "en": "Basilisk Hunt.",
+  "zh-hant": "獵殺蛇怪",
+  "keep": true
+ },
+ {
+  "en": "Bat Cave Assassin.",
+  "zh-hant": "蝙蝠洞刺客",
+  "keep": true
+ },
+ {
+  "en": "Bat Swarms.",
+  "zh-hant": "蝙蝠群",
+  "keep": true
+ },
+ {
+  "en": "Black Drake Fang.",
+  "zh-hant": "黑亞龍尖牙",
+  "keep": true
+ },
+ {
+  "en": "Bounty - Lord Chuckles.",
+  "zh-hant": "懸賞：查克爾斯領主",
+  "keep": true
+ },
+ {
+  "en": "Bounty - Rat Nest.",
+  "zh-hant": "懸賞：鼠巢",
+  "keep": true
+ },
+ {
+  "en": "Bounty - Sewer Presence.",
+  "zh-hant": "懸賞：下水道的異物",
+  "keep": true
+ },
+ {
+  "en": "Bounty - Sewer Slimes.",
+  "zh-hant": "懸賞：下水道史萊姆",
+  "keep": true
+ },
+ {
+  "en": "Brigand Extortion.",
+  "zh-hant": "強盜勒索",
+  "keep": true
+ },
+ {
+  "en": "Brigands on the Road.",
+  "zh-hant": "路上的強盜",
+  "keep": true
+ },
+ {
+  "en": "Chevyn's Ring.",
+  "zh-hant": "謝文的戒指",
+  "keep": true
+ },
+ {
+  "en": "Chief of the Giants.",
+  "zh-hant": "巨人首領",
+  "keep": true
+ },
+ {
+  "en": "Crone's Herbs.",
+  "zh-hant": "老嫗的草藥",
+  "keep": true
+ },
+ {
+  "en": "Cure Hathwisa.",
+  "zh-hant": "治癒哈思維薩",
+  "keep": true
+ },
+ {
+  "en": "Delivery - Formello.",
+  "zh-hant": "遞送：福爾梅洛",
+  "keep": true
+ },
+ {
+  "en": "Delivery - Fort Draco.",
+  "zh-hant": "遞送：德拉科堡",
+  "keep": true
+ },
+ {
+  "en": "Delivery - Motrax.",
+  "zh-hant": "遞送：莫特拉克斯",
+  "keep": true
+ },
+ {
+  "en": "Destroy Grah-Hoth!",
+  "zh-hant": "摧毀格拉霍斯！",
+  "keep": true
+ },
+ {
+  "en": "Dranlon's Vengeance.",
+  "zh-hant": "德蘭隆的復仇",
+  "keep": true
+ },
+ {
+  "en": "Drath's Spellbook.",
+  "zh-hant": "德拉斯的法術書",
+  "keep": true
+ },
+ {
+  "en": "Drath's Tome.",
+  "zh-hant": "德拉斯的典籍",
+  "keep": true
+ },
+ {
+  "en": "Drive Kyass Away.",
+  "zh-hant": "驅逐凱亞斯",
+  "keep": true
+ },
+ {
+  "en": "Erika the Archmage.",
+  "zh-hant": "大法師埃麗卡",
+  "keep": true
+ },
+ {
+  "en": "Erika's Tower.",
+  "zh-hant": "埃麗卡的高塔",
+  "keep": true
+ },
+ {
+  "en": "Escape the Arrival Caves.",
+  "zh-hant": "逃離抵達洞穴",
+  "keep": true
+ },
+ {
+  "en": "Escape the Underworld!",
+  "zh-hant": "逃離地下世界！",
+  "keep": true
+ },
+ {
+  "en": "Ethridge's Ghosts.",
+  "zh-hant": "埃思裡奇的鬼魂",
+  "keep": true
+ },
+ {
+  "en": "Evict Cenac.",
+  "zh-hant": "驅逐塞納克",
+  "keep": true
+ },
+ {
+  "en": "Find Anastasia.",
+  "zh-hant": "尋找阿納斯塔西婭",
+  "keep": true
+ },
+ {
+  "en": "Find Solberg.",
+  "zh-hant": "尋找索爾伯格",
+  "keep": true
+ },
+ {
+  "en": "Find the Exit.",
+  "zh-hant": "尋找出口",
+  "keep": true
+ },
+ {
+  "en": "Formello's Mayor.",
+  "zh-hant": "福爾梅洛的鎮長",
+  "keep": true
+ },
+ {
+  "en": "Fort Draco Wine.",
+  "zh-hant": "德拉科堡的葡萄酒",
+  "keep": true
+ },
+ {
+  "en": "Fort Saffron Bandits.",
+  "zh-hant": "藏紅花堡的強盜",
+  "keep": true
+ },
+ {
+  "en": "Graymold Recipe.",
+  "zh-hant": "灰黴配方",
+  "keep": true
+ },
+ {
+  "en": "Herbs For Ether.",
+  "zh-hant": "給伊瑟的草藥",
+  "keep": true
+ },
+ {
+  "en": "Hot Springs?",
+  "zh-hant": "溫泉？",
+  "keep": true
+ },
+ {
+  "en": "Hunting Darklings.",
+  "zh-hant": "獵殺暗裔",
+  "keep": true
+ },
+ {
+  "en": "Intentions Of Kyass.",
+  "zh-hant": "凱亞斯的意圖",
+  "keep": true
+ },
+ {
+  "en": "Invading Giant.",
+  "zh-hant": "入侵的巨人",
+  "keep": true
+ },
+ {
+  "en": "Invading Ogre.",
+  "zh-hant": "入侵的食人魔",
+  "keep": true
+ },
+ {
+  "en": "Investigate Bandits.",
+  "zh-hant": "調查強盜",
+  "keep": true
+ },
+ {
+  "en": "Investigate Fort Remote.",
+  "zh-hant": "調查偏遠堡",
+  "keep": true
+ },
+ {
+  "en": "Iron Bars.",
+  "zh-hant": "鐵條",
+  "keep": true
+ },
+ {
+  "en": "Kelner's Note.",
+  "zh-hant": "凱爾納的便條",
+  "keep": true
+ },
+ {
+  "en": "Khoth's Scroll.",
+  "zh-hant": "科特的卷軸",
+  "keep": true
+ },
+ {
+  "en": "Lost Bahssikava.",
+  "zh-hant": "失落的巴西卡瓦",
+  "keep": true
+ },
+ {
+  "en": "Lost Shipment.",
+  "zh-hant": "丟失的貨物",
+  "keep": true
+ },
+ {
+  "en": "Meet Silvar's Mayor.",
+  "zh-hant": "會見西爾瓦的鎮長",
+  "keep": true
+ },
+ {
+  "en": "Message - Bargha",
+  "zh-hant": "口信：巴爾加",
+  "keep": true
+ },
+ {
+  "en": "Message - Cormac.",
+  "zh-hant": "口信：科馬克",
+  "keep": true
+ },
+ {
+  "en": "Message - Fort Dranlon.",
+  "zh-hant": "口信：德蘭隆堡",
+  "keep": true
+ },
+ {
+  "en": "Message - Fort Duvno.",
+  "zh-hant": "口信：杜夫諾堡",
+  "keep": true
+ },
+ {
+  "en": "Message - Shaynee.",
+  "zh-hant": "口信：謝妮",
+  "keep": true
+ },
+ {
+  "en": "Message For Elizabeth.",
+  "zh-hant": "給伊麗莎白的口信",
+  "keep": true
+ },
+ {
+  "en": "Misplaced Knowledge.",
+  "zh-hant": "遺失的知識",
+  "keep": true
+ },
+ {
+  "en": "Murdering Mentta.",
+  "zh-hant": "謀殺門塔",
+  "keep": true
+ },
+ {
+  "en": "Mushroom Meal.",
+  "zh-hant": "蘑菇餐",
+  "keep": true
+ },
+ {
+  "en": "Nepharim Prisoners.",
+  "zh-hant": "奈法林囚犯",
+  "keep": true
+ },
+ {
+  "en": "Nephilim Encampment.",
+  "zh-hant": "奈菲林營地",
+  "keep": true
+ },
+ {
+  "en": "Nephilim Raiders.",
+  "zh-hant": "奈菲林劫掠者",
+  "keep": true
+ },
+ {
+  "en": "Passing Sulfras's Tower.",
+  "zh-hant": "經過蘇弗拉斯之塔",
+  "keep": true
+ },
+ {
+  "en": "Picks & Shovels.",
+  "zh-hant": "鎬與鏟",
+  "keep": true
+ },
+ {
+  "en": "Pyrog's Knowledge.",
+  "zh-hant": "派羅格的知識",
+  "keep": true
+ },
+ {
+  "en": "Pyrog's Papers.",
+  "zh-hant": "派羅格的文件",
+  "keep": true
+ },
+ {
+  "en": "Recruitment: Abyss Mage.",
+  "zh-hant": "招募：深淵法師",
+  "keep": true
+ },
+ {
+  "en": "Recruitment: Patrick's Tower.",
+  "zh-hant": "招募：帕特里克之塔",
+  "keep": true
+ },
+ {
+  "en": "Release Grah-Hoth.",
+  "zh-hant": "釋放格拉霍斯",
+  "keep": true
+ },
+ {
+  "en": "Repair Demonslayer.",
+  "zh-hant": "修復屠魔者",
+  "keep": true
+ },
+ {
+  "en": "Rescue a Spider.",
+  "zh-hant": "營救蜘蛛",
+  "keep": true
+ },
+ {
+  "en": "Savage Gardening.",
+  "zh-hant": "野蠻園藝",
+  "keep": true
+ },
+ {
+  "en": "Scout the Sliths.",
+  "zh-hant": "偵察斯利斯人",
+  "keep": true
+ },
+ {
+  "en": "Silvar Sewer Worms!",
+  "zh-hant": "西爾瓦下水道蠕蟲！",
+  "keep": true
+ },
+ {
+  "en": "Slay Sss-Thsss.",
+  "zh-hant": "討伐斯斯·特斯斯",
+  "keep": true
+ },
+ {
+  "en": "Slay the Emperor.",
+  "zh-hant": "刺殺皇帝",
+  "keep": true
+ },
+ {
+  "en": "Slith Assassin!",
+  "zh-hant": "斯利斯刺客！",
+  "keep": true
+ },
+ {
+  "en": "Slith Fort Intel.",
+  "zh-hant": "斯利斯要塞情報",
+  "keep": true
+ },
+ {
+  "en": "Slith Fortress Key.",
+  "zh-hant": "斯利斯要塞鑰匙",
+  "keep": true
+ },
+ {
+  "en": "Slithzerikai Arcana.",
+  "zh-hant": "斯利澤裡凱人奧秘",
+  "keep": true
+ },
+ {
+  "en": "Solberg's Message",
+  "zh-hant": "索爾伯格的口信",
+  "keep": true
+ },
+ {
+  "en": "Sugar.",
+  "zh-hant": "糖",
+  "keep": true
+ },
+ {
+  "en": "Thantria's Note.",
+  "zh-hant": "桑特里亞的便條",
+  "keep": true
+ },
+ {
+  "en": "The Castle.",
+  "zh-hant": "城堡",
+  "keep": true
+ },
+ {
+  "en": "The Crystal Cavern.",
+  "zh-hant": "水晶洞窟",
+  "keep": true
+ },
+ {
+  "en": "The Deadly Crypt.",
+  "zh-hant": "致命地穴",
+  "keep": true
+ },
+ {
+  "en": "The Empire Orb.",
+  "zh-hant": "帝國法球",
+  "keep": true
+ },
+ {
+  "en": "The Exit Password.",
+  "zh-hant": "出口口令",
+  "keep": true
+ },
+ {
+  "en": "The Fiery Pack.",
+  "zh-hant": "烈焰揹包",
+  "keep": true
+ },
+ {
+  "en": "The Five Brooches.",
+  "zh-hant": "五枚胸針",
+  "keep": true
+ },
+ {
+  "en": "The Gap Drake.",
+  "zh-hant": "峽口亞龍",
+  "keep": true
+ },
+ {
+  "en": "The Graymold Patch.",
+  "zh-hant": "灰黴地",
+  "keep": true
+ },
+ {
+  "en": "The Largest Anvil.",
+  "zh-hant": "最大的鐵砧",
+  "keep": true
+ },
+ {
+  "en": "The Nephilim Problem.",
+  "zh-hant": "奈菲林問題",
+  "keep": true
+ },
+ {
+  "en": "The Ogre Mage.",
+  "zh-hant": "食人魔法師",
+  "keep": true
+ },
+ {
+  "en": "The Onyx Scepter.",
+  "zh-hant": "縞瑪瑙權杖",
+  "keep": true
+ },
+ {
+  "en": "The Orb of Thralni.",
+  "zh-hant": "斯拉爾尼法球",
+  "keep": true
+ },
+ {
+  "en": "The Royal Seal.",
+  "zh-hant": "王室印章",
+  "keep": true
+ },
+ {
+  "en": "The Scimitar.",
+  "zh-hant": "彎刀",
+  "keep": true
+ },
+ {
+  "en": "The Serpent Ring.",
+  "zh-hant": "巨蛇戒指",
+  "keep": true
+ },
+ {
+  "en": "The Silver Circlet.",
+  "zh-hant": "銀頭環",
+  "keep": true
+ },
+ {
+  "en": "The Slith Menace.",
+  "zh-hant": "斯利斯之患",
+  "keep": true
+ },
+ {
+  "en": "The Stolen Necklace.",
+  "zh-hant": "被盜的項鍊",
+  "keep": true
+ },
+ {
+  "en": "The Tower Ritual.",
+  "zh-hant": "塔中儀式",
+  "keep": true
+ },
+ {
+  "en": "The Undead Curse.",
+  "zh-hant": "亡靈詛咒",
+  "keep": true
+ },
+ {
+  "en": "The Valorim Bestiary.",
+  "zh-hant": "瓦洛裡姆圖鑑",
+  "keep": true
+ },
+ {
+  "en": "The Walking Dead.",
+  "zh-hant": "行屍",
+  "keep": true
+ },
+ {
+  "en": "The Wisdom of Khoth.",
+  "zh-hant": "科特的智慧",
+  "keep": true
+ },
+ {
+  "en": "The Wisdom of Motrax.",
+  "zh-hant": "莫特拉克斯的智慧",
+  "keep": true
+ },
+ {
+  "en": "Tongs & Pincers.",
+  "zh-hant": "鉗子與夾鉗",
+  "keep": true
+ },
+ {
+  "en": "Visit Aydin.",
+  "zh-hant": "拜訪艾登",
+  "keep": true
+ },
+ {
+  "en": "Works of Magery.",
+  "zh-hant": "法術著作",
+  "keep": true
+ },
+ {
+  "en": "Yet Another Demon.",
+  "zh-hant": "又一個惡魔",
+  "keep": true
+ },
+ {
+  "en": "'X' Industries",
+  "zh-hant": "「X」實業",
+  "keep": true
+ },
+ {
+  "en": "Ambrin the Mage",
+  "zh-hant": "法師安布林",
+  "keep": true
+ },
+ {
+  "en": "Anastasia's Armor",
+  "zh-hant": "阿納斯塔西婭的盔甲",
+  "keep": true
+ },
+ {
+  "en": "Archery Training",
+  "zh-hant": "箭術訓練",
+  "keep": true
+ },
+ {
+  "en": "Bernie's Brews",
+  "zh-hant": "伯尼的藥劑",
+  "keep": true
+ },
+ {
+  "en": "Bernie's Papers",
+  "zh-hant": "伯尼的文件",
+  "keep": true
+ },
+ {
+  "en": "Boutell's Smithy",
+  "zh-hant": "布泰爾鐵匠鋪",
+  "keep": true
+ },
+ {
+  "en": "Brantford's Stuff",
+  "zh-hant": "布蘭特福德雜貨",
+  "keep": true
+ },
+ {
+  "en": "Bruce the Fletcher",
+  "zh-hant": "製箭匠布魯斯",
+  "keep": true
+ },
+ {
+  "en": "Carlos's Munchies",
+  "zh-hant": "卡洛斯小吃",
+  "keep": true
+ },
+ {
+  "en": "Carol's Bakery",
+  "zh-hant": "卡羅爾麵包房",
+  "keep": true
+ },
+ {
+  "en": "Carol's Healing",
+  "zh-hant": "卡羅爾醫館",
+  "keep": true
+ },
+ {
+  "en": "Cliff the Smith",
+  "zh-hant": "鐵匠克利夫",
+  "keep": true
+ }
+]
