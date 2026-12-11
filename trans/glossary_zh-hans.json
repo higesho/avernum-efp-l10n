@@ -1,0 +1,13381 @@
+[
+{
+"en": "Avernum",
+"zh-hans": "阿弗纳姆",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Empire",
+"zh-hans": "帝国",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Abyss",
+"zh-hans": "深渊",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Grah",
+"zh-hans": "格拉",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Castle",
+"zh-hans": "城堡",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Great Cave",
+"zh-hans": "大洞穴",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Kyass",
+"zh-hans": "凯亚斯",
+"keep": true,
+"cat": "creature/creature/person/person",
+"max_bytes": 19
+},
+{
+"en": "Tower of Magi",
+"zh-hans": "法师之塔",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Formello",
+"zh-hans": "福尔梅洛",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sss",
+"zh-hans": "斯斯",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Avernites",
+"zh-hans": "阿弗纳姆人",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Erika",
+"zh-hans": "埃丽卡",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Scimitar",
+"zh-hans": "弯刀",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Avernite",
+"zh-hans": "阿弗纳姆人",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Freehold",
+"zh-hans": "自由领",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Motrax",
+"zh-hans": "莫特拉克斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Emperor Hawthorne",
+"zh-hans": "霍索恩皇帝",
+"keep": true,
+"cat": "creature/creature/person",
+"max_bytes": 19
+},
+{
+"en": "Spider",
+"zh-hans": "蜘蛛",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hawthorne",
+"zh-hans": "霍索恩",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Bargha",
+"zh-hans": "巴尔加",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Dharmon",
+"zh-hans": "达蒙",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Silvar",
+"zh-hans": "西尔瓦",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "First Expedition",
+"zh-hans": "第一远征队",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Khoth",
+"zh-hans": "科特",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Cotra",
+"zh-hans": "科特拉",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Door",
+"zh-hans": "门",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Pyrog",
+"zh-hans": "派罗格",
+"keep": true,
+"cat": "creature/person/person",
+"max_bytes": 19
+},
+{
+"en": "Spire",
+"zh-hans": "尖塔",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Demonslayer",
+"zh-hans": "屠魔者",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fort Draco",
+"zh-hans": "德拉科堡",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Drath",
+"zh-hans": "德拉斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fort Avernum",
+"zh-hans": "阿弗纳姆堡",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Almaria",
+"zh-hans": "阿尔马里亚",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Patrick",
+"zh-hans": "帕特里克",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "King Micah",
+"zh-hans": "米卡国王",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Spell",
+"zh-hans": "法术",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Haakai",
+"zh-hans": "哈凯",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Sulfras",
+"zh-hans": "苏弗拉斯",
+"keep": true,
+"cat": "creature/person/person",
+"max_bytes": 19
+},
+{
+"en": "Fort Duvno",
+"zh-hans": "杜夫诺堡",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Fort Remote",
+"zh-hans": "偏远堡",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Micah",
+"zh-hans": "米卡",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Eastern Gallery",
+"zh-hans": "东部长廊",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Fort Dranlon",
+"zh-hans": "德兰隆堡",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Solberg",
+"zh-hans": "索尔伯格",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fort Emerald",
+"zh-hans": "翡翠堡",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ghost",
+"zh-hans": "鬼魂",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lagran",
+"zh-hans": "拉格兰",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Meena",
+"zh-hans": "米娜",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Triad",
+"zh-hans": "三人议会",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Emperor",
+"zh-hans": "皇帝",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mertis",
+"zh-hans": "梅尔蒂斯",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Patrick's Tower",
+"zh-hans": "帕特里克之塔",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Aydin",
+"zh-hans": "艾登",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Blosk",
+"zh-hans": "布洛斯克",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Gnass",
+"zh-hans": "格纳斯",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ward",
+"zh-hans": "卫长",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Adze",
+"zh-hans": "阿兹",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Athron",
+"zh-hans": "阿斯龙",
+"keep": true,
+"cat": "creature/person/person",
+"max_bytes": 19
+},
+{
+"en": "Cloak",
+"zh-hans": "斗篷",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dexter",
+"zh-hans": "德克斯特",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Akhronath",
+"zh-hans": "阿克罗纳斯",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Bill",
+"zh-hans": "比尔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Rone",
+"zh-hans": "罗恩",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Split",
+"zh-hans": "裂",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Statue",
+"zh-hans": "雕像",
+"keep": false,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Tool Use",
+"zh-hans": "工具使用",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Box",
+"zh-hans": "箱子",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Linda",
+"zh-hans": "琳达",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Tower",
+"zh-hans": "塔",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ur-Basilisk",
+"zh-hans": "始祖蛇怪",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Valorim Bestiary",
+"zh-hans": "瓦洛里姆图鉴",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Zemera",
+"zh-hans": "泽梅拉",
+"keep": true,
+"cat": "creature/creature/person",
+"max_bytes": 19
+},
+{
+"en": "Claudette",
+"zh-hans": "克劳黛特",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Crown Token",
+"zh-hans": "王冠信物",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Garzahd",
+"zh-hans": "加尔扎德",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Houghton",
+"zh-hans": "霍顿",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Key",
+"zh-hans": "钥匙",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Leith",
+"zh-hans": "利思",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Lethem",
+"zh-hans": "莱瑟姆",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Mentta",
+"zh-hans": "门塔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Thantria",
+"zh-hans": "桑特里亚",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Anastasia",
+"zh-hans": "阿纳斯塔西娅",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Andrew",
+"zh-hans": "安德鲁",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Archmage Erika",
+"zh-hans": "大法师埃丽卡",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Curing",
+"zh-hans": "治愈术",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Fort Spire",
+"zh-hans": "尖塔堡",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Royal Seal",
+"zh-hans": "王室印章",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Spider Hatchling",
+"zh-hans": "蜘蛛幼崽",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Spider Lord",
+"zh-hans": "蜘蛛领主",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Chance",
+"zh-hans": "机缘",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Chevyn",
+"zh-hans": "谢文",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Chuckles",
+"zh-hans": "查克尔斯",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Clan",
+"zh-hans": "氏族",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Council",
+"zh-hans": "议会",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Dispel Barrier",
+"zh-hans": "驱散屏障",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Eduardo",
+"zh-hans": "爱德华多",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Elixir",
+"zh-hans": "灵药",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Hathwisa",
+"zh-hans": "哈思维萨",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Heal",
+"zh-hans": "治疗术",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Kai",
+"zh-hans": "凯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Lava Lizard",
+"zh-hans": "熔岩蜥蜴",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lost Bahssikava",
+"zh-hans": "失落的巴西卡瓦",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Orb of Thralni",
+"zh-hans": "斯拉尔尼法球",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Royal Seal of the Empire",
+"zh-hans": "帝国王室印章",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Slavering Imp",
+"zh-hans": "流涎小恶魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Tor",
+"zh-hans": "托尔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Walner",
+"zh-hans": "沃尔纳",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Arachnid Servitor",
+"zh-hans": "蛛形仆从",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Bahssikava",
+"zh-hans": "巴西卡瓦",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Bohman",
+"zh-hans": "博曼",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Captain Johnson",
+"zh-hans": "约翰逊队长",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Control",
+"zh-hans": "Ctrl",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Damage Dealt",
+"zh-hans": "造成伤害",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Damage Taken",
+"zh-hans": "承受伤害",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Drake",
+"zh-hans": "亚龙",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Efram",
+"zh-hans": "埃夫拉姆",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Eldin",
+"zh-hans": "埃尔丁",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Elizabeth",
+"zh-hans": "伊丽莎白",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Fort Saffron",
+"zh-hans": "藏红花堡",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Gilbert",
+"zh-hans": "吉尔伯特",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Legare",
+"zh-hans": "勒加雷",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Matthias",
+"zh-hans": "马蒂亚斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Merchant",
+"zh-hans": "商人",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Miles",
+"zh-hans": "迈尔斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Nephilim",
+"zh-hans": "奈菲林",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Paul",
+"zh-hans": "保罗",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Quickghast",
+"zh-hans": "疾行尸魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Skarragath",
+"zh-hans": "斯卡拉加斯",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Archmage Solberg",
+"zh-hans": "大法师索尔伯格",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Arena",
+"zh-hans": "竞技场",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Blessed Athame",
+"zh-hans": "祝福祭刀",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Blow",
+"zh-hans": "打击",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Boutell",
+"zh-hans": "布泰尔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Carol",
+"zh-hans": "卡罗尔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Cave Lore",
+"zh-hans": "洞穴学识",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Cenac",
+"zh-hans": "塞纳克",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cliff Imp",
+"zh-hans": "崖栖小恶魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Combat",
+"zh-hans": "战斗",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Draco",
+"zh-hans": "德拉科",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Endurance",
+"zh-hans": "耐力",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Freehold of Kyass",
+"zh-hans": "凯亚斯自由领",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Gremlin's Gold",
+"zh-hans": "小妖精的黄金",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Hero",
+"zh-hans": "英雄",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Hodgson",
+"zh-hans": "霍奇森",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Huge Basilisk",
+"zh-hans": "巨型蛇怪",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Intelligence",
+"zh-hans": "智力",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Items",
+"zh-hans": "物品",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Johnson",
+"zh-hans": "约翰逊",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Josie",
+"zh-hans": "乔西",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Kelner",
+"zh-hans": "凯尔纳",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Konig",
+"zh-hans": "柯尼格",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Lizard",
+"zh-hans": "蜥蜴",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Mage",
+"zh-hans": "法师",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Mairwen",
+"zh-hans": "迈尔文",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Mick",
+"zh-hans": "米克",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Minor Heal",
+"zh-hans": "次级治疗术",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Nyryssa",
+"zh-hans": "尼里莎",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Quick Spell",
+"zh-hans": "快捷法术",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Scab",
+"zh-hans": "斯卡布",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Scree Caves",
+"zh-hans": "碎石洞穴",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Settings",
+"zh-hans": "设置",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Shedding Mass",
+"zh-hans": "蜕皮肉团",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Slithzerikai",
+"zh-hans": "斯利泽里凯人",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Smite",
+"zh-hans": "惩击",
+"keep": true,
+"cat": "ability/item/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Spells",
+"zh-hans": "法术",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Spouting Slime",
+"zh-hans": "喷涌史莱姆",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Thairl",
+"zh-hans": "塞尔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Third Circle",
+"zh-hans": "第三环",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Thralni",
+"zh-hans": "斯拉尔尼",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Tyoarik",
+"zh-hans": "提奥里克",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Warrick",
+"zh-hans": "沃里克",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Arrival Caves",
+"zh-hans": "抵达洞穴",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ashworth",
+"zh-hans": "阿什沃思",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Barrier",
+"zh-hans": "屏障",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Bertrand",
+"zh-hans": "伯特兰",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Brooch",
+"zh-hans": "胸针",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Caius",
+"zh-hans": "凯厄斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Clive",
+"zh-hans": "克莱夫",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Curse",
+"zh-hans": "诅咒",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Dexterity",
+"zh-hans": "敏捷",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Droknarr",
+"zh-hans": "德罗克纳尔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Elspeth",
+"zh-hans": "埃尔斯佩思",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Empire Infiltrator",
+"zh-hans": "帝国渗透者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ethridge",
+"zh-hans": "埃思里奇",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Gad",
+"zh-hans": "加德",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Gap Drake",
+"zh-hans": "峡口亚龙",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Gary",
+"zh-hans": "加里",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Haakai Lord",
+"zh-hans": "哈凯领主",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Helena",
+"zh-hans": "海伦娜",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Hrethra",
+"zh-hans": "赫雷思拉",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Icy Rain",
+"zh-hans": "冰雨",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Jasmine",
+"zh-hans": "茉莉",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Julio",
+"zh-hans": "胡里奥",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Ko",
+"zh-hans": "科",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Mage Spells",
+"zh-hans": "法师法术",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Malville",
+"zh-hans": "马尔维尔",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Mandvi",
+"zh-hans": "曼德维",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mayor Evelyn",
+"zh-hans": "伊芙琳镇长",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mother Claudette",
+"zh-hans": "克劳黛特嬷嬷",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Nizzrek",
+"zh-hans": "尼兹雷克",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Phyllea",
+"zh-hans": "菲莉娅",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Priest",
+"zh-hans": "牧师",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Priest Spells",
+"zh-hans": "牧师祷言",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Prynne",
+"zh-hans": "普林",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Rogow",
+"zh-hans": "罗戈",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Rosie",
+"zh-hans": "罗西",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ruby Skeleton",
+"zh-hans": "红玉骷髅",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Shaynee",
+"zh-hans": "谢妮",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Spiral Pit",
+"zh-hans": "螺旋深坑",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Starcap",
+"zh-hans": "星帽",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Trained Basilisk",
+"zh-hans": "驯养蛇怪",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Vermeers",
+"zh-hans": "弗米尔",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Watchlizard",
+"zh-hans": "守望蜥蜴",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ach",
+"zh-hans": "阿赫",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Adam",
+"zh-hans": "亚当",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Aid",
+"zh-hans": "急救",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Aife",
+"zh-hans": "艾菲",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Aimee",
+"zh-hans": "艾米",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Alexi",
+"zh-hans": "亚历克西",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ambrin",
+"zh-hans": "安布林",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Aranea Watcher",
+"zh-hans": "阿拉尼亚哨兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Arcane",
+"zh-hans": "奥术",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Arcane Lore",
+"zh-hans": "奥术学识",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Asp",
+"zh-hans": "阿斯普",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Avernite Prisoner",
+"zh-hans": "囚犯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Belinda",
+"zh-hans": "贝琳达",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Bench ND",
+"zh-hans": "长凳 ND",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Benth",
+"zh-hans": "本斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Bestiary",
+"zh-hans": "怪物图鉴",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Bolt of Fire",
+"zh-hans": "火焰箭",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Brandon",
+"zh-hans": "布兰登",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Brantford",
+"zh-hans": "布兰特福德",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Calder",
+"zh-hans": "考尔德",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Character Editor",
+"zh-hans": "角色编辑器",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Chasm Drake",
+"zh-hans": "裂谷亚龙",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Church Of The All",
+"zh-hans": "全知至善教会",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Cleese",
+"zh-hans": "克利斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Cloak of Blades",
+"zh-hans": "刀刃斗篷",
+"keep": true,
+"cat": "ability/skill/spell/status",
+"max_bytes": 19
+},
+{
+"en": "Cloak of Bolts",
+"zh-hans": "魔弹斗篷",
+"keep": true,
+"cat": "ability/skill/spell/status",
+"max_bytes": 19
+},
+{
+"en": "Cloak of Curses",
+"zh-hans": "诅咒斗篷",
+"keep": true,
+"cat": "ability/skill/spell/status",
+"max_bytes": 19
+},
+{
+"en": "Cloak of the Arcane",
+"zh-hans": "奥术斗篷",
+"keep": true,
+"cat": "ability/skill/spell/status",
+"max_bytes": 19
+},
+{
+"en": "Commander Rosie",
+"zh-hans": "罗西指挥官",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Cortath",
+"zh-hans": "科尔萨斯",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Darklake Pub",
+"zh-hans": "暗湖酒馆",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Darklings",
+"zh-hans": "暗裔",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Daze",
+"zh-hans": "眩晕术",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Death Curse",
+"zh-hans": "死亡诅咒",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Demel",
+"zh-hans": "德梅尔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Draconic Sentinel",
+"zh-hans": "龙族哨兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Dread Curse",
+"zh-hans": "恐怖诅咒",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Dunbar",
+"zh-hans": "邓巴",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Ellen",
+"zh-hans": "埃伦",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Elmer",
+"zh-hans": "埃尔默",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Empire Dervish",
+"zh-hans": "帝国托钵僧",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Entwhistle",
+"zh-hans": "恩特惠斯尔",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Evysss",
+"zh-hans": "埃维斯斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fire",
+"zh-hans": "火焰",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Fireblast",
+"zh-hans": "烈焰冲击",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Focus",
+"zh-hans": "专注",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Frenzied Spider",
+"zh-hans": "狂暴蜘蛛",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Garthass",
+"zh-hans": "加萨斯",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Goodness",
+"zh-hans": "至善",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Grant",
+"zh-hans": "格兰特",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Healing Herbs",
+"zh-hans": "疗伤草药",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Hrror of the Fang",
+"zh-hans": "尖牙赫罗尔",
+"keep": true,
+"cat": "creature/person/shop",
+"max_bytes": 19
+},
+{
+"en": "Inventory",
+"zh-hans": "物品栏",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Jay",
+"zh-hans": "杰伊",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Jen",
+"zh-hans": "詹",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Jenny",
+"zh-hans": "詹妮",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Junk Bag",
+"zh-hans": "杂物袋",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ken",
+"zh-hans": "肯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Lamp",
+"zh-hans": "灯",
+"keep": false,
+"cat": "item/object",
+"max_bytes": 19
+},
+{
+"en": "Matt",
+"zh-hans": "马特",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Mayor Steele",
+"zh-hans": "斯蒂尔镇长",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Mertis Arms",
+"zh-hans": "梅尔蒂斯旅店",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Part",
+"zh-hans": "部分",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Path of the True Way",
+"zh-hans": "真道",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Portal Guard",
+"zh-hans": "传送门守卫",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Protection",
+"zh-hans": "防护术",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Punishment Golem",
+"zh-hans": "惩戒魔像",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Quicksave",
+"zh-hans": "快速存档",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Remote",
+"zh-hans": "偏远",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Return Life",
+"zh-hans": "复生术",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Rita",
+"zh-hans": "丽塔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Sabrina",
+"zh-hans": "萨布丽娜",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Shelves D",
+"zh-hans": "货架 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Silverio",
+"zh-hans": "西尔韦里奥",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Skatha",
+"zh-hans": "斯卡莎",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Smith",
+"zh-hans": "铁匠",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Speakers of Holy Chance",
+"zh-hans": "圣机缘宣讲者",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Spellbook",
+"zh-hans": "法术书",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Summon",
+"zh-hans": "召唤",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Throndell",
+"zh-hans": "索恩德尔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Tina",
+"zh-hans": "蒂娜",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Toddric",
+"zh-hans": "托德里克",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Vennel",
+"zh-hans": "文内尔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Wall Hanging D",
+"zh-hans": "挂毯 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Ward of Elements",
+"zh-hans": "元素结界",
+"keep": true,
+"cat": "ability/skill/spell/status",
+"max_bytes": 19
+},
+{
+"en": "Ward of Steel",
+"zh-hans": "钢铁结界",
+"keep": true,
+"cat": "ability/skill/spell/status",
+"max_bytes": 19
+},
+{
+"en": "Ward of Thoughts",
+"zh-hans": "思想结界",
+"keep": true,
+"cat": "ability/skill/spell/status",
+"max_bytes": 19
+},
+{
+"en": "Waterfall Warren",
+"zh-hans": "瀑布迷窟",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Wizard",
+"zh-hans": "巫师",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Zavlek",
+"zh-hans": "扎夫莱克",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Zed",
+"zh-hans": "泽德",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Zeld",
+"zh-hans": "泽尔德",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Acacia",
+"zh-hans": "阿卡西娅",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Acid",
+"zh-hans": "酸液",
+"keep": false,
+"cat": "status"
+},
+{
+"en": "Alice",
+"zh-hans": "爱丽丝",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Allison",
+"zh-hans": "艾莉森",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Almarian",
+"zh-hans": "阿尔马里亚",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Anji",
+"zh-hans": "安吉",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Arcane Blow",
+"zh-hans": "奥术重击",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Arcane Summon",
+"zh-hans": "奥术召唤",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Bantam",
+"zh-hans": "班塔姆",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Battle Discipline",
+"zh-hans": "战斗修炼",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Battle Frenzy",
+"zh-hans": "战斗狂热",
+"keep": true,
+"cat": "ability/discipline/status",
+"max_bytes": 19
+},
+{
+"en": "Bela",
+"zh-hans": "贝拉",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Bernie",
+"zh-hans": "伯尼",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Bevan",
+"zh-hans": "贝文",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Black Spire",
+"zh-hans": "黑尖塔",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Blades",
+"zh-hans": "刀刃",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Blessing",
+"zh-hans": "祝福",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Blink",
+"zh-hans": "闪现",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Bolts",
+"zh-hans": "魔弹",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Buttons",
+"zh-hans": "按钮",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Cabanero",
+"zh-hans": "卡巴涅罗",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Call Beast",
+"zh-hans": "召唤野兽",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Captain",
+"zh-hans": "队长",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Captain Houghton",
+"zh-hans": "霍顿队长",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Captain Scarlet",
+"zh-hans": "斯嘉丽队长",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Carlos",
+"zh-hans": "卡洛斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Casual",
+"zh-hans": "休闲",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Cheeseball",
+"zh-hans": "奶酪球",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Chuck",
+"zh-hans": "查克",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Cliff",
+"zh-hans": "克利夫",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Commander Novak",
+"zh-hans": "诺瓦克指挥官",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Consort of Tassik",
+"zh-hans": "塔西克的伴侣",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cormac",
+"zh-hans": "科马克",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Crimes",
+"zh-hans": "罪行",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Curses",
+"zh-hans": "诅咒",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Cynthia",
+"zh-hans": "辛西娅",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Diane",
+"zh-hans": "黛安",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Divine Fire",
+"zh-hans": "神圣之火",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Divine Host",
+"zh-hans": "神圣天军",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Divine Restoration",
+"zh-hans": "神圣复原",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Divine Retribution",
+"zh-hans": "神圣惩戒",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Doc",
+"zh-hans": "医生",
+"keep": false,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Domination",
+"zh-hans": "支配",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Dranlon",
+"zh-hans": "德兰隆",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Eath",
+"zh-hans": "伊思",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Eleanor",
+"zh-hans": "埃莉诺",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Elements",
+"zh-hans": "元素",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Emerald",
+"zh-hans": "翡翠",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Empire Torturer",
+"zh-hans": "帝国拷问官",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "End Combat",
+"zh-hans": "结束战斗",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Energetic Herbs",
+"zh-hans": "活力草药",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Epsilon",
+"zh-hans": "艾普西隆",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ether",
+"zh-hans": "伊瑟",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Eunice",
+"zh-hans": "尤妮斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Eustace",
+"zh-hans": "尤斯塔斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Evelyn",
+"zh-hans": "伊芙琳",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Evysss the Sage",
+"zh-hans": "贤者埃维斯斯",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Expedition Spirit",
+"zh-hans": "远征灵体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fang",
+"zh-hans": "尖牙",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Frank",
+"zh-hans": "弗兰克",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Freehold Defender",
+"zh-hans": "自由领卫士",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Game Menu",
+"zh-hans": "游戏菜单",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Giant",
+"zh-hans": "巨人",
+"keep": false,
+"cat": "person"
+},
+{
+"en": "Golizar",
+"zh-hans": "戈利扎尔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Gooley",
+"zh-hans": "古利",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Gypsy",
+"zh-hans": "吉普赛人",
+"keep": false,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Harry",
+"zh-hans": "哈里",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Haste",
+"zh-hans": "加速",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Healing",
+"zh-hans": "治疗",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Health",
+"zh-hans": "生命值",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Hellhound Shade",
+"zh-hans": "地狱犬暗影",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hestia",
+"zh-hans": "赫斯提亚",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Hinthek",
+"zh-hans": "欣特克",
+"keep": true,
+"cat": "creature/person/person",
+"max_bytes": 19
+},
+{
+"en": "Honeycomb",
+"zh-hans": "蜂巢",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Houghton of the Castle",
+"zh-hans": "城堡的霍顿",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Howl of Terror",
+"zh-hans": "恐怖嚎叫",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Indie",
+"zh-hans": "独立",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Inferno Wyrm",
+"zh-hans": "烈狱蠕龙",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Janice",
+"zh-hans": "贾尼斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Jason",
+"zh-hans": "杰森",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Jeff",
+"zh-hans": "杰夫",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Johnston",
+"zh-hans": "约翰斯顿",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Jonathan",
+"zh-hans": "乔纳森",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Jonnhalyn",
+"zh-hans": "乔恩哈林",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Journal",
+"zh-hans": "日志",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Keep of the Spire",
+"zh-hans": "尖塔主堡",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Kendrew",
+"zh-hans": "肯德鲁",
+"keep": true,
+"cat": "creature/person/shop",
+"max_bytes": 19
+},
+{
+"en": "Knowledge",
+"zh-hans": "知识",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Krantz",
+"zh-hans": "克兰茨",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Lever",
+"zh-hans": "拉杆",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Liaison Randall",
+"zh-hans": "兰德尔联络官",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Lightning Spray",
+"zh-hans": "闪电喷射",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Load Game",
+"zh-hans": "读取游戏",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Load Saved Game",
+"zh-hans": "读取存档",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Lore",
+"zh-hans": "学识",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Luck",
+"zh-hans": "幸运",
+"keep": false,
+"cat": "skill"
+},
+{
+"en": "Machinery S",
+"zh-hans": "机械装置 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Magery",
+"zh-hans": "法师才能",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Maher",
+"zh-hans": "马赫",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Map",
+"zh-hans": "地图",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Mark",
+"zh-hans": "马克",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Mass Curing",
+"zh-hans": "群体治愈术",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Mass Healing",
+"zh-hans": "群体治疗",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Mayor",
+"zh-hans": "镇长",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Mayor De",
+"zh-hans": "德布里镇长",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mayor Maher",
+"zh-hans": "马赫镇长",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Message",
+"zh-hans": "信息",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Minor Summon",
+"zh-hans": "次级召唤",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Moe",
+"zh-hans": "莫",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Mona",
+"zh-hans": "莫娜",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Nance",
+"zh-hans": "南斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Options",
+"zh-hans": "选项",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Pole Weapons",
+"zh-hans": "长柄武器",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Popping Slime",
+"zh-hans": "爆裂史莱姆",
+"keep": true,
+"cat": "creature/creature/person",
+"max_bytes": 19
+},
+{
+"en": "Prisoner",
+"zh-hans": "囚犯",
+"keep": false,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Ramirez",
+"zh-hans": "拉米雷斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Redmark",
+"zh-hans": "雷德马克",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Renn",
+"zh-hans": "伦恩",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Repair Demonslayer.",
+"zh-hans": "修复屠魔者",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Rhiannon",
+"zh-hans": "里安农",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Roiling Horror",
+"zh-hans": "翻涌恐魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rosemary",
+"zh-hans": "罗斯玛丽",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Royce",
+"zh-hans": "罗伊斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Save Game",
+"zh-hans": "保存游戏",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Scarlet",
+"zh-hans": "绯红",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Seal",
+"zh-hans": "印章",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Shade",
+"zh-hans": "暗影",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Shield",
+"zh-hans": "盾牌",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Sianonn",
+"zh-hans": "西安农",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Skills",
+"zh-hans": "技能",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Slow",
+"zh-hans": "减速",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Speed",
+"zh-hans": "速度",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Spray Acid",
+"zh-hans": "喷射酸液",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Steel",
+"zh-hans": "钢",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Strength",
+"zh-hans": "力量",
+"keep": false,
+"cat": "skill"
+},
+{
+"en": "Sue",
+"zh-hans": "苏",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Summon Aid",
+"zh-hans": "召唤援军",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Summon Shade",
+"zh-hans": "召唤暗影",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Switch",
+"zh-hans": "开关",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Tamus",
+"zh-hans": "塔穆斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Terrified Arrival",
+"zh-hans": "惊恐新来者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Thoughts",
+"zh-hans": "思想",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Threescars",
+"zh-hans": "三疤",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Trap",
+"zh-hans": "陷阱",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "True Path",
+"zh-hans": "真道",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Unshackle Mind",
+"zh-hans": "解放心智",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Use",
+"zh-hans": "使用",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Vicky",
+"zh-hans": "维姬",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "War Blessing",
+"zh-hans": "战争祝福",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Ward Allison",
+"zh-hans": "艾莉森卫长",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Water",
+"zh-hans": "水",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Wendy",
+"zh-hans": "温迪",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "William",
+"zh-hans": "威廉",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Windell",
+"zh-hans": "温德尔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Wisdom",
+"zh-hans": "智慧",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "World Map",
+"zh-hans": "世界地图",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Zanthia",
+"zh-hans": "赞西娅",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "'X' Industries",
+"zh-hans": "‘X’实业",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Ach-Schah",
+"zh-hans": "阿赫·沙",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Acolyte",
+"zh-hans": "侍僧",
+"keep": true,
+"cat": "achievement/creature",
+"max_bytes": 19
+},
+{
+"en": "Adept",
+"zh-hans": "精通者",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Adrenaline Rush",
+"zh-hans": "肾上腺素",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Ahss",
+"zh-hans": "阿斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Answering Stone",
+"zh-hans": "应答石",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Arcanist Perigin",
+"zh-hans": "奥术师佩里金",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Arcanist of the Third Circle",
+"zh-hans": "第三环奥术师",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Arch",
+"zh-hans": "大",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Armor Elixir",
+"zh-hans": "护甲灵药",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Aspa",
+"zh-hans": "阿斯帕",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Assassin",
+"zh-hans": "刺客",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Astha Apprentice",
+"zh-hans": "阿斯塔学徒",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Athame",
+"zh-hans": "祭刀",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Attacks",
+"zh-hans": "攻击",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Autosave",
+"zh-hans": "自动存档",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Avernum Council",
+"zh-hans": "阿弗纳姆议会",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Bahk-Shah",
+"zh-hans": "巴克·沙",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Bartholomew",
+"zh-hans": "巴托洛缪",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Bass-Astha",
+"zh-hans": "巴斯·阿斯莎",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Beast",
+"zh-hans": "野兽",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Blade Sweep",
+"zh-hans": "刀锋横扫",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Blademaster",
+"zh-hans": "剑刃大师",
+"keep": true,
+"cat": "creature/skill",
+"max_bytes": 19
+},
+{
+"en": "Bladeshield",
+"zh-hans": "刃盾",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Blinding Shot",
+"zh-hans": "致盲射击",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Blood Cultist",
+"zh-hans": "血腥邪教徒",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Bookshelves D",
+"zh-hans": "书架 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Boutell's Smithy",
+"zh-hans": "布泰尔铁匠铺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Bows",
+"zh-hans": "弓箭",
+"keep": false,
+"cat": "skill"
+},
+{
+"en": "Brissa",
+"zh-hans": "布里萨",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Brith",
+"zh-hans": "布里斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Broken Clay",
+"zh-hans": "碎黏土",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronwen",
+"zh-hans": "布朗文",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Bruce",
+"zh-hans": "布鲁斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Call Storm",
+"zh-hans": "召唤风暴",
+"keep": true,
+"cat": "skill/spell"
+},
+{
+"en": "Captain Granby",
+"zh-hans": "格兰比队长",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Case",
+"zh-hans": "箱匣",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Castle Cells",
+"zh-hans": "城堡牢房",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Chant",
+"zh-hans": "咏唱",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Chaotic Halberd",
+"zh-hans": "混沌长戟",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Character",
+"zh-hans": "角色",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Character Roster",
+"zh-hans": "角色名册",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Chevyn the Lizard",
+"zh-hans": "蜥蜴谢文",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Chieftain's Escort",
+"zh-hans": "酋长护卫",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cloaks on Wall D",
+"zh-hans": "墙上斗篷 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Command",
+"zh-hans": "Command",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Commander",
+"zh-hans": "指挥官",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Crown Prince",
+"zh-hans": "王储",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Crypt Demon",
+"zh-hans": "墓穴恶魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Curing Elixir",
+"zh-hans": "治愈灵药",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Curtain D",
+"zh-hans": "帘子 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Darkhaz",
+"zh-hans": "达克哈兹",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Darklingsss",
+"zh-hans": "暗裔",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "De",
+"zh-hans": "德",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Delete",
+"zh-hans": "删除",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Delivery",
+"zh-hans": "递送",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Demon",
+"zh-hans": "恶魔",
+"keep": false,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Dilbert",
+"zh-hans": "迪尔伯特",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Disciplines",
+"zh-hans": "修炼",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Doomguard",
+"zh-hans": "末日守卫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Drath's Spellbook.",
+"zh-hans": "德拉斯的法术书",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Duvno",
+"zh-hans": "杜夫诺",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Energy Elixir",
+"zh-hans": "能量灵药",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Erik Threescars",
+"zh-hans": "埃里克·三疤",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Erika Redmark",
+"zh-hans": "埃丽卡·雷德马克",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Erika the Archmage",
+"zh-hans": "大法师埃丽卡",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Escape",
+"zh-hans": "Esc",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Expedition Revenant",
+"zh-hans": "远征亡魂",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fallen Slith",
+"zh-hans": "堕落斯利斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fang Clan",
+"zh-hans": "尖牙氏族",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Fence D",
+"zh-hans": "栅栏 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "First Aid",
+"zh-hans": "急救",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Flaming Sword",
+"zh-hans": "烈焰剑",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Flawless Shot",
+"zh-hans": "完美射击",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Flying",
+"zh-hans": "飞行",
+"keep": true,
+"cat": "ability/status",
+"max_bytes": 19
+},
+{
+"en": "Focus Spirit",
+"zh-hans": "凝神",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Formellan Bilge-Rat",
+"zh-hans": "福尔梅洛臭鼠",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fortune",
+"zh-hans": "命运",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Freeholders",
+"zh-hans": "自由领居民",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Frenzied Apprentice",
+"zh-hans": "狂暴学徒",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Frenzied Drake",
+"zh-hans": "狂暴亚龙",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Frenzied Imp",
+"zh-hans": "狂暴小恶魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Frenzy",
+"zh-hans": "狂暴",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Frozen Blade",
+"zh-hans": "冰封之刃",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Game",
+"zh-hans": "游戏",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ghostly Blade",
+"zh-hans": "幽魂之刃",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Glenda",
+"zh-hans": "格伦达",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Glenda's Magic Shop",
+"zh-hans": "格伦达魔法店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Glogroth Von Bloov",
+"zh-hans": "格洛格罗斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Goblin Trashhauler",
+"zh-hans": "哥布林拾荒者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Gods",
+"zh-hans": "诸神",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Gold Necklace",
+"zh-hans": "金项链",
+"keep": true,
+"cat": "item/special item",
+"max_bytes": 25
+},
+{
+"en": "Good Witch Marian",
+"zh-hans": "女巫玛丽安",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Graymold",
+"zh-hans": "灰霉",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Graymold Salve",
+"zh-hans": "灰霉药膏",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Great Library",
+"zh-hans": "大图书馆",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Great Silence",
+"zh-hans": "大寂静",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Groovilla Dar Trog",
+"zh-hans": "格鲁维拉",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Guard",
+"zh-hans": "守卫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Guard Basilisk",
+"zh-hans": "守卫蛇怪",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Guardian of Skarragath",
+"zh-hans": "斯卡拉加斯守护者",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Hardiness",
+"zh-hans": "坚韧",
+"keep": false,
+"cat": "skill"
+},
+{
+"en": "Healing Elixir",
+"zh-hans": "治疗灵药",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "High Priest",
+"zh-hans": "高阶牧师",
+"keep": true,
+"cat": "achievement/creature",
+"max_bytes": 19
+},
+{
+"en": "Holy Gremlin",
+"zh-hans": "神圣小妖精",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hornby",
+"zh-hans": "霍恩比",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Host",
+"zh-hans": "宿主",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Imprisoned Human",
+"zh-hans": "被囚禁的人类",
+"keep": false,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Infernal Construct",
+"zh-hans": "炼狱构装体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Infernal Sentinel",
+"zh-hans": "炼狱哨兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Info",
+"zh-hans": "信息",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Inventory Window",
+"zh-hans": "物品栏窗口",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Iron Key",
+"zh-hans": "铁钥匙",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Ironward Bones",
+"zh-hans": "铁护骸骨",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ironwarded Guardian",
+"zh-hans": "铁护守护者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "J.R.",
+"zh-hans": "J.R.",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Jade Halberd",
+"zh-hans": "翡翠长戟",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Jake",
+"zh-hans": "杰克",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Job Board",
+"zh-hans": "委托板",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Josh",
+"zh-hans": "乔希",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Karzoth",
+"zh-hans": "卡尔佐斯",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Kathy",
+"zh-hans": "凯西",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Kell",
+"zh-hans": "凯尔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "King",
+"zh-hans": "国王",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Kitchen Staff",
+"zh-hans": "厨房帮工",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Kneedler",
+"zh-hans": "尼德勒",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Kyass's Freehold",
+"zh-hans": "凯亚斯自由领",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Lagran's Thug",
+"zh-hans": "拉格兰的恶棍",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Leg Sweep",
+"zh-hans": "扫腿",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Level",
+"zh-hans": "等级",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Levels",
+"zh-hans": "等级",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Life",
+"zh-hans": "生命",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Liked",
+"zh-hans": "受人喜爱",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Linda of the Triad",
+"zh-hans": "三人议会的琳达",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Living Statue",
+"zh-hans": "活雕像",
+"keep": false,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Loading",
+"zh-hans": "载入中",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Macintosh",
+"zh-hans": "Macintosh",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Mage Spell",
+"zh-hans": "法师法术",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Malka",
+"zh-hans": "马尔卡",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Marco",
+"zh-hans": "马可",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Marian",
+"zh-hans": "玛丽安",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Marlowe",
+"zh-hans": "马洛",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Master",
+"zh-hans": "大师",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Mastery",
+"zh-hans": "精通",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Mayor DeBry",
+"zh-hans": "德布里镇长",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Mayor Jonathan",
+"zh-hans": "乔纳森镇长",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Mayor Vicky",
+"zh-hans": "维姬镇长",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Meat on Hooks ND",
+"zh-hans": "挂钩肉块 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Melee",
+"zh-hans": "近战",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Micah of Avernum",
+"zh-hans": "阿弗纳姆的米卡",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mighty Blow",
+"zh-hans": "强力一击",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Mind",
+"zh-hans": "心智",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Mindtaker Golem",
+"zh-hans": "夺心魔像",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Molly",
+"zh-hans": "莫莉",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Narcotia Slime",
+"zh-hans": "麻醉史莱姆",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Nature Lore",
+"zh-hans": "自然学识",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Nephar",
+"zh-hans": "奈法尔",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephil Acolyte",
+"zh-hans": "奈菲尔侍僧",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Nephil Prisoner",
+"zh-hans": "奈菲尔囚犯",
+"keep": false,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Newbry",
+"zh-hans": "纽布里",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Nixa",
+"zh-hans": "妮克莎",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Normal",
+"zh-hans": "普通",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Northern Islands",
+"zh-hans": "北方群岛",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Northern Isles",
+"zh-hans": "北方群岛",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Note",
+"zh-hans": "便条",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Novak",
+"zh-hans": "诺瓦克",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Nullity Slime",
+"zh-hans": "虚无史莱姆",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ogre",
+"zh-hans": "食人魔",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Ogre Mage",
+"zh-hans": "食人魔法师",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Onyx Scepter",
+"zh-hans": "缟玛瑙权杖",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Oozing Sword",
+"zh-hans": "渗液之剑",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Painting ND",
+"zh-hans": "油画 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Papers",
+"zh-hans": "文件",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Party",
+"zh-hans": "队伍",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Patrick Padraig",
+"zh-hans": "帕特里克·帕德雷格",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Pitcher",
+"zh-hans": "大水罐",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Popular",
+"zh-hans": "受欢迎",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Pot",
+"zh-hans": "锅",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pots 2 D",
+"zh-hans": "罐子 2 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Preferences",
+"zh-hans": "偏好设置",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Priest Spell",
+"zh-hans": "牧师祷言",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Prince Chevyn",
+"zh-hans": "谢文王子",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Puruass",
+"zh-hans": "普鲁阿斯斯",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Pyrog's Papers.",
+"zh-hans": "派罗格的文件",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Quick Action",
+"zh-hans": "快速行动",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Raiders",
+"zh-hans": "袭击者",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Rain",
+"zh-hans": "雨",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ramone",
+"zh-hans": "拉蒙",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Rampaging Infernal",
+"zh-hans": "暴走炼狱魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Randall",
+"zh-hans": "兰德尔",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Razordisk",
+"zh-hans": "刃盘",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Recovery",
+"zh-hans": "恢复",
+"keep": false,
+"cat": "trait"
+},
+{
+"en": "Resistance",
+"zh-hans": "抗性",
+"keep": false,
+"cat": "skill"
+},
+{
+"en": "Restoration",
+"zh-hans": "复原",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Retribution",
+"zh-hans": "报应",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Reynold",
+"zh-hans": "雷诺",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Ring",
+"zh-hans": "戒指",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ritual of Safety",
+"zh-hans": "安全仪式",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Royal Token",
+"zh-hans": "王室信物",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sacks of Meal D",
+"zh-hans": "粮袋 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Saffron",
+"zh-hans": "藏红花",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sage",
+"zh-hans": "贤者",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Sathis",
+"zh-hans": "萨西斯",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Scott",
+"zh-hans": "斯科特",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Scourge",
+"zh-hans": "鞭笞者",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Scree Pits",
+"zh-hans": "碎石坑",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Scroll",
+"zh-hans": "卷轴",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Scroll Rack ND",
+"zh-hans": "卷轴架 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Second Circle Mage",
+"zh-hans": "第二环法师",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Serpent Ring",
+"zh-hans": "巨蛇戒指",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Shaman Dorva",
+"zh-hans": "萨满多尔瓦",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sharpshooter",
+"zh-hans": "神射手",
+"keep": true,
+"cat": "creature/skill",
+"max_bytes": 19
+},
+{
+"en": "Shelves Cloth DAlt",
+"zh-hans": "布料货架 DAlt",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Shelves Jars D",
+"zh-hans": "罐子货架 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Shelves Tools D",
+"zh-hans": "工具货架 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Shield Breaker",
+"zh-hans": "破盾",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Shot",
+"zh-hans": "射击",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Silence",
+"zh-hans": "寂静",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Silver Circlet",
+"zh-hans": "银头环",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Silverlocke",
+"zh-hans": "西尔弗洛克",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sixth Circle",
+"zh-hans": "第六环",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Skarragath Reaver",
+"zh-hans": "斯卡拉加斯徒",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Slith Prisoner",
+"zh-hans": "斯利斯囚犯",
+"keep": false,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Small Spiny Crawler",
+"zh-hans": "小带刺爬虫",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Smoldering Bat",
+"zh-hans": "阴燃蝙蝠",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Soldier",
+"zh-hans": "士兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sovereign of Avernum",
+"zh-hans": "阿弗纳姆君主",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Spellcraft",
+"zh-hans": "法术技艺",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Spire Fortress",
+"zh-hans": "尖塔要塞",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Spiritual Herbs",
+"zh-hans": "灵性草药",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Spoon",
+"zh-hans": "勺子",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Spray",
+"zh-hans": "喷洒",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Sss-Bahss",
+"zh-hans": "斯斯·巴斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Sss-Hass",
+"zh-hans": "斯斯·哈斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Sss-Kass",
+"zh-hans": "斯斯·卡斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Sss-Schai",
+"zh-hans": "斯斯·柴",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Sss-Tass",
+"zh-hans": "斯斯·塔斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Sss-Voss",
+"zh-hans": "斯斯·沃斯",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Stairs",
+"zh-hans": "楼梯",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Start New Game",
+"zh-hans": "开始新游戏",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Steele",
+"zh-hans": "斯蒂尔",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sthah",
+"zh-hans": "斯塔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Stone Post ND",
+"zh-hans": "石柱 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Stone Shelves D",
+"zh-hans": "石货架 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Storm",
+"zh-hans": "风暴",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Stunning Blow",
+"zh-hans": "眩晕重击",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Sweep",
+"zh-hans": "横扫",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Swordmage",
+"zh-hans": "剑法师",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Sylow",
+"zh-hans": "西洛",
+"keep": true,
+"cat": "person"
+},
+{
+"en": "Temple",
+"zh-hans": "神殿",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Temple of the Holy Sun",
+"zh-hans": "圣日神殿",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Terri",
+"zh-hans": "特丽",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Terror",
+"zh-hans": "恐惧",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Tesik",
+"zh-hans": "泰西克",
+"keep": true,
+"cat": "person"
+},
+{
+"en": "Testers",
+"zh-hans": "测试员",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Text Area",
+"zh-hans": "文字区",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "The Rocky Vintner",
+"zh-hans": "岩地酿酒人",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Thralni's Orb",
+"zh-hans": "斯拉尔尼法球",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Throndell's Spells",
+"zh-hans": "索恩德尔法术店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Thrown Missiles",
+"zh-hans": "投掷武器",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Thsss",
+"zh-hans": "特斯斯",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Tome",
+"zh-hans": "典籍",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Torch",
+"zh-hans": "火把",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Torment",
+"zh-hans": "折磨",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Tower of the Magi",
+"zh-hans": "法师之塔",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Townsman",
+"zh-hans": "镇民",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Townswoman",
+"zh-hans": "女镇民",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Trained Packlizard",
+"zh-hans": "驯养驮运蜥蜴",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Training",
+"zh-hans": "训练",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Traitorous Rogue",
+"zh-hans": "背叛盗贼",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Trowel",
+"zh-hans": "泥铲",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "True Way",
+"zh-hans": "真道",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Twink",
+"zh-hans": "特温克",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Underworld",
+"zh-hans": "地下世界",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Vahnatai",
+"zh-hans": "瓦纳泰",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Vahnatai Shaper",
+"zh-hans": "瓦纳泰塑形师",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Vahnatai Warrior",
+"zh-hans": "瓦纳泰战士",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Varan",
+"zh-hans": "瓦兰",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Walking Dead",
+"zh-hans": "行尸",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Wall Shelves D",
+"zh-hans": "壁架 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wand of Carrunos",
+"zh-hans": "卡鲁诺斯魔杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ward Renee",
+"zh-hans": "蕾妮卫长",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Ward Sylow",
+"zh-hans": "西洛卫长",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Ward Tesik",
+"zh-hans": "泰西克卫长",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Weapon Rack D",
+"zh-hans": "武器架 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Weapons",
+"zh-hans": "武器",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Webs ND",
+"zh-hans": "蛛网 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Well-Aimed Blow",
+"zh-hans": "精准一击",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Wheel",
+"zh-hans": "转轮",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Witch",
+"zh-hans": "女巫",
+"keep": false,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Wood Shelves D",
+"zh-hans": "木货架 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "X",
+"zh-hans": "X",
+"keep": false,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Yong-Mi",
+"zh-hans": "永美",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Young Warrior",
+"zh-hans": "年轻战士",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Zagat",
+"zh-hans": "扎加特",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Zemera's Guard",
+"zh-hans": "泽梅拉的守卫",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "A Tuft of Graymold.",
+"zh-hans": "一簇灰霉",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Abyss Delivery.",
+"zh-hans": "深渊递送",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Accessory Restored",
+"zh-hans": "配饰已修复",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Acid Damage Dealt",
+"zh-hans": "造成酸蚀伤害",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Acid Damage Taken",
+"zh-hans": "承受酸蚀伤害",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Acid Mist",
+"zh-hans": "酸雾",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Acid-Etched Legs",
+"zh-hans": "酸蚀腿甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Adze-Haakai",
+"zh-hans": "阿兹哈凯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Aid To Kyass",
+"zh-hans": "援助凯亚斯",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Alchemical Equipment",
+"zh-hans": "炼金器材",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ale",
+"zh-hans": "麦芽酒",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Alequest.",
+"zh-hans": "寻找麦酒",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Alexi's Message",
+"zh-hans": "亚历克西的口信",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Almarian Wine",
+"zh-hans": "阿尔马里亚酒",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Altered Giant",
+"zh-hans": "变异巨人",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Ambidextrous",
+"zh-hans": "左右开弓",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Ambrin the Mage",
+"zh-hans": "法师安布林",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Amphora",
+"zh-hans": "双耳瓶",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Anastasia's Armor",
+"zh-hans": "阿纳斯塔西娅盔甲铺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Answering Gauntlets",
+"zh-hans": "应答护手",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Anti-Poison Brew.",
+"zh-hans": "解毒药剂",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Anvil ND",
+"zh-hans": "铁砧 ND",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Apprentice",
+"zh-hans": "学徒",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Apprentice Belt",
+"zh-hans": "学徒腰带",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Aranea",
+"zh-hans": "阿拉尼亚",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Aranea Fang",
+"zh-hans": "阿拉尼亚尖牙",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Aranea Fangs.",
+"zh-hans": "阿拉尼亚尖牙",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Aranea Hivemaster",
+"zh-hans": "阿拉尼亚巢主",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Aranea Queen",
+"zh-hans": "阿拉尼亚女王",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Aranea Queen Fangs",
+"zh-hans": "阿拉尼亚女王尖牙",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Aranea Seer",
+"zh-hans": "阿拉尼亚先知",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Aranea Silk Tunic",
+"zh-hans": "阿拉尼亚丝衣",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Arcanist Lethem",
+"zh-hans": "奥术师莱瑟姆",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Arch-Mage",
+"zh-hans": "大法师",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Archer",
+"zh-hans": "弓箭手",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Archer Mage",
+"zh-hans": "弓箭手法师",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Archer's Band",
+"zh-hans": "弓箭手臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Archer's Cloak",
+"zh-hans": "弓箭手斗篷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Archery Training",
+"zh-hans": "箭术训练",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Armor D",
+"zh-hans": "盔甲 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Armor Ring",
+"zh-hans": "护甲戒指",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Art",
+"zh-hans": "艺术品",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Assassin's Blade",
+"zh-hans": "刺客之刃",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Assassin's Shield",
+"zh-hans": "刺客盾牌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Backstab",
+"zh-hans": "背刺",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Bag of Meal",
+"zh-hans": "一袋粗粉",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bag of Sugar",
+"zh-hans": "一袋糖",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bale of Hay",
+"zh-hans": "干草捆",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Bandages",
+"zh-hans": "绷带",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bandit",
+"zh-hans": "强盗",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Bandit Archer",
+"zh-hans": "强盗弓箭手",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Bandit Chief Alera",
+"zh-hans": "强盗阿勒拉",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Bandit Irritation.",
+"zh-hans": "恼人的强盗",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Bandit Keep.",
+"zh-hans": "强盗要塞",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Bandit Raiders.",
+"zh-hans": "强盗劫掠者",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Banish Adze-Haakai.",
+"zh-hans": "放逐阿兹哈凯",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Banshee",
+"zh-hans": "女妖",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Bar of Iron",
+"zh-hans": "铁条",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bargha's Library.",
+"zh-hans": "巴尔加的图书馆",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Barghan Diplomacy.",
+"zh-hans": "巴尔加外交",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Barrel C D",
+"zh-hans": "木桶 C D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Barrel ND NC",
+"zh-hans": "木桶 ND NC",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Barrow Wight",
+"zh-hans": "古冢尸妖",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Bars & Hammers.",
+"zh-hans": "铁条与锤子",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Basalt Band",
+"zh-hans": "玄武岩臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Basilisk",
+"zh-hans": "蛇怪",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Basilisk Fang Wand",
+"zh-hans": "蛇怪尖牙魔杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Basilisk Gaze",
+"zh-hans": "蛇怪凝视",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Basilisk Hunt.",
+"zh-hans": "猎杀蛇怪",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Basin of Water DS",
+"zh-hans": "水盆 DS",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Basket",
+"zh-hans": "篮子",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Basket D NC",
+"zh-hans": "篮子 D NC",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Basket ND NC",
+"zh-hans": "篮子 ND NC",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Bat",
+"zh-hans": "蝙蝠",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Bat Cave Assassin.",
+"zh-hans": "蝙蝠洞刺客",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Bat Swarms.",
+"zh-hans": "蝙蝠群",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Battle Blessing",
+"zh-hans": "战斗祝福",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Battle Crystal",
+"zh-hans": "战斗水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Beautiful Crystal",
+"zh-hans": "美丽水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bed D",
+"zh-hans": "床 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Befuddling Breath",
+"zh-hans": "迷乱吐息",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Belt",
+"zh-hans": "腰带",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bernie's Brews",
+"zh-hans": "伯尼药剂铺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Bernie's Papers",
+"zh-hans": "伯尼纸品店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Berserk Leap",
+"zh-hans": "狂暴跳跃",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Berserker Slash",
+"zh-hans": "狂战斩击",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bertraud",
+"zh-hans": "伯特劳德",
+"keep": true,
+"cat": "person"
+},
+{
+"en": "Bhalor",
+"zh-hans": "巴洛尔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Big Club",
+"zh-hans": "大棒",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bite",
+"zh-hans": "咬",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Biting Frenzy",
+"zh-hans": "狂咬",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Black Drake Fang.",
+"zh-hans": "黑亚龙尖牙",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Black Fang",
+"zh-hans": "黑尖牙",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Black Iron Key",
+"zh-hans": "黑铁钥匙",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Blade Shield",
+"zh-hans": "刀刃护盾",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Bladed Sentinel",
+"zh-hans": "利刃哨兵",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Bladeshield Chain",
+"zh-hans": "刃盾锁甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bladeward Construct",
+"zh-hans": "刃卫构装体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Blanket",
+"zh-hans": "毯子",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Blessed Armor Band",
+"zh-hans": "祝福护甲臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Blessed Belt",
+"zh-hans": "祝福腰带",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Blessed Boots",
+"zh-hans": "祝福靴子",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Blessed Breastplate",
+"zh-hans": "祝福胸甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Blessing Focus",
+"zh-hans": "祝福专注",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Blinding Arrow",
+"zh-hans": "致盲之箭",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Blinding Throw",
+"zh-hans": "致盲投掷",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Blue Box",
+"zh-hans": "蓝箱子",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Board",
+"zh-hans": "木板",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Board Game",
+"zh-hans": "棋盘游戏",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Boat",
+"zh-hans": "船",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Boatmaster Wurga",
+"zh-hans": "船主沃尔加",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Bolt of Cloth",
+"zh-hans": "一匹布",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bone Key",
+"zh-hans": "骨钥匙",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Bones",
+"zh-hans": "骸骨",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Book Stand S",
+"zh-hans": "书台 S",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Boom Barrier",
+"zh-hans": "路障栏",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Boots",
+"zh-hans": "靴子",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bound Haakai",
+"zh-hans": "被缚哈凯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Bounty - Lord Chuckles.",
+"zh-hans": "悬赏：查克尔斯领主",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Bounty - Rat Nest.",
+"zh-hans": "悬赏：鼠巢",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Bounty - Sewer Presence.",
+"zh-hans": "悬赏：下水道的异物",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Bounty - Sewer Slimes.",
+"zh-hans": "悬赏：下水道史莱姆",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Bow",
+"zh-hans": "弓",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bow of Dark Rot",
+"zh-hans": "暗腐之弓",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bow of Storms",
+"zh-hans": "风暴之弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bow of Thunder",
+"zh-hans": "雷霆之弓",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bow of the Deep Woods",
+"zh-hans": "深林之弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bowl",
+"zh-hans": "碗",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Brain Rat",
+"zh-hans": "脑鼠",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Brantford's Stuff",
+"zh-hans": "布兰特福德杂货",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Brazier D",
+"zh-hans": "火盆 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Bread",
+"zh-hans": "面包",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Brigand Extortion.",
+"zh-hans": "强盗勒索",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Brigand Tellamer",
+"zh-hans": "劫匪特拉默",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Brigands on the Road.",
+"zh-hans": "路上的强盗",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Broadsword",
+"zh-hans": "阔剑",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Broken Bit of Husk",
+"zh-hans": "外壳碎片",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Broken Pot",
+"zh-hans": "破罐子",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Broken Sword",
+"zh-hans": "断剑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Bracers",
+"zh-hans": "青铜护腕",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Broadsword",
+"zh-hans": "青铜阔剑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Halberd",
+"zh-hans": "青铜长戟",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Helmet",
+"zh-hans": "青铜头盔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Key",
+"zh-hans": "青铜钥匙",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Bronze Shield",
+"zh-hans": "青铜盾牌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Shortsword",
+"zh-hans": "青铜短剑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Spear",
+"zh-hans": "青铜长矛",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Broom",
+"zh-hans": "扫帚",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bruce the Fletcher",
+"zh-hans": "制箭匠布鲁斯",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Brutal Blow",
+"zh-hans": "残暴一击",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bubbling Slime",
+"zh-hans": "冒泡史莱姆",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bucket",
+"zh-hans": "水桶",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bucket of Water",
+"zh-hans": "一桶水",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bulging Slime",
+"zh-hans": "鼓胀史莱姆",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Burning Fungus",
+"zh-hans": "燃烧真菌",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Burning Wight",
+"zh-hans": "燃烧尸妖",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Burrowing Crawler",
+"zh-hans": "掘地爬虫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Bush D",
+"zh-hans": "灌木 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Caches Found",
+"zh-hans": "发现的藏宝处",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Cake",
+"zh-hans": "蛋糕",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Caldera S",
+"zh-hans": "火山口 S",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Call Infernal",
+"zh-hans": "召唤炼狱魔",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Call the Storm",
+"zh-hans": "召唤风暴",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Candle",
+"zh-hans": "蜡烛",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Candles",
+"zh-hans": "蜡烛",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Cap of Farsight",
+"zh-hans": "远见便帽",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Cap of the Selfless",
+"zh-hans": "无私便帽",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Captain of Avernum",
+"zh-hans": "阿弗纳姆队长",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Carlos's Munchies",
+"zh-hans": "卡洛斯小吃",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Carol's Bakery",
+"zh-hans": "卡罗尔面包房",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Carol's Healing",
+"zh-hans": "卡罗尔医馆",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Cat",
+"zh-hans": "猫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cauldron",
+"zh-hans": "大锅",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Cave Cow",
+"zh-hans": "洞穴牛",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Crawler",
+"zh-hans": "洞穴爬虫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Demon",
+"zh-hans": "洞穴恶魔",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Giant",
+"zh-hans": "洞穴巨人",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Giant Diviner",
+"zh-hans": "巨人占卜师",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Giant Overseer",
+"zh-hans": "巨人监工",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Giant Slinger",
+"zh-hans": "巨人投石手",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Slime",
+"zh-hans": "洞穴史莱姆",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Widow",
+"zh-hans": "洞穴黑寡妇",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Wolf",
+"zh-hans": "洞穴狼",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Worm",
+"zh-hans": "洞穴蠕虫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cavewood Bow",
+"zh-hans": "洞穴木弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Cavewood Longbow",
+"zh-hans": "洞穴木长弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ceramic Pot",
+"zh-hans": "陶瓷罐",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Chained Drake",
+"zh-hans": "锁链亚龙",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Chainmail Vest",
+"zh-hans": "锁甲背心",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Chair D",
+"zh-hans": "椅子 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Chair ND",
+"zh-hans": "椅子 ND",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Chalcedony Brooch",
+"zh-hans": "玉髓胸针",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Challenger",
+"zh-hans": "挑战者",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Champion Bejar",
+"zh-hans": "勇士贝哈尔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Champion Dahle",
+"zh-hans": "勇士达勒",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Champion Neko",
+"zh-hans": "勇士内科",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Champion Newman",
+"zh-hans": "勇士纽曼",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Characters Fallen",
+"zh-hans": "角色阵亡",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Charmed",
+"zh-hans": "魅惑",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Charmed Plate",
+"zh-hans": "魅惑板甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Charred Map",
+"zh-hans": "焦黑地图",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Chef Tiresia",
+"zh-hans": "厨师蒂雷西娅",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Chevyn's Ring.",
+"zh-hans": "谢文的戒指",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Chief Arr'Eh",
+"zh-hans": "阿尔埃酋长",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Chief Charrar",
+"zh-hans": "查拉尔酋长",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Chief Tivn'Schah",
+"zh-hans": "提夫恩沙赫",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Chief of the Giants.",
+"zh-hans": "巨人首领",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Child",
+"zh-hans": "孩子",
+"keep": false,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Chilling Band",
+"zh-hans": "冰寒臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Chitrach",
+"zh-hans": "契特拉克",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Chitrach Egg Sac",
+"zh-hans": "契特拉克卵囊",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Chompy Gremlin",
+"zh-hans": "贪嘴小妖精",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Clarity Talisman",
+"zh-hans": "清明护符",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Claw",
+"zh-hans": "爪",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Claws of Grah-Hoth",
+"zh-hans": "格拉霍特爪",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Clay Bowl",
+"zh-hans": "陶碗",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Clay Brick",
+"zh-hans": "黏土砖",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Clay Jar D C",
+"zh-hans": "陶罐 D C",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Clay Jug",
+"zh-hans": "陶壶",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Clay Pot",
+"zh-hans": "陶罐",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Cleaving Blade",
+"zh-hans": "劈裂之刃",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cleaving Claw",
+"zh-hans": "劈裂之爪",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cleric",
+"zh-hans": "教士",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Cliff the Smith",
+"zh-hans": "铁匠克利夫",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Clive's Weaponry",
+"zh-hans": "克莱夫武器行",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Cloak of the Burdened",
+"zh-hans": "负重者斗篷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Closed Gate",
+"zh-hans": "紧闭大门",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Clover Boots",
+"zh-hans": "三叶草靴子",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Coated Cloak",
+"zh-hans": "涂层斗篷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Coffin ND",
+"zh-hans": "棺材 ND",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Cold Damage Dealt",
+"zh-hans": "造成寒冷伤害",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Cold Damage Taken",
+"zh-hans": "承受寒冷伤害",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Commander Bhaoul",
+"zh-hans": "巴乌尔指挥官",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Commander Vyela",
+"zh-hans": "维耶拉指挥官",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Commander of Avernum",
+"zh-hans": "阿弗纳姆指挥官",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Cone of Acid",
+"zh-hans": "酸液锥",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cone of Fire",
+"zh-hans": "火焰锥",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cone of Ice",
+"zh-hans": "寒冰锥",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cone of Lightning",
+"zh-hans": "闪电锥",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cone of Webs",
+"zh-hans": "蛛网锥",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Control Panel S",
+"zh-hans": "控制台 S",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Copper Coins",
+"zh-hans": "铜币",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Corrupted Imp",
+"zh-hans": "堕落小恶魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Corrupted Lizard",
+"zh-hans": "堕落蜥蜴",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Corrupting Baton",
+"zh-hans": "腐化指挥棒",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Corrupting Bite",
+"zh-hans": "腐化撕咬",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cotra Mage Package",
+"zh-hans": "科特拉法师包裹",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Cracked Demonslayer",
+"zh-hans": "开裂屠魔者",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crate D",
+"zh-hans": "板条箱 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Crime and Atonement",
+"zh-hans": "罪与赎",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Crocolisk",
+"zh-hans": "鳄蜥",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Crone's Herbs.",
+"zh-hans": "老妪的草药",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Crossed Swords ND",
+"zh-hans": "交叉双剑 ND",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Crown Worshipper",
+"zh-hans": "王冠崇拜者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Crude Bow",
+"zh-hans": "粗制弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Broadsword",
+"zh-hans": "粗制阔剑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Dagger",
+"zh-hans": "粗制匕首",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Halberd",
+"zh-hans": "粗制长戟",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Javelin",
+"zh-hans": "粗制标枪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Leather Gloves",
+"zh-hans": "粗制皮手套",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Longbow",
+"zh-hans": "粗制长弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Shortsword",
+"zh-hans": "粗制短剑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Spear",
+"zh-hans": "粗制长矛",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crumbling Lich",
+"zh-hans": "崩解巫妖",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Crushing Bite",
+"zh-hans": "碾碎撕咬",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cryodrake",
+"zh-hans": "冰霜亚龙",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cryos Demon",
+"zh-hans": "克里奥斯恶魔",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cryos Golem",
+"zh-hans": "克里奥斯魔像",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cryossa Bluefang",
+"zh-hans": "克里奥莎青牙",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Crys No Use S",
+"zh-hans": "无用水晶 S",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Crystal",
+"zh-hans": "水晶",
+"keep": false,
+"cat": "special item"
+},
+{
+"en": "Crystal Formation S",
+"zh-hans": "水晶簇 S",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Crystal Key",
+"zh-hans": "水晶钥匙",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Crystal Sentinel",
+"zh-hans": "水晶哨兵",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Crystal Symbol",
+"zh-hans": "水晶徽记",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crystal-Woven Chitin",
+"zh-hans": "水晶编织甲壳",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crystalline Plate",
+"zh-hans": "晶质板甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crystalline Wand",
+"zh-hans": "晶质魔杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Cultist",
+"zh-hans": "邪教徒",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cultist Gyusshara",
+"zh-hans": "邪教徒久沙拉",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cultist Mandvi",
+"zh-hans": "邪教徒曼德维",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cultist Vysyla",
+"zh-hans": "邪教徒维西拉",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cultist Yssra",
+"zh-hans": "邪教徒伊斯拉",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cunning Mung Rat",
+"zh-hans": "狡猾蒙格鼠",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cure",
+"zh-hans": "治愈",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cure Hathwisa.",
+"zh-hans": "治愈哈思维萨",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Curing Potion",
+"zh-hans": "治愈药水",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Curse of Carrunos",
+"zh-hans": "卡鲁诺斯诅咒",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Dagger",
+"zh-hans": "匕首",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Daniel Third-Circle",
+"zh-hans": "第三环丹尼尔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Dark Cultist",
+"zh-hans": "黑暗邪教徒",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Darkcaller Nuassa",
+"zh-hans": "唤暗者努阿萨",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Darkling Wight",
+"zh-hans": "暗裔尸妖",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Dazed",
+"zh-hans": "眩晕",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Deadeye",
+"zh-hans": "神射手",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Deadeye Chainmail",
+"zh-hans": "神射手锁子甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Deadeye Cloak",
+"zh-hans": "神射手斗篷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Deathless Sentinel",
+"zh-hans": "不死哨兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Deathtouch Horror",
+"zh-hans": "死触恐魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Defender Ssss'Ato",
+"zh-hans": "斯斯阿托",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Delicious Basilisk",
+"zh-hans": "美味蛇怪",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Delivery - Formello.",
+"zh-hans": "递送：福尔梅洛",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Delivery - Fort Draco.",
+"zh-hans": "递送：德拉科堡",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Delivery - Motrax.",
+"zh-hans": "递送：莫特拉克斯",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Delta",
+"zh-hans": "德尔塔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Demel's Mill",
+"zh-hans": "德梅尔磨坊",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Demon Golem",
+"zh-hans": "恶魔魔像",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Demon's Bile",
+"zh-hans": "恶魔胆汁",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Demonic Reaver",
+"zh-hans": "恶魔掠夺者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Demonslayer Blade",
+"zh-hans": "屠魔者剑刃",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Demonslayer Pommel",
+"zh-hans": "屠魔者剑首",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Demonslayer Tip",
+"zh-hans": "屠魔者剑尖",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Desk C",
+"zh-hans": "书桌 C",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Destroy Grah-Hoth!",
+"zh-hans": "摧毁格拉霍斯！",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Dexter the Fletcher",
+"zh-hans": "制箭匠德克斯特",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Dexter's 'Tools'",
+"zh-hans": "德克斯特的‘工具’",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Dhoul of the Circle",
+"zh-hans": "环之多尔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Diamond Key",
+"zh-hans": "钻石钥匙",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Dice",
+"zh-hans": "骰子",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dire Wolf",
+"zh-hans": "恐狼",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Discipline Blade",
+"zh-hans": "纪律之刃",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Divine Shade",
+"zh-hans": "神圣暗影",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Dizzy Gremlin",
+"zh-hans": "眩晕小妖精",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Doc's Inn",
+"zh-hans": "医生旅店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Dock Post ND",
+"zh-hans": "码头桩 ND",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 1 N",
+"zh-hans": "门 1 N",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 1 W",
+"zh-hans": "门 1 W",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 2 N",
+"zh-hans": "门 2 N",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 2 W",
+"zh-hans": "门 2 W",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Doubleshot Bow",
+"zh-hans": "双发弓",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Dragon",
+"zh-hans": "巨龙",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Dragon Scroll",
+"zh-hans": "巨龙卷轴",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Dragon's Ice",
+"zh-hans": "巨龙寒冰",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Dragonfire",
+"zh-hans": "龙焰",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Dragonskin Bracers",
+"zh-hans": "龙皮护腕",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dragonskin Cap",
+"zh-hans": "龙皮便帽",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dragonskin Gloves",
+"zh-hans": "龙皮手套",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Draining Slime",
+"zh-hans": "吸取史莱姆",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Drake Hide Gloves",
+"zh-hans": "亚龙皮手套",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Drake Valush",
+"zh-hans": "亚龙瓦卢什",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Drakeskin Bracers",
+"zh-hans": "亚龙皮护腕",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Drakeskin Cloak",
+"zh-hans": "亚龙皮斗篷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Drakeskin Shield",
+"zh-hans": "亚龙皮盾牌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dranlon's Vengeance.",
+"zh-hans": "德兰隆的复仇",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Drath's Knowledge",
+"zh-hans": "德拉斯的知识",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Drath's Shade",
+"zh-hans": "德拉斯暗影",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Drath's Spellbook",
+"zh-hans": "德拉斯的法术书",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Drath's Tome.",
+"zh-hans": "德拉斯的典籍",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Dried Meat",
+"zh-hans": "肉干",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Drive Kyass Away.",
+"zh-hans": "驱逐凯亚斯",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Dry Bone",
+"zh-hans": "干骨",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dual Blade Mastery",
+"zh-hans": "双刃精通",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Dual Wielding",
+"zh-hans": "双持武器",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Duelist's Gloves",
+"zh-hans": "决斗者手套",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Duvno Inn",
+"zh-hans": "杜夫诺旅店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Eagle Eye Band",
+"zh-hans": "鹰眼臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Eat Food",
+"zh-hans": "进食",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Efram's Blades",
+"zh-hans": "埃夫拉姆刀剑铺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Egg Sac S",
+"zh-hans": "卵囊 S",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Eleanor the Actress",
+"zh-hans": "女演员埃莉诺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Electrum Bauble",
+"zh-hans": "琥珀金饰物",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Elemental Focus",
+"zh-hans": "元素专注",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Elite Archer",
+"zh-hans": "精英弓箭手",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Elite Warrior",
+"zh-hans": "精英战士",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Elspeth's armor",
+"zh-hans": "埃尔斯佩思盔甲铺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Elspeth's weapons",
+"zh-hans": "埃尔斯佩思武器铺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Ember Golem",
+"zh-hans": "余烬魔像",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Emerald Chain",
+"zh-hans": "翡翠锁甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Emerald Chestguard",
+"zh-hans": "翡翠护胸",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Empire Inquisitor",
+"zh-hans": "帝国审判官",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Enduring Armor",
+"zh-hans": "持久护甲",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Enduring Golem",
+"zh-hans": "不朽魔像",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Enduring Shield",
+"zh-hans": "持久护盾",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Energy Blessing",
+"zh-hans": "能量祝福",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Energy Boon",
+"zh-hans": "能量恩赐",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Energy Potion",
+"zh-hans": "能量药水",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Enlightened",
+"zh-hans": "开悟",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Enormous Cavebat",
+"zh-hans": "庞大洞蝠",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Ensnared",
+"zh-hans": "受缚",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Ensnaring Wand",
+"zh-hans": "缠缚魔杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Erika the Archmage.",
+"zh-hans": "大法师埃丽卡",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Erika the Sorceress",
+"zh-hans": "女术士埃丽卡",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Erika's Tower.",
+"zh-hans": "埃丽卡的高塔",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Escape the Arrival Caves.",
+"zh-hans": "逃离抵达洞穴",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Escape the Underworld!",
+"zh-hans": "逃离地下世界！",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Escaped Experiment",
+"zh-hans": "逃脱实验体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ethridge's Ghosts.",
+"zh-hans": "埃思里奇的鬼魂",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Eunice's Apothecary",
+"zh-hans": "尤妮斯药铺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Eustace's Food Shop",
+"zh-hans": "尤斯塔斯食品店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Ever-Rotting Bow",
+"zh-hans": "永腐之弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Evhyor the Sighted",
+"zh-hans": "明眼埃弗尔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Evict Cenac.",
+"zh-hans": "驱逐塞纳克",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Experimental Rat",
+"zh-hans": "实验鼠",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Exploding Imp",
+"zh-hans": "爆裂小恶魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Explorer's Ghost",
+"zh-hans": "探险者鬼魂",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Explosion of Goo",
+"zh-hans": "黏液爆炸",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Eyebeast",
+"zh-hans": "眼兽",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Eyestalks",
+"zh-hans": "眼柄",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Far Caves of Avernum",
+"zh-hans": "阿弗纳姆远洞",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Farsight Band",
+"zh-hans": "远视臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Farsight Longbow",
+"zh-hans": "远视长弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fast Recovery",
+"zh-hans": "快速恢复",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Fatigue",
+"zh-hans": "疲惫",
+"keep": false,
+"cat": "status"
+},
+{
+"en": "Fibrous Breastplate",
+"zh-hans": "纤维胸甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fierce Rat",
+"zh-hans": "凶鼠",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Fiery Demon",
+"zh-hans": "烈焰恶魔",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Fiery Sentinel",
+"zh-hans": "烈焰哨兵",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Fiery Wand",
+"zh-hans": "烈焰魔杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fiery Wardbeast",
+"zh-hans": "烈焰守护兽",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fifth-Circle Mage",
+"zh-hans": "第五环法师",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Filthy Scrolls",
+"zh-hans": "肮脏卷轴",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Find Anastasia.",
+"zh-hans": "寻找阿纳斯塔西娅",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Find Solberg.",
+"zh-hans": "寻找索尔伯格",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Find the Exit.",
+"zh-hans": "寻找出口",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Fine Cloak",
+"zh-hans": "精良斗篷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Leather",
+"zh-hans": "精良皮甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Razordisk",
+"zh-hans": "精良刃盘",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Robe",
+"zh-hans": "精良长袍",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Slith Spear",
+"zh-hans": "精良斯利斯长矛",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Steel",
+"zh-hans": "精良钢材",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Steel Bracers",
+"zh-hans": "精良钢护腕",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Steel Dagger",
+"zh-hans": "精良钢匕首",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Steel Gauntlets",
+"zh-hans": "精良钢护手",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Steel Waveblade",
+"zh-hans": "精良钢波刃",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fire Breath",
+"zh-hans": "火焰吐息",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Fire Damage Dealt",
+"zh-hans": "造成火焰伤害",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Fire Damage Taken",
+"zh-hans": "承受火焰伤害",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Fire Lizard",
+"zh-hans": "火蜥蜴",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "First Expedition Boots",
+"zh-hans": "第一远征队靴子",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "First Expedition Bow",
+"zh-hans": "第一远征队弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "First Expedition Greaves",
+"zh-hans": "第一远征队护胫",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "First Expedition Ring",
+"zh-hans": "第一远征队戒指",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "First Expedition Vest",
+"zh-hans": "第一远征队背心",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fish",
+"zh-hans": "鱼",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fishing Pole",
+"zh-hans": "钓竿",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Flaming Banshee",
+"zh-hans": "燃烧女妖",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Flawed Crystal",
+"zh-hans": "瑕疵水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Flawless Crystal",
+"zh-hans": "无瑕水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Flawless Throw",
+"zh-hans": "完美投掷",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Flickering Sentinel",
+"zh-hans": "闪烁哨兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Focusing Crystal",
+"zh-hans": "聚能水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Foes Slain",
+"zh-hans": "斩杀敌人",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Fork",
+"zh-hans": "叉子",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Formello's Mayor.",
+"zh-hans": "福尔梅洛的镇长",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Fort Draco Foundry",
+"zh-hans": "德拉科堡铸造厂",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Fort Draco Wine.",
+"zh-hans": "德拉科堡的葡萄酒",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Fort Saffron Bandits.",
+"zh-hans": "藏红花堡的强盗",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Freehold Merchant",
+"zh-hans": "自由领商人",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Frenzied Infernal",
+"zh-hans": "狂暴炼狱魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Frothing Rat",
+"zh-hans": "狂沫鼠",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Frozen Worm",
+"zh-hans": "冰冻蠕虫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Fruit",
+"zh-hans": "水果",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "GREMLIN",
+"zh-hans": "小妖精",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Gain Knowledge",
+"zh-hans": "获取知识",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Gary's Ale",
+"zh-hans": "加里麦酒馆",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Gaze of Terror",
+"zh-hans": "恐怖凝视",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Gazer",
+"zh-hans": "凝视者",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Gazerskin Sandals",
+"zh-hans": "凝视者皮凉鞋",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ghast",
+"zh-hans": "尸魔",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Ghost Claws",
+"zh-hans": "鬼魂之爪",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Ghostly Blades",
+"zh-hans": "幽魂群刃",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Ghoul",
+"zh-hans": "食尸鬼",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Ghoul Claw",
+"zh-hans": "食尸鬼爪",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Ghyt Diamond-Eye",
+"zh-hans": "钻石眼吉特",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Giant Bash",
+"zh-hans": "巨人猛击",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Giant Cavebat",
+"zh-hans": "巨型洞蝠",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Giant Club",
+"zh-hans": "巨人大棒",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Giant Lizard",
+"zh-hans": "巨型蜥蜴",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Giant Rat",
+"zh-hans": "巨鼠",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Giant Spider",
+"zh-hans": "巨型蜘蛛",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Giant Stomp",
+"zh-hans": "巨人践踏",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Girdle of Avoidance",
+"zh-hans": "闪避束带",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Endurance",
+"zh-hans": "耐力束带",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Genius",
+"zh-hans": "天才束带",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Insight",
+"zh-hans": "洞察束带",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Life",
+"zh-hans": "生命束带",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Might",
+"zh-hans": "威能束带",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Nimbleness",
+"zh-hans": "灵巧束带",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Strength",
+"zh-hans": "力量束带",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Gleaming Blade",
+"zh-hans": "闪亮之刃",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Glow Stand S",
+"zh-hans": "发光台 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Glowing Crystal S",
+"zh-hans": "发光水晶 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Gnawing Stoneworm",
+"zh-hans": "啃石蠕虫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Gnawing Worm",
+"zh-hans": "啃咬蠕虫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Goblet",
+"zh-hans": "高脚杯",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Goblin",
+"zh-hans": "哥布林",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Goblin Bandit",
+"zh-hans": "哥布林强盗",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Goblin Chief",
+"zh-hans": "哥布林首领",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Goblin Flinger",
+"zh-hans": "哥布林投手",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Goblin Shaman",
+"zh-hans": "哥布林萨满",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Goblin Warrior",
+"zh-hans": "哥布林战士",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Gold Bar",
+"zh-hans": "金条",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Gold Coins",
+"zh-hans": "金币",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Gold Key",
+"zh-hans": "金钥匙",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Gold Ring",
+"zh-hans": "金戒指",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Golden Goblet",
+"zh-hans": "黄金高脚杯",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Golem",
+"zh-hans": "魔像",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Gong S",
+"zh-hans": "铜锣 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Good Fortune",
+"zh-hans": "好运",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Good Health",
+"zh-hans": "健康",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Grah-Hoth",
+"zh-hans": "格拉霍特",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Graymold Recipe.",
+"zh-hans": "灰霉配方",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Graymold Salve Recipe",
+"zh-hans": "灰霉药膏配方",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Graymold Salve UNUSED",
+"zh-hans": "未用灰霉药膏",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Great Fortune",
+"zh-hans": "鸿运",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Great Wisdom",
+"zh-hans": "睿智",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Greater Shade",
+"zh-hans": "高阶暗影",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Gremlin",
+"zh-hans": "小妖精",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Grimmet",
+"zh-hans": "格里梅特",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Grimmett's Smithy",
+"zh-hans": "格里米特铁匠铺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Grounded Boots",
+"zh-hans": "接地靴子",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Grounded Cloak",
+"zh-hans": "接地斗篷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Grrres Split-Tail",
+"zh-hans": "格雷斯裂尾",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Guardian Hellhound",
+"zh-hans": "守护地狱犬",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Gunkass",
+"zh-hans": "贡卡斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Gymnastics",
+"zh-hans": "身法",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Haakai Shade",
+"zh-hans": "哈凯暗影",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Haakai Vhalor",
+"zh-hans": "哈凯瓦洛尔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Halberd",
+"zh-hans": "长戟",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Halls Of Power",
+"zh-hans": "权力殿堂",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Hammer",
+"zh-hans": "锤子",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Haragul the Giant",
+"zh-hans": "巨人哈拉古尔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hasted",
+"zh-hans": "加速",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Hatchet",
+"zh-hans": "手斧",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Healing Focus",
+"zh-hans": "治疗专注",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Healing Potion",
+"zh-hans": "治疗药水",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Heartstriker Bow",
+"zh-hans": "击心之弓",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Heavy Boots",
+"zh-hans": "重靴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Heavy Iron Cleaver",
+"zh-hans": "沉重铁劈刀",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Hellhound",
+"zh-hans": "地狱犬",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Hellscythe Flensa",
+"zh-hans": "狱镰弗伦萨",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Helm of Khar",
+"zh-hans": "卡尔之盔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Helm of Klin",
+"zh-hans": "克林之盔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Herbal Adept",
+"zh-hans": "草药行家",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Herbal Master",
+"zh-hans": "草药大师",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Herbs For Ether.",
+"zh-hans": "给伊瑟的草药",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Hero's Necklace",
+"zh-hans": "英雄项链",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Herrrm Split-Tail",
+"zh-hans": "赫尔姆裂尾",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hestia's Tasty Treats",
+"zh-hans": "赫斯提亚美味点心",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "High Shaman Mrrrrmm",
+"zh-hans": "大萨满姆尔姆",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Honored Dead",
+"zh-hans": "光荣逝者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Horl the Imprisoned",
+"zh-hans": "被囚者霍尔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hot Springs?",
+"zh-hans": "温泉？",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Hraithe",
+"zh-hans": "赫赖斯",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Huge Rat",
+"zh-hans": "巨型老鼠",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Hulking Ogre",
+"zh-hans": "魁梧食人魔",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Humanoid Body ND",
+"zh-hans": "人形尸体 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Hunter Alos",
+"zh-hans": "猎手阿洛斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hunting Darklings.",
+"zh-hans": "猎杀暗裔",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Hurl Thunder",
+"zh-hans": "掷雷",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Ice Hydra Helm",
+"zh-hans": "冰九头蛇头盔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ice Lizard",
+"zh-hans": "冰蜥蜴",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Iceclaw Imp",
+"zh-hans": "冰爪小恶魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Icedrake Greaves",
+"zh-hans": "冰亚龙护胫",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Icy Claws",
+"zh-hans": "寒冰之爪",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Icy Spray",
+"zh-hans": "寒冰喷射",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Icy Wardbeast",
+"zh-hans": "寒冰结界兽",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Iela Second-Circle",
+"zh-hans": "第二环伊埃拉",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Immobile",
+"zh-hans": "无法移动",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Imp",
+"zh-hans": "小恶魔",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Imp Teleport",
+"zh-hans": "小恶魔传送",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Improved Dexterity",
+"zh-hans": "敏捷提升",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Improved Endurance",
+"zh-hans": "耐力提升",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Improved Intelligence",
+"zh-hans": "智力提升",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Improved Strength",
+"zh-hans": "力量提升",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Incantor Rhys",
+"zh-hans": "咒术师里斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Incantor Urama",
+"zh-hans": "咒术师乌拉玛",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Incantor's Ring",
+"zh-hans": "咒术师戒指",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Incense",
+"zh-hans": "熏香",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Inertial Shield",
+"zh-hans": "惯性盾牌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Infernal Carnarus",
+"zh-hans": "炼狱卡纳鲁斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Infernal Torturer",
+"zh-hans": "炼狱拷问者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Inferno Lizard",
+"zh-hans": "烈狱蜥蜴",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Inferno Worm",
+"zh-hans": "烈狱蠕虫",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Inquisitor Rala",
+"zh-hans": "审判官拉拉",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Intentions Of Kyass.",
+"zh-hans": "凯亚斯的意图",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Invading Giant.",
+"zh-hans": "入侵的巨人",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Invading Ogre.",
+"zh-hans": "入侵的食人魔",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Investigate Bandits.",
+"zh-hans": "调查强盗",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Investigate Fort Remote.",
+"zh-hans": "调查偏远堡",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Invulnerability",
+"zh-hans": "无敌",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Invulnerability Elixir",
+"zh-hans": "无敌灵药",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Invulnerability Potion",
+"zh-hans": "无敌药水",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Invulnerable",
+"zh-hans": "无敌",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Iron Bars.",
+"zh-hans": "铁条",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Iron Bracers",
+"zh-hans": "铁护腕",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Breastplate",
+"zh-hans": "铁胸甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Broadsword",
+"zh-hans": "铁阔剑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Dagger",
+"zh-hans": "铁匕首",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Gauntlets",
+"zh-hans": "铁护手",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Greaves",
+"zh-hans": "铁护胫",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Halberd",
+"zh-hans": "铁长戟",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Helmet",
+"zh-hans": "铁头盔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Javelin",
+"zh-hans": "铁标枪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Shield",
+"zh-hans": "铁盾牌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Shortsword",
+"zh-hans": "铁短剑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Spear",
+"zh-hans": "铁长矛",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ivory Band",
+"zh-hans": "象牙臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ivory Brooch",
+"zh-hans": "象牙胸针",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "J.R.'s Archery",
+"zh-hans": "J.R.射箭行",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Jade-Studded Chain",
+"zh-hans": "镶玉锁子甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Jasmine's Armor",
+"zh-hans": "茉莉盔甲铺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Jasmine's Fine Foods",
+"zh-hans": "茉莉精品食坊",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Jasmine's Weapons",
+"zh-hans": "茉莉武器铺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Jason's Supplies",
+"zh-hans": "杰森补给店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Javelin",
+"zh-hans": "标枪",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Jen's Rations",
+"zh-hans": "詹口粮店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Jenny's Alchemy",
+"zh-hans": "詹妮炼金坊",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Job Board S",
+"zh-hans": "告示板 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Johnston the Fletcher",
+"zh-hans": "制箭匠约翰斯顿",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Jonnhalyn's Armor",
+"zh-hans": "乔恩哈林盔甲铺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Jonnhalyn's Weapons",
+"zh-hans": "乔恩哈林武器铺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Julio the Sage",
+"zh-hans": "贤者胡里奥",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Justice Golem",
+"zh-hans": "正义魔像",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Kabob",
+"zh-hans": "烤肉串",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Kelner's Note.",
+"zh-hans": "凯尔纳的便条",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Khoth Lessons",
+"zh-hans": "科特课堂",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Khoth's Scroll.",
+"zh-hans": "科特的卷轴",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Kill",
+"zh-hans": "杀死",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Knife",
+"zh-hans": "小刀",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Lab Equipment",
+"zh-hans": "实验器材",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ladder",
+"zh-hans": "梯子",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Lady Hrrub",
+"zh-hans": "赫鲁布夫人",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lancing Fungus",
+"zh-hans": "刺击真菌",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Lantern",
+"zh-hans": "提灯",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Large Basilisk",
+"zh-hans": "大型蛇怪",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lava Bat",
+"zh-hans": "熔岩蝙蝠",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Lava Imp",
+"zh-hans": "熔岩小恶魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lava Vat ND",
+"zh-hans": "熔岩大桶 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Lava Worm",
+"zh-hans": "熔岩蠕虫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Lava-Fired Spear",
+"zh-hans": "熔岩淬火长矛",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Leather Armor",
+"zh-hans": "皮甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Leather Bracers",
+"zh-hans": "皮护腕",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Leather Greaves",
+"zh-hans": "皮护胫",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Leather Helmet",
+"zh-hans": "皮头盔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Leather Pants",
+"zh-hans": "皮长裤",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Leathery Wardbeast",
+"zh-hans": "革质结界兽",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Leith-of-all-Trades",
+"zh-hans": "万能利思",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Lemonwood Bow",
+"zh-hans": "柠檬木弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Lemonwood Longbow",
+"zh-hans": "柠檬木长弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Lethal Blow",
+"zh-hans": "致命一击",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Lethal Slash",
+"zh-hans": "致命斩击",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Lever S",
+"zh-hans": "拉杆 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Li'l Burny",
+"zh-hans": "小烧烧",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lich",
+"zh-hans": "巫妖",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Lich Knor'Ihrno",
+"zh-hans": "巫妖诺伊诺",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Light",
+"zh-hans": "光明",
+"keep": false,
+"cat": "status"
+},
+{
+"en": "Light Source",
+"zh-hans": "光源",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Lightning",
+"zh-hans": "闪电",
+"keep": false,
+"cat": "status"
+},
+{
+"en": "Lightning Rain",
+"zh-hans": "闪电雨",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Lightstep Band",
+"zh-hans": "轻步臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Limb",
+"zh-hans": "肢体",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Locations Discovered",
+"zh-hans": "发现地点",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Locked Lever S",
+"zh-hans": "上锁拉杆 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Lodestone Bracers",
+"zh-hans": "磁石护腕",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Longbow",
+"zh-hans": "长弓",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Lord Chuckles",
+"zh-hans": "查克尔斯领主",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lost Bahssikava.",
+"zh-hans": "失落的巴西卡瓦",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Lost Mage's Robe",
+"zh-hans": "失踪法师长袍",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Lost Message",
+"zh-hans": "遗失的信息",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Lost Shipment.",
+"zh-hans": "丢失的货物",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Lovely Crystal",
+"zh-hans": "迷人水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mage Blossthus",
+"zh-hans": "法师布洛瑟斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Mage Body ND",
+"zh-hans": "法师尸体 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Magestone Band",
+"zh-hans": "法师石臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Magic Barrier S",
+"zh-hans": "魔法屏障 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Magic Brazier D",
+"zh-hans": "魔法火盆 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Magic Damage Dealt",
+"zh-hans": "造成魔法伤害",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Magic Damage Taken",
+"zh-hans": "承受魔法伤害",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Magic Lamppost",
+"zh-hans": "魔法灯柱",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Magic Portal S",
+"zh-hans": "传送门 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Magical Efficiency",
+"zh-hans": "魔力效能",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Magical Notes",
+"zh-hans": "魔法笔记",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Malachite Brooch",
+"zh-hans": "孔雀石胸针",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Mandrake Root",
+"zh-hans": "曼德拉草根",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mandrake Tincture",
+"zh-hans": "曼德拉草酊剂",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Marksman Vest",
+"zh-hans": "神射手背心",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Marlowe's Rations",
+"zh-hans": "马洛口粮店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Master of Magery",
+"zh-hans": "魔法大师",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Matt's Armor Shoppe",
+"zh-hans": "马特盔甲店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Mauler's Ring",
+"zh-hans": "重击者戒指",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Meat",
+"zh-hans": "肉",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Medic's Shield",
+"zh-hans": "医师盾牌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Meet Silvar's Mayor.",
+"zh-hans": "会见西尔瓦的镇长",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Melee Weapons",
+"zh-hans": "近战武器",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Mercuric Chain",
+"zh-hans": "水银锁子甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mercuric Leather",
+"zh-hans": "水银皮甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mercuric Plate",
+"zh-hans": "水银板甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Message - Bargha",
+"zh-hans": "口信：巴尔加",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Message - Cormac.",
+"zh-hans": "口信：科马克",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Message - Fort Dranlon.",
+"zh-hans": "口信：德兰隆堡",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Message - Fort Duvno.",
+"zh-hans": "口信：杜夫诺堡",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Message - Shaynee.",
+"zh-hans": "口信：谢妮",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Message For Bargha",
+"zh-hans": "给巴尔加的信息",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Message For Elizabeth.",
+"zh-hans": "给伊丽莎白的口信",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Metal Bowl",
+"zh-hans": "金属碗",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Metal Lamppost",
+"zh-hans": "金属灯柱",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Metal Totem S",
+"zh-hans": "金属图腾 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Metal Triangle",
+"zh-hans": "金属三角",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Mica Band",
+"zh-hans": "云母臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mighty Blows",
+"zh-hans": "重击",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Mighty Hunter",
+"zh-hans": "强大猎手",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Miles the Mage",
+"zh-hans": "法师迈尔斯",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Mindless Cultist",
+"zh-hans": "无心邪教徒",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Mindless Hiveguard",
+"zh-hans": "无心巢卫",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Minister of Shadows",
+"zh-hans": "暗影大臣",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Misplaced Knowledge.",
+"zh-hans": "遗失的知识",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Missionary Cloak",
+"zh-hans": "传教士斗篷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mold",
+"zh-hans": "霉菌",
+"keep": false,
+"cat": "special item"
+},
+{
+"en": "Molten Halberd",
+"zh-hans": "熔融长戟",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Molten Imp",
+"zh-hans": "熔融小恶魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Momentum Gauntlets",
+"zh-hans": "动量护手",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mooneye Girdle",
+"zh-hans": "月眼束带",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mop",
+"zh-hans": "拖把",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mortar and Pestle",
+"zh-hans": "研钵和研杵",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mug",
+"zh-hans": "大酒杯",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Munching Gremlin",
+"zh-hans": "啃食小妖精",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Mung Demon",
+"zh-hans": "蒙格恶魔",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Murdering Mentta.",
+"zh-hans": "谋杀门塔",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Mushroom",
+"zh-hans": "蘑菇",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mushroom Meal.",
+"zh-hans": "蘑菇餐",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Mushrooms",
+"zh-hans": "蘑菇",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mutant Lizard",
+"zh-hans": "变异蜥蜴",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Negotiator",
+"zh-hans": "谈判者",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Nephar Alchemist",
+"zh-hans": "奈法尔药师",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Nephar Archer",
+"zh-hans": "奈法尔弓手",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephar Chieftain",
+"zh-hans": "奈法尔酋长",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephar Spiritist",
+"zh-hans": "奈法尔灵师",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephar Warrior",
+"zh-hans": "奈法尔战士",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nepharim Prisoners.",
+"zh-hans": "奈法林囚犯",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Nephil",
+"zh-hans": "奈菲尔",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephil Archer",
+"zh-hans": "奈菲尔弓手",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephil Chieftain",
+"zh-hans": "奈菲尔酋长",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephil Spiritist",
+"zh-hans": "奈菲尔灵师",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephil Warblade",
+"zh-hans": "奈菲尔战刃",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Nephil Warrior",
+"zh-hans": "奈菲尔战士",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephilim Encampment.",
+"zh-hans": "奈菲林营地",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Nephilim Raiders.",
+"zh-hans": "奈菲林劫掠者",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Nimble Chain",
+"zh-hans": "灵巧锁子甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Nimble Fingers",
+"zh-hans": "灵巧双手",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Nimble Sandals",
+"zh-hans": "灵巧凉鞋",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Nullity Shield",
+"zh-hans": "虚无盾牌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Obelisk D",
+"zh-hans": "方尖碑 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Odd Box",
+"zh-hans": "怪箱子",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Ogre Mage Tk'Hera",
+"zh-hans": "特克赫拉",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ogre Taskmaster",
+"zh-hans": "食人魔工头",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Old Records",
+"zh-hans": "旧记录",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Onyx Key",
+"zh-hans": "缟玛瑙钥匙",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Ooze Crawler",
+"zh-hans": "软泥爬虫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Oozing Gremlin",
+"zh-hans": "渗液小妖精",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Oozing Wand",
+"zh-hans": "渗液魔杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Oven D",
+"zh-hans": "烤炉 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Overseer Fnargh",
+"zh-hans": "监工弗纳格",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "PC Base",
+"zh-hans": "玩家角色",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "PLACEHODLER SCROLL",
+"zh-hans": "占位卷轴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pants",
+"zh-hans": "长裤",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Parry",
+"zh-hans": "格挡",
+"keep": false,
+"cat": "skill"
+},
+{
+"en": "Parry Mastery",
+"zh-hans": "格挡精通",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Parties Lost",
+"zh-hans": "队伍覆没",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Passing Sulfras's Tower.",
+"zh-hans": "经过苏弗拉斯之塔",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Password: First Part",
+"zh-hans": "口令：第一部分",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Password: Fourth Part",
+"zh-hans": "口令：第四部分",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Password: Second Part",
+"zh-hans": "口令：第二部分",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Password: Third Part",
+"zh-hans": "口令：第三部分",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Pearl Brooch",
+"zh-hans": "珍珠胸针",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Peasant Body ND",
+"zh-hans": "农夫尸体 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pedestal ND",
+"zh-hans": "基座 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pen and Ink",
+"zh-hans": "笔墨",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Penned Lizard",
+"zh-hans": "圈养蜥蜴",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Perfect Health",
+"zh-hans": "完美体魄",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Physical Damage Dealt",
+"zh-hans": "造成物理伤害",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Physical Damage Taken",
+"zh-hans": "承受物理伤害",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Pick",
+"zh-hans": "鹤嘴锄",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Picks & Shovels.",
+"zh-hans": "镐与铲",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Piercing Crystal",
+"zh-hans": "穿透水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pile of Eggs D",
+"zh-hans": "蛋堆 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pillow",
+"zh-hans": "枕头",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pincers",
+"zh-hans": "钳子",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pipe",
+"zh-hans": "烟斗",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pit",
+"zh-hans": "深坑",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pit-Bred Basilisk",
+"zh-hans": "深坑蛇怪",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Plate",
+"zh-hans": "盘子",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Plated Chitrach",
+"zh-hans": "披甲契特拉克",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Platinum Brooch",
+"zh-hans": "铂金胸针",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Platinum Ring",
+"zh-hans": "铂金戒指",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Poison",
+"zh-hans": "中毒",
+"keep": false,
+"cat": "status"
+},
+{
+"en": "Poison Bite",
+"zh-hans": "毒咬",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Poison Damage Dealt",
+"zh-hans": "造成毒素伤害",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Poison Damage Taken",
+"zh-hans": "承受毒素伤害",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Poison Mist",
+"zh-hans": "毒雾",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Polar Fur Cloak",
+"zh-hans": "极地毛皮斗篷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Poor Leather Helmet",
+"zh-hans": "劣质皮头盔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Possessed Bow",
+"zh-hans": "附魂弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pot C ND",
+"zh-hans": "罐子 C ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pot ND",
+"zh-hans": "罐子 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pot ND NC",
+"zh-hans": "罐子 ND NC",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pot of coals ND",
+"zh-hans": "炭盆 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Potions Made",
+"zh-hans": "制成药水",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Pots D",
+"zh-hans": "罐子 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Potted Plant",
+"zh-hans": "盆栽",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Potted Plant D",
+"zh-hans": "盆栽 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Powerful Spells",
+"zh-hans": "强力法术",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Powerlash",
+"zh-hans": "强击",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Priestess",
+"zh-hans": "女牧师",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Priestess Puruass",
+"zh-hans": "普鲁阿斯斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Prison Sentinel",
+"zh-hans": "监狱哨兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Produce D",
+"zh-hans": "农产品 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Produce DAlt",
+"zh-hans": "农产品 DAlt",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Proper Infrastructure",
+"zh-hans": "完善的基础设施",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Punch",
+"zh-hans": "拳击",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Purging Crystal",
+"zh-hans": "净化水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pustulant Greaves",
+"zh-hans": "脓疱护胫",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pustulant Rat",
+"zh-hans": "脓疱老鼠",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Pustulant Zombie",
+"zh-hans": "脓疱僵尸",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Putrified Gauntlets",
+"zh-hans": "腐败护手",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pylon S",
+"zh-hans": "传送塔 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pyrog's Knowledge.",
+"zh-hans": "派罗格的知识",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Pyrog's Spellbook",
+"zh-hans": "派罗格的法术书",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Quests Completed",
+"zh-hans": "完成任务",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Quick Learning",
+"zh-hans": "快速学习",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Quicksilver Bulwark",
+"zh-hans": "流银壁垒",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Quicksilver Sandals",
+"zh-hans": "流银凉鞋",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Quiet Stranger",
+"zh-hans": "沉默陌生人",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rabid Hellhound",
+"zh-hans": "疯狂地狱犬",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Radiant Belt",
+"zh-hans": "辉光腰带",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiant Boots",
+"zh-hans": "辉光靴子",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiant Gauntlets",
+"zh-hans": "辉光护手",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiant Greaves",
+"zh-hans": "辉光护胫",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiant Plate",
+"zh-hans": "辉光板甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiant Shortblade",
+"zh-hans": "辉光短刃",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiant Soulblade",
+"zh-hans": "辉光魂刃",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiate Acid",
+"zh-hans": "辐射酸液",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Radiate Fire",
+"zh-hans": "辐射火焰",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Radiate Ice",
+"zh-hans": "辐射寒冰",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Radiate Lightning",
+"zh-hans": "辐射闪电",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Raging Ur-Basilisk",
+"zh-hans": "狂怒始祖蛇怪",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Raider Gavroche",
+"zh-hans": "劫匪加夫罗什",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Raider Huss'sha",
+"zh-hans": "劫匪赫斯沙",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Raider Thyron",
+"zh-hans": "劫匪泰伦",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ramirez's Weapons",
+"zh-hans": "拉米雷斯武器铺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Rat Tail Band",
+"zh-hans": "鼠尾臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ratskin Helmet",
+"zh-hans": "鼠皮头盔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ratskin Shawl",
+"zh-hans": "鼠皮披肩",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Razor Spray",
+"zh-hans": "利刃喷射",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Reached Civilization",
+"zh-hans": "重返文明",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Recruitment: Abyss Mage.",
+"zh-hans": "招募：深渊法师",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Recruitment: Patrick's Tower.",
+"zh-hans": "招募：帕特里克之塔",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Reflecting Shield",
+"zh-hans": "反射盾牌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Reflective Pants",
+"zh-hans": "反光长裤",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Regenerate",
+"zh-hans": "再生",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Regenerating",
+"zh-hans": "再生",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Release Grah-Hoth.",
+"zh-hans": "释放格拉霍斯",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Renee",
+"zh-hans": "蕾妮",
+"keep": true,
+"cat": "person"
+},
+{
+"en": "Rescue a Spider.",
+"zh-hans": "营救蜘蛛",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Restless Spirit",
+"zh-hans": "不安灵体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Restore Energy",
+"zh-hans": "恢复能量",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Revenant",
+"zh-hans": "亡魂",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Riposte",
+"zh-hans": "反击",
+"keep": false,
+"cat": "skill"
+},
+{
+"en": "Riposte Mastery",
+"zh-hans": "反击精通",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Road To Rebellion",
+"zh-hans": "反叛之路",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Roads of Avernum",
+"zh-hans": "阿弗纳姆之路",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Robe",
+"zh-hans": "长袍",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Robe of the Magi",
+"zh-hans": "法师之袍",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Robust Health",
+"zh-hans": "强健体魄",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Rock",
+"zh-hans": "石头",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rod of Alacrity",
+"zh-hans": "迅捷权杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rod of Battle",
+"zh-hans": "战斗权杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rod of Defense",
+"zh-hans": "防御权杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rod of Succor",
+"zh-hans": "救援权杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rogue Acolyte",
+"zh-hans": "叛逆侍僧",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rogue Archer",
+"zh-hans": "叛逆弓箭手",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rogue Enchanter",
+"zh-hans": "叛逆咒师",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rogue Mage",
+"zh-hans": "叛逆法师",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rogue Warrior",
+"zh-hans": "叛逆战士",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rolan",
+"zh-hans": "罗兰",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Roll",
+"zh-hans": "面包卷",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rolling Pin",
+"zh-hans": "擀面杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rope",
+"zh-hans": "绳索",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rosemary's Armor",
+"zh-hans": "罗斯玛丽盔甲铺",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Rotting Revenant",
+"zh-hans": "腐烂亡魂",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Royal Guard",
+"zh-hans": "王室守卫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Royal Sentinel",
+"zh-hans": "王室哨兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ruby",
+"zh-hans": "红宝石",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ruby Breastplate",
+"zh-hans": "红宝石胸甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ruby Chain",
+"zh-hans": "红宝石锁子甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ruby Necklace",
+"zh-hans": "红宝石项链",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Runed Greaves",
+"zh-hans": "符文护胫",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Runed Helm",
+"zh-hans": "符文头盔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Runed Jade Necklace",
+"zh-hans": "符文玉项链",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Runed Plate",
+"zh-hans": "符文板甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Runeward Bones",
+"zh-hans": "符文骸骨",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Runeward Construct",
+"zh-hans": "符文构装体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Runeward CryoDemon",
+"zh-hans": "符文冰魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Runeward Demon",
+"zh-hans": "符文恶魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Runeward PyroDemon",
+"zh-hans": "符文火魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Runewarded Guardian",
+"zh-hans": "符文守护者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Runewarded Infernal",
+"zh-hans": "符文炼狱魔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rusty Helmet",
+"zh-hans": "生锈头盔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sacks C ND",
+"zh-hans": "麻袋 C ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Sage Lore",
+"zh-hans": "贤者学识",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Sage's Longbow",
+"zh-hans": "贤者长弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Samaritan Sandals",
+"zh-hans": "善人凉鞋",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sandals",
+"zh-hans": "凉鞋",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sarcophagus D",
+"zh-hans": "石棺 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Savage Gardening.",
+"zh-hans": "野蛮园艺",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Savage Pounce",
+"zh-hans": "凶猛扑击",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Savage Slith",
+"zh-hans": "野蛮斯利斯",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Saw",
+"zh-hans": "锯子",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scales",
+"zh-hans": "天平",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scalpel",
+"zh-hans": "手术刀",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scaly Imp",
+"zh-hans": "鳞皮小恶魔",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Scimitar Safehouse",
+"zh-hans": "弯刀安全屋",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Scissors",
+"zh-hans": "剪刀",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scourge of the Underworld",
+"zh-hans": "冥界之灾",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Scourger Vhlasss",
+"zh-hans": "鞭手弗拉斯斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Scout the Sliths.",
+"zh-hans": "侦察斯利斯人",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Scrawny Nephilim",
+"zh-hans": "瘦弱奈菲林",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Scribe of Tassik",
+"zh-hans": "塔西克书记",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Scroll - Acid Shower",
+"zh-hans": "酸雨卷轴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Domination",
+"zh-hans": "支配卷轴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Group Heal",
+"zh-hans": "群体治疗术卷轴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Lightning",
+"zh-hans": "闪电卷轴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Powerlash",
+"zh-hans": "强击卷轴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Radiate Ice",
+"zh-hans": "寒冰辐射卷轴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Recovery",
+"zh-hans": "恢复卷轴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Return Life",
+"zh-hans": "复生术卷轴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Speed Burst",
+"zh-hans": "速度爆发卷轴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Spellward",
+"zh-hans": "法术结界卷轴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Spineshield",
+"zh-hans": "脊刺盾卷轴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Steelward",
+"zh-hans": "钢铁结界卷轴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sealed Vat S",
+"zh-hans": "密封大桶 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Searing Crawler",
+"zh-hans": "灼热爬虫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Searing Slime",
+"zh-hans": "灼热史莱姆",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Searing Spark",
+"zh-hans": "灼热火花",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Searing Spray",
+"zh-hans": "灼热喷射",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Searing Thorn",
+"zh-hans": "灼热刺",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Seeking Rapier",
+"zh-hans": "追踪刺剑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sentinel of Sulfras",
+"zh-hans": "苏弗拉斯哨兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Serpentskin Helmet",
+"zh-hans": "蛇皮头盔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shackles",
+"zh-hans": "镣铐",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shadow Band",
+"zh-hans": "暗影臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shadowstep Chitin",
+"zh-hans": "影步甲壳",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shaman Gyss-Astha",
+"zh-hans": "吉斯·阿斯塔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Shaman Kel'Voss",
+"zh-hans": "萨满克尔沃斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Shaman Putha",
+"zh-hans": "萨满普塔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Shaman Sss-Kelia",
+"zh-hans": "斯斯·凯莉娅",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sharpshooter Spray",
+"zh-hans": "神射连发",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Shattering Blow",
+"zh-hans": "粉碎重击",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Sheet of Papyrus",
+"zh-hans": "莎草纸",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shield Chant",
+"zh-hans": "护盾咏唱",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Shield Ring",
+"zh-hans": "护盾戒指",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shielding",
+"zh-hans": "护盾",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Shielding Knife",
+"zh-hans": "护盾小刀",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shielding Potion",
+"zh-hans": "护盾药水",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shimmering Sentinel",
+"zh-hans": "微光哨兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Shining Golden Band",
+"zh-hans": "闪亮金臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shining Silk Robe",
+"zh-hans": "闪亮丝绸长袍",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shining Silver Band",
+"zh-hans": "闪亮银臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shocktroop Sentinel",
+"zh-hans": "突击哨兵",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Shovel",
+"zh-hans": "铲子",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shovel Adept",
+"zh-hans": "铁铲行家",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Shovel Master",
+"zh-hans": "铁铲大师",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Silk-Woven Cord",
+"zh-hans": "丝编绳",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Silvar Sewer Worms!",
+"zh-hans": "西尔瓦下水道蠕虫！",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Silver Coins",
+"zh-hans": "银币",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Silver Key",
+"zh-hans": "银钥匙",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Silver Necklace",
+"zh-hans": "银项链",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Singing Rapier",
+"zh-hans": "鸣唱刺剑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Skarragath Sentinel",
+"zh-hans": "斯卡拉加斯卫",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Skatha the Smith",
+"zh-hans": "铁匠斯卡莎",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Skeletal Warrior",
+"zh-hans": "骷髅战士",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Skeleton",
+"zh-hans": "骷髅",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Skull",
+"zh-hans": "头骨",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Skulls C ND",
+"zh-hans": "头骨 C ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Slay Sss-Thsss.",
+"zh-hans": "讨伐斯斯·特斯斯",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Slay the Emperor.",
+"zh-hans": "刺杀皇帝",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Slime",
+"zh-hans": "史莱姆",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Slime Aranea",
+"zh-hans": "粘液阿拉尼亚",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Slime-Stained Tunic",
+"zh-hans": "史莱姆污渍短袍",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Slith",
+"zh-hans": "斯利斯",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Alchemist",
+"zh-hans": "斯利斯药师",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Slith Amulet",
+"zh-hans": "斯利斯护身符",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Slith Assassin!",
+"zh-hans": "斯利斯刺客！",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Slith Avatar",
+"zh-hans": "斯利斯化身",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Blacksmith",
+"zh-hans": "斯利斯铁匠",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Slith Bloodspear",
+"zh-hans": "斯利斯血矛",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Slith Chieftain",
+"zh-hans": "斯利斯酋长",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Cultist",
+"zh-hans": "斯利斯教徒",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Enchanter",
+"zh-hans": "斯利斯咒师",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Flinger",
+"zh-hans": "斯利斯投手",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Fort Intel.",
+"zh-hans": "斯利斯要塞情报",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Slith Fortress Key.",
+"zh-hans": "斯利斯要塞钥匙",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Slith Mage",
+"zh-hans": "斯利斯法师",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Plans",
+"zh-hans": "斯利斯计划书",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Slith Priest",
+"zh-hans": "斯利斯牧师",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Scourger",
+"zh-hans": "斯利斯鞭手",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Shaman",
+"zh-hans": "斯利斯萨满",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Spear",
+"zh-hans": "斯利斯长矛",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Slith Stonemason",
+"zh-hans": "斯利斯石匠",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Slith Tome",
+"zh-hans": "斯利斯典籍",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Slith Warrior",
+"zh-hans": "斯利斯战士",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Warspear",
+"zh-hans": "斯利斯战矛",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Slithzerikai Arcana.",
+"zh-hans": "斯利泽里凯人奥秘",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Slowed",
+"zh-hans": "减速",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Small Package",
+"zh-hans": "小包裹",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Smart Lizard",
+"zh-hans": "聪明蜥蜴",
+"keep": false,
+"cat": "person"
+},
+{
+"en": "Smith Grakka",
+"zh-hans": "铁匠格拉卡",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sniper",
+"zh-hans": "狙击手",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Sniper's Vest",
+"zh-hans": "狙击手背心",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Solberg's Message",
+"zh-hans": "索尔伯格的口信",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Solberg's Training",
+"zh-hans": "索尔伯格训练所",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Soldier Body ND",
+"zh-hans": "士兵尸体 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Sorceress",
+"zh-hans": "女术士",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Spear",
+"zh-hans": "长矛",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Spear of the Fen",
+"zh-hans": "沼泽长矛",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Specter",
+"zh-hans": "幽魂",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Spectral Boots",
+"zh-hans": "幽魂靴子",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Spectral Commander",
+"zh-hans": "幽魂指挥官",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Spectral Falchion",
+"zh-hans": "幽魂弯刃剑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Spectral Gloves",
+"zh-hans": "幽魂手套",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Spectral Robe",
+"zh-hans": "幽魂长袍",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Speed Burst",
+"zh-hans": "速度爆发",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Speed Elixir",
+"zh-hans": "速度灵药",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Speed Potion",
+"zh-hans": "速度药水",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Speedy Gremlin",
+"zh-hans": "迅捷小妖精",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Spine Shield",
+"zh-hans": "棘刺护盾",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Spiny Crawler",
+"zh-hans": "带刺爬虫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Spiny Gremlin",
+"zh-hans": "带刺小妖精",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Spiritist Thrrrr",
+"zh-hans": "灵师瑟尔尔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sss-Thsss",
+"zh-hans": "斯斯·特斯斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Stability Bauble",
+"zh-hans": "稳定小饰物",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stability Girdle",
+"zh-hans": "稳定束带",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stalking Wight",
+"zh-hans": "潜行尸妖",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Stanous",
+"zh-hans": "斯坦诺斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Starlight Greaves",
+"zh-hans": "星光护胫",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Static Band",
+"zh-hans": "静电臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Breastplate",
+"zh-hans": "钢胸甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Broadsword",
+"zh-hans": "钢阔剑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Greaves",
+"zh-hans": "钢护胫",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Halberd",
+"zh-hans": "钢长戟",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Helmet",
+"zh-hans": "钢头盔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Javelin",
+"zh-hans": "钢标枪",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Shield",
+"zh-hans": "钢盾牌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Shortsword",
+"zh-hans": "钢短剑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Spear",
+"zh-hans": "钢长矛",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stein",
+"zh-hans": "啤酒杯",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stick",
+"zh-hans": "木棍",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stinking Gas",
+"zh-hans": "恶臭毒气",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Stinky Gremlin",
+"zh-hans": "臭臭小妖精",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Stone Blocks",
+"zh-hans": "石块",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stone Chair D",
+"zh-hans": "石椅 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Stone Crescent",
+"zh-hans": "石质新月",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stone Key",
+"zh-hans": "石钥匙",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Stone Limb",
+"zh-hans": "石肢",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stone Marker ND",
+"zh-hans": "石碑 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Stone Nest ND",
+"zh-hans": "石巢 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Stone Servant",
+"zh-hans": "石之仆从",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Stonecarver Tresss",
+"zh-hans": "雕石特雷斯斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Stout Oak Shield",
+"zh-hans": "结实橡木盾",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Strange Cloak",
+"zh-hans": "奇怪斗篷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Straw Nest ND",
+"zh-hans": "草巢 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Stretched Skin D",
+"zh-hans": "撑开的兽皮 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Strong Back",
+"zh-hans": "强健背脊",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Studded Belt",
+"zh-hans": "铆钉腰带",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Student of Magery",
+"zh-hans": "魔法学徒",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Stunned",
+"zh-hans": "震慑",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Stunning Claw",
+"zh-hans": "眩晕之爪",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Subchief Darmul",
+"zh-hans": "副酋长达穆尔",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Submission Fungus",
+"zh-hans": "慑服真菌",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Sue's Supplies",
+"zh-hans": "苏补给店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Suede Gloves",
+"zh-hans": "麂皮手套",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sugar.",
+"zh-hans": "糖",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Summoning Focus",
+"zh-hans": "召唤专注",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Sure Aim",
+"zh-hans": "精准瞄准",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Sure Hand",
+"zh-hans": "稳健之手",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Swamp Boots",
+"zh-hans": "沼泽靴子",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Swampwalker Leather",
+"zh-hans": "沼行者皮甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Switch S",
+"zh-hans": "开关 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Sword",
+"zh-hans": "剑",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Sylow's Supplies",
+"zh-hans": "西洛补给店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Symbiotic Cloak",
+"zh-hans": "共生斗篷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Symbol",
+"zh-hans": "符号",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Talisman of Might",
+"zh-hans": "威能灵符",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Talking Statue",
+"zh-hans": "说话雕像",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Tara",
+"zh-hans": "塔拉",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Tarnished Chain",
+"zh-hans": "失泽锁子甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tassik-Schai",
+"zh-hans": "塔西克·沙伊",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Teacup",
+"zh-hans": "茶杯",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Teapot",
+"zh-hans": "茶壶",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Temperate Necklace",
+"zh-hans": "温和项链",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ten Blessings Band",
+"zh-hans": "十福臂环",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Terri's Supplies",
+"zh-hans": "特丽补给店",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Terrified",
+"zh-hans": "惊恐",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Terror Wand",
+"zh-hans": "恐惧魔杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Thantria's Note.",
+"zh-hans": "桑特里亚的便条",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Thantria's Sentinel",
+"zh-hans": "桑特里亚哨兵",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "The Blade Reforged",
+"zh-hans": "重铸之刃",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "The Castle.",
+"zh-hans": "城堡",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Chasm Drake",
+"zh-hans": "裂谷亚龙",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "The Crystal Cavern.",
+"zh-hans": "水晶洞窟",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Dark Pinnacle",
+"zh-hans": "黑暗之巅",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "The Deadly Crypt.",
+"zh-hans": "致命地穴",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Empire Orb.",
+"zh-hans": "帝国法球",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Exit Password.",
+"zh-hans": "出口口令",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Fiery Pack.",
+"zh-hans": "烈焰背包",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Five Brooches.",
+"zh-hans": "五枚胸针",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Gap Drake.",
+"zh-hans": "峡口亚龙",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Graymold Patch.",
+"zh-hans": "灰霉地",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Great Foe Falls",
+"zh-hans": "大敌陨落",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "The Largest Anvil.",
+"zh-hans": "最大的铁砧",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Nephilim Problem.",
+"zh-hans": "奈菲林问题",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Ogre Mage.",
+"zh-hans": "食人魔法师",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Onyx Scepter.",
+"zh-hans": "缟玛瑙权杖",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Orb of Thralni.",
+"zh-hans": "斯拉尔尼法球",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Royal Seal.",
+"zh-hans": "王室印章",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Scimitar.",
+"zh-hans": "弯刀",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Serpent Ring.",
+"zh-hans": "巨蛇戒指",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Silver Circlet.",
+"zh-hans": "银头环",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Slith Menace.",
+"zh-hans": "斯利斯之患",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Stolen Necklace.",
+"zh-hans": "被盗的项链",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Tower Is Safe Forever",
+"zh-hans": "高塔永远安全",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "The Tower Ritual.",
+"zh-hans": "塔中仪式",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Undead Curse.",
+"zh-hans": "亡灵诅咒",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Valorim Bestiary.",
+"zh-hans": "瓦洛里姆图鉴",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Walking Dead.",
+"zh-hans": "行尸",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Wisdom of Khoth.",
+"zh-hans": "科特的智慧",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Wisdom of Motrax.",
+"zh-hans": "莫特拉克斯的智慧",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Thexa Blooddrinker",
+"zh-hans": "饮血者塞克萨",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Thick Leather Gloves",
+"zh-hans": "厚皮手套",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Thick Wool Tunic",
+"zh-hans": "厚羊毛短袍",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Thorn",
+"zh-hans": "刺",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Thornshield",
+"zh-hans": "荆棘盾",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Thorny Fungus",
+"zh-hans": "荆棘真菌",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Thorny Gremlin",
+"zh-hans": "荆棘小妖精",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Thread",
+"zh-hans": "线",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Thrice-Blessed Shield",
+"zh-hans": "三重祝福盾",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Throne Defender",
+"zh-hans": "王座守卫",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Thrown Rock",
+"zh-hans": "投石",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Thug",
+"zh-hans": "恶棍",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Thug's Cap",
+"zh-hans": "恶棍便帽",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tin Key",
+"zh-hans": "锡钥匙",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Tina's Fine Weaponry",
+"zh-hans": "蒂娜精良武器行",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Tinker's Bauble",
+"zh-hans": "工匠小饰物",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tinker's Gloves",
+"zh-hans": "工匠手套",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tongs",
+"zh-hans": "火钳",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tongs & Pincers.",
+"zh-hans": "钳子与夹钳",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Tools",
+"zh-hans": "工具",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Torc of Sss-Thsss",
+"zh-hans": "斯斯·特斯斯之颈环",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Torma of the Circle",
+"zh-hans": "环中托尔玛",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Tormented Shade",
+"zh-hans": "受难暗影",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Tormented Spirit",
+"zh-hans": "受难灵体",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Torture D",
+"zh-hans": "刑具 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Torturemaster Rrrek",
+"zh-hans": "拷问官雷克",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Totem ND",
+"zh-hans": "图腾 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Towel",
+"zh-hans": "毛巾",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Trained Guardlizard",
+"zh-hans": "驯养守卫蜥蜴",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Trap S",
+"zh-hans": "陷阱 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Trapdoor",
+"zh-hans": "活板门",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Trash",
+"zh-hans": "垃圾",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Treated Carapace",
+"zh-hans": "加工甲壳",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Treated Leather",
+"zh-hans": "鞣制皮甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tribal Symbol",
+"zh-hans": "部族标志",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Trophy ND",
+"zh-hans": "战利品 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Tunic",
+"zh-hans": "短袍",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tyffus Many-Eyes",
+"zh-hans": "众眼泰弗斯",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "UNUSED Crystal",
+"zh-hans": "未使用水晶",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "UNUSED Gremlin Wine",
+"zh-hans": "未用小妖精酒",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "UNUSED Knowledge Brew",
+"zh-hans": "未用知识药剂",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "UNUSED Knowledge Elixir",
+"zh-hans": "未用知识灵药",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "UNUSED Skribbane",
+"zh-hans": "未用斯克里班",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "UNUSED Tinker's Crystal",
+"zh-hans": "未用工匠水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ugrew Many-Stalks",
+"zh-hans": "众茎乌格鲁",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Undead Wizard",
+"zh-hans": "亡灵法师",
+"keep": false,
+"cat": "person"
+},
+{
+"en": "Unending Mana",
+"zh-hans": "无尽法力",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Unstable Firebat",
+"zh-hans": "不稳火蝙蝠",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Unstable Mass",
+"zh-hans": "不稳定肉团",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Unstable Servant",
+"zh-hans": "不稳定仆从",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Unused",
+"zh-hans": "未使用",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Use Bandage",
+"zh-hans": "使用绷带",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Vahnatai Case C ND",
+"zh-hans": "瓦纳泰柜 C ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Vahnatai Lord",
+"zh-hans": "瓦纳泰领主",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Vahnatai Myrmidon",
+"zh-hans": "瓦纳泰近卫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Vahnavoi",
+"zh-hans": "瓦纳沃伊人",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Valuable Ally",
+"zh-hans": "宝贵盟友",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Vampire",
+"zh-hans": "吸血鬼",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Vampiric Knife",
+"zh-hans": "吸血小刀",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Vapor Rat",
+"zh-hans": "蒸汽老鼠",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Vase",
+"zh-hans": "花瓶",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Vat D",
+"zh-hans": "大桶 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Vengeful Shade",
+"zh-hans": "复仇暗影",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Venom Thorn",
+"zh-hans": "毒刺",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Venomous Blade",
+"zh-hans": "毒刃",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Venomous Worm",
+"zh-hans": "有毒蠕虫",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Viperskin Boots",
+"zh-hans": "蝰蛇皮靴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Virulent Blob",
+"zh-hans": "剧毒凝块",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Visit Aydin.",
+"zh-hans": "拜访艾登",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Vk'Arrr Split-Tail",
+"zh-hans": "维卡尔裂尾",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Wall Shield ND",
+"zh-hans": "挂墙盾牌 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair D East",
+"zh-hans": "墙1楼梯 D东",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair D North",
+"zh-hans": "墙1楼梯 D北",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair D South",
+"zh-hans": "墙1楼梯 D南",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair D West",
+"zh-hans": "墙1楼梯 D西",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair East",
+"zh-hans": "墙1楼梯东",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair North",
+"zh-hans": "墙1楼梯北",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair South",
+"zh-hans": "墙1楼梯南",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair West",
+"zh-hans": "墙1楼梯西",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wand of Death",
+"zh-hans": "死亡魔杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Wand of the Inferno",
+"zh-hans": "炼狱魔杖",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "War Chant",
+"zh-hans": "战争咏唱",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "War Curse",
+"zh-hans": "战争诅咒",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Ward Herla",
+"zh-hans": "赫尔拉卫长",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ward of Avernum",
+"zh-hans": "阿弗纳姆卫长",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Warmth Ring",
+"zh-hans": "温暖戒指",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Warped Chitrach",
+"zh-hans": "扭曲契特拉克",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Warrior",
+"zh-hans": "战士",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Warrior's Cloak",
+"zh-hans": "战士斗篷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Warrior's Greaves",
+"zh-hans": "战士护胫",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Wave of Corruption",
+"zh-hans": "腐化之浪",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Waveblade",
+"zh-hans": "波刃",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Weakness Curse",
+"zh-hans": "虚弱诅咒",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Wheel S",
+"zh-hans": "轮盘 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Whip",
+"zh-hans": "鞭子",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Wight",
+"zh-hans": "尸妖",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Wine",
+"zh-hans": "酒",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Wisdom Crystal",
+"zh-hans": "智慧水晶",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Wood Chair D",
+"zh-hans": "木椅 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wooden Lamppost",
+"zh-hans": "木制灯柱",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wooden Shield",
+"zh-hans": "木盾牌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Worg",
+"zh-hans": "座狼",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Worgskin Cloak",
+"zh-hans": "座狼皮斗篷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Works of Magery.",
+"zh-hans": "法术著作",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Woven Golden Chain",
+"zh-hans": "编金锁子甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Woven Silver Chain",
+"zh-hans": "编银锁子甲",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Writhing Mass",
+"zh-hans": "蠕动肉团",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Xynea of Clarity",
+"zh-hans": "清明之辛妮亚",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Yet Another Demon.",
+"zh-hans": "又一个恶魔",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Yew Bow",
+"zh-hans": "紫杉弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Yew Longbow",
+"zh-hans": "紫杉长弓",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Young Ogre",
+"zh-hans": "年轻食人魔",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Young Woman",
+"zh-hans": "年轻女子",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Zombie",
+"zh-hans": "僵尸",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Zombie Sage",
+"zh-hans": "僵尸贤者",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Church Of The All-Knowing Goodness",
+"zh-hans": "全知至善教会",
+"keep": true,
+"cat": "manual"
+},
+{
+"en": "Almarian Inn",
+"zh-hans": "阿尔马里亚旅店",
+"keep": true,
+"cat": "manual"
+},
+{
+"en": "Hedge Wizard",
+"zh-hans": "野法师",
+"keep": true,
+"cat": "manual"
+},
+{
+"en": "Gremlins",
+"zh-hans": "小妖精",
+"keep": true,
+"cat": "manual"
+},
+{
+"en": "Release Grah-Hoth",
+"zh-hans": "释放格拉霍特",
+"keep": true,
+"cat": "manual"
+}
+]

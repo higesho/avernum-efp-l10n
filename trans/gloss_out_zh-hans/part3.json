@@ -1,0 +1,1707 @@
+[
+{
+"en": "Energy Potion",
+"zh-hans": "能量药水",
+"keep": true
+},
+{
+"en": "Ensnaring Wand",
+"zh-hans": "缠缚魔杖",
+"keep": true
+},
+{
+"en": "Ever-Rotting Bow",
+"zh-hans": "永腐之弓",
+"keep": true
+},
+{
+"en": "Eyestalks",
+"zh-hans": "眼柄",
+"keep": true
+},
+{
+"en": "Farsight Band",
+"zh-hans": "远视臂环",
+"keep": true
+},
+{
+"en": "Farsight Longbow",
+"zh-hans": "远视长弓",
+"keep": true
+},
+{
+"en": "Fibrous Breastplate",
+"zh-hans": "纤维胸甲",
+"keep": true
+},
+{
+"en": "Fiery Wand",
+"zh-hans": "烈焰魔杖",
+"keep": true
+},
+{
+"en": "Fine Cloak",
+"zh-hans": "精良斗篷",
+"keep": true
+},
+{
+"en": "Fine Leather",
+"zh-hans": "精良皮甲",
+"keep": true
+},
+{
+"en": "Fine Razordisk",
+"zh-hans": "精良刃盘",
+"keep": true
+},
+{
+"en": "Fine Robe",
+"zh-hans": "精良长袍",
+"keep": true
+},
+{
+"en": "Fine Slith Spear",
+"zh-hans": "精良斯利斯长矛",
+"keep": true
+},
+{
+"en": "Fine Steel",
+"zh-hans": "精良钢材",
+"keep": true
+},
+{
+"en": "Fine Steel Bracers",
+"zh-hans": "精良钢护腕",
+"keep": true
+},
+{
+"en": "Fine Steel Dagger",
+"zh-hans": "精良钢匕首",
+"keep": true
+},
+{
+"en": "Fine Steel Gauntlets",
+"zh-hans": "精良钢护手",
+"keep": true
+},
+{
+"en": "Fine Steel Waveblade",
+"zh-hans": "精良钢波刃",
+"keep": true
+},
+{
+"en": "First Expedition Boots",
+"zh-hans": "第一远征队靴子",
+"keep": true
+},
+{
+"en": "First Expedition Bow",
+"zh-hans": "第一远征队弓",
+"keep": true
+},
+{
+"en": "First Expedition Greaves",
+"zh-hans": "第一远征队护胫",
+"keep": true
+},
+{
+"en": "First Expedition Ring",
+"zh-hans": "第一远征队戒指",
+"keep": true
+},
+{
+"en": "First Expedition Vest",
+"zh-hans": "第一远征队背心",
+"keep": true
+},
+{
+"en": "Fish",
+"zh-hans": "鱼",
+"keep": false
+},
+{
+"en": "Fishing Pole",
+"zh-hans": "钓竿",
+"keep": true
+},
+{
+"en": "Flawed Crystal",
+"zh-hans": "瑕疵水晶",
+"keep": true
+},
+{
+"en": "Flawless Crystal",
+"zh-hans": "无瑕水晶",
+"keep": true
+},
+{
+"en": "Focusing Crystal",
+"zh-hans": "聚能水晶",
+"keep": true
+},
+{
+"en": "Fork",
+"zh-hans": "叉子",
+"keep": false
+},
+{
+"en": "Fruit",
+"zh-hans": "水果",
+"keep": false
+},
+{
+"en": "Gazerskin Sandals",
+"zh-hans": "凝视者皮凉鞋",
+"keep": true
+},
+{
+"en": "Girdle of Avoidance",
+"zh-hans": "闪避束带",
+"keep": true
+},
+{
+"en": "Girdle of Endurance",
+"zh-hans": "耐力束带",
+"keep": true
+},
+{
+"en": "Girdle of Genius",
+"zh-hans": "天才束带",
+"keep": true
+},
+{
+"en": "Girdle of Insight",
+"zh-hans": "洞察束带",
+"keep": true
+},
+{
+"en": "Girdle of Life",
+"zh-hans": "生命束带",
+"keep": true
+},
+{
+"en": "Girdle of Might",
+"zh-hans": "威能束带",
+"keep": true
+},
+{
+"en": "Girdle of Nimbleness",
+"zh-hans": "灵巧束带",
+"keep": true
+},
+{
+"en": "Girdle of Strength",
+"zh-hans": "力量束带",
+"keep": true
+},
+{
+"en": "Goblet",
+"zh-hans": "高脚杯",
+"keep": false
+},
+{
+"en": "Gold Bar",
+"zh-hans": "金条",
+"keep": true
+},
+{
+"en": "Gold Coins",
+"zh-hans": "金币",
+"keep": true
+},
+{
+"en": "Gold Necklace",
+"zh-hans": "金项链",
+"keep": true
+},
+{
+"en": "Gold Ring",
+"zh-hans": "金戒指",
+"keep": true
+},
+{
+"en": "Golden Goblet",
+"zh-hans": "黄金高脚杯",
+"keep": true
+},
+{
+"en": "Graymold",
+"zh-hans": "灰霉",
+"keep": true
+},
+{
+"en": "Graymold Salve UNUSED",
+"zh-hans": "未用灰霉药膏",
+"keep": true
+},
+{
+"en": "Grounded Boots",
+"zh-hans": "接地靴子",
+"keep": true
+},
+{
+"en": "Grounded Cloak",
+"zh-hans": "接地斗篷",
+"keep": true
+},
+{
+"en": "Hammer",
+"zh-hans": "锤子",
+"keep": false
+},
+{
+"en": "Hatchet",
+"zh-hans": "手斧",
+"keep": false
+},
+{
+"en": "Healing Elixir",
+"zh-hans": "治疗灵药",
+"keep": true
+},
+{
+"en": "Healing Potion",
+"zh-hans": "治疗药水",
+"keep": true
+},
+{
+"en": "Heavy Boots",
+"zh-hans": "重靴",
+"keep": true
+},
+{
+"en": "Heavy Iron Cleaver",
+"zh-hans": "沉重铁劈刀",
+"keep": true
+},
+{
+"en": "Helm of Khar",
+"zh-hans": "卡尔之盔",
+"keep": true
+},
+{
+"en": "Helm of Klin",
+"zh-hans": "克林之盔",
+"keep": true
+},
+{
+"en": "Hero's Necklace",
+"zh-hans": "英雄项链",
+"keep": true
+},
+{
+"en": "Ice Hydra Helm",
+"zh-hans": "冰九头蛇头盔",
+"keep": true
+},
+{
+"en": "Icedrake Greaves",
+"zh-hans": "冰亚龙护胫",
+"keep": true
+},
+{
+"en": "Incantor's Ring",
+"zh-hans": "咒术师戒指",
+"keep": true
+},
+{
+"en": "Incense",
+"zh-hans": "熏香",
+"keep": false
+},
+{
+"en": "Inertial Shield",
+"zh-hans": "惯性盾牌",
+"keep": true
+},
+{
+"en": "Invulnerability Elixir",
+"zh-hans": "无敌灵药",
+"keep": true
+},
+{
+"en": "Invulnerability Potion",
+"zh-hans": "无敌药水",
+"keep": true
+},
+{
+"en": "Iron Bracers",
+"zh-hans": "铁护腕",
+"keep": true
+},
+{
+"en": "Iron Breastplate",
+"zh-hans": "铁胸甲",
+"keep": true
+},
+{
+"en": "Iron Broadsword",
+"zh-hans": "铁阔剑",
+"keep": true
+},
+{
+"en": "Iron Dagger",
+"zh-hans": "铁匕首",
+"keep": true
+},
+{
+"en": "Iron Gauntlets",
+"zh-hans": "铁护手",
+"keep": true
+},
+{
+"en": "Iron Greaves",
+"zh-hans": "铁护胫",
+"keep": true
+},
+{
+"en": "Iron Halberd",
+"zh-hans": "铁长戟",
+"keep": true
+},
+{
+"en": "Iron Helmet",
+"zh-hans": "铁头盔",
+"keep": true
+},
+{
+"en": "Iron Javelin",
+"zh-hans": "铁标枪",
+"keep": true
+},
+{
+"en": "Iron Shield",
+"zh-hans": "铁盾牌",
+"keep": true
+},
+{
+"en": "Iron Shortsword",
+"zh-hans": "铁短剑",
+"keep": true
+},
+{
+"en": "Iron Spear",
+"zh-hans": "铁长矛",
+"keep": true
+},
+{
+"en": "Ivory Band",
+"zh-hans": "象牙臂环",
+"keep": true
+},
+{
+"en": "Jade-Studded Chain",
+"zh-hans": "镶玉锁子甲",
+"keep": true
+},
+{
+"en": "Kabob",
+"zh-hans": "烤肉串",
+"keep": true
+},
+{
+"en": "Knife",
+"zh-hans": "小刀",
+"keep": false
+},
+{
+"en": "Lab Equipment",
+"zh-hans": "实验器材",
+"keep": true
+},
+{
+"en": "Lantern",
+"zh-hans": "提灯",
+"keep": false
+},
+{
+"en": "Lava-Fired Spear",
+"zh-hans": "熔岩淬火长矛",
+"keep": true
+},
+{
+"en": "Leather Armor",
+"zh-hans": "皮甲",
+"keep": true
+},
+{
+"en": "Leather Bracers",
+"zh-hans": "皮护腕",
+"keep": true
+},
+{
+"en": "Leather Greaves",
+"zh-hans": "皮护胫",
+"keep": true
+},
+{
+"en": "Leather Helmet",
+"zh-hans": "皮头盔",
+"keep": true
+},
+{
+"en": "Leather Pants",
+"zh-hans": "皮长裤",
+"keep": true
+},
+{
+"en": "Lemonwood Bow",
+"zh-hans": "柠檬木弓",
+"keep": true
+},
+{
+"en": "Lemonwood Longbow",
+"zh-hans": "柠檬木长弓",
+"keep": true
+},
+{
+"en": "Lightstep Band",
+"zh-hans": "轻步臂环",
+"keep": true
+},
+{
+"en": "Limb",
+"zh-hans": "肢体",
+"keep": false
+},
+{
+"en": "Lodestone Bracers",
+"zh-hans": "磁石护腕",
+"keep": true
+},
+{
+"en": "Lost Mage's Robe",
+"zh-hans": "失踪法师长袍",
+"keep": true
+},
+{
+"en": "Lovely Crystal",
+"zh-hans": "迷人水晶",
+"keep": true
+},
+{
+"en": "Magestone Band",
+"zh-hans": "法师石臂环",
+"keep": true
+},
+{
+"en": "Magical Notes",
+"zh-hans": "魔法笔记",
+"keep": true
+},
+{
+"en": "Mandrake Root",
+"zh-hans": "曼德拉草根",
+"keep": true
+},
+{
+"en": "Mandrake Tincture",
+"zh-hans": "曼德拉草酊剂",
+"keep": true
+},
+{
+"en": "Marksman Vest",
+"zh-hans": "神射手背心",
+"keep": true
+},
+{
+"en": "Mauler's Ring",
+"zh-hans": "重击者戒指",
+"keep": true
+},
+{
+"en": "Meat",
+"zh-hans": "肉",
+"keep": false
+},
+{
+"en": "Medic's Shield",
+"zh-hans": "医师盾牌",
+"keep": true
+},
+{
+"en": "Mercuric Chain",
+"zh-hans": "水银锁子甲",
+"keep": true
+},
+{
+"en": "Mercuric Leather",
+"zh-hans": "水银皮甲",
+"keep": true
+},
+{
+"en": "Mercuric Plate",
+"zh-hans": "水银板甲",
+"keep": true
+},
+{
+"en": "Metal Bowl",
+"zh-hans": "金属碗",
+"keep": true
+},
+{
+"en": "Mica Band",
+"zh-hans": "云母臂环",
+"keep": true
+},
+{
+"en": "Missionary Cloak",
+"zh-hans": "传教士斗篷",
+"keep": true
+},
+{
+"en": "Molten Halberd",
+"zh-hans": "熔融长戟",
+"keep": true
+},
+{
+"en": "Momentum Gauntlets",
+"zh-hans": "动量护手",
+"keep": true
+},
+{
+"en": "Mooneye Girdle",
+"zh-hans": "月眼束带",
+"keep": true
+},
+{
+"en": "Mop",
+"zh-hans": "拖把",
+"keep": false
+},
+{
+"en": "Mortar and Pestle",
+"zh-hans": "研钵和研杵",
+"keep": true
+},
+{
+"en": "Mug",
+"zh-hans": "大酒杯",
+"keep": false
+},
+{
+"en": "Mushroom",
+"zh-hans": "蘑菇",
+"keep": false
+},
+{
+"en": "Mushrooms",
+"zh-hans": "蘑菇",
+"keep": false
+},
+{
+"en": "Nephil Warblade",
+"zh-hans": "奈菲尔战刃",
+"keep": true
+},
+{
+"en": "Nimble Chain",
+"zh-hans": "灵巧锁子甲",
+"keep": true
+},
+{
+"en": "Nimble Sandals",
+"zh-hans": "灵巧凉鞋",
+"keep": true
+},
+{
+"en": "Nullity Shield",
+"zh-hans": "虚无盾牌",
+"keep": true
+},
+{
+"en": "Old Records",
+"zh-hans": "旧记录",
+"keep": true
+},
+{
+"en": "Oozing Wand",
+"zh-hans": "渗液魔杖",
+"keep": true
+},
+{
+"en": "PLACEHODLER SCROLL",
+"zh-hans": "占位卷轴",
+"keep": true
+},
+{
+"en": "Pants",
+"zh-hans": "长裤",
+"keep": false
+},
+{
+"en": "Pen and Ink",
+"zh-hans": "笔墨",
+"keep": true
+},
+{
+"en": "Pick",
+"zh-hans": "鹤嘴锄",
+"keep": false
+},
+{
+"en": "Piercing Crystal",
+"zh-hans": "穿透水晶",
+"keep": true
+},
+{
+"en": "Pillow",
+"zh-hans": "枕头",
+"keep": false
+},
+{
+"en": "Pincers",
+"zh-hans": "钳子",
+"keep": false
+},
+{
+"en": "Pipe",
+"zh-hans": "烟斗",
+"keep": false
+},
+{
+"en": "Pitcher",
+"zh-hans": "大水罐",
+"keep": false
+},
+{
+"en": "Plate",
+"zh-hans": "盘子",
+"keep": false
+},
+{
+"en": "Platinum Ring",
+"zh-hans": "铂金戒指",
+"keep": true
+},
+{
+"en": "Polar Fur Cloak",
+"zh-hans": "极地毛皮斗篷",
+"keep": true
+},
+{
+"en": "Poor Leather Helmet",
+"zh-hans": "劣质皮头盔",
+"keep": true
+},
+{
+"en": "Possessed Bow",
+"zh-hans": "附魂弓",
+"keep": true
+},
+{
+"en": "Pot",
+"zh-hans": "锅",
+"keep": false
+},
+{
+"en": "Potted Plant",
+"zh-hans": "盆栽",
+"keep": true
+},
+{
+"en": "Purging Crystal",
+"zh-hans": "净化水晶",
+"keep": true
+},
+{
+"en": "Pustulant Greaves",
+"zh-hans": "脓疱护胫",
+"keep": true
+},
+{
+"en": "Putrified Gauntlets",
+"zh-hans": "腐败护手",
+"keep": true
+},
+{
+"en": "Quicksilver Bulwark",
+"zh-hans": "流银壁垒",
+"keep": true
+},
+{
+"en": "Quicksilver Sandals",
+"zh-hans": "流银凉鞋",
+"keep": true
+},
+{
+"en": "Radiant Belt",
+"zh-hans": "辉光腰带",
+"keep": true
+},
+{
+"en": "Radiant Boots",
+"zh-hans": "辉光靴子",
+"keep": true
+},
+{
+"en": "Radiant Gauntlets",
+"zh-hans": "辉光护手",
+"keep": true
+},
+{
+"en": "Radiant Greaves",
+"zh-hans": "辉光护胫",
+"keep": true
+},
+{
+"en": "Radiant Plate",
+"zh-hans": "辉光板甲",
+"keep": true
+},
+{
+"en": "Radiant Shortblade",
+"zh-hans": "辉光短刃",
+"keep": true
+},
+{
+"en": "Radiant Soulblade",
+"zh-hans": "辉光魂刃",
+"keep": true
+},
+{
+"en": "Rat Tail Band",
+"zh-hans": "鼠尾臂环",
+"keep": true
+},
+{
+"en": "Ratskin Helmet",
+"zh-hans": "鼠皮头盔",
+"keep": true
+},
+{
+"en": "Ratskin Shawl",
+"zh-hans": "鼠皮披肩",
+"keep": true
+},
+{
+"en": "Reflecting Shield",
+"zh-hans": "反射盾牌",
+"keep": true
+},
+{
+"en": "Reflective Pants",
+"zh-hans": "反光长裤",
+"keep": true
+},
+{
+"en": "Robe",
+"zh-hans": "长袍",
+"keep": false
+},
+{
+"en": "Robe of the Magi",
+"zh-hans": "法师之袍",
+"keep": true
+},
+{
+"en": "Rock",
+"zh-hans": "石头",
+"keep": false
+},
+{
+"en": "Rod of Alacrity",
+"zh-hans": "迅捷权杖",
+"keep": true
+},
+{
+"en": "Rod of Battle",
+"zh-hans": "战斗权杖",
+"keep": true
+},
+{
+"en": "Rod of Defense",
+"zh-hans": "防御权杖",
+"keep": true
+},
+{
+"en": "Rod of Succor",
+"zh-hans": "救援权杖",
+"keep": true
+},
+{
+"en": "Roll",
+"zh-hans": "面包卷",
+"keep": false
+},
+{
+"en": "Rolling Pin",
+"zh-hans": "擀面杖",
+"keep": true
+},
+{
+"en": "Rope",
+"zh-hans": "绳索",
+"keep": false
+},
+{
+"en": "Ruby",
+"zh-hans": "红宝石",
+"keep": false
+},
+{
+"en": "Ruby Breastplate",
+"zh-hans": "红宝石胸甲",
+"keep": true
+},
+{
+"en": "Ruby Chain",
+"zh-hans": "红宝石锁子甲",
+"keep": true
+},
+{
+"en": "Ruby Necklace",
+"zh-hans": "红宝石项链",
+"keep": true
+},
+{
+"en": "Runed Greaves",
+"zh-hans": "符文护胫",
+"keep": true
+},
+{
+"en": "Runed Helm",
+"zh-hans": "符文头盔",
+"keep": true
+},
+{
+"en": "Runed Jade Necklace",
+"zh-hans": "符文玉项链",
+"keep": true
+},
+{
+"en": "Runed Plate",
+"zh-hans": "符文板甲",
+"keep": true
+},
+{
+"en": "Rusty Helmet",
+"zh-hans": "生锈头盔",
+"keep": true
+},
+{
+"en": "Sage's Longbow",
+"zh-hans": "贤者长弓",
+"keep": true
+},
+{
+"en": "Samaritan Sandals",
+"zh-hans": "善人凉鞋",
+"keep": true
+},
+{
+"en": "Sandals",
+"zh-hans": "凉鞋",
+"keep": false
+},
+{
+"en": "Saw",
+"zh-hans": "锯子",
+"keep": false
+},
+{
+"en": "Scales",
+"zh-hans": "天平",
+"keep": false
+},
+{
+"en": "Scalpel",
+"zh-hans": "手术刀",
+"keep": false
+},
+{
+"en": "Scissors",
+"zh-hans": "剪刀",
+"keep": false
+},
+{
+"en": "Scroll - Acid Shower",
+"zh-hans": "酸雨卷轴",
+"keep": true
+},
+{
+"en": "Scroll - Domination",
+"zh-hans": "支配卷轴",
+"keep": true
+},
+{
+"en": "Scroll - Group Heal",
+"zh-hans": "群体治疗术卷轴",
+"keep": true
+},
+{
+"en": "Scroll - Lightning",
+"zh-hans": "闪电卷轴",
+"keep": true
+},
+{
+"en": "Scroll - Powerlash",
+"zh-hans": "强击卷轴",
+"keep": true
+},
+{
+"en": "Scroll - Radiate Ice",
+"zh-hans": "寒冰辐射卷轴",
+"keep": true
+},
+{
+"en": "Scroll - Recovery",
+"zh-hans": "恢复卷轴",
+"keep": true
+},
+{
+"en": "Scroll - Return Life",
+"zh-hans": "复生术卷轴",
+"keep": true
+},
+{
+"en": "Scroll - Speed Burst",
+"zh-hans": "速度爆发卷轴",
+"keep": true
+},
+{
+"en": "Scroll - Spellward",
+"zh-hans": "法术结界卷轴",
+"keep": true
+},
+{
+"en": "Scroll - Spineshield",
+"zh-hans": "脊刺盾卷轴",
+"keep": true
+},
+{
+"en": "Scroll - Steelward",
+"zh-hans": "钢铁结界卷轴",
+"keep": true
+},
+{
+"en": "Seeking Rapier",
+"zh-hans": "追踪刺剑",
+"keep": true
+},
+{
+"en": "Serpentskin Helmet",
+"zh-hans": "蛇皮头盔",
+"keep": true
+},
+{
+"en": "Shackles",
+"zh-hans": "镣铐",
+"keep": false
+},
+{
+"en": "Shadow Band",
+"zh-hans": "暗影臂环",
+"keep": true
+},
+{
+"en": "Shadowstep Chitin",
+"zh-hans": "影步甲壳",
+"keep": true
+},
+{
+"en": "Sheet of Papyrus",
+"zh-hans": "莎草纸",
+"keep": true
+},
+{
+"en": "Shield Ring",
+"zh-hans": "护盾戒指",
+"keep": true
+},
+{
+"en": "Shielding Knife",
+"zh-hans": "护盾小刀",
+"keep": true
+},
+{
+"en": "Shielding Potion",
+"zh-hans": "护盾药水",
+"keep": true
+},
+{
+"en": "Shining Golden Band",
+"zh-hans": "闪亮金臂环",
+"keep": true
+},
+{
+"en": "Shining Silk Robe",
+"zh-hans": "闪亮丝绸长袍",
+"keep": true
+},
+{
+"en": "Shining Silver Band",
+"zh-hans": "闪亮银臂环",
+"keep": true
+},
+{
+"en": "Shovel",
+"zh-hans": "铲子",
+"keep": false
+},
+{
+"en": "Silk-Woven Cord",
+"zh-hans": "丝编绳",
+"keep": true
+},
+{
+"en": "Silver Coins",
+"zh-hans": "银币",
+"keep": true
+},
+{
+"en": "Silver Necklace",
+"zh-hans": "银项链",
+"keep": true
+},
+{
+"en": "Singing Rapier",
+"zh-hans": "鸣唱刺剑",
+"keep": true
+},
+{
+"en": "Skull",
+"zh-hans": "头骨",
+"keep": false
+},
+{
+"en": "Slime-Stained Tunic",
+"zh-hans": "史莱姆污渍短袍",
+"keep": true
+},
+{
+"en": "Slith Bloodspear",
+"zh-hans": "斯利斯血矛",
+"keep": true
+},
+{
+"en": "Slith Spear",
+"zh-hans": "斯利斯长矛",
+"keep": true
+},
+{
+"en": "Slith Warspear",
+"zh-hans": "斯利斯战矛",
+"keep": true
+},
+{
+"en": "Sniper's Vest",
+"zh-hans": "狙击手背心",
+"keep": true
+},
+{
+"en": "Spear of the Fen",
+"zh-hans": "沼泽长矛",
+"keep": true
+},
+{
+"en": "Spectral Boots",
+"zh-hans": "幽魂靴子",
+"keep": true
+},
+{
+"en": "Spectral Falchion",
+"zh-hans": "幽魂弯刃剑",
+"keep": true
+},
+{
+"en": "Spectral Gloves",
+"zh-hans": "幽魂手套",
+"keep": true
+},
+{
+"en": "Spectral Robe",
+"zh-hans": "幽魂长袍",
+"keep": true
+},
+{
+"en": "Speed Elixir",
+"zh-hans": "速度灵药",
+"keep": true
+},
+{
+"en": "Speed Potion",
+"zh-hans": "速度药水",
+"keep": true
+},
+{
+"en": "Spiritual Herbs",
+"zh-hans": "灵性草药",
+"keep": true
+},
+{
+"en": "Spoon",
+"zh-hans": "勺子",
+"keep": false
+},
+{
+"en": "Stability Bauble",
+"zh-hans": "稳定小饰物",
+"keep": true
+},
+{
+"en": "Stability Girdle",
+"zh-hans": "稳定束带",
+"keep": true
+},
+{
+"en": "Starlight Greaves",
+"zh-hans": "星光护胫",
+"keep": true
+},
+{
+"en": "Static Band",
+"zh-hans": "静电臂环",
+"keep": true
+},
+{
+"en": "Steel Breastplate",
+"zh-hans": "钢胸甲",
+"keep": true
+},
+{
+"en": "Steel Broadsword",
+"zh-hans": "钢阔剑",
+"keep": true
+},
+{
+"en": "Steel Greaves",
+"zh-hans": "钢护胫",
+"keep": true
+},
+{
+"en": "Steel Halberd",
+"zh-hans": "钢长戟",
+"keep": true
+},
+{
+"en": "Steel Helmet",
+"zh-hans": "钢头盔",
+"keep": true
+},
+{
+"en": "Steel Javelin",
+"zh-hans": "钢标枪",
+"keep": true
+},
+{
+"en": "Steel Shield",
+"zh-hans": "钢盾牌",
+"keep": true
+},
+{
+"en": "Steel Shortsword",
+"zh-hans": "钢短剑",
+"keep": true
+},
+{
+"en": "Steel Spear",
+"zh-hans": "钢长矛",
+"keep": true
+},
+{
+"en": "Stein",
+"zh-hans": "啤酒杯",
+"keep": false
+},
+{
+"en": "Stick",
+"zh-hans": "木棍",
+"keep": false
+},
+{
+"en": "Stone Blocks",
+"zh-hans": "石块",
+"keep": true
+},
+{
+"en": "Stone Crescent",
+"zh-hans": "石质新月",
+"keep": true
+},
+{
+"en": "Stone Limb",
+"zh-hans": "石肢",
+"keep": true
+},
+{
+"en": "Stout Oak Shield",
+"zh-hans": "结实橡木盾",
+"keep": true
+},
+{
+"en": "Strange Cloak",
+"zh-hans": "奇怪斗篷",
+"keep": true
+},
+{
+"en": "Studded Belt",
+"zh-hans": "铆钉腰带",
+"keep": true
+},
+{
+"en": "Suede Gloves",
+"zh-hans": "麂皮手套",
+"keep": true
+},
+{
+"en": "Swamp Boots",
+"zh-hans": "沼泽靴子",
+"keep": true
+},
+{
+"en": "Swampwalker Leather",
+"zh-hans": "沼行者皮甲",
+"keep": true
+},
+{
+"en": "Symbiotic Cloak",
+"zh-hans": "共生斗篷",
+"keep": true
+},
+{
+"en": "Talisman of Might",
+"zh-hans": "威能灵符",
+"keep": true
+},
+{
+"en": "Tarnished Chain",
+"zh-hans": "失泽锁子甲",
+"keep": true
+},
+{
+"en": "Teacup",
+"zh-hans": "茶杯",
+"keep": false
+},
+{
+"en": "Teapot",
+"zh-hans": "茶壶",
+"keep": false
+},
+{
+"en": "Temperate Necklace",
+"zh-hans": "温和项链",
+"keep": true
+},
+{
+"en": "Ten Blessings Band",
+"zh-hans": "十福臂环",
+"keep": true
+},
+{
+"en": "Terror Wand",
+"zh-hans": "恐惧魔杖",
+"keep": true
+},
+{
+"en": "Thick Leather Gloves",
+"zh-hans": "厚皮手套",
+"keep": true
+},
+{
+"en": "Thick Wool Tunic",
+"zh-hans": "厚羊毛短袍",
+"keep": true
+},
+{
+"en": "Thread",
+"zh-hans": "线",
+"keep": false
+},
+{
+"en": "Thrice-Blessed Shield",
+"zh-hans": "三重祝福盾",
+"keep": true
+},
+{
+"en": "Thug's Cap",
+"zh-hans": "恶棍便帽",
+"keep": true
+},
+{
+"en": "Tinker's Bauble",
+"zh-hans": "工匠小饰物",
+"keep": true
+},
+{
+"en": "Tinker's Gloves",
+"zh-hans": "工匠手套",
+"keep": true
+},
+{
+"en": "Tongs",
+"zh-hans": "火钳",
+"keep": false
+},
+{
+"en": "Tools",
+"zh-hans": "工具",
+"keep": false
+},
+{
+"en": "Towel",
+"zh-hans": "毛巾",
+"keep": false
+},
+{
+"en": "Trash",
+"zh-hans": "垃圾",
+"keep": false
+},
+{
+"en": "Treated Carapace",
+"zh-hans": "加工甲壳",
+"keep": true
+},
+{
+"en": "Treated Leather",
+"zh-hans": "鞣制皮甲",
+"keep": true
+},
+{
+"en": "Tribal Symbol",
+"zh-hans": "部族标志",
+"keep": true
+},
+{
+"en": "Trowel",
+"zh-hans": "泥铲",
+"keep": false
+},
+{
+"en": "Tunic",
+"zh-hans": "短袍",
+"keep": false
+},
+{
+"en": "UNUSED Gremlin Wine",
+"zh-hans": "未用小妖精酒",
+"keep": true
+},
+{
+"en": "UNUSED Knowledge Brew",
+"zh-hans": "未用知识药剂",
+"keep": true
+},
+{
+"en": "UNUSED Knowledge Elixir",
+"zh-hans": "未用知识灵药",
+"keep": true
+},
+{
+"en": "UNUSED Skribbane",
+"zh-hans": "未用斯克里班",
+"keep": true
+},
+{
+"en": "UNUSED Tinker's Crystal",
+"zh-hans": "未用工匠水晶",
+"keep": true
+},
+{
+"en": "Unused",
+"zh-hans": "未使用",
+"keep": false
+},
+{
+"en": "Vampiric Knife",
+"zh-hans": "吸血小刀",
+"keep": true
+},
+{
+"en": "Vase",
+"zh-hans": "花瓶",
+"keep": false
+},
+{
+"en": "Venomous Blade",
+"zh-hans": "毒刃",
+"keep": true
+},
+{
+"en": "Viperskin Boots",
+"zh-hans": "蝰蛇皮靴",
+"keep": true
+},
+{
+"en": "Wand of Carrunos",
+"zh-hans": "卡鲁诺斯魔杖",
+"keep": true
+},
+{
+"en": "Wand of Death",
+"zh-hans": "死亡魔杖",
+"keep": true
+},
+{
+"en": "Wand of the Inferno",
+"zh-hans": "炼狱魔杖",
+"keep": true
+},
+{
+"en": "Warmth Ring",
+"zh-hans": "温暖戒指",
+"keep": true
+},
+{
+"en": "Warrior's Cloak",
+"zh-hans": "战士斗篷",
+"keep": true
+},
+{
+"en": "Warrior's Greaves",
+"zh-hans": "战士护胫",
+"keep": true
+},
+{
+"en": "Waveblade",
+"zh-hans": "波刃",
+"keep": true
+},
+{
+"en": "Whip",
+"zh-hans": "鞭子",
+"keep": false
+},
+{
+"en": "Wine",
+"zh-hans": "酒",
+"keep": false
+},
+{
+"en": "Wisdom Crystal",
+"zh-hans": "智慧水晶",
+"keep": true
+},
+{
+"en": "Wooden Shield",
+"zh-hans": "木盾牌",
+"keep": true
+},
+{
+"en": "Worgskin Cloak",
+"zh-hans": "座狼皮斗篷",
+"keep": true
+},
+{
+"en": "Woven Golden Chain",
+"zh-hans": "编金锁子甲",
+"keep": true
+},
+{
+"en": "Woven Silver Chain",
+"zh-hans": "编银锁子甲",
+"keep": true
+},
+{
+"en": "Yew Bow",
+"zh-hans": "紫杉弓",
+"keep": true
+},
+{
+"en": "Yew Longbow",
+"zh-hans": "紫杉长弓",
+"keep": true
+},
+{
+"en": "Anvil ND",
+"zh-hans": "铁砧 ND",
+"keep": true
+},
+{
+"en": "Armor D",
+"zh-hans": "盔甲 D",
+"keep": true
+},
+{
+"en": "Art",
+"zh-hans": "艺术品",
+"keep": false
+},
+{
+"en": "Bale of Hay",
+"zh-hans": "干草捆",
+"keep": true
+},
+{
+"en": "Barrel C D",
+"zh-hans": "木桶 C D",
+"keep": true
+},
+{
+"en": "Barrel ND NC",
+"zh-hans": "木桶 ND NC",
+"keep": true
+},
+{
+"en": "Basin of Water DS",
+"zh-hans": "水盆 DS",
+"keep": true
+},
+{
+"en": "Basket D NC",
+"zh-hans": "篮子 D NC",
+"keep": true
+},
+{
+"en": "Basket ND NC",
+"zh-hans": "篮子 ND NC",
+"keep": true
+},
+{
+"en": "Bed D",
+"zh-hans": "床 D",
+"keep": true
+},
+{
+"en": "Blue Box",
+"zh-hans": "蓝箱子",
+"keep": true
+},
+{
+"en": "Boat",
+"zh-hans": "船",
+"keep": false
+},
+{
+"en": "Book Stand S",
+"zh-hans": "书台 S",
+"keep": true
+},
+{
+"en": "Bookshelves D",
+"zh-hans": "书架 D",
+"keep": true
+},
+{
+"en": "Boom Barrier",
+"zh-hans": "路障栏",
+"keep": true
+},
+{
+"en": "Brazier D",
+"zh-hans": "火盆 D",
+"keep": true
+},
+{
+"en": "Bush D",
+"zh-hans": "灌木 D",
+"keep": true
+},
+{
+"en": "Caldera S",
+"zh-hans": "火山口 S",
+"keep": true
+},
+{
+"en": "Candles",
+"zh-hans": "蜡烛",
+"keep": false
+},
+{
+"en": "Case",
+"zh-hans": "箱匣",
+"keep": false
+},
+{
+"en": "Chair D",
+"zh-hans": "椅子 D",
+"keep": true
+},
+{
+"en": "Chair ND",
+"zh-hans": "椅子 ND",
+"keep": true
+},
+{
+"en": "Clay Jar D C",
+"zh-hans": "陶罐 D C",
+"keep": true
+},
+{
+"en": "Cloaks on Wall D",
+"zh-hans": "墙上斗篷 D",
+"keep": true
+},
+{
+"en": "Closed Gate",
+"zh-hans": "紧闭大门",
+"keep": true
+},
+{
+"en": "Coffin ND",
+"zh-hans": "棺材 ND",
+"keep": true
+},
+{
+"en": "Control Panel S",
+"zh-hans": "控制台 S",
+"keep": true
+},
+{
+"en": "Crate D",
+"zh-hans": "板条箱 D",
+"keep": true
+},
+{
+"en": "Crossed Swords ND",
+"zh-hans": "交叉双剑 ND",
+"keep": true
+},
+{
+"en": "Crys No Use S",
+"zh-hans": "无用水晶 S",
+"keep": true
+},
+{
+"en": "Crystal Formation S",
+"zh-hans": "水晶簇 S",
+"keep": true
+},
+{
+"en": "Curtain D",
+"zh-hans": "帘子 D",
+"keep": true
+},
+{
+"en": "Desk C",
+"zh-hans": "书桌 C",
+"keep": true
+},
+{
+"en": "Dock Post ND",
+"zh-hans": "码头桩 ND",
+"keep": true
+},
+{
+"en": "Door 1 N",
+"zh-hans": "门 1 N",
+"keep": true
+},
+{
+"en": "Door 1 W",
+"zh-hans": "门 1 W",
+"keep": true
+},
+{
+"en": "Door 2 N",
+"zh-hans": "门 2 N",
+"keep": true
+},
+{
+"en": "Door 2 W",
+"zh-hans": "门 2 W",
+"keep": true
+},
+{
+"en": "Egg Sac S",
+"zh-hans": "卵囊 S",
+"keep": true
+},
+{
+"en": "Fence D",
+"zh-hans": "栅栏 D",
+"keep": true
+}
+]

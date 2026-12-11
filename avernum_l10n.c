@@ -101,6 +101,7 @@ static void jp_log(const char *fmt, ...)
 
 // ---------------------------------------------------------------- config
 static char g_fontFace[64] = "Meiryo";
+static int g_fontCharset = SHIFTJIS_CHARSET;
 static int g_fontWeight = FW_BOLD;
 static float g_alphaGamma = 0.7f; // <1 = darker/thicker strokes
 static int g_sizeAdjust = 0;   // px added to CJK em size
@@ -127,7 +128,7 @@ static void load_config(const char *dir)
     GetPrivateProfileStringA("text", "encoding", "euckr", enc, sizeof enc, ini);
     g_eucjp = !_stricmp(enc, "eucjp") ? ENC_EUCJP : (!_stricmp(enc, "utf8") || !_stricmp(enc, "utf-8")) ? 0
             : !_stricmp(enc, "macroman") ? ENC_MACROMAN : ENC_EUCKR;
-    GetPrivateProfileStringA("text", "wrap", g_eucjp == ENC_EUCJP ? "cjk" : "space", enc, sizeof enc, ini);
+    GetPrivateProfileStringA("text", "wrap", (g_eucjp == ENC_EUCJP || !g_eucjp) ? "cjk" : "space", enc, sizeof enc, ini);
     g_wrapSpace = _stricmp(enc, "cjk") != 0;
     g_particles = GetPrivateProfileIntA("text", "particles", g_eucjp == ENC_EUCKR, ini);
     g_fitFont = GetPrivateProfileIntA("text", "fit_font", 0, ini);
@@ -140,6 +141,8 @@ static void load_config(const char *dir)
     g_markDx = GetPrivateProfileIntA("font", "mark_dx", g_markDx, ini);
     g_markDot = GetPrivateProfileIntA("font", "mark_dot", g_markDot, ini);
     GetPrivateProfileStringA("font", "face", g_fontFace, g_fontFace, sizeof g_fontFace, ini);
+    // GDI charset of the font (134 = GB2312 for Simplified Chinese, 136 = Big5 for Traditional)
+    g_fontCharset = GetPrivateProfileIntA("font", "charset", g_eucjp == ENC_MACROMAN ? DEFAULT_CHARSET : SHIFTJIS_CHARSET, ini);
     g_fontWeight = GetPrivateProfileIntA("font", "weight", g_fontWeight, ini);
     g_sizeAdjust = GetPrivateProfileIntA("font", "size_adjust", g_sizeAdjust, ini);
     g_yAdjust = GetPrivateProfileIntA("font", "y_adjust", g_yAdjust, ini);
@@ -289,7 +292,7 @@ static HFONT get_hfont(int fi, const BYTE *font)
             em = 8;
         shift = bh > em ? (bh - em) / 2 : 0; // centre the smaller em box in the cell
         g_hfont[fi] = CreateFontA(-em, 0, 0, 0, g_fontWeight, 0, 0, 0,
-                                  g_eucjp == ENC_MACROMAN ? DEFAULT_CHARSET : SHIFTJIS_CHARSET,
+                                  g_fontCharset,
                                   OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY,
                                   DEFAULT_PITCH, g_fontFace);
         SelectObject(g_dc, g_hfont[fi]);
@@ -579,8 +582,8 @@ static int decode(const unsigned char *s, Unit *u, int max)
             cp = ((c & 0x07) << 18) | ((s[1] & 0x3F) << 12) | ((s[2] & 0x3F) << 6) | (s[3] & 0x3F), len = 4;
         else
             cp = mac_to_ascii(c), len = 1;
-        if (cp >= 0x80 && cp < 0x100)
-            cp = mac_to_ascii((unsigned char)cp); // Latin-1 range: not in our fonts
+        if (cp >= 0x80 && cp < 0x100 && len == 1)
+            cp = mac_to_ascii((unsigned char)cp); // a stray byte (MacRoman text left in English)
         u[n].cp = cp;
         u[n].ascii = cp < 0x80;
         n++;
@@ -594,7 +597,7 @@ static int is_cjk(DWORD cp) { return cp >= 0x2E80; }
 // Kinsoku: characters that must not start a line / must not end a line.
 static int no_line_start(DWORD cp)
 {
-    static const WCHAR *s = L"、。，．・：；？！ー―‐～…‥）〕］｝〉》」』】’”ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ々ゝゞヽヾ!?),.:;";
+    static const WCHAR *s = L"、。，．・：；？！ー―‐～…‥—）〕］｝〉》」』】’”ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ々ゝゞヽヾ!?),.:;";
     const WCHAR *p;
     for (p = s; *p; p++)
         if (*p == cp)
@@ -1538,10 +1541,10 @@ static int __cdecl named_sprintf(char *buf, const char *fmt, const char *name, c
         name = "";
     if (!text)
         text = "";
-    // Japanese continues the name directly; Korean keeps the space unless the text starts
+    // Japanese and Chinese (UTF-8) continue the name directly; Korean keeps the space unless the text starts
     // with a particle marker ("{이/가} 응하지 않는다.") or a particle-like piece is wanted.
     n = _snprintf(buf, NAMED_BUF - 1,
-                  (text[0] == '{' || (g_eucjp == ENC_EUCJP && (unsigned char)text[0] >= 0x80)) ? "%s%s" : "%s %s",
+                  (text[0] == '{' || ((g_eucjp == ENC_EUCJP || !g_eucjp) && (unsigned char)text[0] >= 0x80)) ? "%s%s" : "%s %s",
                   name, text);
     if (n < 0) // truncated: _snprintf does not terminate
     {

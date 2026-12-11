@@ -15,23 +15,28 @@ the exe string table; the DLL decodes the same way, see avernum_l10n.ini):
       MacRoman, so untranslated strings keep working. The game font has no glyphs above 0x7F:
       the DLL draws ä ö ü Ä Ö Ü as the game's a o u A O U plus the marks of the GDI font, and
       ß „ ‚ … with the GDI font. “ (0xD2) and ‘ ’ (0xD4/0xD5) use the game's own quote glyphs.
+  zh-hans, zh-hant  UTF-8: GBK and Big5 trail bytes overlap ASCII ('\', '|', '_'), UTF-8 bytes never do.
+      A hanzi is three bytes. The DLL draws every non-ASCII character with the GDI font (Microsoft
+      YaHei / Microsoft JhengHei). Traditional is converted from Simplified (OpenCC s2twp) and reviewed.
 """
 import os
 import re
 
 L = os.environ.get('L10N_LANG', 'ko')
 
-CHARSET = {'ko': 'EUC-KR (KS X 1001)', 'de': 'MacRoman'}[L]
+ZH = L in ('zh-hans', 'zh-hant')
+CHARSET = {'ko': 'EUC-KR (KS X 1001)', 'de': 'MacRoman', 'zh-hans': 'UTF-8', 'zh-hant': 'UTF-8'}[L]
 # characters of the target script: a unit without any is reported as "left in English"
 NATIVE = {'ko': r'[가-힣]',
-          'de': r'[äöüÄÖÜß]|\b(?:der|die|das|und|ist|nicht|ein|eine|einen|du|ich|wir|ihr|Sie|mit|zu|den|dem|auf|für|von|sich|es|hat|sind|war|nach|aus|noch|auch|hier|wird|kann)\b'}[L]
+          'de': r'[äöüÄÖÜß]|\b(?:der|die|das|und|ist|nicht|ein|eine|einen|du|ich|wir|ihr|Sie|mit|zu|den|dem|auf|für|von|sich|es|hat|sind|war|nach|aus|noch|auch|hier|wird|kann)\b',
+          'zh-hans': r'[一-鿿]', 'zh-hant': r'[一-鿿]'}[L]
 NATIVE_RE = re.compile(NATIVE)
 
 
 def left_english(en, tr):
     """True when a translation looks untranslated. Korean: no Hangul at all. Latin-script languages share
     letters and many words with English, so only a translation identical to the English counts."""
-    if L == 'ko':
+    if L == 'ko' or ZH:
         return not NATIVE_RE.search(tr)
     return tr.strip().lower() == en.strip().lower()
 
@@ -43,6 +48,11 @@ NORMALIZE = str.maketrans({'～': '~', '－': '-', ' ': ' ', '–': '-', '—':
 NORMALIZE_DE = str.maketrans({'ẞ': 'SS', ' ': ' ', ' ': ' ', '−': '-'})
 # MacRoman characters allowed in German text (the DLL draws these; anything else is a typo or a calque)
 DE_EXTRA = set('äöüÄÖÜßéèêàâçëïîôûñÉÈ„“‚‘’–—…«»°§')
+
+
+# Chinese: a no-break space is a letter to the game; Japanese-only marks are typos
+NORMALIZE_ZH = str.maketrans({'\u00a0': ' ', '\u202f': ' ', '・': '·', '•': '·'})
+ZH_BANNED = set('｢｣ぁあぃいぅうぇえぉおかがきぎくぐけげこごさざしじすずせぜそぞただちぢっつづてでとどなにぬねのはばぱひびぴふぶぷへべぺほぼぽまみむめもゃやゅゆょよらりるれろゎわゐゑをんァアィイゥウェエォオカガキギクグケゲコゴサザシジスズセゼソゾタダチヂッツヅテデトドナニヌネノハバパヒビピフブプヘベペホボポマミムメモャヤュユョヨラリルレロヮワヰヱヲンヴヵヶー')
 
 
 def term_used(term, tr):
@@ -65,6 +75,17 @@ def term_used(term, tr):
 
 def enc(s):
     """str -> game bytes. Raises UnicodeEncodeError for characters the game cannot show."""
+    if ZH:
+        out = bytearray()
+        for i, ch in enumerate(s.translate(NORMALIZE_ZH)):
+            o = ord(ch)
+            if 0xDC80 <= o <= 0xDCFF:  # original MacRoman byte kept by errors='surrogateescape'
+                out.append(o - 0xDC00)
+            elif o >= 0x10000 or 0x80 <= o < 0xA0 or ch in ZH_BANNED:
+                raise UnicodeEncodeError(CHARSET, s, i, i + 1, 'not allowed in Chinese text')
+            else:
+                out += ch.encode('utf-8')
+        return bytes(out)
     if L == 'de':
         s = s.translate(NORMALIZE_DE)
         out = bytearray()
@@ -116,6 +137,8 @@ def enc_lossy(s):
 
 
 def dec(b):
+    if ZH:
+        return b.decode('utf-8', errors='replace')
     return b.decode('mac_roman' if L == 'de' else 'cp949', errors='replace')
 
 
@@ -131,7 +154,8 @@ def path(tdir, name):
     return os.path.join(tdir, f'{base}_{L}{ext}')
 
 
-METRIC = {'ko': r'미터|센티|킬로', 'de': r'\b(?:Meter|Zentimeter|Kilometer|Millimeter)\b|\d\s?(?:m|cm|km)\b'}[L]
+METRIC = {'ko': r'미터|센티|킬로', 'de': r'\b(?:Meter|Zentimeter|Kilometer|Millimeter)\b|\d\s?(?:m|cm|km)\b',
+          'zh-hans': r'[\d一二三四五六七八九十百千几数]\s*(?:米|公里|厘米|公尺)', 'zh-hant': r'[\d一二三四五六七八九十百千幾數]\s*(?:米|公里|釐米|公尺)'}[L]
 # particle markers resolved by the DLL after a run-time value ({A/B}: A after a final consonant)
 MARKERS = {'{이/가}', '{을/를}', '{은/는}', '{과/와}', '{으로/로}', '{아/야}', '{이나/나}', '{이에요/예요}',
            '{이라는/라는}', '{}'}
@@ -171,6 +195,37 @@ def check_style(u, en, tr):
         m = re.search(r'\b(?:fur|uber|Schlussel|konnen|mussen|naturlich|grosse?n?|heisst|Strasse)\b', tr)
         if m:
             errs.append(f'{i}: umlaut or ß missing in {m.group(0)!r}')
+    if ZH:
+        errs += [f'{i}: {e}' for e in zh_errors(tr)]
+        q = '“' if L == 'zh-hans' else '「'
+        if re.fullmatch(r'\s*_[^_]*_\s*', en) and not re.match(r'\s*' + q, tr):
+            errs.append(f'{i}: the whole English is speech (_..._) but the translation does not start with {q}')
+    return errs
+
+
+# Chinese punctuation: full-width after hanzi; quotes “ ” ‘ ’ (Simplified) or 「 」 『 』 (Traditional)
+ZH_HALF_AFTER_HAN = re.compile(r'[一-鿿”」』][,.!?:;()]|[,!?;]\s*[一-鿿]|\.(?=[一-鿿])')
+
+
+def zh_errors(tr):
+    errs = []
+    m = ZH_HALF_AFTER_HAN.search(tr)
+    if m:
+        errs.append(f'half-width punctuation next to hanzi {m.group(0)!r} (use ，。！？：；（）)')
+    if ('...' in tr and NATIVE_RE.search(tr)) or '。。' in tr:
+        errs.append('ellipsis must be …… (two U+2026)')
+    if L == 'zh-hans':
+        if re.search('[「」『』]', tr):
+            errs.append('「」『』 are Traditional/Japanese quotes: use “ ” and ‘ ’')
+        if tr.count('“') != tr.count('”') or tr.count('‘') != tr.count('’'):
+            errs.append('“ ” or ‘ ’ not paired')
+    else:
+        if re.search('[“”]', tr):
+            errs.append('use 「 」 (and 『 』 inside) for quotes in Traditional Chinese, not “ ”')
+        if tr.count('「') != tr.count('」') or tr.count('『') != tr.count('』'):
+            errs.append('「 」 or 『 』 not paired')
+    if re.search(r'[一-鿿] +[一-鿿]', tr):
+        errs.append('space between hanzi')
     return errs
 
 
@@ -184,4 +239,6 @@ def marker_errors(k, tr):
         m = FULLWIDTH.search(tr)
         if m:
             errs.append(f'{k}: 全角の記号 {m.group(0)!r} がある')
+    if ZH:
+        errs += [f'{k}: {e}' for e in zh_errors(tr)]
     return errs

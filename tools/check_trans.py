@@ -68,7 +68,7 @@ def check_unit(u, ja, gloss):
         n = euc_len(ja)
         lim = KIND_MAX.get(u['kind'], LITERAL_MAX)
         if 'max' in u:
-            lim = min(lim, u['max'] * 2)
+            lim = min(lim, u['max'] * (3 if l10n.ZH else 2))
         if n > lim:
             errs.append(f'{u["id"]}: 長すぎる（{n}バイト、上限{lim}バイト＝全角{lim // 2}文字）')
     except UnicodeEncodeError as e:

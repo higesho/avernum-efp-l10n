@@ -1,0 +1,112 @@
+[
+ {
+  "en": "Mold",
+  "zh-hans": "霉菌",
+  "keep": false
+ },
+ {
+  "en": "Quickghast",
+  "zh-hans": "疾行尸魔",
+  "keep": true
+ },
+ {
+  "en": "Almarian Wine",
+  "zh-hans": "阿尔马里亚酒",
+  "keep": true
+ },
+ {
+  "en": "Curing Elixir",
+  "zh-hans": "治愈灵药",
+  "keep": true
+ },
+ {
+  "en": "Curing Potion",
+  "zh-hans": "治愈药水",
+  "keep": true
+ },
+ {
+  "en": "Church Of The All",
+  "zh-hans": "全知至善教会",
+  "keep": false
+ },
+ {
+  "en": "Church Of The All-Knowing Goodness",
+  "zh-hans": "全知至善教会",
+  "keep": true
+ },
+ {
+  "en": "Goodness",
+  "zh-hans": "至善",
+  "keep": false
+ },
+ {
+  "en": "Anastasia's Armor",
+  "zh-hans": "阿纳斯塔西娅盔甲铺",
+  "keep": true
+ },
+ {
+  "en": "Bernie's Brews",
+  "zh-hans": "伯尼药剂铺",
+  "keep": true
+ },
+ {
+  "en": "Bernie's Papers",
+  "zh-hans": "伯尼纸品店",
+  "keep": true
+ },
+ {
+  "en": "Jen's Rations",
+  "zh-hans": "詹口粮店",
+  "keep": true
+ },
+ {
+  "en": "Sue",
+  "zh-hans": "苏",
+  "keep": true
+ },
+ {
+  "en": "Sue's Supplies",
+  "zh-hans": "苏补给店",
+  "keep": true
+ },
+ {
+  "en": "Almarian",
+  "zh-hans": "阿尔马里亚",
+  "keep": false
+ },
+ {
+  "en": "Almarian Inn",
+  "zh-hans": "阿尔马里亚旅店",
+  "keep": true
+ },
+ {
+  "en": "Hedge Wizard",
+  "zh-hans": "野法师",
+  "keep": true
+ },
+ {
+  "en": "Gremlin",
+  "zh-hans": "小妖精",
+  "keep": true
+ },
+ {
+  "en": "Gremlins",
+  "zh-hans": "小妖精",
+  "keep": true
+ },
+ {
+  "en": "Sss-Thsss",
+  "zh-hans": "斯斯·特斯斯",
+  "keep": true
+ },
+ {
+  "en": "Gymnastics",
+  "zh-hans": "身法",
+  "keep": true
+ },
+ {
+  "en": "Release Grah-Hoth",
+  "zh-hans": "释放格拉霍特",
+  "keep": true
+ }
+]
