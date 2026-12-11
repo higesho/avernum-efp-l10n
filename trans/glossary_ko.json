@@ -1,0 +1,13369 @@
+[
+{
+"en": "Avernum",
+"ko": "아버넘",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Empire",
+"ko": "제국",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Abyss",
+"ko": "심연",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Grah",
+"ko": "그라",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Castle",
+"ko": "성",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Great Cave",
+"ko": "대동굴",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Kyass",
+"ko": "키아스",
+"keep": true,
+"cat": "creature/creature/person/person",
+"max_bytes": 19
+},
+{
+"en": "Tower of Magi",
+"ko": "마법사의 탑",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Formello",
+"ko": "포르멜로",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sss",
+"ko": "스스스",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Avernites",
+"ko": "아버넘인",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Erika",
+"ko": "에리카",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Scimitar",
+"ko": "시미터",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Avernite",
+"ko": "아버넘인",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Freehold",
+"ko": "프리홀드",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Motrax",
+"ko": "모트랙스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Emperor Hawthorne",
+"ko": "호손 황제",
+"keep": true,
+"cat": "creature/creature/person",
+"max_bytes": 19
+},
+{
+"en": "Spider",
+"ko": "거미",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hawthorne",
+"ko": "호손",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Bargha",
+"ko": "바르가",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Dharmon",
+"ko": "다르몬",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Silvar",
+"ko": "실바",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "First Expedition",
+"ko": "제1 원정대",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Khoth",
+"ko": "코스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Cotra",
+"ko": "코트라",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Door",
+"ko": "문",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Pyrog",
+"ko": "파이로그",
+"keep": true,
+"cat": "creature/person/person",
+"max_bytes": 19
+},
+{
+"en": "Spire",
+"ko": "스파이어",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Demonslayer",
+"ko": "악마 학살자",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fort Draco",
+"ko": "드라코 요새",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Drath",
+"ko": "드라스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fort Avernum",
+"ko": "아버넘 요새",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Almaria",
+"ko": "알마리아",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Patrick",
+"ko": "패트릭",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "King Micah",
+"ko": "마이카 왕",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Spell",
+"ko": "주문",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Haakai",
+"ko": "하카이",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Sulfras",
+"ko": "설프라스",
+"keep": true,
+"cat": "creature/person/person",
+"max_bytes": 19
+},
+{
+"en": "Fort Duvno",
+"ko": "두브노 요새",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Fort Remote",
+"ko": "외딴 요새",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Micah",
+"ko": "마이카",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Eastern Gallery",
+"ko": "동쪽 회랑",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Fort Dranlon",
+"ko": "드랜론 요새",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Solberg",
+"ko": "솔버그",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fort Emerald",
+"ko": "에메랄드 요새",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ghost",
+"ko": "유령",
+"keep": false,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lagran",
+"ko": "라그랜",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Meena",
+"ko": "미나",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Triad",
+"ko": "삼인회",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Emperor",
+"ko": "황제",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Mertis",
+"ko": "머티스",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Patrick's Tower",
+"ko": "패트릭의 탑",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Aydin",
+"ko": "에이딘",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Blosk",
+"ko": "블로스크",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Gnass",
+"ko": "그나스",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ward",
+"ko": "위사",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Adze",
+"ko": "애드즈",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Athron",
+"ko": "아스론",
+"keep": true,
+"cat": "creature/person/person",
+"max_bytes": 19
+},
+{
+"en": "Cloak",
+"ko": "망토",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dexter",
+"ko": "덱스터",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Akhronath",
+"ko": "아크로나스",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Bill",
+"ko": "빌",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Rone",
+"ko": "론",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Split",
+"ko": "분열",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Statue",
+"ko": "조각상",
+"keep": false,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Tool Use",
+"ko": "도구 사용",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Box",
+"ko": "상자",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Linda",
+"ko": "린다",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Tower",
+"ko": "탑",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ur-Basilisk",
+"ko": "우르 바실리스크",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Valorim Bestiary",
+"ko": "발로림 도감",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Zemera",
+"ko": "제메라",
+"keep": true,
+"cat": "creature/creature/person",
+"max_bytes": 19
+},
+{
+"en": "Claudette",
+"ko": "클로데트",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Crown Token",
+"ko": "왕관 징표",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Garzahd",
+"ko": "가르자드",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Houghton",
+"ko": "호턴",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Key",
+"ko": "열쇠",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Leith",
+"ko": "리스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Lethem",
+"ko": "레섬",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Mentta",
+"ko": "멘타",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Thantria",
+"ko": "산트리아",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Anastasia",
+"ko": "아나스타시아",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Andrew",
+"ko": "앤드루",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Archmage Erika",
+"ko": "대마법사 에리카",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Curing",
+"ko": "치료",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Fort Spire",
+"ko": "스파이어 요새",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Royal Seal",
+"ko": "왕실 인장",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Spider Hatchling",
+"ko": "새끼 거미",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Spider Lord",
+"ko": "거미 군주",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Chance",
+"ko": "우연",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Chevyn",
+"ko": "셰빈",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Chuckles",
+"ko": "처클스",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Clan",
+"ko": "일족",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Council",
+"ko": "평의회",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Dispel Barrier",
+"ko": "방벽 해제",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Eduardo",
+"ko": "에두아르도",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Elixir",
+"ko": "영약",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Hathwisa",
+"ko": "하스위사",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Heal",
+"ko": "치유",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Kai",
+"ko": "카이",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Lava Lizard",
+"ko": "용암 도마뱀",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lost Bahssikava",
+"ko": "잃어버린 바시카바",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Orb of Thralni",
+"ko": "스랄니의 구슬",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Royal Seal of the Empire",
+"ko": "제국의 왕실 인장",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Slavering Imp",
+"ko": "침 흘리는 임프",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Tor",
+"ko": "토르",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Walner",
+"ko": "월너",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Arachnid Servitor",
+"ko": "거미류 하수인",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Bahssikava",
+"ko": "바시카바",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Bohman",
+"ko": "보먼",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Captain Johnson",
+"ko": "존슨 대장",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Control",
+"ko": "조종",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Damage Dealt",
+"ko": "가한 피해",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Damage Taken",
+"ko": "받은 피해",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Drake",
+"ko": "드레이크",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Efram",
+"ko": "에프람",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Eldin",
+"ko": "엘딘",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Elizabeth",
+"ko": "엘리자베스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Fort Saffron",
+"ko": "새프런 요새",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Gilbert",
+"ko": "길버트",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Legare",
+"ko": "르가르",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Matthias",
+"ko": "마티아스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Merchant",
+"ko": "상인",
+"keep": false,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Miles",
+"ko": "마일스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Nephilim",
+"ko": "네필림",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Paul",
+"ko": "폴",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Quickghast",
+"ko": "퀵가스트",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Skarragath",
+"ko": "스카라가스",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Archmage Solberg",
+"ko": "대마법사 솔버그",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Arena",
+"ko": "투기장",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Blessed Athame",
+"ko": "축복받은 아사메",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Blow",
+"ko": "타격",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Boutell",
+"ko": "부텔",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Carol",
+"ko": "캐럴",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Cave Lore",
+"ko": "동굴 지식",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Cenac",
+"ko": "세낙",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cliff Imp",
+"ko": "절벽 임프",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Combat",
+"ko": "전투",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Draco",
+"ko": "드라코",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Endurance",
+"ko": "지구력",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Freehold of Kyass",
+"ko": "키아스의 프리홀드",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Gremlin's Gold",
+"ko": "그렘린의 금",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Hero",
+"ko": "영웅",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Hodgson",
+"ko": "호지슨",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Huge Basilisk",
+"ko": "거대한 바실리스크",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Intelligence",
+"ko": "지능",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Items",
+"ko": "물품",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Johnson",
+"ko": "존슨",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Josie",
+"ko": "조시",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Kelner",
+"ko": "켈너",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Konig",
+"ko": "코니그",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Lizard",
+"ko": "도마뱀",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Mage",
+"ko": "마법사",
+"keep": false,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Mairwen",
+"ko": "메어웬",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Mick",
+"ko": "믹",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Minor Heal",
+"ko": "하급 치유",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Nyryssa",
+"ko": "니리사",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Quick Spell",
+"ko": "빠른 주문",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Scab",
+"ko": "스캡",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Scree Caves",
+"ko": "자갈 동굴",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Settings",
+"ko": "설정",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Shedding Mass",
+"ko": "벗겨지는 덩어리",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Slithzerikai",
+"ko": "슬리스제리카이",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Smite",
+"ko": "강타",
+"keep": true,
+"cat": "ability/item/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Spells",
+"ko": "주문",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Spouting Slime",
+"ko": "분출 슬라임",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Thairl",
+"ko": "세얼",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Third Circle",
+"ko": "제3 서클",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Thralni",
+"ko": "스랄니",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Tyoarik",
+"ko": "티오아릭",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Warrick",
+"ko": "워릭",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Arrival Caves",
+"ko": "도착 동굴",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ashworth",
+"ko": "애시워스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Barrier",
+"ko": "방벽",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Bertrand",
+"ko": "버트랜드",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Brooch",
+"ko": "브로치",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Caius",
+"ko": "카이우스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Clive",
+"ko": "클라이브",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Curse",
+"ko": "저주",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Dexterity",
+"ko": "민첩",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Droknarr",
+"ko": "드로크나르",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Elspeth",
+"ko": "엘스페스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Empire Infiltrator",
+"ko": "제국 첩자",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ethridge",
+"ko": "에스리지",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Gad",
+"ko": "개드",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Gap Drake",
+"ko": "틈새 드레이크",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Gary",
+"ko": "게리",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Haakai Lord",
+"ko": "하카이 군주",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Helena",
+"ko": "헬레나",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Hrethra",
+"ko": "흐레스라",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Icy Rain",
+"ko": "얼음비",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Jasmine",
+"ko": "재스민",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Julio",
+"ko": "줄리오",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Ko",
+"ko": "코",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Mage Spells",
+"ko": "마법",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Malville",
+"ko": "맬빌",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Mandvi",
+"ko": "맨드비",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mayor Evelyn",
+"ko": "에블린 시장",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mother Claudette",
+"ko": "클로데트 원장",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Nizzrek",
+"ko": "니즈렉",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Phyllea",
+"ko": "필레아",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Priest",
+"ko": "사제",
+"keep": false,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Priest Spells",
+"ko": "기도",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Prynne",
+"ko": "프린",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Rogow",
+"ko": "로고",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Rosie",
+"ko": "로지",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ruby Skeleton",
+"ko": "루비 해골",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Shaynee",
+"ko": "셰이니",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Spiral Pit",
+"ko": "나선 구덩이",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Starcap",
+"ko": "스타캡",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Trained Basilisk",
+"ko": "조련된 바실리스크",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Vermeers",
+"ko": "베르메르",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Watchlizard",
+"ko": "감시 도마뱀",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ach",
+"ko": "아크",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Adam",
+"ko": "아담",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Aid",
+"ko": "지원",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Aife",
+"ko": "아이파",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Aimee",
+"ko": "에이미",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Alexi",
+"ko": "알렉시",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Ambrin",
+"ko": "앰브린",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Aranea Watcher",
+"ko": "아라네아 감시자",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Arcane",
+"ko": "비전",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Arcane Lore",
+"ko": "비전 지식",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Asp",
+"ko": "애스프",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Avernite Prisoner",
+"ko": "아버넘인 죄수",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Belinda",
+"ko": "벨린다",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Bench ND",
+"ko": "벤치 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Benth",
+"ko": "벤스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Bestiary",
+"ko": "몬스터 도감",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Bolt of Fire",
+"ko": "화염 볼트",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Brandon",
+"ko": "브랜던",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Brantford",
+"ko": "브랜트퍼드",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Calder",
+"ko": "칼더",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Character Editor",
+"ko": "캐릭터 편집기",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Chasm Drake",
+"ko": "균열 드레이크",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Church Of The All",
+"ko": "만물교회",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Cleese",
+"ko": "클리스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Cloak of Blades",
+"ko": "칼날의 망토",
+"keep": true,
+"cat": "ability/skill/spell/status",
+"max_bytes": 19
+},
+{
+"en": "Cloak of Bolts",
+"ko": "볼트의 망토",
+"keep": true,
+"cat": "ability/skill/spell/status",
+"max_bytes": 19
+},
+{
+"en": "Cloak of Curses",
+"ko": "저주의 망토",
+"keep": true,
+"cat": "ability/skill/spell/status",
+"max_bytes": 19
+},
+{
+"en": "Cloak of the Arcane",
+"ko": "비전의 망토",
+"keep": true,
+"cat": "ability/skill/spell/status",
+"max_bytes": 19
+},
+{
+"en": "Commander Rosie",
+"ko": "로지 사령관",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Cortath",
+"ko": "코르타스",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Darklake Pub",
+"ko": "어둠호수 선술집",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Darklings",
+"ko": "다클링",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Daze",
+"ko": "현혹",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Death Curse",
+"ko": "죽음의 저주",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Demel",
+"ko": "데멜",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Draconic Sentinel",
+"ko": "용족 파수병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Dread Curse",
+"ko": "공포의 저주",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Dunbar",
+"ko": "던바",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Ellen",
+"ko": "엘런",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Elmer",
+"ko": "엘머",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Empire Dervish",
+"ko": "제국 수행자",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Entwhistle",
+"ko": "엔트위슬",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Evysss",
+"ko": "에비스스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fire",
+"ko": "불",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Fireblast",
+"ko": "화염 폭발",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Focus",
+"ko": "집중",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Frenzied Spider",
+"ko": "광란의 거미",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Garthass",
+"ko": "가르타스",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Goodness",
+"ko": "선",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Grant",
+"ko": "그랜트",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Healing Herbs",
+"ko": "치유 약초",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Hrror of the Fang",
+"ko": "송곳니의 흐로르",
+"keep": true,
+"cat": "creature/person/shop",
+"max_bytes": 19
+},
+{
+"en": "Inventory",
+"ko": "소지품",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Jay",
+"ko": "제이",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Jen",
+"ko": "젠",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Jenny",
+"ko": "제니",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Junk Bag",
+"ko": "잡동사니 가방",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ken",
+"ko": "켄",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Lamp",
+"ko": "등불",
+"keep": false,
+"cat": "item/object",
+"max_bytes": 19
+},
+{
+"en": "Matt",
+"ko": "맷",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Mayor Steele",
+"ko": "스틸 시장",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Mertis Arms",
+"ko": "머티스 여관",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Part",
+"ko": "부분",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Path of the True Way",
+"ko": "참된 길",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Portal Guard",
+"ko": "포털 경비병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Protection",
+"ko": "보호",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Punishment Golem",
+"ko": "징벌 골렘",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Quicksave",
+"ko": "빠른 저장",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Remote",
+"ko": "외딴",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Return Life",
+"ko": "생명 되돌리기",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Rita",
+"ko": "리타",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Sabrina",
+"ko": "새브리나",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Shelves D",
+"ko": "선반 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Silverio",
+"ko": "실베리오",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Skatha",
+"ko": "스카사",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Smith",
+"ko": "대장장이",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Speakers of Holy Chance",
+"ko": "성스러운 우연의 대변자",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Spellbook",
+"ko": "주문서",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Summon",
+"ko": "소환",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Throndell",
+"ko": "스론델",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Tina",
+"ko": "티나",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Toddric",
+"ko": "토드릭",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Vennel",
+"ko": "베넬",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Wall Hanging D",
+"ko": "벽걸이 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Ward of Elements",
+"ko": "원소의 수호",
+"keep": true,
+"cat": "ability/skill/spell/status",
+"max_bytes": 19
+},
+{
+"en": "Ward of Steel",
+"ko": "강철의 수호",
+"keep": true,
+"cat": "ability/skill/spell/status",
+"max_bytes": 19
+},
+{
+"en": "Ward of Thoughts",
+"ko": "정신의 수호",
+"keep": true,
+"cat": "ability/skill/spell/status",
+"max_bytes": 19
+},
+{
+"en": "Waterfall Warren",
+"ko": "폭포 소굴",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Wizard",
+"ko": "마법사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Zavlek",
+"ko": "자블렉",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Zed",
+"ko": "제드",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Zeld",
+"ko": "젤드",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Acacia",
+"ko": "아카시아",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Acid",
+"ko": "산성",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Alice",
+"ko": "앨리스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Allison",
+"ko": "앨리슨",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Almarian",
+"ko": "알마리안",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Anji",
+"ko": "안지",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Arcane Blow",
+"ko": "비전 강타",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Arcane Summon",
+"ko": "비전 소환",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Bantam",
+"ko": "밴텀",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Battle Discipline",
+"ko": "전투 규율",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Battle Frenzy",
+"ko": "전투 광분",
+"keep": true,
+"cat": "ability/discipline/status",
+"max_bytes": 19
+},
+{
+"en": "Bela",
+"ko": "벨라",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Bernie",
+"ko": "버니",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Bevan",
+"ko": "베번",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Black Spire",
+"ko": "검은 스파이어",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Blades",
+"ko": "칼날",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Blessing",
+"ko": "축복",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Blink",
+"ko": "순간이동",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Bolts",
+"ko": "볼트",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Buttons",
+"ko": "버튼",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Cabanero",
+"ko": "카바네로",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Call Beast",
+"ko": "야수 소환",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Captain",
+"ko": "대장",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Captain Houghton",
+"ko": "호턴 대장",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Captain Scarlet",
+"ko": "스칼렛 대장",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Carlos",
+"ko": "카를로스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Casual",
+"ko": "캐주얼",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Cheeseball",
+"ko": "치즈볼",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Chuck",
+"ko": "척",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Cliff",
+"ko": "클리프",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Commander Novak",
+"ko": "노박 사령관",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Consort of Tassik",
+"ko": "타식의 측근",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cormac",
+"ko": "코맥",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Crimes",
+"ko": "범죄",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Curses",
+"ko": "저주",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Cynthia",
+"ko": "신시아",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Diane",
+"ko": "다이앤",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Divine Fire",
+"ko": "신성한 화염",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Divine Host",
+"ko": "신성한 천군",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Divine Restoration",
+"ko": "신성한 회복",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Divine Retribution",
+"ko": "신성한 응징",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Doc",
+"ko": "닥",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Domination",
+"ko": "지배",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Dranlon",
+"ko": "드랜론",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Eath",
+"ko": "이스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Eleanor",
+"ko": "엘리너",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Elements",
+"ko": "원소",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Emerald",
+"ko": "에메랄드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Empire Torturer",
+"ko": "제국 고문관",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "End Combat",
+"ko": "전투 종료",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Energetic Herbs",
+"ko": "활력 약초",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Epsilon",
+"ko": "엡실론",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ether",
+"ko": "에테르",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Eunice",
+"ko": "유니스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Eustace",
+"ko": "유스터스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Evelyn",
+"ko": "에블린",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Evysss the Sage",
+"ko": "현자 에비스스",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Expedition Spirit",
+"ko": "원정대 영혼",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fang",
+"ko": "송곳니",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Frank",
+"ko": "프랭크",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Freehold Defender",
+"ko": "프리홀드 수비병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Game Menu",
+"ko": "게임 메뉴",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Giant",
+"ko": "거인",
+"keep": true,
+"cat": "person"
+},
+{
+"en": "Golizar",
+"ko": "골리자르",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Gooley",
+"ko": "굴리",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Gypsy",
+"ko": "떠돌이",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Harry",
+"ko": "해리",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Haste",
+"ko": "신속",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Healing",
+"ko": "치유",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Health",
+"ko": "체력",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Hellhound Shade",
+"ko": "헬하운드 망령",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hestia",
+"ko": "헤스티아",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Hinthek",
+"ko": "힌텍",
+"keep": true,
+"cat": "creature/person/person",
+"max_bytes": 19
+},
+{
+"en": "Honeycomb",
+"ko": "벌집 동굴",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Houghton of the Castle",
+"ko": "성의 호턴",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Howl of Terror",
+"ko": "공포의 울부짖음",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Indie",
+"ko": "인디",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Inferno Wyrm",
+"ko": "화염 용",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Janice",
+"ko": "자니스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Jason",
+"ko": "제이슨",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Jeff",
+"ko": "제프",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Johnston",
+"ko": "존스턴",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Jonathan",
+"ko": "조너선",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Jonnhalyn",
+"ko": "조날린",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Journal",
+"ko": "일지",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Keep of the Spire",
+"ko": "스파이어 성채",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Kendrew",
+"ko": "켄드루",
+"keep": true,
+"cat": "creature/person/shop",
+"max_bytes": 19
+},
+{
+"en": "Knowledge",
+"ko": "지식",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Krantz",
+"ko": "크란츠",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Lever",
+"ko": "레버",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Liaison Randall",
+"ko": "연락관 랜들",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Lightning Spray",
+"ko": "번개 살포",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Load Game",
+"ko": "게임 불러오기",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Load Saved Game",
+"ko": "저장된 게임 불러오기",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Lore",
+"ko": "지식",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Luck",
+"ko": "행운",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Machinery S",
+"ko": "기계 장치 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Magery",
+"ko": "마법",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Maher",
+"ko": "마허",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Map",
+"ko": "지도",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Mark",
+"ko": "마크",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Mass Curing",
+"ko": "전체 치료",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Mass Healing",
+"ko": "전체 치유",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Mayor",
+"ko": "시장",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Mayor De",
+"ko": "드브리 시장",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mayor Maher",
+"ko": "마허 시장",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Message",
+"ko": "메시지",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Minor Summon",
+"ko": "하급 소환",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Moe",
+"ko": "모",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Mona",
+"ko": "모나",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Nance",
+"ko": "낸스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Options",
+"ko": "옵션",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Pole Weapons",
+"ko": "장병 무기",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Popping Slime",
+"ko": "터지는 슬라임",
+"keep": true,
+"cat": "creature/creature/person",
+"max_bytes": 19
+},
+{
+"en": "Prisoner",
+"ko": "죄수",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Ramirez",
+"ko": "라미레스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Redmark",
+"ko": "레드마크",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Renn",
+"ko": "렌",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Repair Demonslayer.",
+"ko": "악마 학살자 수리",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Rhiannon",
+"ko": "리아논",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Roiling Horror",
+"ko": "들끓는 공포",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rosemary",
+"ko": "로즈메리",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Royce",
+"ko": "로이스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Save Game",
+"ko": "게임 저장",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Scarlet",
+"ko": "스칼렛",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Seal",
+"ko": "인장",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Shade",
+"ko": "망령",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Shield",
+"ko": "방패",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Sianonn",
+"ko": "시아논",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Skills",
+"ko": "기술",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Slow",
+"ko": "둔화",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Speed",
+"ko": "속도",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Spray Acid",
+"ko": "산성 살포",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Steel",
+"ko": "강철",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Strength",
+"ko": "근력",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Sue",
+"ko": "수",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Summon Aid",
+"ko": "지원 소환",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Summon Shade",
+"ko": "망령 소환",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Switch",
+"ko": "스위치",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Tamus",
+"ko": "타무스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Terrified Arrival",
+"ko": "겁먹은 신참",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Thoughts",
+"ko": "생각",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Threescars",
+"ko": "세흉터",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Trap",
+"ko": "함정",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "True Path",
+"ko": "참된 길",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Unshackle Mind",
+"ko": "정신 속박 해제",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Use",
+"ko": "사용",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Vicky",
+"ko": "비키",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "War Blessing",
+"ko": "전쟁의 축복",
+"keep": true,
+"cat": "ability/skill/spell",
+"max_bytes": 19
+},
+{
+"en": "Ward Allison",
+"ko": "앨리슨 위사",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Water",
+"ko": "물",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Wendy",
+"ko": "웬디",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "William",
+"ko": "윌리엄",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Windell",
+"ko": "윈델",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Wisdom",
+"ko": "지혜",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "World Map",
+"ko": "세계 지도",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Zanthia",
+"ko": "잔시아",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "'X' Industries",
+"ko": "‘X’ 산업",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Ach-Schah",
+"ko": "아크샤",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Acolyte",
+"ko": "견습 사제",
+"keep": true,
+"cat": "achievement/creature",
+"max_bytes": 19
+},
+{
+"en": "Adept",
+"ko": "숙련자",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Adrenaline Rush",
+"ko": "아드레날린 러시",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Ahss",
+"ko": "아스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Answering Stone",
+"ko": "응답의 돌",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Arcanist Perigin",
+"ko": "비전학자 페리진",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Arcanist of the Third Circle",
+"ko": "제3 서클 비전술사",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Arch",
+"ko": "대",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Armor Elixir",
+"ko": "갑옷 영약",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Aspa",
+"ko": "아스파",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Assassin",
+"ko": "암살자",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Astha Apprentice",
+"ko": "아스타 견습생",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Athame",
+"ko": "아사메",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Attacks",
+"ko": "공격",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Autosave",
+"ko": "자동 저장",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Avernum Council",
+"ko": "아버넘 평의회",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Bahk-Shah",
+"ko": "바크샤",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Bartholomew",
+"ko": "바솔로뮤",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Bass-Astha",
+"ko": "바스아스타",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Beast",
+"ko": "야수",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Blade Sweep",
+"ko": "칼날 휩쓸기",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Blademaster",
+"ko": "검술 대가",
+"keep": true,
+"cat": "creature/skill",
+"max_bytes": 19
+},
+{
+"en": "Bladeshield",
+"ko": "칼날 방패",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Blinding Shot",
+"ko": "눈부신 사격",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Blood Cultist",
+"ko": "피의 광신도",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Bookshelves D",
+"ko": "책장 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Boutell's Smithy",
+"ko": "부텔의 대장간",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Bows",
+"ko": "활",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Brissa",
+"ko": "브리사",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Brith",
+"ko": "브리스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Broken Clay",
+"ko": "깨진 점토",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronwen",
+"ko": "브론웬",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Bruce",
+"ko": "브루스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Call Storm",
+"ko": "폭풍 소환",
+"keep": true,
+"cat": "skill/spell"
+},
+{
+"en": "Captain Granby",
+"ko": "그랜비 대장",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Case",
+"ko": "케이스",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Castle Cells",
+"ko": "성 감옥",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Chant",
+"ko": "영창",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Chaotic Halberd",
+"ko": "혼돈의 할버드",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Character",
+"ko": "캐릭터",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Character Roster",
+"ko": "캐릭터 명단",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Chevyn the Lizard",
+"ko": "도마뱀 셰빈",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Chieftain's Escort",
+"ko": "족장의 호위병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cloaks on Wall D",
+"ko": "벽에 걸린 망토 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Command",
+"ko": "커맨드",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Commander",
+"ko": "사령관",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Crown Prince",
+"ko": "왕세자",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Crypt Demon",
+"ko": "납골당 악마",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Curing Elixir",
+"ko": "치료 영약",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Curtain D",
+"ko": "커튼 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Darkhaz",
+"ko": "다크하즈",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Darklingsss",
+"ko": "다클링스스",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "De",
+"ko": "드",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Delete",
+"ko": "삭제",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Delivery",
+"ko": "배달",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Demon",
+"ko": "악마",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Dilbert",
+"ko": "딜버트",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Disciplines",
+"ko": "훈련 분야",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Doomguard",
+"ko": "파멸의 수호자",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Drath's Spellbook.",
+"ko": "드라스의 주문서",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Duvno",
+"ko": "두브노",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Energy Elixir",
+"ko": "활력 영약",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Erik Threescars",
+"ko": "세흉터 에릭",
+"keep": true,
+"cat": "person/shop",
+"max_bytes": 19
+},
+{
+"en": "Erika Redmark",
+"ko": "에리카 레드마크",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Erika the Archmage",
+"ko": "대마법사 에리카",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Escape",
+"ko": "이스케이프",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Expedition Revenant",
+"ko": "원정대 망령",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fallen Slith",
+"ko": "타락한 슬리스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fang Clan",
+"ko": "송곳니 일족",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Fence D",
+"ko": "울타리 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "First Aid",
+"ko": "응급처치",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Flaming Sword",
+"ko": "불타는 검",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Flawless Shot",
+"ko": "완벽한 사격",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Flying",
+"ko": "비행",
+"keep": true,
+"cat": "ability/status",
+"max_bytes": 19
+},
+{
+"en": "Focus Spirit",
+"ko": "정신 집중",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Formellan Bilge-Rat",
+"ko": "포르멜란 밑바닥쥐",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fortune",
+"ko": "행운",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Freeholders",
+"ko": "프리홀드 주민",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Frenzied Apprentice",
+"ko": "광분한 견습생",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Frenzied Drake",
+"ko": "광분한 드레이크",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Frenzied Imp",
+"ko": "광분한 임프",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Frenzy",
+"ko": "광란",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Frozen Blade",
+"ko": "얼어붙은 칼날",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Game",
+"ko": "게임",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ghostly Blade",
+"ko": "유령 칼날",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Glenda",
+"ko": "글렌다",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Glenda's Magic Shop",
+"ko": "글렌다의 마법 상점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Glogroth Von Bloov",
+"ko": "글로그로스 폰블루브",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Goblin Trashhauler",
+"ko": "고블린 쓰레기꾼",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Gods",
+"ko": "신들",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Gold Necklace",
+"ko": "금 목걸이",
+"keep": true,
+"cat": "item/special item",
+"max_bytes": 25
+},
+{
+"en": "Good Witch Marian",
+"ko": "착한 마녀 매리언",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Graymold",
+"ko": "잿빛곰팡이",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Graymold Salve",
+"ko": "잿빛곰팡이 연고",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Great Library",
+"ko": "대도서관",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Great Silence",
+"ko": "대침묵",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Groovilla Dar Trog",
+"ko": "그루빌라 다르트로그",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Guard",
+"ko": "경비병",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Guard Basilisk",
+"ko": "경비병 바실리스크",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Guardian of Skarragath",
+"ko": "스카라가스의 수호자",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Hardiness",
+"ko": "강인함",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Healing Elixir",
+"ko": "치유 영약",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "High Priest",
+"ko": "대사제",
+"keep": true,
+"cat": "achievement/creature",
+"max_bytes": 19
+},
+{
+"en": "Holy Gremlin",
+"ko": "성스러운 그렘린",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hornby",
+"ko": "호른비",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Host",
+"ko": "숙주",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Imprisoned Human",
+"ko": "감금된 인간",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Infernal Construct",
+"ko": "지옥 구조체",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Infernal Sentinel",
+"ko": "지옥 파수병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Info",
+"ko": "정보",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Inventory Window",
+"ko": "소지품 창",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Iron Key",
+"ko": "철 열쇠",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Ironward Bones",
+"ko": "철 수호 뼈",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ironwarded Guardian",
+"ko": "철 수호자",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "J.R.",
+"ko": "J.R.",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Jade Halberd",
+"ko": "비취 할버드",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Jake",
+"ko": "제이크",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Job Board",
+"ko": "구인 게시판",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Josh",
+"ko": "조쉬",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Karzoth",
+"ko": "카르조스",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Kathy",
+"ko": "캐시",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Kell",
+"ko": "켈",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "King",
+"ko": "왕",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Kitchen Staff",
+"ko": "주방 직원",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Kneedler",
+"ko": "니들러",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Kyass's Freehold",
+"ko": "키아스의 프리홀드",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Lagran's Thug",
+"ko": "라그랜의 깡패",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Leg Sweep",
+"ko": "다리 쓸기",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Level",
+"ko": "레벨",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Levels",
+"ko": "레벨",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Life",
+"ko": "생명",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Liked",
+"ko": "호감",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Linda of the Triad",
+"ko": "삼인회의 린다",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Living Statue",
+"ko": "살아있는 조각상",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Loading",
+"ko": "불러오는 중",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Macintosh",
+"ko": "매킨토시",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mage Spell",
+"ko": "마법",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Malka",
+"ko": "말카",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Marco",
+"ko": "마르코",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Marian",
+"ko": "매리언",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Marlowe",
+"ko": "말로",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Master",
+"ko": "대가",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Mastery",
+"ko": "숙달",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Mayor DeBry",
+"ko": "드브리 시장",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Mayor Jonathan",
+"ko": "조너선 시장",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Mayor Vicky",
+"ko": "비키 시장",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Meat on Hooks ND",
+"ko": "갈고리 고기 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Melee",
+"ko": "근접",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Micah of Avernum",
+"ko": "아버넘의 마이카",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Mighty Blow",
+"ko": "강력한 일격",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Mind",
+"ko": "정신",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Mindtaker Golem",
+"ko": "정신 약탈 골렘",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Molly",
+"ko": "몰리",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Narcotia Slime",
+"ko": "나르코티아 슬라임",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Nature Lore",
+"ko": "자연 지식",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Nephar",
+"ko": "네파르",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephil Acolyte",
+"ko": "네필 견습 사제",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Nephil Prisoner",
+"ko": "네필 죄수",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Newbry",
+"ko": "뉴브리",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Nixa",
+"ko": "닉사",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Normal",
+"ko": "노멀",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Northern Islands",
+"ko": "북쪽 섬들",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Northern Isles",
+"ko": "북쪽 섬들",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Note",
+"ko": "쪽지",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Novak",
+"ko": "노박",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Nullity Slime",
+"ko": "공허 슬라임",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ogre",
+"ko": "오우거",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Ogre Mage",
+"ko": "오우거 마법사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Onyx Scepter",
+"ko": "오닉스 홀",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Oozing Sword",
+"ko": "끈적이는 검",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Painting ND",
+"ko": "그림 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Papers",
+"ko": "서류",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Party",
+"ko": "일행",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Patrick Padraig",
+"ko": "패트릭 패드레이그",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Pitcher",
+"ko": "주전자",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Popular",
+"ko": "인기 있는",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Pot",
+"ko": "항아리",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pots 2 D",
+"ko": "항아리 2 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Preferences",
+"ko": "환경 설정",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Priest Spell",
+"ko": "기도",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Prince Chevyn",
+"ko": "셰빈 왕자",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Puruass",
+"ko": "푸루아스",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Pyrog's Papers.",
+"ko": "파이로그의 문서",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Quick Action",
+"ko": "빠른 행동",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Raiders",
+"ko": "습격자",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Rain",
+"ko": "비",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ramone",
+"ko": "라모네",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Rampaging Infernal",
+"ko": "날뛰는 지옥체",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Randall",
+"ko": "랜들",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Razordisk",
+"ko": "칼날 원반",
+"keep": true,
+"cat": "ability/item",
+"max_bytes": 19
+},
+{
+"en": "Recovery",
+"ko": "회복",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Resistance",
+"ko": "저항력",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Restoration",
+"ko": "회복",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Retribution",
+"ko": "응보",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Reynold",
+"ko": "레이널드",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Ring",
+"ko": "반지",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Ritual of Safety",
+"ko": "안전의 의식",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Royal Token",
+"ko": "왕실 징표",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sacks of Meal D",
+"ko": "곡식 자루 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Saffron",
+"ko": "새프런",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sage",
+"ko": "현자",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Sathis",
+"ko": "사티스",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Scott",
+"ko": "스콧",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Scourge",
+"ko": "징벌자",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Scree Pits",
+"ko": "자갈 구덩이",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Scroll",
+"ko": "두루마리",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Scroll Rack ND",
+"ko": "두루마리 선반 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Second Circle Mage",
+"ko": "제2 서클 마법사",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Serpent Ring",
+"ko": "큰뱀 반지",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Shaman Dorva",
+"ko": "주술사 도르바",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sharpshooter",
+"ko": "명사수",
+"keep": true,
+"cat": "creature/skill",
+"max_bytes": 19
+},
+{
+"en": "Shelves Cloth DAlt",
+"ko": "선반 천 DAlt",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Shelves Jars D",
+"ko": "선반 항아리 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Shelves Tools D",
+"ko": "선반 도구 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Shield Breaker",
+"ko": "방패 파괴",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Shot",
+"ko": "사격",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Silence",
+"ko": "침묵",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Silver Circlet",
+"ko": "은 머리띠",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Silverlocke",
+"ko": "실버록",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sixth Circle",
+"ko": "제6 서클",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Skarragath Reaver",
+"ko": "스카라가스 습격자",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Slith Prisoner",
+"ko": "슬리스 죄수",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Small Spiny Crawler",
+"ko": "작은 가시 크롤러",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Smoldering Bat",
+"ko": "그을린 박쥐",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Soldier",
+"ko": "병사",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sovereign of Avernum",
+"ko": "아버넘의 주권자",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Spellcraft",
+"ko": "주문술",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Spire Fortress",
+"ko": "스파이어 요새",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Spiritual Herbs",
+"ko": "영적 약초",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Spoon",
+"ko": "숟가락",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Spray",
+"ko": "분사",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Sss-Bahss",
+"ko": "스스스-바스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Sss-Hass",
+"ko": "스스스-하스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Sss-Kass",
+"ko": "스스스-카스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Sss-Schai",
+"ko": "스스스-샤이",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Sss-Tass",
+"ko": "스스스-타스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Sss-Voss",
+"ko": "스스스-보스",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Stairs",
+"ko": "계단",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Start New Game",
+"ko": "새 게임 시작",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Steele",
+"ko": "스틸",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Sthah",
+"ko": "스타흐",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Stone Post ND",
+"ko": "돌 기둥 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Stone Shelves D",
+"ko": "돌 선반 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Storm",
+"ko": "폭풍",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Stunning Blow",
+"ko": "기절 일격",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Sweep",
+"ko": "휩쓸기",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Swordmage",
+"ko": "검마법사",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Sylow",
+"ko": "사일로",
+"keep": true,
+"cat": "person"
+},
+{
+"en": "Temple",
+"ko": "신전",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Temple of the Holy Sun",
+"ko": "성스러운 태양의 신전",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Terri",
+"ko": "테리",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Terror",
+"ko": "공포",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Tesik",
+"ko": "테식",
+"keep": true,
+"cat": "person"
+},
+{
+"en": "Testers",
+"ko": "테스터",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Text Area",
+"ko": "텍스트 영역",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "The Rocky Vintner",
+"ko": "바위 주점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Thralni's Orb",
+"ko": "스랄니의 구슬",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Throndell's Spells",
+"ko": "스론델의 주문점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Thrown Missiles",
+"ko": "투척 무기",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Thsss",
+"ko": "트스스",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Tome",
+"ko": "고서",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Torch",
+"ko": "횃불",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Torment",
+"ko": "토먼트",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Tower of the Magi",
+"ko": "마법사의 탑",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Townsman",
+"ko": "마을 사람",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Townswoman",
+"ko": "마을 여자",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Trained Packlizard",
+"ko": "훈련된 짐 도마뱀",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Training",
+"ko": "훈련",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Traitorous Rogue",
+"ko": "배신한 타락자",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Trowel",
+"ko": "흙손",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "True Way",
+"ko": "참된 길",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Twink",
+"ko": "트윙크",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Underworld",
+"ko": "지하 세계",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Vahnatai",
+"ko": "바나타이",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Vahnatai Shaper",
+"ko": "바나타이 조형사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Vahnatai Warrior",
+"ko": "바나타이 전사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Varan",
+"ko": "바란",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Walking Dead",
+"ko": "걸어 다니는 시체",
+"keep": true,
+"cat": "term in text"
+},
+{
+"en": "Wall Shelves D",
+"ko": "벽 선반 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wand of Carrunos",
+"ko": "카루노스의 완드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ward Renee",
+"ko": "르네 위사",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Ward Sylow",
+"ko": "사일로 위사",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Ward Tesik",
+"ko": "테식 위사",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Weapon Rack D",
+"ko": "무기 선반 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Weapons",
+"ko": "무기",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Webs ND",
+"ko": "거미줄 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Well-Aimed Blow",
+"ko": "정확한 일격",
+"keep": true,
+"cat": "ability/discipline",
+"max_bytes": 19
+},
+{
+"en": "Wheel",
+"ko": "바퀴",
+"keep": false,
+"cat": "term in text"
+},
+{
+"en": "Witch",
+"ko": "마녀",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Wood Shelves D",
+"ko": "나무 선반 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "X",
+"ko": "X",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Yong-Mi",
+"ko": "용미",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Young Warrior",
+"ko": "젊은 전사",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Zagat",
+"ko": "자갓",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Zemera's Guard",
+"ko": "제메라의 경비병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "A Tuft of Graymold.",
+"ko": "잿빛곰팡이 한 뭉치",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Abyss Delivery.",
+"ko": "심연 배달",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Accessory Restored",
+"ko": "장신구 복원",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Acid Damage Dealt",
+"ko": "가한 산성 피해",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Acid Damage Taken",
+"ko": "받은 산성 피해",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Acid Mist",
+"ko": "산성 안개",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Acid-Etched Legs",
+"ko": "산성 부식 각반",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Adze-Haakai",
+"ko": "애드즈 하카이",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Aid To Kyass",
+"ko": "키아스 돕기",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Alchemical Equipment",
+"ko": "연금 장비",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ale",
+"ko": "에일",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Alequest.",
+"ko": "알퀘스트",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Alexi's Message",
+"ko": "알렉시의 메시지",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Almarian Wine",
+"ko": "알마리안 와인",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Altered Giant",
+"ko": "변형된 거인",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Ambidextrous",
+"ko": "양손잡이",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Ambrin the Mage",
+"ko": "마법사 앰브린",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Amphora",
+"ko": "암포라",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Anastasia's Armor",
+"ko": "아나스타시아의 갑옷점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Answering Gauntlets",
+"ko": "응답의 건틀릿",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Anti-Poison Brew.",
+"ko": "해독약 제조",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Anvil ND",
+"ko": "모루 ND",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Apprentice",
+"ko": "견습생",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Apprentice Belt",
+"ko": "견습생 허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Aranea",
+"ko": "아라네아",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Aranea Fang",
+"ko": "아라네아 송곳니",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Aranea Fangs.",
+"ko": "아라네아 송곳니",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Aranea Hivemaster",
+"ko": "아라네아 집단장",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Aranea Queen",
+"ko": "아라네아 여왕",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Aranea Queen Fangs",
+"ko": "아라네아 여왕의 송곳니",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Aranea Seer",
+"ko": "아라네아 예언자",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Aranea Silk Tunic",
+"ko": "아라네아 비단 튜닉",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Arcanist Lethem",
+"ko": "비전학자 레섬",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Arch-Mage",
+"ko": "대마법사",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Archer",
+"ko": "궁수",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Archer Mage",
+"ko": "궁수 마법사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Archer's Band",
+"ko": "궁수의 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Archer's Cloak",
+"ko": "궁수의 망토",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Archery Training",
+"ko": "궁술 훈련장",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Armor D",
+"ko": "갑옷 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Armor Ring",
+"ko": "갑옷 반지",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Art",
+"ko": "예술품",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Assassin's Blade",
+"ko": "암살자의 칼날",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Assassin's Shield",
+"ko": "암살자의 방패",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Backstab",
+"ko": "등뒤 찌르기",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Bag of Meal",
+"ko": "곡식 자루",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bag of Sugar",
+"ko": "설탕 자루",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bale of Hay",
+"ko": "건초 더미",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Bandages",
+"ko": "붕대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bandit",
+"ko": "산적",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Bandit Archer",
+"ko": "산적 궁수",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Bandit Chief Alera",
+"ko": "산적 두목 알레라",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Bandit Irritation.",
+"ko": "산적의 골칫거리",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Bandit Keep.",
+"ko": "산적 요새",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Bandit Raiders.",
+"ko": "산적 습격대",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Banish Adze-Haakai.",
+"ko": "애드즈-하카이 추방",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Banshee",
+"ko": "밴시",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Bar of Iron",
+"ko": "철괴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bargha's Library.",
+"ko": "바르가의 도서관",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Barghan Diplomacy.",
+"ko": "바르가인 외교",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Barrel C D",
+"ko": "통 C D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Barrel ND NC",
+"ko": "통 ND NC",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Barrow Wight",
+"ko": "무덤 와이트",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Bars & Hammers.",
+"ko": "창살과 망치",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Basalt Band",
+"ko": "현무암 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Basilisk",
+"ko": "바실리스크",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Basilisk Fang Wand",
+"ko": "바실리스크 송곳니 완드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Basilisk Gaze",
+"ko": "바실리스크의 시선",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Basilisk Hunt.",
+"ko": "바실리스크 사냥",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Basin of Water DS",
+"ko": "물 대야 DS",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Basket",
+"ko": "바구니",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Basket D NC",
+"ko": "바구니 D NC",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Basket ND NC",
+"ko": "바구니 ND NC",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Bat",
+"ko": "박쥐",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Bat Cave Assassin.",
+"ko": "박쥐 동굴 암살자",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Bat Swarms.",
+"ko": "박쥐 떼",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Battle Blessing",
+"ko": "전투의 축복",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Battle Crystal",
+"ko": "전투 수정",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Beautiful Crystal",
+"ko": "아름다운 수정",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bed D",
+"ko": "침대 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Befuddling Breath",
+"ko": "혼란의 숨결",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Belt",
+"ko": "허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bernie's Brews",
+"ko": "버니의 약방",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Bernie's Papers",
+"ko": "버니의 문구점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Berserk Leap",
+"ko": "광분 도약",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Berserker Slash",
+"ko": "광전사의 베기",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bertraud",
+"ko": "버트랜드",
+"keep": true,
+"cat": "person"
+},
+{
+"en": "Bhalor",
+"ko": "발로르",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Big Club",
+"ko": "커다란 곤봉",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bite",
+"ko": "물기",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Biting Frenzy",
+"ko": "물어뜯기 광란",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Black Drake Fang.",
+"ko": "검은 드레이크 송곳니",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Black Fang",
+"ko": "검은 송곳니",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Black Iron Key",
+"ko": "흑철 열쇠",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Blade Shield",
+"ko": "칼날 보호막",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Bladed Sentinel",
+"ko": "칼날 파수병",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Bladeshield Chain",
+"ko": "칼날 방패 사슬",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bladeward Construct",
+"ko": "칼날 수호체",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Blanket",
+"ko": "담요",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Blessed Armor Band",
+"ko": "축복받은 갑옷 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Blessed Belt",
+"ko": "축복받은 허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Blessed Boots",
+"ko": "축복받은 장화",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Blessed Breastplate",
+"ko": "축복받은 흉갑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Blessing Focus",
+"ko": "축복 집중",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Blinding Arrow",
+"ko": "눈부신 화살",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Blinding Throw",
+"ko": "눈부신 투척",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Blue Box",
+"ko": "파란 상자",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Board",
+"ko": "판자",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Board Game",
+"ko": "보드게임",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Boat",
+"ko": "보트",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Boatmaster Wurga",
+"ko": "뱃사공 우르가",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Bolt of Cloth",
+"ko": "옷감 한 필",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bone Key",
+"ko": "뼈 열쇠",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Bones",
+"ko": "뼈",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Book Stand S",
+"ko": "책받침 S",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Boom Barrier",
+"ko": "차단기",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Boots",
+"ko": "장화",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bound Haakai",
+"ko": "속박된 하카이",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Bounty - Lord Chuckles.",
+"ko": "현상금 - 처클스 군주",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Bounty - Rat Nest.",
+"ko": "현상금 - 쥐 둥지",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Bounty - Sewer Presence.",
+"ko": "현상금 - 하수구 침입자",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Bounty - Sewer Slimes.",
+"ko": "현상금 - 하수구 슬라임",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Bow",
+"ko": "활",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bow of Dark Rot",
+"ko": "어둠 부패의 활",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bow of Storms",
+"ko": "폭풍의 활",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bow of Thunder",
+"ko": "천둥의 활",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bow of the Deep Woods",
+"ko": "깊은 숲의 활",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bowl",
+"ko": "그릇",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Brain Rat",
+"ko": "뇌쥐",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Brantford's Stuff",
+"ko": "브랜트퍼드의 잡화",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Brazier D",
+"ko": "화로 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Bread",
+"ko": "빵",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Brigand Extortion.",
+"ko": "산적의 갈취",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Brigand Tellamer",
+"ko": "산적 텔라머",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Brigands on the Road.",
+"ko": "길목의 산적",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Broadsword",
+"ko": "브로드소드",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Broken Bit of Husk",
+"ko": "부서진 껍데기 조각",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Broken Pot",
+"ko": "깨진 항아리",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Broken Sword",
+"ko": "부러진 검",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Bracers",
+"ko": "청동 팔보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Broadsword",
+"ko": "청동 브로드소드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Halberd",
+"ko": "청동 할버드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Helmet",
+"ko": "청동 투구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Key",
+"ko": "청동 열쇠",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Bronze Shield",
+"ko": "청동 방패",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Shortsword",
+"ko": "청동 숏소드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bronze Spear",
+"ko": "청동 창",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Broom",
+"ko": "빗자루",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bruce the Fletcher",
+"ko": "화살장이 브루스",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Brutal Blow",
+"ko": "잔혹한 일격",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bubbling Slime",
+"ko": "부글거리는 슬라임",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Bucket",
+"ko": "양동이",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bucket of Water",
+"ko": "물 양동이",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Bulging Slime",
+"ko": "부푼 슬라임",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Burning Fungus",
+"ko": "불타는 균류",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Burning Wight",
+"ko": "불타는 와이트",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Burrowing Crawler",
+"ko": "굴 파는 크롤러",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Bush D",
+"ko": "덤불 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Caches Found",
+"ko": "은닉처 발견",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Cake",
+"ko": "케이크",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Caldera S",
+"ko": "칼데라 S",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Call Infernal",
+"ko": "지옥 악마 소환",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Call the Storm",
+"ko": "폭풍 부르기",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Candle",
+"ko": "양초",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Candles",
+"ko": "양초",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Cap of Farsight",
+"ko": "원시안의 모자",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Cap of the Selfless",
+"ko": "무욕의 모자",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Captain of Avernum",
+"ko": "아버넘의 대장",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Carlos's Munchies",
+"ko": "카를로스의 간식",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Carol's Bakery",
+"ko": "캐럴의 빵집",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Carol's Healing",
+"ko": "캐럴의 치료소",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Cat",
+"ko": "고양이",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cauldron",
+"ko": "가마솥",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Cave Cow",
+"ko": "동굴 소",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Crawler",
+"ko": "동굴 크롤러",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Demon",
+"ko": "동굴 악마",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Giant",
+"ko": "동굴 거인",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Giant Diviner",
+"ko": "동굴 거인 점술사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Giant Overseer",
+"ko": "동굴 거인 감독관",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Giant Slinger",
+"ko": "동굴 거인 투석병",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Slime",
+"ko": "동굴 슬라임",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Widow",
+"ko": "동굴 과부거미",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Wolf",
+"ko": "동굴 늑대",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cave Worm",
+"ko": "동굴 벌레",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cavewood Bow",
+"ko": "동굴나무 활",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Cavewood Longbow",
+"ko": "동굴나무 장궁",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ceramic Pot",
+"ko": "도자기 항아리",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Chained Drake",
+"ko": "쇠사슬 드레이크",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Chainmail Vest",
+"ko": "사슬 갑옷 조끼",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Chair D",
+"ko": "의자 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Chair ND",
+"ko": "의자 ND",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Chalcedony Brooch",
+"ko": "칼세도니 브로치",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Challenger",
+"ko": "도전자",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Champion Bejar",
+"ko": "챔피언 베자르",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Champion Dahle",
+"ko": "챔피언 달레",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Champion Neko",
+"ko": "챔피언 네코",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Champion Newman",
+"ko": "챔피언 뉴먼",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Characters Fallen",
+"ko": "쓰러진 캐릭터",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Charmed",
+"ko": "매혹됨",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Charmed Plate",
+"ko": "매혹된 판금 갑옷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Charred Map",
+"ko": "그을린 지도",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Chef Tiresia",
+"ko": "요리사 티레시아",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Chevyn's Ring.",
+"ko": "셰빈의 반지",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Chief Arr'Eh",
+"ko": "아르에 족장",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Chief Charrar",
+"ko": "차라라 족장",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Chief Tivn'Schah",
+"ko": "티븐샤 족장",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Chief of the Giants.",
+"ko": "거인족 족장",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Child",
+"ko": "아이",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Chilling Band",
+"ko": "냉기 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Chitrach",
+"ko": "치트라크",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Chitrach Egg Sac",
+"ko": "치트라크 알주머니",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Chompy Gremlin",
+"ko": "우적우적 그렘린",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Clarity Talisman",
+"ko": "명료의 부적",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Claw",
+"ko": "발톱",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Claws of Grah-Hoth",
+"ko": "그라호스의 발톱",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Clay Bowl",
+"ko": "점토 그릇",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Clay Brick",
+"ko": "점토 벽돌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Clay Jar D C",
+"ko": "점토 항아리 D C",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Clay Jug",
+"ko": "점토 물병",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Clay Pot",
+"ko": "점토 항아리",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Cleaving Blade",
+"ko": "쪼개는 칼날",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cleaving Claw",
+"ko": "쪼개는 발톱",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cleric",
+"ko": "성직자",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Cliff the Smith",
+"ko": "대장장이 클리프",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Clive's Weaponry",
+"ko": "클라이브의 무기점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Cloak of the Burdened",
+"ko": "짐 진 자의 망토",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Closed Gate",
+"ko": "닫힌 관문",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Clover Boots",
+"ko": "클로버 장화",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Coated Cloak",
+"ko": "코팅된 망토",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Coffin ND",
+"ko": "관 ND",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Cold Damage Dealt",
+"ko": "가한 냉기 피해",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Cold Damage Taken",
+"ko": "받은 냉기 피해",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Commander Bhaoul",
+"ko": "사령관 바오울",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Commander Vyela",
+"ko": "사령관 비엘라",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Commander of Avernum",
+"ko": "아버넘의 사령관",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Cone of Acid",
+"ko": "산성 분사",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cone of Fire",
+"ko": "화염 분사",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cone of Ice",
+"ko": "얼음 분사",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cone of Lightning",
+"ko": "번개 분사",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cone of Webs",
+"ko": "거미줄 분사",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Control Panel S",
+"ko": "조종반 S",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Copper Coins",
+"ko": "구리 동전",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Corrupted Imp",
+"ko": "타락한 임프",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Corrupted Lizard",
+"ko": "타락한 도마뱀",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Corrupting Baton",
+"ko": "타락의 곤봉",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Corrupting Bite",
+"ko": "타락의 물기",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cotra Mage Package",
+"ko": "코트라 마법사 꾸러미",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Cracked Demonslayer",
+"ko": "금 간 악마 학살자",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crate D",
+"ko": "나무 상자 D",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Crime and Atonement",
+"ko": "죄와 속죄",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Crocolisk",
+"ko": "크로콜리스크",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Crone's Herbs.",
+"ko": "노파의 약초",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Crossed Swords ND",
+"ko": "교차한 검 ND",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Crown Worshipper",
+"ko": "왕관 숭배자",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Crude Bow",
+"ko": "조잡한 활",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Broadsword",
+"ko": "조잡한 브로드소드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Dagger",
+"ko": "조잡한 단검",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Halberd",
+"ko": "조잡한 할버드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Javelin",
+"ko": "조잡한 투창",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Leather Gloves",
+"ko": "조잡한 가죽 장갑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Longbow",
+"ko": "조잡한 장궁",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Shortsword",
+"ko": "조잡한 숏소드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crude Spear",
+"ko": "조잡한 창",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crumbling Lich",
+"ko": "바스러지는 리치",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Crushing Bite",
+"ko": "분쇄하는 물기",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cryodrake",
+"ko": "냉기 드레이크",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cryos Demon",
+"ko": "크리오스 악마",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cryos Golem",
+"ko": "크리오스 골렘",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cryossa Bluefang",
+"ko": "크리오사 블루팽",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Crys No Use S",
+"ko": "쓸모없는 수정 S",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Crystal",
+"ko": "수정",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Crystal Formation S",
+"ko": "수정 덩어리 S",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Crystal Key",
+"ko": "수정 열쇠",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Crystal Sentinel",
+"ko": "수정 파수병",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Crystal Symbol",
+"ko": "수정 상징",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crystal-Woven Chitin",
+"ko": "수정 엮음 키틴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crystalline Plate",
+"ko": "수정 판금 갑옷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Crystalline Wand",
+"ko": "수정 완드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Cultist",
+"ko": "광신도",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Cultist Gyusshara",
+"ko": "광신도 규샤라",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cultist Mandvi",
+"ko": "광신도 맨드비",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cultist Vysyla",
+"ko": "광신도 비실라",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cultist Yssra",
+"ko": "광신도 이스라",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cunning Mung Rat",
+"ko": "교활한 멍쥐",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Cure",
+"ko": "치료",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Cure Hathwisa.",
+"ko": "하스위사 치료",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Curing Potion",
+"ko": "치료 물약",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Curse of Carrunos",
+"ko": "카루노스의 저주",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Dagger",
+"ko": "단검",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Daniel Third-Circle",
+"ko": "대니얼 제3 서클",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Dark Cultist",
+"ko": "어둠 광신도",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Darkcaller Nuassa",
+"ko": "어둠 소환사 누아사",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Darkling Wight",
+"ko": "다클링 와이트",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Dazed",
+"ko": "혼미",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Deadeye",
+"ko": "명사수",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Deadeye Chainmail",
+"ko": "명사수의 사슬 갑옷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Deadeye Cloak",
+"ko": "명사수의 망토",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Deathless Sentinel",
+"ko": "불사의 파수병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Deathtouch Horror",
+"ko": "죽음의 공포",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Defender Ssss'Ato",
+"ko": "방어자 스스아토",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Delicious Basilisk",
+"ko": "맛있는 바실리스크",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Delivery - Formello.",
+"ko": "배달 - 포르멜로",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Delivery - Fort Draco.",
+"ko": "배달 - 드라코 요새",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Delivery - Motrax.",
+"ko": "배달 - 모트랙스",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Delta",
+"ko": "델타",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Demel's Mill",
+"ko": "데멜의 방앗간",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Demon Golem",
+"ko": "악마 골렘",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Demon's Bile",
+"ko": "악마의 담즙",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Demonic Reaver",
+"ko": "악마 약탈자",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Demonslayer Blade",
+"ko": "악마 학살자의 칼날",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Demonslayer Pommel",
+"ko": "악마 학살자의 자루 장식",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Demonslayer Tip",
+"ko": "악마 학살자의 칼끝",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Desk C",
+"ko": "책상 C",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Destroy Grah-Hoth!",
+"ko": "그라-호스 파괴!",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Dexter the Fletcher",
+"ko": "화살 장인 덱스터",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Dexter's 'Tools'",
+"ko": "덱스터의 ‘도구’",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Dhoul of the Circle",
+"ko": "서클의 두울",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Diamond Key",
+"ko": "다이아몬드 열쇠",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Dice",
+"ko": "주사위",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dire Wolf",
+"ko": "공포 늑대",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Discipline Blade",
+"ko": "규율의 칼날",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Divine Shade",
+"ko": "신성한 망령",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Dizzy Gremlin",
+"ko": "어질어질 그렘린",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Doc's Inn",
+"ko": "닥의 여관",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Dock Post ND",
+"ko": "부두 기둥 ND",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 1 N",
+"ko": "문 1 N",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 1 W",
+"ko": "문 1 W",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 2 N",
+"ko": "문 2 N",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Door 2 W",
+"ko": "문 2 W",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Doubleshot Bow",
+"ko": "이중 사격 활",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Dragon",
+"ko": "드래곤",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Dragon Scroll",
+"ko": "드래곤 두루마리",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Dragon's Ice",
+"ko": "드래곤의 얼음",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Dragonfire",
+"ko": "용의 불꽃",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Dragonskin Bracers",
+"ko": "드래곤 가죽 팔보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dragonskin Cap",
+"ko": "드래곤 가죽 모자",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dragonskin Gloves",
+"ko": "드래곤 가죽 장갑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Draining Slime",
+"ko": "흡수 슬라임",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Drake Hide Gloves",
+"ko": "드레이크 가죽 장갑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Drake Valush",
+"ko": "드레이크 발러시",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Drakeskin Bracers",
+"ko": "드레이크 가죽 팔보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Drakeskin Cloak",
+"ko": "드레이크 가죽 망토",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Drakeskin Shield",
+"ko": "드레이크 가죽 방패",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dranlon's Vengeance.",
+"ko": "드랜론의 복수",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Drath's Knowledge",
+"ko": "드라스의 지식",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Drath's Shade",
+"ko": "드라스의 망령",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Drath's Spellbook",
+"ko": "드라스의 주문서",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Drath's Tome.",
+"ko": "드라스의 고서",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Dried Meat",
+"ko": "말린 고기",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Drive Kyass Away.",
+"ko": "키아스 쫓아내기",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Dry Bone",
+"ko": "마른 뼈",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Dual Blade Mastery",
+"ko": "쌍검 숙달",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Dual Wielding",
+"ko": "쌍수 무기술",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Duelist's Gloves",
+"ko": "결투사의 장갑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Duvno Inn",
+"ko": "두브노 여관",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Eagle Eye Band",
+"ko": "독수리 눈 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Eat Food",
+"ko": "음식 먹기",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Efram's Blades",
+"ko": "에프람의 칼날점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Egg Sac S",
+"ko": "알주머니 S",
+"keep": true,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Eleanor the Actress",
+"ko": "배우 엘리너",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Electrum Bauble",
+"ko": "일렉트럼 장신구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Elemental Focus",
+"ko": "원소 집중",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Elite Archer",
+"ko": "정예 궁수",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Elite Warrior",
+"ko": "정예 전사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Elspeth's armor",
+"ko": "엘스페스의 갑옷점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Elspeth's weapons",
+"ko": "엘스페스의 무기점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Ember Golem",
+"ko": "잿불 골렘",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Emerald Chain",
+"ko": "에메랄드 사슬",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Emerald Chestguard",
+"ko": "에메랄드 흉갑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Empire Inquisitor",
+"ko": "제국 심문관",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Enduring Armor",
+"ko": "인내의 갑옷",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Enduring Golem",
+"ko": "인내의 골렘",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Enduring Shield",
+"ko": "인내의 방패",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Energy Blessing",
+"ko": "에너지 축복",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Energy Boon",
+"ko": "에너지 은총",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Energy Potion",
+"ko": "에너지 물약",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Enlightened",
+"ko": "깨달음",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Enormous Cavebat",
+"ko": "거대한 동굴박쥐",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Ensnared",
+"ko": "포박됨",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Ensnaring Wand",
+"ko": "포획 완드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Erika the Archmage.",
+"ko": "대마법사 에리카",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Erika the Sorceress",
+"ko": "마술사 에리카",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Erika's Tower.",
+"ko": "에리카의 탑",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Escape the Arrival Caves.",
+"ko": "도착 동굴 탈출",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Escape the Underworld!",
+"ko": "지하 세계 탈출!",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Escaped Experiment",
+"ko": "탈출한 실험체",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ethridge's Ghosts.",
+"ko": "에스리지의 유령",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Eunice's Apothecary",
+"ko": "유니스의 약방",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Eustace's Food Shop",
+"ko": "유스터스의 식료품점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Ever-Rotting Bow",
+"ko": "끝없이 썩는 활",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Evhyor the Sighted",
+"ko": "에브요르 예견자",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Evict Cenac.",
+"ko": "세낙 쫓아내기",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Experimental Rat",
+"ko": "실험용 쥐",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Exploding Imp",
+"ko": "폭발하는 임프",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Explorer's Ghost",
+"ko": "탐험가의 유령",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Explosion of Goo",
+"ko": "점액 폭발",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Eyebeast",
+"ko": "눈짐승",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Eyestalks",
+"ko": "눈자루",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Far Caves of Avernum",
+"ko": "아버넘의 먼 동굴",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Farsight Band",
+"ko": "원견의 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Farsight Longbow",
+"ko": "원견의 장궁",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fast Recovery",
+"ko": "빠른 회복",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Fatigue",
+"ko": "피로",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Fibrous Breastplate",
+"ko": "섬유질 흉갑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fierce Rat",
+"ko": "사나운 쥐",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Fiery Demon",
+"ko": "불타는 악마",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Fiery Sentinel",
+"ko": "불타는 파수병",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Fiery Wand",
+"ko": "불꽃 완드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fiery Wardbeast",
+"ko": "불타는 수호 짐승",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Fifth-Circle Mage",
+"ko": "제5 서클 마법사",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Filthy Scrolls",
+"ko": "더러운 두루마리",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Find Anastasia.",
+"ko": "아나스타시아 찾기",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Find Solberg.",
+"ko": "솔버그 찾기",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Find the Exit.",
+"ko": "출구 찾기",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Fine Cloak",
+"ko": "고급 망토",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Leather",
+"ko": "고급 가죽",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Razordisk",
+"ko": "고급 칼날 원반",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Robe",
+"ko": "고급 로브",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Slith Spear",
+"ko": "고급 슬리스 창",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Steel",
+"ko": "고급 강철",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Steel Bracers",
+"ko": "고급 강철 팔보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Steel Dagger",
+"ko": "고급 강철 단검",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Steel Gauntlets",
+"ko": "고급 강철 건틀릿",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fine Steel Waveblade",
+"ko": "고급 강철 물결검",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fire Breath",
+"ko": "화염 숨결",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Fire Damage Dealt",
+"ko": "가한 화염 피해",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Fire Damage Taken",
+"ko": "받은 화염 피해",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Fire Lizard",
+"ko": "화염 도마뱀",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "First Expedition Boots",
+"ko": "제1 원정대 장화",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "First Expedition Bow",
+"ko": "제1 원정대 활",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "First Expedition Greaves",
+"ko": "제1 원정대 정강이 보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "First Expedition Ring",
+"ko": "제1 원정대 반지",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "First Expedition Vest",
+"ko": "제1 원정대 조끼",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fish",
+"ko": "물고기",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Fishing Pole",
+"ko": "낚싯대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Flaming Banshee",
+"ko": "불타는 밴시",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Flawed Crystal",
+"ko": "흠집 난 수정",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Flawless Crystal",
+"ko": "흠 없는 수정",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Flawless Throw",
+"ko": "완벽한 투척",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Flickering Sentinel",
+"ko": "깜박이는 파수병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Focusing Crystal",
+"ko": "집중 수정",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Foes Slain",
+"ko": "처치한 적",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Fork",
+"ko": "포크",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Formello's Mayor.",
+"ko": "포르멜로 시장",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Fort Draco Foundry",
+"ko": "드라코 요새 주조소",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Fort Draco Wine.",
+"ko": "드라코 요새 와인",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Fort Saffron Bandits.",
+"ko": "새프런 요새 산적",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Freehold Merchant",
+"ko": "프리홀드 상인",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Frenzied Infernal",
+"ko": "광분한 지옥 악마",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Frothing Rat",
+"ko": "거품 무는 쥐",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Frozen Worm",
+"ko": "얼어붙은 벌레",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Fruit",
+"ko": "과일",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "GREMLIN",
+"ko": "그렘린",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Gain Knowledge",
+"ko": "지식 습득",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Gary's Ale",
+"ko": "게리의 맥줏집",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Gaze of Terror",
+"ko": "공포의 시선",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Gazer",
+"ko": "응시자",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Gazerskin Sandals",
+"ko": "응시자 가죽 샌들",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ghast",
+"ko": "가스트",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Ghost Claws",
+"ko": "유령의 발톱",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Ghostly Blades",
+"ko": "유령 칼날들",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Ghoul",
+"ko": "구울",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Ghoul Claw",
+"ko": "구울의 발톱",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Ghyt Diamond-Eye",
+"ko": "가이트 금강안",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Giant Bash",
+"ko": "거인의 강타",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Giant Cavebat",
+"ko": "거대 동굴박쥐",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Giant Club",
+"ko": "거인의 곤봉",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Giant Lizard",
+"ko": "거대 도마뱀",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Giant Rat",
+"ko": "거대 쥐",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Giant Spider",
+"ko": "거대 거미",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Giant Stomp",
+"ko": "거인의 짓밟기",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Girdle of Avoidance",
+"ko": "회피의 허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Endurance",
+"ko": "지구력의 허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Genius",
+"ko": "천재의 허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Insight",
+"ko": "통찰의 허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Life",
+"ko": "생명의 허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Might",
+"ko": "위력의 허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Nimbleness",
+"ko": "날렵함의 허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Girdle of Strength",
+"ko": "근력의 허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Gleaming Blade",
+"ko": "번뜩이는 칼날",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Glow Stand S",
+"ko": "발광 받침대 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Glowing Crystal S",
+"ko": "빛나는 수정 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Gnawing Stoneworm",
+"ko": "갉아먹는 돌벌레",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Gnawing Worm",
+"ko": "갉아먹는 벌레",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Goblet",
+"ko": "잔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Goblin",
+"ko": "고블린",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Goblin Bandit",
+"ko": "고블린 산적",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Goblin Chief",
+"ko": "고블린 족장",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Goblin Flinger",
+"ko": "고블린 투석수",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Goblin Shaman",
+"ko": "고블린 주술사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Goblin Warrior",
+"ko": "고블린 전사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Gold Bar",
+"ko": "금 막대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Gold Coins",
+"ko": "금화",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Gold Key",
+"ko": "금 열쇠",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Gold Ring",
+"ko": "금 반지",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Golden Goblet",
+"ko": "황금 잔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Golem",
+"ko": "골렘",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Gong S",
+"ko": "징 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Good Fortune",
+"ko": "좋은 행운",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Good Health",
+"ko": "건강",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Grah-Hoth",
+"ko": "그라호스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Graymold Recipe.",
+"ko": "잿빛곰팡이 조리법",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Graymold Salve Recipe",
+"ko": "잿빛곰팡이 연고 조제법",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Graymold Salve UNUSED",
+"ko": "미사용 잿빛곰팡이 연고",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Great Fortune",
+"ko": "큰 행운",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Great Wisdom",
+"ko": "큰 지혜",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Greater Shade",
+"ko": "상급 망령",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Gremlin",
+"ko": "그렘린",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Grimmet",
+"ko": "그리멧",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Grimmett's Smithy",
+"ko": "그리멧의 대장간",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Grounded Boots",
+"ko": "접지 장화",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Grounded Cloak",
+"ko": "접지 망토",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Grrres Split-Tail",
+"ko": "그르르 갈래꼬리",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Guardian Hellhound",
+"ko": "수호자 헬하운드",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Gunkass",
+"ko": "건카스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Gymnastics",
+"ko": "곡예",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Haakai Shade",
+"ko": "하카이 망령",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Haakai Vhalor",
+"ko": "하카이 발로르",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Halberd",
+"ko": "할버드",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Halls Of Power",
+"ko": "권력의 전당",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Hammer",
+"ko": "해머",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Haragul the Giant",
+"ko": "거인 하라굴",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hasted",
+"ko": "가속됨",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Hatchet",
+"ko": "손도끼",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Healing Focus",
+"ko": "치유 집중",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Healing Potion",
+"ko": "치유 물약",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Heartstriker Bow",
+"ko": "심장 강타 활",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Heavy Boots",
+"ko": "무거운 장화",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Heavy Iron Cleaver",
+"ko": "무거운 철 식칼",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Hellhound",
+"ko": "헬하운드",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Hellscythe Flensa",
+"ko": "지옥낫 플렌사",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Helm of Khar",
+"ko": "카르의 투구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Helm of Klin",
+"ko": "클린의 투구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Herbal Adept",
+"ko": "약초 숙련자",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Herbal Master",
+"ko": "약초 달인",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Herbs For Ether.",
+"ko": "에테르 약초",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Hero's Necklace",
+"ko": "영웅의 목걸이",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Herrrm Split-Tail",
+"ko": "헤름 두갈래꼬리",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hestia's Tasty Treats",
+"ko": "헤스티아의 맛있는 간식",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "High Shaman Mrrrrmm",
+"ko": "대주술사 므르르음",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Honored Dead",
+"ko": "존경받는 망자",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Horl the Imprisoned",
+"ko": "감금된 홀",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hot Springs?",
+"ko": "온천?",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Hraithe",
+"ko": "흐레이스",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Huge Rat",
+"ko": "거대한 쥐",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Hulking Ogre",
+"ko": "우람한 오우거",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Humanoid Body ND",
+"ko": "인간형 시체 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Hunter Alos",
+"ko": "사냥꾼 알로스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Hunting Darklings.",
+"ko": "다클링 사냥",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Hurl Thunder",
+"ko": "천둥 던지기",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Ice Hydra Helm",
+"ko": "얼음 히드라 투구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ice Lizard",
+"ko": "얼음 도마뱀",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Iceclaw Imp",
+"ko": "얼음발톱 임프",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Icedrake Greaves",
+"ko": "드레이크 정강이 보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Icy Claws",
+"ko": "얼음 발톱",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Icy Spray",
+"ko": "얼음 살포",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Icy Wardbeast",
+"ko": "얼음 수호수",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Iela Second-Circle",
+"ko": "이엘라 제2 서클",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Immobile",
+"ko": "이동 불가",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Imp",
+"ko": "임프",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Imp Teleport",
+"ko": "임프 순간이동",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Improved Dexterity",
+"ko": "향상된 민첩",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Improved Endurance",
+"ko": "향상된 지구력",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Improved Intelligence",
+"ko": "향상된 지능",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Improved Strength",
+"ko": "향상된 근력",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Incantor Rhys",
+"ko": "영창사 리스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Incantor Urama",
+"ko": "영창사 우라마",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Incantor's Ring",
+"ko": "영창자의 반지",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Incense",
+"ko": "향",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Inertial Shield",
+"ko": "관성 방패",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Infernal Carnarus",
+"ko": "지옥 카나루스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Infernal Torturer",
+"ko": "지옥 고문관",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Inferno Lizard",
+"ko": "화염 도마뱀",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Inferno Worm",
+"ko": "화염 벌레",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Inquisitor Rala",
+"ko": "심문관 랄라",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Intentions Of Kyass.",
+"ko": "키아스의 속셈",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Invading Giant.",
+"ko": "침입한 거인",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Invading Ogre.",
+"ko": "침입한 오우거",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Investigate Bandits.",
+"ko": "산적 조사",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Investigate Fort Remote.",
+"ko": "외딴 요새 조사",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Invulnerability",
+"ko": "무적",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Invulnerability Elixir",
+"ko": "무적 영약",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Invulnerability Potion",
+"ko": "무적 물약",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Invulnerable",
+"ko": "무적",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Iron Bars.",
+"ko": "철 창살",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Iron Bracers",
+"ko": "철 팔보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Breastplate",
+"ko": "철 흉갑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Broadsword",
+"ko": "철 브로드소드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Dagger",
+"ko": "철 단검",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Gauntlets",
+"ko": "철 건틀릿",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Greaves",
+"ko": "철 정강이 보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Halberd",
+"ko": "철 할버드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Helmet",
+"ko": "철 투구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Javelin",
+"ko": "철 투창",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Shield",
+"ko": "철 방패",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Shortsword",
+"ko": "철 숏소드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Iron Spear",
+"ko": "철 창",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ivory Band",
+"ko": "상아 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ivory Brooch",
+"ko": "상아 브로치",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "J.R.'s Archery",
+"ko": "J.R.의 궁술점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Jade-Studded Chain",
+"ko": "비취 박힌 사슬",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Jasmine's Armor",
+"ko": "재스민의 갑옷점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Jasmine's Fine Foods",
+"ko": "재스민의 고급 식료품점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Jasmine's Weapons",
+"ko": "재스민의 무기점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Jason's Supplies",
+"ko": "제이슨의 잡화점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Javelin",
+"ko": "투창",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Jen's Rations",
+"ko": "젠의 식량점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Jenny's Alchemy",
+"ko": "제니의 연금술점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Job Board S",
+"ko": "구인 게시판 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Johnston the Fletcher",
+"ko": "화살 장인 존스턴",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Jonnhalyn's Armor",
+"ko": "조날린의 갑옷점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Jonnhalyn's Weapons",
+"ko": "조날린의 무기점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Julio the Sage",
+"ko": "현자 줄리오",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Justice Golem",
+"ko": "정의의 골렘",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Kabob",
+"ko": "꼬치구이",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Kelner's Note.",
+"ko": "켈너의 쪽지",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Khoth Lessons",
+"ko": "코스 교습소",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Khoth's Scroll.",
+"ko": "코스의 두루마리",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Kill",
+"ko": "살해",
+"keep": false,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Knife",
+"ko": "칼",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Lab Equipment",
+"ko": "실험 장비",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ladder",
+"ko": "사다리",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Lady Hrrub",
+"ko": "흐루브 여사",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lancing Fungus",
+"ko": "찌르는 균류",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Lantern",
+"ko": "랜턴",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Large Basilisk",
+"ko": "대형 바실리스크",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lava Bat",
+"ko": "용암 박쥐",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Lava Imp",
+"ko": "용암 임프",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lava Vat ND",
+"ko": "용암 통 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Lava Worm",
+"ko": "용암 벌레",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Lava-Fired Spear",
+"ko": "용암으로 달군 창",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Leather Armor",
+"ko": "가죽 갑옷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Leather Bracers",
+"ko": "가죽 팔보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Leather Greaves",
+"ko": "가죽 정강이 보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Leather Helmet",
+"ko": "가죽 투구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Leather Pants",
+"ko": "가죽 바지",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Leathery Wardbeast",
+"ko": "가죽 수호수",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Leith-of-all-Trades",
+"ko": "만물상 리스",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Lemonwood Bow",
+"ko": "레몬나무 활",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Lemonwood Longbow",
+"ko": "레몬나무 장궁",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Lethal Blow",
+"ko": "치명타",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Lethal Slash",
+"ko": "치명적 베기",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Lever S",
+"ko": "레버 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Li'l Burny",
+"ko": "꼬마 버니",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lich",
+"ko": "리치",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Lich Knor'Ihrno",
+"ko": "리치 크노르이르노",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Light",
+"ko": "빛",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Light Source",
+"ko": "빛 발생",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Lightning",
+"ko": "번개",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Lightning Rain",
+"ko": "번개 비",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Lightstep Band",
+"ko": "가벼운 걸음 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Limb",
+"ko": "팔다리",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Locations Discovered",
+"ko": "발견한 장소",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Locked Lever S",
+"ko": "잠긴 레버 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Lodestone Bracers",
+"ko": "자철석 팔보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Longbow",
+"ko": "장궁",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Lord Chuckles",
+"ko": "처클스 군주",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Lost Bahssikava.",
+"ko": "잃어버린 바시카바",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Lost Mage's Robe",
+"ko": "잃어버린 마법사의 로브",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Lost Message",
+"ko": "잃어버린 메시지",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Lost Shipment.",
+"ko": "분실된 화물",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Lovely Crystal",
+"ko": "사랑스러운 수정",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mage Blossthus",
+"ko": "마법사 블로서스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Mage Body ND",
+"ko": "마법사 시체 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Magestone Band",
+"ko": "마법석 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Magic Barrier S",
+"ko": "마법 방벽 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Magic Brazier D",
+"ko": "마법 화로 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Magic Damage Dealt",
+"ko": "가한 마법 피해",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Magic Damage Taken",
+"ko": "받은 마법 피해",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Magic Lamppost",
+"ko": "마법 가로등",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Magic Portal S",
+"ko": "마법 포털 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Magical Efficiency",
+"ko": "마법 효율",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Magical Notes",
+"ko": "마법 쪽지",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Malachite Brooch",
+"ko": "공작석 브로치",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Mandrake Root",
+"ko": "만드레이크 뿌리",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mandrake Tincture",
+"ko": "만드레이크 팅크",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Marksman Vest",
+"ko": "명사수 조끼",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Marlowe's Rations",
+"ko": "말로의 식량점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Master of Magery",
+"ko": "마법의 달인",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Matt's Armor Shoppe",
+"ko": "맷의 갑옷점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Mauler's Ring",
+"ko": "난폭자의 반지",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Meat",
+"ko": "고기",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Medic's Shield",
+"ko": "의무병의 방패",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Meet Silvar's Mayor.",
+"ko": "실바 시장 만나기",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Melee Weapons",
+"ko": "근접 무기",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Mercuric Chain",
+"ko": "수은 사슬",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mercuric Leather",
+"ko": "수은 가죽",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mercuric Plate",
+"ko": "수은 판금 갑옷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Message - Bargha",
+"ko": "전언 - 바르가",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Message - Cormac.",
+"ko": "전언 - 코맥",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Message - Fort Dranlon.",
+"ko": "전언 - 드랜론 요새",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Message - Fort Duvno.",
+"ko": "전언 - 두브노 요새",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Message - Shaynee.",
+"ko": "전언 - 셰이니",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Message For Bargha",
+"ko": "바르가에게 온 메시지",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Message For Elizabeth.",
+"ko": "엘리자베스에게 전하는 말",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Metal Bowl",
+"ko": "금속 그릇",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Metal Lamppost",
+"ko": "금속 가로등",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Metal Totem S",
+"ko": "금속 토템 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Metal Triangle",
+"ko": "금속 삼각형",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Mica Band",
+"ko": "운모 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mighty Blows",
+"ko": "강력한 일격",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Mighty Hunter",
+"ko": "위대한 사냥꾼",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Miles the Mage",
+"ko": "마법사 마일스",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Mindless Cultist",
+"ko": "멍한 광신도",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Mindless Hiveguard",
+"ko": "멍한 벌집 경비병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Minister of Shadows",
+"ko": "그림자 장관",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Misplaced Knowledge.",
+"ko": "잘못 놓인 지식",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Missionary Cloak",
+"ko": "선교사의 망토",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mold",
+"ko": "곰팡이",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Molten Halberd",
+"ko": "용융 할버드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Molten Imp",
+"ko": "용융 임프",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Momentum Gauntlets",
+"ko": "추진력 건틀릿",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mooneye Girdle",
+"ko": "달눈 허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mop",
+"ko": "걸레",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mortar and Pestle",
+"ko": "절구와 공이",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mug",
+"ko": "머그잔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Munching Gremlin",
+"ko": "우걱우걱 그렘린",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Mung Demon",
+"ko": "멍 악마",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Murdering Mentta.",
+"ko": "멘타 살해",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Mushroom",
+"ko": "버섯",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mushroom Meal.",
+"ko": "버섯 요리",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Mushrooms",
+"ko": "버섯",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Mutant Lizard",
+"ko": "변이 도마뱀",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Negotiator",
+"ko": "협상가",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Nephar Alchemist",
+"ko": "네파르 연금술사",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Nephar Archer",
+"ko": "네파르 궁수",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephar Chieftain",
+"ko": "네파르 족장",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephar Spiritist",
+"ko": "네파르 영매사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephar Warrior",
+"ko": "네파르 전사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nepharim Prisoners.",
+"ko": "네파림 포로.",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Nephil",
+"ko": "네필",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephil Archer",
+"ko": "네필 궁수",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephil Chieftain",
+"ko": "네필 족장",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephil Spiritist",
+"ko": "네필 영매사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephil Warblade",
+"ko": "네필 전투검",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Nephil Warrior",
+"ko": "네필 전사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Nephilim Encampment.",
+"ko": "네필림 야영지",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Nephilim Raiders.",
+"ko": "네필림 습격대",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Nimble Chain",
+"ko": "날렵한 사슬",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Nimble Fingers",
+"ko": "날랜 손가락",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Nimble Sandals",
+"ko": "날렵한 샌들",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Nullity Shield",
+"ko": "무효 방패",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Obelisk D",
+"ko": "오벨리스크 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Odd Box",
+"ko": "이상한 상자",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Ogre Mage Tk'Hera",
+"ko": "오우거술사 테크헤라",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ogre Taskmaster",
+"ko": "오우거 감독관",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Old Records",
+"ko": "오래된 기록",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Onyx Key",
+"ko": "오닉스 열쇠",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Ooze Crawler",
+"ko": "점액 크롤러",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Oozing Gremlin",
+"ko": "점액 그렘린",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Oozing Wand",
+"ko": "진득한 완드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Oven D",
+"ko": "오븐 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Overseer Fnargh",
+"ko": "감독관 프나르",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "PC Base",
+"ko": "PC 기본",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "PLACEHODLER SCROLL",
+"ko": "임시 두루마리",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pants",
+"ko": "바지",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Parry",
+"ko": "막기",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Parry Mastery",
+"ko": "막기 숙달",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Parties Lost",
+"ko": "전멸한 파티",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Passing Sulfras's Tower.",
+"ko": "설프라스의 탑 통과",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Password: First Part",
+"ko": "암호: 첫 번째 조각",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Password: Fourth Part",
+"ko": "암호: 네 번째 조각",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Password: Second Part",
+"ko": "암호: 두 번째 조각",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Password: Third Part",
+"ko": "암호: 세 번째 조각",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Pearl Brooch",
+"ko": "진주 브로치",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Peasant Body ND",
+"ko": "농민 시체 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pedestal ND",
+"ko": "받침대 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pen and Ink",
+"ko": "펜과 잉크",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Penned Lizard",
+"ko": "우리에 갇힌 도마뱀",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Perfect Health",
+"ko": "완벽한 건강",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Physical Damage Dealt",
+"ko": "가한 물리 피해",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Physical Damage Taken",
+"ko": "받은 물리 피해",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Pick",
+"ko": "곡괭이",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Picks & Shovels.",
+"ko": "곡괭이와 삽",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Piercing Crystal",
+"ko": "관통 수정",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pile of Eggs D",
+"ko": "알 더미 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pillow",
+"ko": "베개",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pincers",
+"ko": "족집게",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pipe",
+"ko": "파이프",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pit",
+"ko": "구덩이",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pit-Bred Basilisk",
+"ko": "구덩이 바실리스크",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Plate",
+"ko": "접시",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Plated Chitrach",
+"ko": "판금 치트라크",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Platinum Brooch",
+"ko": "백금 브로치",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Platinum Ring",
+"ko": "백금 반지",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Poison",
+"ko": "독",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Poison Bite",
+"ko": "독 물기",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Poison Damage Dealt",
+"ko": "가한 독 피해",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Poison Damage Taken",
+"ko": "받은 독 피해",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Poison Mist",
+"ko": "독 안개",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Polar Fur Cloak",
+"ko": "극지 털 망토",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Poor Leather Helmet",
+"ko": "허름한 가죽 투구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Possessed Bow",
+"ko": "홀린 활",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pot C ND",
+"ko": "항아리 C ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pot ND",
+"ko": "항아리 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pot ND NC",
+"ko": "항아리 ND NC",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pot of coals ND",
+"ko": "숯불 항아리 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Potions Made",
+"ko": "제조한 물약",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Pots D",
+"ko": "항아리 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Potted Plant",
+"ko": "화분",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Potted Plant D",
+"ko": "화분 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Powerful Spells",
+"ko": "강력한 주문점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Powerlash",
+"ko": "강력한 채찍",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Priestess",
+"ko": "여사제",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Priestess Puruass",
+"ko": "여사제 푸루아스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Prison Sentinel",
+"ko": "감옥 파수병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Produce D",
+"ko": "농산물 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Produce DAlt",
+"ko": "농산물 DAlt",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Proper Infrastructure",
+"ko": "튼튼한 기반 시설",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Punch",
+"ko": "주먹",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Purging Crystal",
+"ko": "정화 수정",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pustulant Greaves",
+"ko": "고름 정강이 보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pustulant Rat",
+"ko": "고름 쥐",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Pustulant Zombie",
+"ko": "고름 좀비",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Putrified Gauntlets",
+"ko": "썩은 건틀릿",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Pylon S",
+"ko": "전송 기둥 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Pyrog's Knowledge.",
+"ko": "파이로그의 지식",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Pyrog's Spellbook",
+"ko": "파이로그의 주문서",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Quests Completed",
+"ko": "완료한 퀘스트",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Quick Learning",
+"ko": "빠른 학습",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Quicksilver Bulwark",
+"ko": "수은 방패",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Quicksilver Sandals",
+"ko": "수은 샌들",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Quiet Stranger",
+"ko": "조용한 이방인",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rabid Hellhound",
+"ko": "광견 헬하운드",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Radiant Belt",
+"ko": "빛나는 허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiant Boots",
+"ko": "빛나는 장화",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiant Gauntlets",
+"ko": "빛나는 건틀릿",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiant Greaves",
+"ko": "빛나는 정강이 보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiant Plate",
+"ko": "빛나는 판금 갑옷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiant Shortblade",
+"ko": "빛나는 단검",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiant Soulblade",
+"ko": "빛나는 영혼검",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Radiate Acid",
+"ko": "산성 방사",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Radiate Fire",
+"ko": "화염 방사",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Radiate Ice",
+"ko": "얼음 방사",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Radiate Lightning",
+"ko": "번개 방사",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Raging Ur-Basilisk",
+"ko": "광폭 우르바실리스크",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Raider Gavroche",
+"ko": "약탈자 가브로슈",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Raider Huss'sha",
+"ko": "약탈자 후샤",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Raider Thyron",
+"ko": "약탈자 타이론",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ramirez's Weapons",
+"ko": "라미레스의 무기점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Rat Tail Band",
+"ko": "쥐꼬리 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ratskin Helmet",
+"ko": "쥐가죽 투구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ratskin Shawl",
+"ko": "쥐가죽 숄",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Razor Spray",
+"ko": "면도날 살포",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Reached Civilization",
+"ko": "문명에 도달",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Recruitment: Abyss Mage.",
+"ko": "모집: 심연 마법사",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Recruitment: Patrick's Tower.",
+"ko": "모집: 패트릭의 탑",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Reflecting Shield",
+"ko": "반사 방패",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Reflective Pants",
+"ko": "반사 바지",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Regenerate",
+"ko": "재생",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Regenerating",
+"ko": "재생 중",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Release Grah-Hoth.",
+"ko": "그라-호스 풀어주기",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Renee",
+"ko": "르네",
+"keep": true,
+"cat": "person"
+},
+{
+"en": "Rescue a Spider.",
+"ko": "거미 구출",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Restless Spirit",
+"ko": "쉬지 않는 영혼",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Restore Energy",
+"ko": "기력 회복",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Revenant",
+"ko": "레버넌트",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Riposte",
+"ko": "반격",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Riposte Mastery",
+"ko": "반격 숙달",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Road To Rebellion",
+"ko": "반란으로 가는 길",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Roads of Avernum",
+"ko": "아버넘의 길",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Robe",
+"ko": "로브",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Robe of the Magi",
+"ko": "마법사의 로브",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Robust Health",
+"ko": "튼튼한 건강",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Rock",
+"ko": "돌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rod of Alacrity",
+"ko": "기민함의 로드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rod of Battle",
+"ko": "전투의 로드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rod of Defense",
+"ko": "방어의 로드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rod of Succor",
+"ko": "구원의 로드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rogue Acolyte",
+"ko": "타락한 견습 사제",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rogue Archer",
+"ko": "타락한 궁수",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rogue Enchanter",
+"ko": "타락한 마술사",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rogue Mage",
+"ko": "타락한 마법사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rogue Warrior",
+"ko": "타락한 전사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Rolan",
+"ko": "롤란",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Roll",
+"ko": "두루마리",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rolling Pin",
+"ko": "밀대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rope",
+"ko": "밧줄",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Rosemary's Armor",
+"ko": "로즈메리의 갑옷점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Rotting Revenant",
+"ko": "썩은 레버넌트",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Royal Guard",
+"ko": "왕실 경비병",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Royal Sentinel",
+"ko": "왕실 파수병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ruby",
+"ko": "루비",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ruby Breastplate",
+"ko": "루비 흉갑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ruby Chain",
+"ko": "루비 사슬",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ruby Necklace",
+"ko": "루비 목걸이",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Runed Greaves",
+"ko": "룬 정강이 보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Runed Helm",
+"ko": "룬 투구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Runed Jade Necklace",
+"ko": "룬 옥 목걸이",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Runed Plate",
+"ko": "룬 판금 갑옷",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Runeward Bones",
+"ko": "룬 수호 뼈",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Runeward Construct",
+"ko": "룬 수호 구조체",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Runeward CryoDemon",
+"ko": "룬 수호 냉기 악마",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Runeward Demon",
+"ko": "룬 수호 악마",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Runeward PyroDemon",
+"ko": "룬 수호 화염 악마",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Runewarded Guardian",
+"ko": "룬 수호자",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Runewarded Infernal",
+"ko": "룬 수호 지옥체",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Rusty Helmet",
+"ko": "녹슨 투구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sacks C ND",
+"ko": "자루 C ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Sage Lore",
+"ko": "현자 지식",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Sage's Longbow",
+"ko": "현자의 장궁",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Samaritan Sandals",
+"ko": "사마리아인의 샌들",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sandals",
+"ko": "샌들",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sarcophagus D",
+"ko": "석관 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Savage Gardening.",
+"ko": "야생 정원 가꾸기",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Savage Pounce",
+"ko": "야만적 덮치기",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Savage Slith",
+"ko": "야만 슬리스",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Saw",
+"ko": "톱",
+"keep": false,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scales",
+"ko": "비늘",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scalpel",
+"ko": "메스",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scaly Imp",
+"ko": "비늘 임프",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Scimitar Safehouse",
+"ko": "시미터 은신처",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Scissors",
+"ko": "가위",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scourge of the Underworld",
+"ko": "지하 세계의 재앙",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Scourger Vhlasss",
+"ko": "채찍꾼 블라스스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Scout the Sliths.",
+"ko": "슬리스 정찰",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Scrawny Nephilim",
+"ko": "깡마른 네필림",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Scribe of Tassik",
+"ko": "타식의 서기",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Scroll - Acid Shower",
+"ko": "두루마리 - 산성 샤워",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Domination",
+"ko": "두루마리 - 지배",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Group Heal",
+"ko": "두루마리 - 집단 치유",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Lightning",
+"ko": "두루마리 - 번개",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Powerlash",
+"ko": "두루마리 - 강력한 채찍",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Radiate Ice",
+"ko": "두루마리 - 얼음 방사",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Recovery",
+"ko": "두루마리 - 회복",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Return Life",
+"ko": "두루마리 - 생명 되돌리기",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Speed Burst",
+"ko": "두루마리 - 속도 폭발",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Spellward",
+"ko": "두루마리 - 주문 방어",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Spineshield",
+"ko": "두루마리 - 가시 방패",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Scroll - Steelward",
+"ko": "두루마리 - 강철의 수호",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sealed Vat S",
+"ko": "봉인된 통 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Searing Crawler",
+"ko": "타오르는 크롤러",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Searing Slime",
+"ko": "타오르는 슬라임",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Searing Spark",
+"ko": "작열 불꽃",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Searing Spray",
+"ko": "작열 살포",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Searing Thorn",
+"ko": "작열 가시",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Seeking Rapier",
+"ko": "추적 레이피어",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sentinel of Sulfras",
+"ko": "설프라스 파수병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Serpentskin Helmet",
+"ko": "뱀가죽 투구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shackles",
+"ko": "족쇄",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shadow Band",
+"ko": "그림자 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shadowstep Chitin",
+"ko": "그림자 걸음 외피",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shaman Gyss-Astha",
+"ko": "주술사 기스아스타",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Shaman Kel'Voss",
+"ko": "주술사 켈보스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Shaman Putha",
+"ko": "주술사 푸타",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Shaman Sss-Kelia",
+"ko": "주술사 스스스켈리아",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sharpshooter Spray",
+"ko": "명사수 살포",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Shattering Blow",
+"ko": "박살 일격",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Sheet of Papyrus",
+"ko": "파피루스 종이",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shield Chant",
+"ko": "방패 영창",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Shield Ring",
+"ko": "방패 반지",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shielding",
+"ko": "보호막",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Shielding Knife",
+"ko": "보호막 칼",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shielding Potion",
+"ko": "보호막 물약",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shimmering Sentinel",
+"ko": "반짝이는 파수병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Shining Golden Band",
+"ko": "빛나는 황금 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shining Silk Robe",
+"ko": "빛나는 비단 로브",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shining Silver Band",
+"ko": "빛나는 은 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shocktroop Sentinel",
+"ko": "돌격대 파수병",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Shovel",
+"ko": "삽",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Shovel Adept",
+"ko": "삽 숙련자",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Shovel Master",
+"ko": "삽의 달인",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Silk-Woven Cord",
+"ko": "비단으로 짠 끈",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Silvar Sewer Worms!",
+"ko": "실바 하수구 벌레!",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Silver Coins",
+"ko": "은화",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Silver Key",
+"ko": "은 열쇠",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Silver Necklace",
+"ko": "은 목걸이",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Singing Rapier",
+"ko": "노래하는 레이피어",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Skarragath Sentinel",
+"ko": "스카라가스 파수병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Skatha the Smith",
+"ko": "대장장이 스카사",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Skeletal Warrior",
+"ko": "해골 전사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Skeleton",
+"ko": "해골",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Skull",
+"ko": "두개골",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Skulls C ND",
+"ko": "해골 더미 C ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Slay Sss-Thsss.",
+"ko": "스스스-트스스 처치",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Slay the Emperor.",
+"ko": "황제 처치",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Slime",
+"ko": "슬라임",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Slime Aranea",
+"ko": "슬라임 아라네아",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Slime-Stained Tunic",
+"ko": "슬라임 얼룩 튜닉",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Slith",
+"ko": "슬리스",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Alchemist",
+"ko": "슬리스 연금술사",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Slith Amulet",
+"ko": "슬리스 아뮬렛",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Slith Assassin!",
+"ko": "슬리스 암살자!",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Slith Avatar",
+"ko": "슬리스 화신",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Blacksmith",
+"ko": "슬리스 대장장이",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Slith Bloodspear",
+"ko": "슬리스 핏빛 창",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Slith Chieftain",
+"ko": "슬리스 족장",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Cultist",
+"ko": "슬리스 광신도",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Enchanter",
+"ko": "슬리스 마술사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Flinger",
+"ko": "슬리스 투석병",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Fort Intel.",
+"ko": "슬리스 요새 정보",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Slith Fortress Key.",
+"ko": "슬리스 요새 열쇠",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Slith Mage",
+"ko": "슬리스 마법사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Plans",
+"ko": "슬리스 계획서",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Slith Priest",
+"ko": "슬리스 사제",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Scourger",
+"ko": "슬리스 채찍꾼",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Shaman",
+"ko": "슬리스 주술사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Spear",
+"ko": "슬리스 창",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Slith Stonemason",
+"ko": "슬리스 석공",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Slith Tome",
+"ko": "슬리스 고서",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Slith Warrior",
+"ko": "슬리스 전사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Slith Warspear",
+"ko": "슬리스 전쟁 창",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Slithzerikai Arcana.",
+"ko": "슬리스제리카이 비전",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Slowed",
+"ko": "둔화됨",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Small Package",
+"ko": "작은 꾸러미",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Smart Lizard",
+"ko": "똑똑한 도마뱀",
+"keep": true,
+"cat": "person"
+},
+{
+"en": "Smith Grakka",
+"ko": "대장장이 그라카",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sniper",
+"ko": "저격",
+"keep": true,
+"cat": "skill"
+},
+{
+"en": "Sniper's Vest",
+"ko": "저격수의 조끼",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Solberg's Message",
+"ko": "솔버그의 메시지",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Solberg's Training",
+"ko": "솔버그의 훈련장",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Soldier Body ND",
+"ko": "병사 시체 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Sorceress",
+"ko": "여마술사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Spear",
+"ko": "창",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Spear of the Fen",
+"ko": "늪지의 창",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Specter",
+"ko": "혼령",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Spectral Boots",
+"ko": "유령 장화",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Spectral Commander",
+"ko": "유령 사령관",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Spectral Falchion",
+"ko": "유령 장검",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Spectral Gloves",
+"ko": "유령 장갑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Spectral Robe",
+"ko": "유령 로브",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Speed Burst",
+"ko": "속도 폭발",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Speed Elixir",
+"ko": "속도 영약",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Speed Potion",
+"ko": "속도 물약",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Speedy Gremlin",
+"ko": "날랜 그렘린",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Spine Shield",
+"ko": "가시 보호막",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Spiny Crawler",
+"ko": "가시 크롤러",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Spiny Gremlin",
+"ko": "가시 그렘린",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Spiritist Thrrrr",
+"ko": "영매사 트르르르",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Sss-Thsss",
+"ko": "스스스-트스스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Stability Bauble",
+"ko": "안정 장신구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stability Girdle",
+"ko": "안정의 허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stalking Wight",
+"ko": "추적하는 와이트",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Stanous",
+"ko": "스태너스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Starlight Greaves",
+"ko": "별빛 정강이 보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Static Band",
+"ko": "정전기 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Breastplate",
+"ko": "강철 흉갑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Broadsword",
+"ko": "강철 브로드소드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Greaves",
+"ko": "강철 정강이 보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Halberd",
+"ko": "강철 할버드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Helmet",
+"ko": "강철 투구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Javelin",
+"ko": "강철 투창",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Shield",
+"ko": "강철 방패",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Shortsword",
+"ko": "강철 숏소드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Steel Spear",
+"ko": "강철 창",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stein",
+"ko": "맥주잔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stick",
+"ko": "막대기",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stinking Gas",
+"ko": "악취 가스",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Stinky Gremlin",
+"ko": "악취 그렘린",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Stone Blocks",
+"ko": "돌 블록",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stone Chair D",
+"ko": "돌의자 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Stone Crescent",
+"ko": "돌 초승달",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stone Key",
+"ko": "돌 열쇠",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Stone Limb",
+"ko": "돌 팔다리",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Stone Marker ND",
+"ko": "돌 표석 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Stone Nest ND",
+"ko": "돌 둥지 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Stone Servant",
+"ko": "석상 하인",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Stonecarver Tresss",
+"ko": "석각사 트레스스",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Stout Oak Shield",
+"ko": "튼튼한 참나무 방패",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Strange Cloak",
+"ko": "기묘한 망토",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Straw Nest ND",
+"ko": "짚 둥지 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Stretched Skin D",
+"ko": "펼친 가죽 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Strong Back",
+"ko": "튼튼한 등",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Studded Belt",
+"ko": "징 박힌 허리띠",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Student of Magery",
+"ko": "마법 학도",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Stunned",
+"ko": "기절",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Stunning Claw",
+"ko": "기절 발톱",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Subchief Darmul",
+"ko": "부족장 다르물",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Submission Fungus",
+"ko": "복종 균류",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Sue's Supplies",
+"ko": "수의 잡화점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Suede Gloves",
+"ko": "스웨이드 장갑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Sugar.",
+"ko": "설탕",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Summoning Focus",
+"ko": "소환 집중",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Sure Aim",
+"ko": "확실한 조준",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Sure Hand",
+"ko": "확실한 손",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Swamp Boots",
+"ko": "늪 장화",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Swampwalker Leather",
+"ko": "늪 보행자 가죽",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Switch S",
+"ko": "스위치 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Sword",
+"ko": "검",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Sylow's Supplies",
+"ko": "사일로의 잡화점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Symbiotic Cloak",
+"ko": "공생 망토",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Symbol",
+"ko": "상징",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Talisman of Might",
+"ko": "위력의 부적",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Talking Statue",
+"ko": "말하는 조각상",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Tara",
+"ko": "타라",
+"keep": true,
+"cat": "person",
+"max_bytes": 19
+},
+{
+"en": "Tarnished Chain",
+"ko": "변색된 사슬",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tassik-Schai",
+"ko": "타식샤이",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Teacup",
+"ko": "찻잔",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Teapot",
+"ko": "찻주전자",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Temperate Necklace",
+"ko": "온화한 목걸이",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ten Blessings Band",
+"ko": "열 가지 축복의 팔찌",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Terri's Supplies",
+"ko": "테리의 잡화점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Terrified",
+"ko": "공포에 질림",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Terror Wand",
+"ko": "공포 완드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Thantria's Note.",
+"ko": "산트리아의 쪽지",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Thantria's Sentinel",
+"ko": "산트리아의 파수병",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "The Blade Reforged",
+"ko": "다시 벼린 칼날",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "The Castle.",
+"ko": "성",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Chasm Drake",
+"ko": "균열 드레이크",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "The Crystal Cavern.",
+"ko": "수정 동굴",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Dark Pinnacle",
+"ko": "칠흑의 정상",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "The Deadly Crypt.",
+"ko": "죽음의 지하 묘실",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Empire Orb.",
+"ko": "제국의 구슬",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Exit Password.",
+"ko": "출구 암호",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Fiery Pack.",
+"ko": "불꽃 무리",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Five Brooches.",
+"ko": "다섯 브로치",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Gap Drake.",
+"ko": "틈새 드레이크",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Graymold Patch.",
+"ko": "잿빛곰팡이 군락",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Great Foe Falls",
+"ko": "거대한 적의 몰락",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "The Largest Anvil.",
+"ko": "가장 큰 모루",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Nephilim Problem.",
+"ko": "네필림 문제",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Ogre Mage.",
+"ko": "오우거 마법사",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Onyx Scepter.",
+"ko": "오닉스 홀",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Orb of Thralni.",
+"ko": "스랄니의 구슬",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Royal Seal.",
+"ko": "왕실 인장",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Scimitar.",
+"ko": "시미터",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Serpent Ring.",
+"ko": "큰뱀 반지",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Silver Circlet.",
+"ko": "은 서클릿",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Slith Menace.",
+"ko": "슬리스의 위협",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Stolen Necklace.",
+"ko": "도난당한 목걸이",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Tower Is Safe Forever",
+"ko": "영원히 안전해진 탑",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "The Tower Ritual.",
+"ko": "탑의 의식",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Undead Curse.",
+"ko": "언데드의 저주",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Valorim Bestiary.",
+"ko": "발로림 도감",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Walking Dead.",
+"ko": "걸어 다니는 시체",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Wisdom of Khoth.",
+"ko": "코스의 지혜",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "The Wisdom of Motrax.",
+"ko": "모트랙스의 지혜",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Thexa Blooddrinker",
+"ko": "텍사 피빨이",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Thick Leather Gloves",
+"ko": "두꺼운 가죽 장갑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Thick Wool Tunic",
+"ko": "두꺼운 모직 튜닉",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Thorn",
+"ko": "가시",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Thornshield",
+"ko": "가시 방패",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Thorny Fungus",
+"ko": "가시 균류",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Thorny Gremlin",
+"ko": "가시 그렘린",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Thread",
+"ko": "실",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Thrice-Blessed Shield",
+"ko": "세 번 축복받은 방패",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Throne Defender",
+"ko": "왕좌 수호자",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Thrown Rock",
+"ko": "던진 바위",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Thug",
+"ko": "깡패",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Thug's Cap",
+"ko": "깡패의 모자",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tin Key",
+"ko": "주석 열쇠",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Tina's Fine Weaponry",
+"ko": "티나의 고급 무기점",
+"keep": true,
+"cat": "shop"
+},
+{
+"en": "Tinker's Bauble",
+"ko": "땜장이의 장신구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tinker's Gloves",
+"ko": "땜장이의 장갑",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tongs",
+"ko": "집게",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tongs & Pincers.",
+"ko": "집게와 족집게",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Tools",
+"ko": "도구",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Torc of Sss-Thsss",
+"ko": "스스스-트스스의 목걸이",
+"keep": true,
+"cat": "special item"
+},
+{
+"en": "Torma of the Circle",
+"ko": "서클의 토르마",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Tormented Shade",
+"ko": "고통받는 망령",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Tormented Spirit",
+"ko": "고통받는 영혼",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Torture D",
+"ko": "고문 도구 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Torturemaster Rrrek",
+"ko": "고문 대장 레크",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Totem ND",
+"ko": "토템 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Towel",
+"ko": "수건",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Trained Guardlizard",
+"ko": "훈련된 경비 도마뱀",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Trap S",
+"ko": "함정 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Trapdoor",
+"ko": "함정문",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Trash",
+"ko": "쓰레기",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Treated Carapace",
+"ko": "처리한 갑각",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Treated Leather",
+"ko": "처리한 가죽",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tribal Symbol",
+"ko": "부족 상징",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Trophy ND",
+"ko": "전리품 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Tunic",
+"ko": "튜닉",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Tyffus Many-Eyes",
+"ko": "타이퍼스 다안",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "UNUSED Crystal",
+"ko": "미사용 수정",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "UNUSED Gremlin Wine",
+"ko": "미사용 그렘린 와인",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "UNUSED Knowledge Brew",
+"ko": "미사용 지식의 약",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "UNUSED Knowledge Elixir",
+"ko": "미사용 지식의 영약",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "UNUSED Skribbane",
+"ko": "미사용 스크리베인",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "UNUSED Tinker's Crystal",
+"ko": "미사용 땜장이의 수정",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Ugrew Many-Stalks",
+"ko": "어그루 다경",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Undead Wizard",
+"ko": "언데드 마법사",
+"keep": true,
+"cat": "person"
+},
+{
+"en": "Unending Mana",
+"ko": "끝없는 마나",
+"keep": true,
+"cat": "trait"
+},
+{
+"en": "Unstable Firebat",
+"ko": "불안정한 화염 박쥐",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Unstable Mass",
+"ko": "불안정한 덩어리",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Unstable Servant",
+"ko": "불안정한 하인",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Unused",
+"ko": "미사용",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Use Bandage",
+"ko": "붕대 사용",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Vahnatai Case C ND",
+"ko": "바나타이 상자 C ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Vahnatai Lord",
+"ko": "바나타이 군주",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Vahnatai Myrmidon",
+"ko": "바나타이 뮤르미돈",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Vahnavoi",
+"ko": "바나보이",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Valuable Ally",
+"ko": "소중한 동맹",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Vampire",
+"ko": "뱀파이어",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Vampiric Knife",
+"ko": "흡혈의 칼",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Vapor Rat",
+"ko": "증기 쥐",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Vase",
+"ko": "꽃병",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Vat D",
+"ko": "통 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Vengeful Shade",
+"ko": "복수의 망령",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Venom Thorn",
+"ko": "독 가시",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Venomous Blade",
+"ko": "독 칼날",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Venomous Worm",
+"ko": "독 벌레",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Viperskin Boots",
+"ko": "살모사 가죽 장화",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Virulent Blob",
+"ko": "맹독 덩어리",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Visit Aydin.",
+"ko": "에이딘 방문",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Vk'Arrr Split-Tail",
+"ko": "브크아르 두갈래꼬리",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Wall Shield ND",
+"ko": "벽 방패 ND",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair D East",
+"ko": "벽1 계단 D 동",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair D North",
+"ko": "벽1 계단 D 북",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair D South",
+"ko": "벽1 계단 D 남",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair D West",
+"ko": "벽1 계단 D 서",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair East",
+"ko": "벽1 계단 동",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair North",
+"ko": "벽1 계단 북",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair South",
+"ko": "벽1 계단 남",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wall1 Stair West",
+"ko": "벽1 계단 서",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wand of Death",
+"ko": "죽음의 완드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Wand of the Inferno",
+"ko": "지옥불의 완드",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "War Chant",
+"ko": "전쟁 영창",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "War Curse",
+"ko": "전쟁의 저주",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Ward Herla",
+"ko": "헤를라 위사",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Ward of Avernum",
+"ko": "아버넘의 위사",
+"keep": true,
+"cat": "achievement"
+},
+{
+"en": "Warmth Ring",
+"ko": "온기 반지",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Warped Chitrach",
+"ko": "뒤틀린 치트라크",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Warrior",
+"ko": "전사",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Warrior's Cloak",
+"ko": "전사의 망토",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Warrior's Greaves",
+"ko": "전사의 정강이 보호대",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Wave of Corruption",
+"ko": "타락의 물결",
+"keep": true,
+"cat": "ability",
+"max_bytes": 19
+},
+{
+"en": "Waveblade",
+"ko": "물결검",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Weakness Curse",
+"ko": "약화의 저주",
+"keep": true,
+"cat": "status"
+},
+{
+"en": "Wheel S",
+"ko": "바퀴 S",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Whip",
+"ko": "채찍",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Wight",
+"ko": "와이트",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Wine",
+"ko": "와인",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Wisdom Crystal",
+"ko": "지혜 수정",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Wood Chair D",
+"ko": "나무 의자 D",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wooden Lamppost",
+"ko": "나무 가로등",
+"keep": false,
+"cat": "object",
+"max_bytes": 19
+},
+{
+"en": "Wooden Shield",
+"ko": "나무 방패",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Worg",
+"ko": "워그",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Worgskin Cloak",
+"ko": "워그 가죽 망토",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Works of Magery.",
+"ko": "마법 저작",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Woven Golden Chain",
+"ko": "금실 엮은 사슬",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Woven Silver Chain",
+"ko": "은실 엮은 사슬",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Writhing Mass",
+"ko": "꿈틀거리는 덩어리",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Xynea of Clarity",
+"ko": "명료의 자이네아",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Yet Another Demon.",
+"ko": "또 하나의 악마",
+"keep": true,
+"cat": "quest title"
+},
+{
+"en": "Yew Bow",
+"ko": "주목 활",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Yew Longbow",
+"ko": "주목 장궁",
+"keep": true,
+"cat": "item",
+"max_bytes": 25
+},
+{
+"en": "Young Ogre",
+"ko": "어린 오우거",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Young Woman",
+"ko": "젊은 여자",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Zombie",
+"ko": "좀비",
+"keep": true,
+"cat": "creature",
+"max_bytes": 19
+},
+{
+"en": "Zombie Sage",
+"ko": "좀비 현자",
+"keep": true,
+"cat": "creature/person",
+"max_bytes": 19
+},
+{
+"en": "Split-Tail Clan",
+"ko": "갈래꼬리 부족",
+"keep": true,
+"cat": "manual"
+},
+{
+"en": "Nepharim",
+"ko": "네파림",
+"keep": true,
+"cat": "manual"
+},
+{
+"en": "Nepharim Prisoners",
+"ko": "네파림 포로",
+"keep": true,
+"cat": "manual"
+}
+]

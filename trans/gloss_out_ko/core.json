@@ -1,0 +1,1502 @@
+[
+{
+"en": "Avernum",
+"ko": "아버넘",
+"keep": true
+},
+{
+"en": "Empire",
+"ko": "제국",
+"keep": true
+},
+{
+"en": "Abyss",
+"ko": "심연",
+"keep": true
+},
+{
+"en": "Grah",
+"ko": "그라",
+"keep": true
+},
+{
+"en": "Castle",
+"ko": "성",
+"keep": false
+},
+{
+"en": "Great Cave",
+"ko": "대동굴",
+"keep": true
+},
+{
+"en": "Kyass",
+"ko": "키아스",
+"keep": true
+},
+{
+"en": "Tower of Magi",
+"ko": "마법사의 탑",
+"keep": true
+},
+{
+"en": "Formello",
+"ko": "포르멜로",
+"keep": true
+},
+{
+"en": "Sss",
+"ko": "스스스",
+"keep": true
+},
+{
+"en": "Avernites",
+"ko": "아버넘인",
+"keep": true
+},
+{
+"en": "Erika",
+"ko": "에리카",
+"keep": true
+},
+{
+"en": "Scimitar",
+"ko": "시미터",
+"keep": true
+},
+{
+"en": "Avernite",
+"ko": "아버넘인",
+"keep": true
+},
+{
+"en": "Freehold",
+"ko": "프리홀드",
+"keep": true
+},
+{
+"en": "Motrax",
+"ko": "모트랙스",
+"keep": true
+},
+{
+"en": "Emperor Hawthorne",
+"ko": "호손 황제",
+"keep": true
+},
+{
+"en": "Spider",
+"ko": "거미",
+"keep": true
+},
+{
+"en": "Hawthorne",
+"ko": "호손",
+"keep": true
+},
+{
+"en": "Bargha",
+"ko": "바르가",
+"keep": true
+},
+{
+"en": "Dharmon",
+"ko": "다르몬",
+"keep": true
+},
+{
+"en": "Silvar",
+"ko": "실바",
+"keep": true
+},
+{
+"en": "First Expedition",
+"ko": "제1 원정대",
+"keep": true
+},
+{
+"en": "Khoth",
+"ko": "코스",
+"keep": true
+},
+{
+"en": "Cotra",
+"ko": "코트라",
+"keep": true
+},
+{
+"en": "Door",
+"ko": "문",
+"keep": false
+},
+{
+"en": "Pyrog",
+"ko": "파이로그",
+"keep": true
+},
+{
+"en": "Spire",
+"ko": "첨탑",
+"keep": false
+},
+{
+"en": "Demonslayer",
+"ko": "악마 학살자",
+"keep": true
+},
+{
+"en": "Fort Draco",
+"ko": "드라코 요새",
+"keep": true
+},
+{
+"en": "Drath",
+"ko": "드라스",
+"keep": true
+},
+{
+"en": "Fort Avernum",
+"ko": "아버넘 요새",
+"keep": true
+},
+{
+"en": "Almaria",
+"ko": "알마리아",
+"keep": true
+},
+{
+"en": "Patrick",
+"ko": "패트릭",
+"keep": true
+},
+{
+"en": "King Micah",
+"ko": "마이카 왕",
+"keep": true
+},
+{
+"en": "Spell",
+"ko": "주문",
+"keep": false
+},
+{
+"en": "Haakai",
+"ko": "하카이",
+"keep": true
+},
+{
+"en": "Sulfras",
+"ko": "설프라스",
+"keep": true
+},
+{
+"en": "Fort Duvno",
+"ko": "두브노 요새",
+"keep": true
+},
+{
+"en": "Fort Remote",
+"ko": "외딴 요새",
+"keep": true
+},
+{
+"en": "Micah",
+"ko": "마이카",
+"keep": true
+},
+{
+"en": "Eastern Gallery",
+"ko": "동쪽 회랑",
+"keep": true
+},
+{
+"en": "Fort Dranlon",
+"ko": "드랜론 요새",
+"keep": true
+},
+{
+"en": "Solberg",
+"ko": "솔버그",
+"keep": true
+},
+{
+"en": "Fort Emerald",
+"ko": "에메랄드 요새",
+"keep": true
+},
+{
+"en": "Ghost",
+"ko": "유령",
+"keep": false
+},
+{
+"en": "Lagran",
+"ko": "라그랜",
+"keep": true
+},
+{
+"en": "Meena",
+"ko": "미나",
+"keep": true
+},
+{
+"en": "Triad",
+"ko": "삼인회",
+"keep": true
+},
+{
+"en": "Emperor",
+"ko": "황제",
+"keep": false
+},
+{
+"en": "Mertis",
+"ko": "머티스",
+"keep": true
+},
+{
+"en": "Patrick's Tower",
+"ko": "패트릭의 탑",
+"keep": true
+},
+{
+"en": "Aydin",
+"ko": "에이딘",
+"keep": true
+},
+{
+"en": "Blosk",
+"ko": "블로스크",
+"keep": true
+},
+{
+"en": "Gnass",
+"ko": "그나스",
+"keep": true
+},
+{
+"en": "Ward",
+"ko": "위사",
+"keep": false
+},
+{
+"en": "Adze",
+"ko": "애드즈",
+"keep": true
+},
+{
+"en": "Athron",
+"ko": "아스론",
+"keep": true
+},
+{
+"en": "Cloak",
+"ko": "망토",
+"keep": false
+},
+{
+"en": "Dexter",
+"ko": "덱스터",
+"keep": true
+},
+{
+"en": "Akhronath",
+"ko": "아크로나스",
+"keep": true
+},
+{
+"en": "Bill",
+"ko": "빌",
+"keep": true
+},
+{
+"en": "Rone",
+"ko": "론",
+"keep": true
+},
+{
+"en": "Split",
+"ko": "분열",
+"keep": false
+},
+{
+"en": "Statue",
+"ko": "조각상",
+"keep": false
+},
+{
+"en": "Tool Use",
+"ko": "도구 사용",
+"keep": true
+},
+{
+"en": "Box",
+"ko": "상자",
+"keep": false
+},
+{
+"en": "Linda",
+"ko": "린다",
+"keep": true
+},
+{
+"en": "Tower",
+"ko": "탑",
+"keep": false
+},
+{
+"en": "Ur-Basilisk",
+"ko": "우르 바실리스크",
+"keep": true
+},
+{
+"en": "Valorim Bestiary",
+"ko": "발로림 도감",
+"keep": true
+},
+{
+"en": "Zemera",
+"ko": "제메라",
+"keep": true
+},
+{
+"en": "Claudette",
+"ko": "클로데트",
+"keep": true
+},
+{
+"en": "Crown Token",
+"ko": "왕관 징표",
+"keep": true
+},
+{
+"en": "Garzahd",
+"ko": "가르자드",
+"keep": true
+},
+{
+"en": "Houghton",
+"ko": "호턴",
+"keep": true
+},
+{
+"en": "Key",
+"ko": "열쇠",
+"keep": false
+},
+{
+"en": "Leith",
+"ko": "리스",
+"keep": true
+},
+{
+"en": "Lethem",
+"ko": "레섬",
+"keep": true
+},
+{
+"en": "Mentta",
+"ko": "멘타",
+"keep": true
+},
+{
+"en": "Thantria",
+"ko": "산트리아",
+"keep": true
+},
+{
+"en": "Anastasia",
+"ko": "아나스타시아",
+"keep": true
+},
+{
+"en": "Andrew",
+"ko": "앤드루",
+"keep": true
+},
+{
+"en": "Archmage Erika",
+"ko": "대마법사 에리카",
+"keep": true
+},
+{
+"en": "Curing",
+"ko": "치료",
+"keep": true
+},
+{
+"en": "Fort Spire",
+"ko": "첨탑 요새",
+"keep": true
+},
+{
+"en": "Royal Seal",
+"ko": "왕실 인장",
+"keep": true
+},
+{
+"en": "Spider Hatchling",
+"ko": "새끼 거미",
+"keep": true
+},
+{
+"en": "Spider Lord",
+"ko": "거미 군주",
+"keep": true
+},
+{
+"en": "Chance",
+"ko": "우연",
+"keep": false
+},
+{
+"en": "Chevyn",
+"ko": "셰빈",
+"keep": true
+},
+{
+"en": "Chuckles",
+"ko": "처클스",
+"keep": true
+},
+{
+"en": "Clan",
+"ko": "일족",
+"keep": false
+},
+{
+"en": "Council",
+"ko": "평의회",
+"keep": false
+},
+{
+"en": "Dispel Barrier",
+"ko": "방벽 해제",
+"keep": true
+},
+{
+"en": "Eduardo",
+"ko": "에두아르도",
+"keep": true
+},
+{
+"en": "Elixir",
+"ko": "영약",
+"keep": false
+},
+{
+"en": "Hathwisa",
+"ko": "하스위사",
+"keep": true
+},
+{
+"en": "Heal",
+"ko": "치유",
+"keep": true
+},
+{
+"en": "Kai",
+"ko": "카이",
+"keep": true
+},
+{
+"en": "Lava Lizard",
+"ko": "용암 도마뱀",
+"keep": true
+},
+{
+"en": "Lost Bahssikava",
+"ko": "잃어버린 바시카바",
+"keep": true
+},
+{
+"en": "Orb of Thralni",
+"ko": "스랄니의 구슬",
+"keep": true
+},
+{
+"en": "Royal Seal of the Empire",
+"ko": "제국의 왕실 인장",
+"keep": true
+},
+{
+"en": "Slavering Imp",
+"ko": "침 흘리는 임프",
+"keep": true
+},
+{
+"en": "Tor",
+"ko": "토르",
+"keep": true
+},
+{
+"en": "Walner",
+"ko": "월너",
+"keep": true
+},
+{
+"en": "Arachnid Servitor",
+"ko": "거미류 하수인",
+"keep": true
+},
+{
+"en": "Bahssikava",
+"ko": "바시카바",
+"keep": true
+},
+{
+"en": "Bohman",
+"ko": "보먼",
+"keep": true
+},
+{
+"en": "Captain Johnson",
+"ko": "존슨 대장",
+"keep": true
+},
+{
+"en": "Control",
+"ko": "조종",
+"keep": false
+},
+{
+"en": "Damage Dealt",
+"ko": "가한 피해",
+"keep": true
+},
+{
+"en": "Damage Taken",
+"ko": "받은 피해",
+"keep": true
+},
+{
+"en": "Drake",
+"ko": "드레이크",
+"keep": true
+},
+{
+"en": "Efram",
+"ko": "에프람",
+"keep": true
+},
+{
+"en": "Eldin",
+"ko": "엘딘",
+"keep": true
+},
+{
+"en": "Elizabeth",
+"ko": "엘리자베스",
+"keep": true
+},
+{
+"en": "Fort Saffron",
+"ko": "새프런 요새",
+"keep": true
+},
+{
+"en": "Gilbert",
+"ko": "길버트",
+"keep": true
+},
+{
+"en": "Legare",
+"ko": "르가르",
+"keep": true
+},
+{
+"en": "Matthias",
+"ko": "마티아스",
+"keep": true
+},
+{
+"en": "Merchant",
+"ko": "상인",
+"keep": false
+},
+{
+"en": "Miles",
+"ko": "마일스",
+"keep": true
+},
+{
+"en": "Nephilim",
+"ko": "네필림",
+"keep": true
+},
+{
+"en": "Paul",
+"ko": "폴",
+"keep": true
+},
+{
+"en": "Quickghast",
+"ko": "퀵가스트",
+"keep": true
+},
+{
+"en": "Skarragath",
+"ko": "스카라가스",
+"keep": true
+},
+{
+"en": "Archmage Solberg",
+"ko": "대마법사 솔버그",
+"keep": true
+},
+{
+"en": "Arena",
+"ko": "투기장",
+"keep": false
+},
+{
+"en": "Blessed Athame",
+"ko": "축복받은 아사메",
+"keep": true
+},
+{
+"en": "Blow",
+"ko": "타격",
+"keep": false
+},
+{
+"en": "Boutell",
+"ko": "부텔",
+"keep": true
+},
+{
+"en": "Carol",
+"ko": "캐럴",
+"keep": true
+},
+{
+"en": "Cave Lore",
+"ko": "동굴 지식",
+"keep": true
+},
+{
+"en": "Cenac",
+"ko": "세낙",
+"keep": true
+},
+{
+"en": "Cliff Imp",
+"ko": "절벽 임프",
+"keep": true
+},
+{
+"en": "Combat",
+"ko": "전투",
+"keep": false
+},
+{
+"en": "Draco",
+"ko": "드라코",
+"keep": true
+},
+{
+"en": "Endurance",
+"ko": "지구력",
+"keep": true
+},
+{
+"en": "Freehold of Kyass",
+"ko": "키아스의 프리홀드",
+"keep": true
+},
+{
+"en": "Gremlin's Gold",
+"ko": "그렘린의 금",
+"keep": true
+},
+{
+"en": "Hero",
+"ko": "영웅",
+"keep": false
+},
+{
+"en": "Hodgson",
+"ko": "호지슨",
+"keep": true
+},
+{
+"en": "Huge Basilisk",
+"ko": "거대한 바실리스크",
+"keep": true
+},
+{
+"en": "Intelligence",
+"ko": "지능",
+"keep": true
+},
+{
+"en": "Items",
+"ko": "물품",
+"keep": false
+},
+{
+"en": "Johnson",
+"ko": "존슨",
+"keep": true
+},
+{
+"en": "Josie",
+"ko": "조시",
+"keep": true
+},
+{
+"en": "Kelner",
+"ko": "켈너",
+"keep": true
+},
+{
+"en": "Konig",
+"ko": "코니그",
+"keep": true
+},
+{
+"en": "Lizard",
+"ko": "도마뱀",
+"keep": true
+},
+{
+"en": "Mage",
+"ko": "마법사",
+"keep": false
+},
+{
+"en": "Mairwen",
+"ko": "메어웬",
+"keep": true
+},
+{
+"en": "Mick",
+"ko": "믹",
+"keep": true
+},
+{
+"en": "Minor Heal",
+"ko": "하급 치유",
+"keep": true
+},
+{
+"en": "Nyryssa",
+"ko": "니리사",
+"keep": true
+},
+{
+"en": "Quick Spell",
+"ko": "빠른 주문",
+"keep": true
+},
+{
+"en": "Scab",
+"ko": "스캡",
+"keep": true
+},
+{
+"en": "Scree Caves",
+"ko": "자갈 동굴",
+"keep": true
+},
+{
+"en": "Settings",
+"ko": "설정",
+"keep": false
+},
+{
+"en": "Shedding Mass",
+"ko": "벗겨지는 덩어리",
+"keep": true
+},
+{
+"en": "Slithzerikai",
+"ko": "슬리스제리카이",
+"keep": true
+},
+{
+"en": "Smite",
+"ko": "강타",
+"keep": true
+},
+{
+"en": "Spells",
+"ko": "주문",
+"keep": false
+},
+{
+"en": "Spouting Slime",
+"ko": "분출 슬라임",
+"keep": true
+},
+{
+"en": "Thairl",
+"ko": "세얼",
+"keep": true
+},
+{
+"en": "Third Circle",
+"ko": "제3 서클",
+"keep": true
+},
+{
+"en": "Thralni",
+"ko": "스랄니",
+"keep": true
+},
+{
+"en": "Tyoarik",
+"ko": "티오아릭",
+"keep": true
+},
+{
+"en": "Warrick",
+"ko": "워릭",
+"keep": true
+},
+{
+"en": "Arrival Caves",
+"ko": "도착 동굴",
+"keep": true
+},
+{
+"en": "Ashworth",
+"ko": "애시워스",
+"keep": true
+},
+{
+"en": "Barrier",
+"ko": "방벽",
+"keep": false
+},
+{
+"en": "Bertrand",
+"ko": "버트랜드",
+"keep": true
+},
+{
+"en": "Brooch",
+"ko": "브로치",
+"keep": false
+},
+{
+"en": "Caius",
+"ko": "카이우스",
+"keep": true
+},
+{
+"en": "Clive",
+"ko": "클라이브",
+"keep": true
+},
+{
+"en": "Curse",
+"ko": "저주",
+"keep": false
+},
+{
+"en": "Dexterity",
+"ko": "민첩",
+"keep": true
+},
+{
+"en": "Droknarr",
+"ko": "드로크나르",
+"keep": true
+},
+{
+"en": "Elspeth",
+"ko": "엘스페스",
+"keep": true
+},
+{
+"en": "Empire Infiltrator",
+"ko": "제국 첩자",
+"keep": true
+},
+{
+"en": "Ethridge",
+"ko": "에스리지",
+"keep": true
+},
+{
+"en": "Gad",
+"ko": "개드",
+"keep": true
+},
+{
+"en": "Gap Drake",
+"ko": "틈새 드레이크",
+"keep": true
+},
+{
+"en": "Gary",
+"ko": "게리",
+"keep": true
+},
+{
+"en": "Haakai Lord",
+"ko": "하카이 군주",
+"keep": true
+},
+{
+"en": "Helena",
+"ko": "헬레나",
+"keep": true
+},
+{
+"en": "Hrethra",
+"ko": "흐레스라",
+"keep": true
+},
+{
+"en": "Icy Rain",
+"ko": "얼음비",
+"keep": true
+},
+{
+"en": "Jasmine",
+"ko": "재스민",
+"keep": true
+},
+{
+"en": "Julio",
+"ko": "줄리오",
+"keep": true
+},
+{
+"en": "Ko",
+"ko": "코",
+"keep": true
+},
+{
+"en": "Mage Spells",
+"ko": "마법",
+"keep": true
+},
+{
+"en": "Malville",
+"ko": "맬빌",
+"keep": true
+},
+{
+"en": "Mandvi",
+"ko": "맨드비",
+"keep": true
+},
+{
+"en": "Mayor Evelyn",
+"ko": "에블린 시장",
+"keep": true
+},
+{
+"en": "Mother Claudette",
+"ko": "클로데트 어머니",
+"keep": true
+},
+{
+"en": "Nizzrek",
+"ko": "니즈렉",
+"keep": true
+},
+{
+"en": "Phyllea",
+"ko": "필레아",
+"keep": true
+},
+{
+"en": "Priest",
+"ko": "사제",
+"keep": false
+},
+{
+"en": "Priest Spells",
+"ko": "기도",
+"keep": true
+},
+{
+"en": "Prynne",
+"ko": "프린",
+"keep": true
+},
+{
+"en": "Rogow",
+"ko": "로고",
+"keep": true
+},
+{
+"en": "Rosie",
+"ko": "로지",
+"keep": true
+},
+{
+"en": "Ruby Skeleton",
+"ko": "루비 해골",
+"keep": true
+},
+{
+"en": "Shaynee",
+"ko": "셰이니",
+"keep": true
+},
+{
+"en": "Spiral Pit",
+"ko": "나선 구덩이",
+"keep": true
+},
+{
+"en": "Starcap",
+"ko": "스타캡",
+"keep": true
+},
+{
+"en": "Trained Basilisk",
+"ko": "조련된 바실리스크",
+"keep": true
+},
+{
+"en": "Vermeers",
+"ko": "베르메르",
+"keep": true
+},
+{
+"en": "Watchlizard",
+"ko": "감시 도마뱀",
+"keep": true
+},
+{
+"en": "Ach",
+"ko": "아크",
+"keep": true
+},
+{
+"en": "Adam",
+"ko": "아담",
+"keep": true
+},
+{
+"en": "Aid",
+"ko": "지원",
+"keep": false
+},
+{
+"en": "Aife",
+"ko": "아이파",
+"keep": true
+},
+{
+"en": "Aimee",
+"ko": "에이미",
+"keep": true
+},
+{
+"en": "Alexi",
+"ko": "알렉시",
+"keep": true
+},
+{
+"en": "Ambrin",
+"ko": "앰브린",
+"keep": true
+},
+{
+"en": "Aranea Watcher",
+"ko": "아라네아 감시자",
+"keep": true
+},
+{
+"en": "Arcane",
+"ko": "비전",
+"keep": false
+},
+{
+"en": "Arcane Lore",
+"ko": "비전 지식",
+"keep": true
+},
+{
+"en": "Asp",
+"ko": "애스프",
+"keep": true
+},
+{
+"en": "Avernite Prisoner",
+"ko": "아버넘인 죄수",
+"keep": true
+},
+{
+"en": "Belinda",
+"ko": "벨린다",
+"keep": true
+},
+{
+"en": "Bench ND",
+"ko": "벤치 ND",
+"keep": false
+},
+{
+"en": "Benth",
+"ko": "벤스",
+"keep": true
+},
+{
+"en": "Bestiary",
+"ko": "몬스터 도감",
+"keep": false
+},
+{
+"en": "Bolt of Fire",
+"ko": "화염 볼트",
+"keep": true
+},
+{
+"en": "Brandon",
+"ko": "브랜던",
+"keep": true
+},
+{
+"en": "Brantford",
+"ko": "브랜트퍼드",
+"keep": true
+},
+{
+"en": "Calder",
+"ko": "칼더",
+"keep": true
+},
+{
+"en": "Character Editor",
+"ko": "캐릭터 편집기",
+"keep": false
+},
+{
+"en": "Chasm Drake",
+"ko": "균열 드레이크",
+"keep": true
+},
+{
+"en": "Church Of The All",
+"ko": "만물교회",
+"keep": true
+},
+{
+"en": "Cleese",
+"ko": "클리스",
+"keep": true
+},
+{
+"en": "Cloak of Blades",
+"ko": "칼날의 망토",
+"keep": true
+},
+{
+"en": "Cloak of Bolts",
+"ko": "볼트의 망토",
+"keep": true
+},
+{
+"en": "Cloak of Curses",
+"ko": "저주의 망토",
+"keep": true
+},
+{
+"en": "Cloak of the Arcane",
+"ko": "비전의 망토",
+"keep": true
+},
+{
+"en": "Commander Rosie",
+"ko": "사령관 로지",
+"keep": true
+},
+{
+"en": "Cortath",
+"ko": "코르타스",
+"keep": true
+},
+{
+"en": "Darklake Pub",
+"ko": "어둠호수 선술집",
+"keep": true
+},
+{
+"en": "Darklings",
+"ko": "다클링",
+"keep": true
+},
+{
+"en": "Daze",
+"ko": "현혹",
+"keep": true
+},
+{
+"en": "Death Curse",
+"ko": "죽음의 저주",
+"keep": true
+},
+{
+"en": "Demel",
+"ko": "데멜",
+"keep": true
+},
+{
+"en": "Draconic Sentinel",
+"ko": "용족 파수병",
+"keep": true
+},
+{
+"en": "Dread Curse",
+"ko": "공포의 저주",
+"keep": true
+},
+{
+"en": "Dunbar",
+"ko": "던바",
+"keep": true
+},
+{
+"en": "Ellen",
+"ko": "엘런",
+"keep": true
+},
+{
+"en": "Elmer",
+"ko": "엘머",
+"keep": true
+},
+{
+"en": "Empire Dervish",
+"ko": "제국 수행자",
+"keep": true
+},
+{
+"en": "Entwhistle",
+"ko": "엔트위슬",
+"keep": true
+},
+{
+"en": "Evysss",
+"ko": "에비스스",
+"keep": true
+},
+{
+"en": "Fire",
+"ko": "불",
+"keep": false
+},
+{
+"en": "Fireblast",
+"ko": "화염 폭발",
+"keep": true
+},
+{
+"en": "Focus",
+"ko": "집중",
+"keep": false
+},
+{
+"en": "Frenzied Spider",
+"ko": "광란의 거미",
+"keep": true
+},
+{
+"en": "Garthass",
+"ko": "가르타스",
+"keep": true
+},
+{
+"en": "Goodness",
+"ko": "선",
+"keep": false
+},
+{
+"en": "Grant",
+"ko": "그랜트",
+"keep": true
+},
+{
+"en": "Healing Herbs",
+"ko": "치유 약초",
+"keep": true
+},
+{
+"en": "Hrror of the Fang",
+"ko": "송곳니의 흐로르",
+"keep": true
+},
+{
+"en": "Inventory",
+"ko": "소지품",
+"keep": false
+},
+{
+"en": "Jay",
+"ko": "제이",
+"keep": true
+},
+{
+"en": "Jen",
+"ko": "젠",
+"keep": true
+},
+{
+"en": "Jenny",
+"ko": "제니",
+"keep": true
+},
+{
+"en": "Junk Bag",
+"ko": "잡동사니 가방",
+"keep": false
+},
+{
+"en": "Ken",
+"ko": "켄",
+"keep": true
+},
+{
+"en": "Lamp",
+"ko": "등불",
+"keep": false
+},
+{
+"en": "Matt",
+"ko": "맷",
+"keep": true
+},
+{
+"en": "Mayor Steele",
+"ko": "스틸 시장",
+"keep": true
+},
+{
+"en": "Mertis Arms",
+"ko": "머티스 무기점",
+"keep": true
+},
+{
+"en": "Part",
+"ko": "부분",
+"keep": false
+},
+{
+"en": "Path of the True Way",
+"ko": "참된 길",
+"keep": true
+},
+{
+"en": "Portal Guard",
+"ko": "포털 경비병",
+"keep": true
+},
+{
+"en": "Protection",
+"ko": "보호",
+"keep": true
+},
+{
+"en": "Punishment Golem",
+"ko": "징벌 골렘",
+"keep": true
+},
+{
+"en": "Quicksave",
+"ko": "빠른 저장",
+"keep": false
+},
+{
+"en": "Remote",
+"ko": "외딴",
+"keep": false
+},
+{
+"en": "Return Life",
+"ko": "생명 되돌리기",
+"keep": true
+},
+{
+"en": "Rita",
+"ko": "리타",
+"keep": true
+},
+{
+"en": "Sabrina",
+"ko": "새브리나",
+"keep": true
+},
+{
+"en": "Shelves D",
+"ko": "선반 D",
+"keep": false
+},
+{
+"en": "Silverio",
+"ko": "실베리오",
+"keep": true
+},
+{
+"en": "Skatha",
+"ko": "스카사",
+"keep": true
+},
+{
+"en": "Smith",
+"ko": "대장장이",
+"keep": false
+},
+{
+"en": "Speakers of Holy Chance",
+"ko": "성스러운 우연의 대변자",
+"keep": true
+},
+{
+"en": "Spellbook",
+"ko": "주문서",
+"keep": false
+},
+{
+"en": "Summon",
+"ko": "소환",
+"keep": false
+},
+{
+"en": "Throndell",
+"ko": "스론델",
+"keep": true
+},
+{
+"en": "Tina",
+"ko": "티나",
+"keep": true
+},
+{
+"en": "Toddric",
+"ko": "토드릭",
+"keep": true
+},
+{
+"en": "Vennel",
+"ko": "베넬",
+"keep": true
+},
+{
+"en": "Wall Hanging D",
+"ko": "벽걸이 D",
+"keep": false
+},
+{
+"en": "Ward of Elements",
+"ko": "원소의 수호",
+"keep": true
+},
+{
+"en": "Ward of Steel",
+"ko": "강철의 수호",
+"keep": true
+},
+{
+"en": "Ward of Thoughts",
+"ko": "정신의 수호",
+"keep": true
+}
+]

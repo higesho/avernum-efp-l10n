@@ -1,0 +1,29 @@
+#pragma code_page(65001)
+#include <winver.h>
+
+// Version information (release and test builds)
+1 VERSIONINFO
+FILEVERSION 0,1,0,0
+PRODUCTVERSION 0,1,0,0
+FILEOS 0x40004L
+FILETYPE VFT_DLL
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "041204B0"
+    BEGIN
+      VALUE "CompanyName", "higesho"
+      VALUE "ProductName", "Avernum: Escape From the Pit 한국어 패치 (비공식)"
+      VALUE "FileDescription", "Avernum: Escape From the Pit 한국어 패치 (비공식)"
+      VALUE "FileVersion", "0.1.0.0"
+      VALUE "ProductVersion", "0.1.0"
+      VALUE "InternalName", "AvernumEFP_L10N"
+      VALUE "OriginalFilename", "dsound.dll"
+      VALUE "Comments", "https://higesho.github.io/avernum-efp-l10n/"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0412, 1200
+  END
+END

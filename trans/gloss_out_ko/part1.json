@@ -1,0 +1,1707 @@
+[
+{
+"en": "Acid Mist",
+"ko": "산성 안개",
+"keep": true
+},
+{
+"en": "Adrenaline Rush",
+"ko": "아드레날린 러시",
+"keep": true
+},
+{
+"en": "Arcane Blow",
+"ko": "비전 강타",
+"keep": true
+},
+{
+"en": "Arcane Summon",
+"ko": "비전 소환",
+"keep": true
+},
+{
+"en": "Assassin's Blade",
+"ko": "암살자의 칼날",
+"keep": true
+},
+{
+"en": "Basilisk Gaze",
+"ko": "바실리스크의 시선",
+"keep": true
+},
+{
+"en": "Battle Blessing",
+"ko": "전투의 축복",
+"keep": true
+},
+{
+"en": "Battle Frenzy",
+"ko": "전투 광분",
+"keep": true
+},
+{
+"en": "Befuddling Breath",
+"ko": "혼란의 숨결",
+"keep": true
+},
+{
+"en": "Berserk Leap",
+"ko": "광분 도약",
+"keep": true
+},
+{
+"en": "Berserker Slash",
+"ko": "광전사의 베기",
+"keep": true
+},
+{
+"en": "Big Club",
+"ko": "커다란 곤봉",
+"keep": true
+},
+{
+"en": "Bite",
+"ko": "물기",
+"keep": true
+},
+{
+"en": "Biting Frenzy",
+"ko": "물어뜯기 광란",
+"keep": true
+},
+{
+"en": "Blade Sweep",
+"ko": "칼날 휩쓸기",
+"keep": true
+},
+{
+"en": "Bladeshield",
+"ko": "칼날 방패",
+"keep": true
+},
+{
+"en": "Blinding Arrow",
+"ko": "눈부신 화살",
+"keep": true
+},
+{
+"en": "Blinding Shot",
+"ko": "눈부신 사격",
+"keep": true
+},
+{
+"en": "Blinding Throw",
+"ko": "눈부신 투척",
+"keep": true
+},
+{
+"en": "Blink",
+"ko": "순간이동",
+"keep": true
+},
+{
+"en": "Bow",
+"ko": "활",
+"keep": true
+},
+{
+"en": "Bow of Dark Rot",
+"ko": "어둠 부패의 활",
+"keep": true
+},
+{
+"en": "Bow of Thunder",
+"ko": "천둥의 활",
+"keep": true
+},
+{
+"en": "Broadsword",
+"ko": "브로드소드",
+"keep": true
+},
+{
+"en": "Brutal Blow",
+"ko": "잔혹한 일격",
+"keep": true
+},
+{
+"en": "Bubbling Slime",
+"ko": "부글거리는 슬라임",
+"keep": true
+},
+{
+"en": "Call Beast",
+"ko": "야수 소환",
+"keep": true
+},
+{
+"en": "Call Infernal",
+"ko": "지옥 악마 소환",
+"keep": true
+},
+{
+"en": "Call the Storm",
+"ko": "폭풍 부르기",
+"keep": true
+},
+{
+"en": "Chaotic Halberd",
+"ko": "혼돈의 할버드",
+"keep": true
+},
+{
+"en": "Claw",
+"ko": "발톱",
+"keep": true
+},
+{
+"en": "Claws of Grah-Hoth",
+"ko": "그라호스의 발톱",
+"keep": true
+},
+{
+"en": "Cleaving Blade",
+"ko": "쪼개는 칼날",
+"keep": true
+},
+{
+"en": "Cleaving Claw",
+"ko": "쪼개는 발톱",
+"keep": true
+},
+{
+"en": "Cone of Acid",
+"ko": "산성 분사",
+"keep": true
+},
+{
+"en": "Cone of Fire",
+"ko": "화염 분사",
+"keep": true
+},
+{
+"en": "Cone of Ice",
+"ko": "얼음 분사",
+"keep": true
+},
+{
+"en": "Cone of Lightning",
+"ko": "번개 분사",
+"keep": true
+},
+{
+"en": "Cone of Webs",
+"ko": "거미줄 분사",
+"keep": true
+},
+{
+"en": "Corrupting Bite",
+"ko": "타락의 물기",
+"keep": true
+},
+{
+"en": "Crushing Bite",
+"ko": "분쇄하는 물기",
+"keep": true
+},
+{
+"en": "Cure",
+"ko": "치료",
+"keep": true
+},
+{
+"en": "Curse of Carrunos",
+"ko": "카루노스의 저주",
+"keep": true
+},
+{
+"en": "Dagger",
+"ko": "단검",
+"keep": true
+},
+{
+"en": "Divine Fire",
+"ko": "신성한 화염",
+"keep": true
+},
+{
+"en": "Divine Host",
+"ko": "신성한 천군",
+"keep": true
+},
+{
+"en": "Divine Restoration",
+"ko": "신성한 회복",
+"keep": true
+},
+{
+"en": "Divine Retribution",
+"ko": "신성한 응징",
+"keep": true
+},
+{
+"en": "Domination",
+"ko": "지배",
+"keep": true
+},
+{
+"en": "Doubleshot Bow",
+"ko": "이중 사격 활",
+"keep": true
+},
+{
+"en": "Dragon's Ice",
+"ko": "드래곤의 얼음",
+"keep": true
+},
+{
+"en": "Dragonfire",
+"ko": "용의 불꽃",
+"keep": true
+},
+{
+"en": "Eat Food",
+"ko": "음식 먹기",
+"keep": true
+},
+{
+"en": "Explosion of Goo",
+"ko": "점액 폭발",
+"keep": true
+},
+{
+"en": "Fire Breath",
+"ko": "화염 숨결",
+"keep": true
+},
+{
+"en": "Flaming Sword",
+"ko": "불타는 검",
+"keep": true
+},
+{
+"en": "Flawless Shot",
+"ko": "완벽한 사격",
+"keep": true
+},
+{
+"en": "Flawless Throw",
+"ko": "완벽한 투척",
+"keep": true
+},
+{
+"en": "Flying",
+"ko": "비행",
+"keep": true
+},
+{
+"en": "Focus Spirit",
+"ko": "정신 집중",
+"keep": true
+},
+{
+"en": "Frozen Blade",
+"ko": "얼어붙은 칼날",
+"keep": true
+},
+{
+"en": "Gain Knowledge",
+"ko": "지식 습득",
+"keep": true
+},
+{
+"en": "Gaze of Terror",
+"ko": "공포의 시선",
+"keep": true
+},
+{
+"en": "Ghost Claws",
+"ko": "유령의 발톱",
+"keep": true
+},
+{
+"en": "Ghostly Blade",
+"ko": "유령 칼날",
+"keep": true
+},
+{
+"en": "Ghostly Blades",
+"ko": "유령 칼날들",
+"keep": true
+},
+{
+"en": "Ghoul Claw",
+"ko": "구울의 발톱",
+"keep": true
+},
+{
+"en": "Giant Bash",
+"ko": "거인의 강타",
+"keep": true
+},
+{
+"en": "Giant Club",
+"ko": "거인의 곤봉",
+"keep": true
+},
+{
+"en": "Giant Stomp",
+"ko": "거인의 짓밟기",
+"keep": true
+},
+{
+"en": "Gleaming Blade",
+"ko": "번뜩이는 칼날",
+"keep": true
+},
+{
+"en": "Graymold Salve",
+"ko": "잿빛곰팡이 연고",
+"keep": true
+},
+{
+"en": "Halberd",
+"ko": "할버드",
+"keep": true
+},
+{
+"en": "Haste",
+"ko": "신속",
+"keep": true
+},
+{
+"en": "Healing",
+"ko": "치유",
+"keep": true
+},
+{
+"en": "Heartstriker Bow",
+"ko": "심장 강타 활",
+"keep": true
+},
+{
+"en": "Howl of Terror",
+"ko": "공포의 울부짖음",
+"keep": true
+},
+{
+"en": "Hurl Thunder",
+"ko": "천둥 던지기",
+"keep": true
+},
+{
+"en": "Icy Claws",
+"ko": "얼음 발톱",
+"keep": true
+},
+{
+"en": "Icy Spray",
+"ko": "얼음 살포",
+"keep": true
+},
+{
+"en": "Imp Teleport",
+"ko": "임프 순간이동",
+"keep": true
+},
+{
+"en": "Invulnerability",
+"ko": "무적",
+"keep": true
+},
+{
+"en": "Jade Halberd",
+"ko": "비취 할버드",
+"keep": true
+},
+{
+"en": "Javelin",
+"ko": "투창",
+"keep": true
+},
+{
+"en": "Kill",
+"ko": "살해",
+"keep": true
+},
+{
+"en": "Leg Sweep",
+"ko": "다리 쓸기",
+"keep": true
+},
+{
+"en": "Lethal Slash",
+"ko": "치명적 베기",
+"keep": true
+},
+{
+"en": "Light Source",
+"ko": "빛 발생",
+"keep": true
+},
+{
+"en": "Lightning Rain",
+"ko": "번개 비",
+"keep": true
+},
+{
+"en": "Lightning Spray",
+"ko": "번개 살포",
+"keep": true
+},
+{
+"en": "Longbow",
+"ko": "장궁",
+"keep": true
+},
+{
+"en": "Mass Curing",
+"ko": "전체 치료",
+"keep": true
+},
+{
+"en": "Mass Healing",
+"ko": "전체 치유",
+"keep": true
+},
+{
+"en": "Mighty Blow",
+"ko": "강력한 일격",
+"keep": true
+},
+{
+"en": "Minor Summon",
+"ko": "하급 소환",
+"keep": true
+},
+{
+"en": "Oozing Sword",
+"ko": "끈적이는 검",
+"keep": true
+},
+{
+"en": "Poison Bite",
+"ko": "독 물기",
+"keep": true
+},
+{
+"en": "Poison Mist",
+"ko": "독 안개",
+"keep": true
+},
+{
+"en": "Powerlash",
+"ko": "강력한 채찍",
+"keep": true
+},
+{
+"en": "Punch",
+"ko": "주먹",
+"keep": true
+},
+{
+"en": "Radiate Acid",
+"ko": "산성 방사",
+"keep": true
+},
+{
+"en": "Radiate Fire",
+"ko": "화염 방사",
+"keep": true
+},
+{
+"en": "Radiate Ice",
+"ko": "얼음 방사",
+"keep": true
+},
+{
+"en": "Radiate Lightning",
+"ko": "번개 방사",
+"keep": true
+},
+{
+"en": "Razor Spray",
+"ko": "면도날 살포",
+"keep": true
+},
+{
+"en": "Razordisk",
+"ko": "칼날 원반",
+"keep": true
+},
+{
+"en": "Regenerate",
+"ko": "재생",
+"keep": true
+},
+{
+"en": "Restore Energy",
+"ko": "기력 회복",
+"keep": true
+},
+{
+"en": "Savage Pounce",
+"ko": "야만적 덮치기",
+"keep": true
+},
+{
+"en": "Searing Spark",
+"ko": "작열 불꽃",
+"keep": true
+},
+{
+"en": "Searing Spray",
+"ko": "작열 살포",
+"keep": true
+},
+{
+"en": "Searing Thorn",
+"ko": "작열 가시",
+"keep": true
+},
+{
+"en": "Sharpshooter Spray",
+"ko": "명사수 살포",
+"keep": true
+},
+{
+"en": "Shattering Blow",
+"ko": "박살 일격",
+"keep": true
+},
+{
+"en": "Shield Breaker",
+"ko": "방패 파괴",
+"keep": true
+},
+{
+"en": "Shielding",
+"ko": "보호막",
+"keep": true
+},
+{
+"en": "Slime",
+"ko": "슬라임",
+"keep": true
+},
+{
+"en": "Slow",
+"ko": "둔화",
+"keep": true
+},
+{
+"en": "Spear",
+"ko": "창",
+"keep": true
+},
+{
+"en": "Speed",
+"ko": "속도",
+"keep": true
+},
+{
+"en": "Speed Burst",
+"ko": "속도 폭발",
+"keep": true
+},
+{
+"en": "Spray Acid",
+"ko": "산성 살포",
+"keep": true
+},
+{
+"en": "Stinking Gas",
+"ko": "악취 가스",
+"keep": true
+},
+{
+"en": "Stunning Blow",
+"ko": "기절 일격",
+"keep": true
+},
+{
+"en": "Stunning Claw",
+"ko": "기절 발톱",
+"keep": true
+},
+{
+"en": "Summon Aid",
+"ko": "지원 소환",
+"keep": true
+},
+{
+"en": "Summon Shade",
+"ko": "망령 소환",
+"keep": true
+},
+{
+"en": "Sword",
+"ko": "검",
+"keep": true
+},
+{
+"en": "Thorn",
+"ko": "가시",
+"keep": true
+},
+{
+"en": "Thornshield",
+"ko": "가시 방패",
+"keep": true
+},
+{
+"en": "Thrown Rock",
+"ko": "던진 바위",
+"keep": true
+},
+{
+"en": "Unshackle Mind",
+"ko": "정신 속박 해제",
+"keep": true
+},
+{
+"en": "Use Bandage",
+"ko": "붕대 사용",
+"keep": true
+},
+{
+"en": "Venom Thorn",
+"ko": "독 가시",
+"keep": true
+},
+{
+"en": "War Blessing",
+"ko": "전쟁의 축복",
+"keep": true
+},
+{
+"en": "Wave of Corruption",
+"ko": "타락의 물결",
+"keep": true
+},
+{
+"en": "Well-Aimed Blow",
+"ko": "정확한 일격",
+"keep": true
+},
+{
+"en": "Accessory Restored",
+"ko": "장신구 복원",
+"keep": true
+},
+{
+"en": "Acid Damage Dealt",
+"ko": "가한 산성 피해",
+"keep": true
+},
+{
+"en": "Acid Damage Taken",
+"ko": "받은 산성 피해",
+"keep": true
+},
+{
+"en": "Acolyte",
+"ko": "견습 사제",
+"keep": true
+},
+{
+"en": "Arch-Mage",
+"ko": "대마법사",
+"keep": true
+},
+{
+"en": "Caches Found",
+"ko": "은닉처 발견",
+"keep": true
+},
+{
+"en": "Captain of Avernum",
+"ko": "아버넘의 대장",
+"keep": true
+},
+{
+"en": "Characters Fallen",
+"ko": "쓰러진 캐릭터",
+"keep": true
+},
+{
+"en": "Cleric",
+"ko": "성직자",
+"keep": true
+},
+{
+"en": "Cold Damage Dealt",
+"ko": "가한 냉기 피해",
+"keep": true
+},
+{
+"en": "Cold Damage Taken",
+"ko": "받은 냉기 피해",
+"keep": true
+},
+{
+"en": "Commander of Avernum",
+"ko": "아버넘의 사령관",
+"keep": true
+},
+{
+"en": "Crime and Atonement",
+"ko": "죄와 속죄",
+"keep": true
+},
+{
+"en": "Far Caves of Avernum",
+"ko": "아버넘의 먼 동굴",
+"keep": true
+},
+{
+"en": "Fire Damage Dealt",
+"ko": "가한 화염 피해",
+"keep": true
+},
+{
+"en": "Fire Damage Taken",
+"ko": "받은 화염 피해",
+"keep": true
+},
+{
+"en": "Foes Slain",
+"ko": "처치한 적",
+"keep": true
+},
+{
+"en": "Halls Of Power",
+"ko": "권력의 전당",
+"keep": true
+},
+{
+"en": "Herbal Adept",
+"ko": "약초 숙련자",
+"keep": true
+},
+{
+"en": "Herbal Master",
+"ko": "약초 달인",
+"keep": true
+},
+{
+"en": "High Priest",
+"ko": "대사제",
+"keep": true
+},
+{
+"en": "Locations Discovered",
+"ko": "발견한 장소",
+"keep": true
+},
+{
+"en": "Magic Damage Dealt",
+"ko": "가한 마법 피해",
+"keep": true
+},
+{
+"en": "Magic Damage Taken",
+"ko": "받은 마법 피해",
+"keep": true
+},
+{
+"en": "Master of Magery",
+"ko": "마법 숙련의 달인",
+"keep": true
+},
+{
+"en": "Mighty Hunter",
+"ko": "위대한 사냥꾼",
+"keep": true
+},
+{
+"en": "Parties Lost",
+"ko": "전멸한 파티",
+"keep": true
+},
+{
+"en": "Physical Damage Dealt",
+"ko": "가한 물리 피해",
+"keep": true
+},
+{
+"en": "Physical Damage Taken",
+"ko": "받은 물리 피해",
+"keep": true
+},
+{
+"en": "Poison Damage Dealt",
+"ko": "가한 독 피해",
+"keep": true
+},
+{
+"en": "Poison Damage Taken",
+"ko": "받은 독 피해",
+"keep": true
+},
+{
+"en": "Potions Made",
+"ko": "제조한 물약",
+"keep": true
+},
+{
+"en": "Proper Infrastructure",
+"ko": "튼튼한 기반 시설",
+"keep": true
+},
+{
+"en": "Quests Completed",
+"ko": "완료한 퀘스트",
+"keep": true
+},
+{
+"en": "Reached Civilization",
+"ko": "문명에 도달",
+"keep": true
+},
+{
+"en": "Road To Rebellion",
+"ko": "반란으로 가는 길",
+"keep": true
+},
+{
+"en": "Roads of Avernum",
+"ko": "아버넘의 길",
+"keep": true
+},
+{
+"en": "Scourge of the Underworld",
+"ko": "지하 세계의 재앙",
+"keep": true
+},
+{
+"en": "Shovel Adept",
+"ko": "삽 숙련자",
+"keep": true
+},
+{
+"en": "Shovel Master",
+"ko": "삽의 달인",
+"keep": true
+},
+{
+"en": "Student of Magery",
+"ko": "마법 숙련 학도",
+"keep": true
+},
+{
+"en": "The Blade Reforged",
+"ko": "다시 벼린 칼날",
+"keep": true
+},
+{
+"en": "The Great Foe Falls",
+"ko": "거대한 적의 몰락",
+"keep": true
+},
+{
+"en": "The Tower Is Safe Forever",
+"ko": "영원히 안전해진 탑",
+"keep": true
+},
+{
+"en": "Valuable Ally",
+"ko": "소중한 동맹",
+"keep": true
+},
+{
+"en": "Ward of Avernum",
+"ko": "아버넘의 위사",
+"keep": true
+},
+{
+"en": "Adze-Haakai",
+"ko": "애드즈 하카이",
+"keep": true
+},
+{
+"en": "Altered Giant",
+"ko": "변형된 거인",
+"keep": true
+},
+{
+"en": "Apprentice",
+"ko": "견습생",
+"keep": true
+},
+{
+"en": "Aranea",
+"ko": "아라네아",
+"keep": true
+},
+{
+"en": "Aranea Hivemaster",
+"ko": "아라네아 집단장",
+"keep": true
+},
+{
+"en": "Aranea Queen",
+"ko": "아라네아 여왕",
+"keep": true
+},
+{
+"en": "Aranea Seer",
+"ko": "아라네아 예언자",
+"keep": true
+},
+{
+"en": "Arcanist Lethem",
+"ko": "비전학자 레섬",
+"keep": true
+},
+{
+"en": "Arcanist Perigin",
+"ko": "비전학자 페리진",
+"keep": true
+},
+{
+"en": "Archer",
+"ko": "궁수",
+"keep": true
+},
+{
+"en": "Archer Mage",
+"ko": "궁수 마법사",
+"keep": true
+},
+{
+"en": "Assassin",
+"ko": "암살자",
+"keep": true
+},
+{
+"en": "Astha Apprentice",
+"ko": "아스타 견습생",
+"keep": true
+},
+{
+"en": "Bandit",
+"ko": "산적",
+"keep": true
+},
+{
+"en": "Bandit Archer",
+"ko": "산적 궁수",
+"keep": true
+},
+{
+"en": "Bandit Chief Alera",
+"ko": "산적 두목 알레라",
+"keep": true
+},
+{
+"en": "Banshee",
+"ko": "밴시",
+"keep": true
+},
+{
+"en": "Barrow Wight",
+"ko": "무덤 레이스",
+"keep": true
+},
+{
+"en": "Basilisk",
+"ko": "바실리스크",
+"keep": true
+},
+{
+"en": "Bat",
+"ko": "박쥐",
+"keep": true
+},
+{
+"en": "Bhalor",
+"ko": "발로르",
+"keep": true
+},
+{
+"en": "Bladed Sentinel",
+"ko": "칼날 파수병",
+"keep": true
+},
+{
+"en": "Blademaster",
+"ko": "검술 대가",
+"keep": true
+},
+{
+"en": "Bladeward Construct",
+"ko": "칼날 수호체",
+"keep": true
+},
+{
+"en": "Boatmaster Wurga",
+"ko": "뱃사공 우르가",
+"keep": true
+},
+{
+"en": "Bound Haakai",
+"ko": "속박된 하카이",
+"keep": true
+},
+{
+"en": "Brain Rat",
+"ko": "뇌쥐",
+"keep": true
+},
+{
+"en": "Brigand Tellamer",
+"ko": "산적 텔라머",
+"keep": true
+},
+{
+"en": "Brissa",
+"ko": "브리사",
+"keep": true
+},
+{
+"en": "Bulging Slime",
+"ko": "부푼 슬라임",
+"keep": true
+},
+{
+"en": "Burning Fungus",
+"ko": "불타는 균류",
+"keep": true
+},
+{
+"en": "Burning Wight",
+"ko": "불타는 레이스",
+"keep": true
+},
+{
+"en": "Burrowing Crawler",
+"ko": "굴 파는 크롤러",
+"keep": true
+},
+{
+"en": "Cat",
+"ko": "고양이",
+"keep": true
+},
+{
+"en": "Cave Cow",
+"ko": "동굴 소",
+"keep": true
+},
+{
+"en": "Cave Crawler",
+"ko": "동굴 크롤러",
+"keep": true
+},
+{
+"en": "Cave Demon",
+"ko": "동굴 악마",
+"keep": true
+},
+{
+"en": "Cave Giant",
+"ko": "동굴 거인",
+"keep": true
+},
+{
+"en": "Cave Giant Diviner",
+"ko": "동굴 거인 점술사",
+"keep": true
+},
+{
+"en": "Cave Giant Overseer",
+"ko": "동굴 거인 감독관",
+"keep": true
+},
+{
+"en": "Cave Giant Slinger",
+"ko": "동굴 거인 투석병",
+"keep": true
+},
+{
+"en": "Cave Slime",
+"ko": "동굴 슬라임",
+"keep": true
+},
+{
+"en": "Cave Widow",
+"ko": "동굴 과부거미",
+"keep": true
+},
+{
+"en": "Cave Wolf",
+"ko": "동굴 늑대",
+"keep": true
+},
+{
+"en": "Cave Worm",
+"ko": "동굴 벌레",
+"keep": true
+},
+{
+"en": "Chained Drake",
+"ko": "쇠사슬 드레이크",
+"keep": true
+},
+{
+"en": "Champion Bejar",
+"ko": "챔피언 베자르",
+"keep": true
+},
+{
+"en": "Champion Dahle",
+"ko": "챔피언 달레",
+"keep": true
+},
+{
+"en": "Champion Neko",
+"ko": "챔피언 네코",
+"keep": true
+},
+{
+"en": "Champion Newman",
+"ko": "챔피언 뉴먼",
+"keep": true
+},
+{
+"en": "Chef Tiresia",
+"ko": "요리사 티레시아",
+"keep": true
+},
+{
+"en": "Chief Arr'Eh",
+"ko": "족장 아르에",
+"keep": true
+},
+{
+"en": "Chief Charrar",
+"ko": "족장 차라라",
+"keep": true
+},
+{
+"en": "Chief Tivn'Schah",
+"ko": "족장 티븐샤",
+"keep": true
+},
+{
+"en": "Chieftain's Escort",
+"ko": "족장의 호위병",
+"keep": true
+},
+{
+"en": "Child",
+"ko": "아이",
+"keep": true
+},
+{
+"en": "Chitrach",
+"ko": "치트라크",
+"keep": true
+},
+{
+"en": "Chompy Gremlin",
+"ko": "우적우적 그렘린",
+"keep": true
+},
+{
+"en": "Commander Bhaoul",
+"ko": "사령관 바오울",
+"keep": true
+},
+{
+"en": "Commander Vyela",
+"ko": "사령관 비엘라",
+"keep": true
+},
+{
+"en": "Consort of Tassik",
+"ko": "타식의 측근",
+"keep": true
+},
+{
+"en": "Cormac",
+"ko": "코맥",
+"keep": true
+},
+{
+"en": "Corrupted Imp",
+"ko": "타락한 임프",
+"keep": true
+},
+{
+"en": "Corrupted Lizard",
+"ko": "타락한 도마뱀",
+"keep": true
+},
+{
+"en": "Crocolisk",
+"ko": "크로콜리스크",
+"keep": true
+},
+{
+"en": "Crown Worshipper",
+"ko": "왕관 숭배자",
+"keep": true
+},
+{
+"en": "Crumbling Lich",
+"ko": "바스러지는 리치",
+"keep": true
+},
+{
+"en": "Cryodrake",
+"ko": "냉기 드레이크",
+"keep": true
+},
+{
+"en": "Cryos Demon",
+"ko": "크리오스 악마",
+"keep": true
+},
+{
+"en": "Cryos Golem",
+"ko": "크리오스 골렘",
+"keep": true
+},
+{
+"en": "Cryossa Bluefang",
+"ko": "크리오사 블루팽",
+"keep": true
+},
+{
+"en": "Crypt Demon",
+"ko": "납골당 악마",
+"keep": true
+},
+{
+"en": "Crystal Sentinel",
+"ko": "수정 파수병",
+"keep": true
+},
+{
+"en": "Cultist",
+"ko": "광신도",
+"keep": true
+},
+{
+"en": "Cultist Gyusshara",
+"ko": "광신도 규샤라",
+"keep": true
+},
+{
+"en": "Cultist Mandvi",
+"ko": "광신도 맨드비",
+"keep": true
+},
+{
+"en": "Cultist Vysyla",
+"ko": "광신도 비실라",
+"keep": true
+},
+{
+"en": "Cultist Yssra",
+"ko": "광신도 이스라",
+"keep": true
+},
+{
+"en": "Cunning Mung Rat",
+"ko": "교활한 멍쥐",
+"keep": true
+},
+{
+"en": "Daniel Third-Circle",
+"ko": "대니얼 제3 서클",
+"keep": true
+},
+{
+"en": "Dark Cultist",
+"ko": "어둠 광신도",
+"keep": true
+},
+{
+"en": "Darkcaller Nuassa",
+"ko": "어둠 소환사 누아사",
+"keep": true
+},
+{
+"en": "Darkhaz",
+"ko": "다크하즈",
+"keep": true
+},
+{
+"en": "Darkling Wight",
+"ko": "어둠 레이스",
+"keep": true
+},
+{
+"en": "Deathless Sentinel",
+"ko": "불사의 파수병",
+"keep": true
+},
+{
+"en": "Deathtouch Horror",
+"ko": "죽음의 공포",
+"keep": true
+},
+{
+"en": "Defender Ssss'Ato",
+"ko": "방어자 스스아토",
+"keep": true
+},
+{
+"en": "Delicious Basilisk",
+"ko": "맛있는 바실리스크",
+"keep": true
+},
+{
+"en": "Delta",
+"ko": "델타",
+"keep": true
+},
+{
+"en": "Demon Golem",
+"ko": "악마 골렘",
+"keep": true
+},
+{
+"en": "Demonic Reaver",
+"ko": "악마 약탈자",
+"keep": true
+},
+{
+"en": "Dhoul of the Circle",
+"ko": "서클의 두울",
+"keep": true
+},
+{
+"en": "Dire Wolf",
+"ko": "공포 늑대",
+"keep": true
+},
+{
+"en": "Divine Shade",
+"ko": "신성한 망령",
+"keep": true
+},
+{
+"en": "Dizzy Gremlin",
+"ko": "어질어질 그렘린",
+"keep": true
+},
+{
+"en": "Doomguard",
+"ko": "파멸의 수호자",
+"keep": true
+},
+{
+"en": "Dragon",
+"ko": "드래곤",
+"keep": true
+},
+{
+"en": "Draining Slime",
+"ko": "흡수 슬라임",
+"keep": true
+},
+{
+"en": "Drake Valush",
+"ko": "드레이크 발러시",
+"keep": true
+},
+{
+"en": "Drath's Shade",
+"ko": "드라스의 망령",
+"keep": true
+},
+{
+"en": "Elite Archer",
+"ko": "정예 궁수",
+"keep": true
+},
+{
+"en": "Elite Warrior",
+"ko": "정예 전사",
+"keep": true
+},
+{
+"en": "Ember Golem",
+"ko": "잿불 골렘",
+"keep": true
+},
+{
+"en": "Empire Inquisitor",
+"ko": "제국 심문관",
+"keep": true
+},
+{
+"en": "Empire Torturer",
+"ko": "제국 고문관",
+"keep": true
+},
+{
+"en": "Enduring Golem",
+"ko": "인내의 골렘",
+"keep": true
+},
+{
+"en": "Enormous Cavebat",
+"ko": "거대한 동굴박쥐",
+"keep": true
+},
+{
+"en": "Epsilon",
+"ko": "엡실론",
+"keep": true
+},
+{
+"en": "Escaped Experiment",
+"ko": "탈출한 실험체",
+"keep": true
+},
+{
+"en": "Evhyor the Sighted",
+"ko": "에브요르 예견자",
+"keep": true
+},
+{
+"en": "Expedition Revenant",
+"ko": "원정대 망령",
+"keep": true
+},
+{
+"en": "Expedition Spirit",
+"ko": "원정대 영혼",
+"keep": true
+},
+{
+"en": "Experimental Rat",
+"ko": "실험용 쥐",
+"keep": true
+},
+{
+"en": "Exploding Imp",
+"ko": "폭발하는 임프",
+"keep": true
+},
+{
+"en": "Explorer's Ghost",
+"ko": "탐험가의 유령",
+"keep": true
+},
+{
+"en": "Eyebeast",
+"ko": "눈짐승",
+"keep": true
+},
+{
+"en": "Fallen Slith",
+"ko": "타락한 슬리스",
+"keep": true
+},
+{
+"en": "Fierce Rat",
+"ko": "사나운 쥐",
+"keep": true
+},
+{
+"en": "Fiery Demon",
+"ko": "불타는 악마",
+"keep": true
+},
+{
+"en": "Fiery Sentinel",
+"ko": "불타는 파수병",
+"keep": true
+},
+{
+"en": "Fiery Wardbeast",
+"ko": "불타는 수호 짐승",
+"keep": true
+},
+{
+"en": "Fifth-Circle Mage",
+"ko": "제5 서클 마법사",
+"keep": true
+},
+{
+"en": "Fire Lizard",
+"ko": "화염 도마뱀",
+"keep": true
+},
+{
+"en": "Flaming Banshee",
+"ko": "불타는 밴시",
+"keep": true
+},
+{
+"en": "Flickering Sentinel",
+"ko": "깜박이는 파수병",
+"keep": true
+},
+{
+"en": "Formellan Bilge-Rat",
+"ko": "포르멜란 밑바닥쥐",
+"keep": true
+},
+{
+"en": "Freehold Defender",
+"ko": "프리홀드 수비병",
+"keep": true
+},
+{
+"en": "Freehold Merchant",
+"ko": "프리홀드 상인",
+"keep": true
+},
+{
+"en": "Frenzied Apprentice",
+"ko": "광분한 견습생",
+"keep": true
+},
+{
+"en": "Frenzied Drake",
+"ko": "광분한 드레이크",
+"keep": true
+},
+{
+"en": "Frenzied Imp",
+"ko": "광분한 임프",
+"keep": true
+},
+{
+"en": "Frenzied Infernal",
+"ko": "광분한 지옥 악마",
+"keep": true
+},
+{
+"en": "Frothing Rat",
+"ko": "거품 무는 쥐",
+"keep": true
+},
+{
+"en": "Frozen Worm",
+"ko": "얼어붙은 벌레",
+"keep": true
+},
+{
+"en": "GREMLIN",
+"ko": "그렘린",
+"keep": true
+},
+{
+"en": "Gazer",
+"ko": "응시자",
+"keep": true
+},
+{
+"en": "Ghast",
+"ko": "가스트",
+"keep": true
+},
+{
+"en": "Ghoul",
+"ko": "구울",
+"keep": true
+},
+{
+"en": "Ghyt Diamond-Eye",
+"ko": "가이트 금강안",
+"keep": true
+},
+{
+"en": "Giant Cavebat",
+"ko": "거인 동굴박쥐",
+"keep": true
+},
+{
+"en": "Giant Lizard",
+"ko": "거인 도마뱀",
+"keep": true
+},
+{
+"en": "Giant Rat",
+"ko": "거인 쥐",
+"keep": true
+},
+{
+"en": "Giant Spider",
+"ko": "거인 거미",
+"keep": true
+},
+{
+"en": "Gnawing Stoneworm",
+"ko": "갉아먹는 돌벌레",
+"keep": true
+},
+{
+"en": "Gnawing Worm",
+"ko": "갉아먹는 벌레",
+"keep": true
+},
+{
+"en": "Goblin",
+"ko": "고블린",
+"keep": true
+},
+{
+"en": "Goblin Bandit",
+"ko": "고블린 산적",
+"keep": true
+},
+{
+"en": "Goblin Chief",
+"ko": "고블린 족장",
+"keep": true
+},
+{
+"en": "Goblin Flinger",
+"ko": "고블린 투석수",
+"keep": true
+},
+{
+"en": "Goblin Shaman",
+"ko": "고블린 주술사",
+"keep": true
+},
+{
+"en": "Goblin Trashhauler",
+"ko": "고블린 쓰레기꾼",
+"keep": true
+},
+{
+"en": "Goblin Warrior",
+"ko": "고블린 전사",
+"keep": true
+},
+{
+"en": "Golem",
+"ko": "골렘",
+"keep": true
+},
+{
+"en": "Grah-Hoth",
+"ko": "그라호스",
+"keep": true
+},
+{
+"en": "Greater Shade",
+"ko": "상급 망령",
+"keep": true
+},
+{
+"en": "Gremlin",
+"ko": "그렘린",
+"keep": true
+},
+{
+"en": "Grrres Split-Tail",
+"ko": "그르르 갈래꼬리",
+"keep": true
+},
+{
+"en": "Guard",
+"ko": "경비병",
+"keep": true
+}
+]

@@ -1,0 +1,1707 @@
+[
+{
+"en": "Energy Potion",
+"ko": "에너지 물약",
+"keep": true
+},
+{
+"en": "Ensnaring Wand",
+"ko": "포획 완드",
+"keep": true
+},
+{
+"en": "Ever-Rotting Bow",
+"ko": "끝없이 썩는 활",
+"keep": true
+},
+{
+"en": "Eyestalks",
+"ko": "눈자루",
+"keep": true
+},
+{
+"en": "Farsight Band",
+"ko": "원견의 팔찌",
+"keep": true
+},
+{
+"en": "Farsight Longbow",
+"ko": "원견의 장궁",
+"keep": true
+},
+{
+"en": "Fibrous Breastplate",
+"ko": "섬유질 흉갑",
+"keep": true
+},
+{
+"en": "Fiery Wand",
+"ko": "불꽃 완드",
+"keep": true
+},
+{
+"en": "Fine Cloak",
+"ko": "고급 망토",
+"keep": true
+},
+{
+"en": "Fine Leather",
+"ko": "고급 가죽",
+"keep": true
+},
+{
+"en": "Fine Razordisk",
+"ko": "고급 칼날 원반",
+"keep": true
+},
+{
+"en": "Fine Robe",
+"ko": "고급 로브",
+"keep": true
+},
+{
+"en": "Fine Slith Spear",
+"ko": "고급 슬리스 창",
+"keep": true
+},
+{
+"en": "Fine Steel",
+"ko": "고급 강철",
+"keep": true
+},
+{
+"en": "Fine Steel Bracers",
+"ko": "고급 강철 팔보호대",
+"keep": true
+},
+{
+"en": "Fine Steel Dagger",
+"ko": "고급 강철 단검",
+"keep": true
+},
+{
+"en": "Fine Steel Gauntlets",
+"ko": "고급 강철 건틀릿",
+"keep": true
+},
+{
+"en": "Fine Steel Waveblade",
+"ko": "고급 강철 물결검",
+"keep": true
+},
+{
+"en": "First Expedition Boots",
+"ko": "제1 원정대 장화",
+"keep": true
+},
+{
+"en": "First Expedition Bow",
+"ko": "제1 원정대 활",
+"keep": true
+},
+{
+"en": "First Expedition Greaves",
+"ko": "제1 원정대 정강이 보호대",
+"keep": true
+},
+{
+"en": "First Expedition Ring",
+"ko": "제1 원정대 반지",
+"keep": true
+},
+{
+"en": "First Expedition Vest",
+"ko": "제1 원정대 조끼",
+"keep": true
+},
+{
+"en": "Fish",
+"ko": "물고기",
+"keep": true
+},
+{
+"en": "Fishing Pole",
+"ko": "낚싯대",
+"keep": true
+},
+{
+"en": "Flawed Crystal",
+"ko": "흠집 난 수정",
+"keep": true
+},
+{
+"en": "Flawless Crystal",
+"ko": "흠 없는 수정",
+"keep": true
+},
+{
+"en": "Focusing Crystal",
+"ko": "집중 수정",
+"keep": true
+},
+{
+"en": "Fork",
+"ko": "포크",
+"keep": true
+},
+{
+"en": "Fruit",
+"ko": "과일",
+"keep": true
+},
+{
+"en": "Gazerskin Sandals",
+"ko": "응시자 가죽 샌들",
+"keep": true
+},
+{
+"en": "Girdle of Avoidance",
+"ko": "회피의 허리띠",
+"keep": true
+},
+{
+"en": "Girdle of Endurance",
+"ko": "지구력의 허리띠",
+"keep": true
+},
+{
+"en": "Girdle of Genius",
+"ko": "천재의 허리띠",
+"keep": true
+},
+{
+"en": "Girdle of Insight",
+"ko": "통찰의 허리띠",
+"keep": true
+},
+{
+"en": "Girdle of Life",
+"ko": "생명의 허리띠",
+"keep": true
+},
+{
+"en": "Girdle of Might",
+"ko": "위력의 허리띠",
+"keep": true
+},
+{
+"en": "Girdle of Nimbleness",
+"ko": "날렵함의 허리띠",
+"keep": true
+},
+{
+"en": "Girdle of Strength",
+"ko": "근력의 허리띠",
+"keep": true
+},
+{
+"en": "Goblet",
+"ko": "잔",
+"keep": true
+},
+{
+"en": "Gold Bar",
+"ko": "금 막대",
+"keep": true
+},
+{
+"en": "Gold Coins",
+"ko": "금화",
+"keep": true
+},
+{
+"en": "Gold Necklace",
+"ko": "금 목걸이",
+"keep": true
+},
+{
+"en": "Gold Ring",
+"ko": "금 반지",
+"keep": true
+},
+{
+"en": "Golden Goblet",
+"ko": "황금 잔",
+"keep": true
+},
+{
+"en": "Graymold",
+"ko": "잿빛곰팡이",
+"keep": true
+},
+{
+"en": "Graymold Salve UNUSED",
+"ko": "미사용 잿빛곰팡이 연고",
+"keep": true
+},
+{
+"en": "Grounded Boots",
+"ko": "접지 장화",
+"keep": true
+},
+{
+"en": "Grounded Cloak",
+"ko": "접지 망토",
+"keep": true
+},
+{
+"en": "Hammer",
+"ko": "해머",
+"keep": true
+},
+{
+"en": "Hatchet",
+"ko": "손도끼",
+"keep": true
+},
+{
+"en": "Healing Elixir",
+"ko": "치유 영약",
+"keep": true
+},
+{
+"en": "Healing Potion",
+"ko": "치유 물약",
+"keep": true
+},
+{
+"en": "Heavy Boots",
+"ko": "무거운 장화",
+"keep": true
+},
+{
+"en": "Heavy Iron Cleaver",
+"ko": "무거운 철 식칼",
+"keep": true
+},
+{
+"en": "Helm of Khar",
+"ko": "카르의 투구",
+"keep": true
+},
+{
+"en": "Helm of Klin",
+"ko": "클린의 투구",
+"keep": true
+},
+{
+"en": "Hero's Necklace",
+"ko": "영웅의 목걸이",
+"keep": true
+},
+{
+"en": "Ice Hydra Helm",
+"ko": "얼음 히드라 투구",
+"keep": true
+},
+{
+"en": "Icedrake Greaves",
+"ko": "드레이크 정강이 보호대",
+"keep": true
+},
+{
+"en": "Incantor's Ring",
+"ko": "영창자의 반지",
+"keep": true
+},
+{
+"en": "Incense",
+"ko": "향",
+"keep": true
+},
+{
+"en": "Inertial Shield",
+"ko": "관성 방패",
+"keep": true
+},
+{
+"en": "Invulnerability Elixir",
+"ko": "무적 영약",
+"keep": true
+},
+{
+"en": "Invulnerability Potion",
+"ko": "무적 물약",
+"keep": true
+},
+{
+"en": "Iron Bracers",
+"ko": "철 팔보호대",
+"keep": true
+},
+{
+"en": "Iron Breastplate",
+"ko": "철 흉갑",
+"keep": true
+},
+{
+"en": "Iron Broadsword",
+"ko": "철 브로드소드",
+"keep": true
+},
+{
+"en": "Iron Dagger",
+"ko": "철 단검",
+"keep": true
+},
+{
+"en": "Iron Gauntlets",
+"ko": "철 건틀릿",
+"keep": true
+},
+{
+"en": "Iron Greaves",
+"ko": "철 정강이 보호대",
+"keep": true
+},
+{
+"en": "Iron Halberd",
+"ko": "철 할버드",
+"keep": true
+},
+{
+"en": "Iron Helmet",
+"ko": "철 투구",
+"keep": true
+},
+{
+"en": "Iron Javelin",
+"ko": "철 투창",
+"keep": true
+},
+{
+"en": "Iron Shield",
+"ko": "철 방패",
+"keep": true
+},
+{
+"en": "Iron Shortsword",
+"ko": "철 숏소드",
+"keep": true
+},
+{
+"en": "Iron Spear",
+"ko": "철 창",
+"keep": true
+},
+{
+"en": "Ivory Band",
+"ko": "상아 팔찌",
+"keep": true
+},
+{
+"en": "Jade-Studded Chain",
+"ko": "비취 박힌 사슬",
+"keep": true
+},
+{
+"en": "Kabob",
+"ko": "꼬치구이",
+"keep": true
+},
+{
+"en": "Knife",
+"ko": "칼",
+"keep": true
+},
+{
+"en": "Lab Equipment",
+"ko": "실험 장비",
+"keep": true
+},
+{
+"en": "Lantern",
+"ko": "랜턴",
+"keep": true
+},
+{
+"en": "Lava-Fired Spear",
+"ko": "용암으로 달군 창",
+"keep": true
+},
+{
+"en": "Leather Armor",
+"ko": "가죽 갑옷",
+"keep": true
+},
+{
+"en": "Leather Bracers",
+"ko": "가죽 팔보호대",
+"keep": true
+},
+{
+"en": "Leather Greaves",
+"ko": "가죽 정강이 보호대",
+"keep": true
+},
+{
+"en": "Leather Helmet",
+"ko": "가죽 투구",
+"keep": true
+},
+{
+"en": "Leather Pants",
+"ko": "가죽 바지",
+"keep": true
+},
+{
+"en": "Lemonwood Bow",
+"ko": "레몬나무 활",
+"keep": true
+},
+{
+"en": "Lemonwood Longbow",
+"ko": "레몬나무 장궁",
+"keep": true
+},
+{
+"en": "Lightstep Band",
+"ko": "가벼운 걸음 팔찌",
+"keep": true
+},
+{
+"en": "Limb",
+"ko": "팔다리",
+"keep": true
+},
+{
+"en": "Lodestone Bracers",
+"ko": "자철석 팔보호대",
+"keep": true
+},
+{
+"en": "Lost Mage's Robe",
+"ko": "잃어버린 마법사의 로브",
+"keep": true
+},
+{
+"en": "Lovely Crystal",
+"ko": "사랑스러운 수정",
+"keep": true
+},
+{
+"en": "Magestone Band",
+"ko": "마법석 팔찌",
+"keep": true
+},
+{
+"en": "Magical Notes",
+"ko": "마법 쪽지",
+"keep": true
+},
+{
+"en": "Mandrake Root",
+"ko": "만드레이크 뿌리",
+"keep": true
+},
+{
+"en": "Mandrake Tincture",
+"ko": "만드레이크 팅크",
+"keep": true
+},
+{
+"en": "Marksman Vest",
+"ko": "명사수 조끼",
+"keep": true
+},
+{
+"en": "Mauler's Ring",
+"ko": "난폭자의 반지",
+"keep": true
+},
+{
+"en": "Meat",
+"ko": "고기",
+"keep": true
+},
+{
+"en": "Medic's Shield",
+"ko": "의무병의 방패",
+"keep": true
+},
+{
+"en": "Mercuric Chain",
+"ko": "수은 사슬",
+"keep": true
+},
+{
+"en": "Mercuric Leather",
+"ko": "수은 가죽",
+"keep": true
+},
+{
+"en": "Mercuric Plate",
+"ko": "수은 판금 갑옷",
+"keep": true
+},
+{
+"en": "Metal Bowl",
+"ko": "금속 그릇",
+"keep": true
+},
+{
+"en": "Mica Band",
+"ko": "운모 팔찌",
+"keep": true
+},
+{
+"en": "Missionary Cloak",
+"ko": "선교사의 망토",
+"keep": true
+},
+{
+"en": "Molten Halberd",
+"ko": "용융 할버드",
+"keep": true
+},
+{
+"en": "Momentum Gauntlets",
+"ko": "추진력 건틀릿",
+"keep": true
+},
+{
+"en": "Mooneye Girdle",
+"ko": "달눈 허리띠",
+"keep": true
+},
+{
+"en": "Mop",
+"ko": "걸레",
+"keep": true
+},
+{
+"en": "Mortar and Pestle",
+"ko": "절구와 공이",
+"keep": true
+},
+{
+"en": "Mug",
+"ko": "머그잔",
+"keep": true
+},
+{
+"en": "Mushroom",
+"ko": "버섯",
+"keep": true
+},
+{
+"en": "Mushrooms",
+"ko": "버섯",
+"keep": true
+},
+{
+"en": "Nephil Warblade",
+"ko": "네필 전투검",
+"keep": true
+},
+{
+"en": "Nimble Chain",
+"ko": "날렵한 사슬",
+"keep": true
+},
+{
+"en": "Nimble Sandals",
+"ko": "날렵한 샌들",
+"keep": true
+},
+{
+"en": "Nullity Shield",
+"ko": "무효 방패",
+"keep": true
+},
+{
+"en": "Old Records",
+"ko": "오래된 기록",
+"keep": true
+},
+{
+"en": "Oozing Wand",
+"ko": "진득한 완드",
+"keep": true
+},
+{
+"en": "PLACEHODLER SCROLL",
+"ko": "임시 두루마리",
+"keep": true
+},
+{
+"en": "Pants",
+"ko": "바지",
+"keep": true
+},
+{
+"en": "Pen and Ink",
+"ko": "펜과 잉크",
+"keep": true
+},
+{
+"en": "Pick",
+"ko": "곡괭이",
+"keep": true
+},
+{
+"en": "Piercing Crystal",
+"ko": "관통 수정",
+"keep": true
+},
+{
+"en": "Pillow",
+"ko": "베개",
+"keep": true
+},
+{
+"en": "Pincers",
+"ko": "족집게",
+"keep": true
+},
+{
+"en": "Pipe",
+"ko": "파이프",
+"keep": true
+},
+{
+"en": "Pitcher",
+"ko": "주전자",
+"keep": true
+},
+{
+"en": "Plate",
+"ko": "접시",
+"keep": true
+},
+{
+"en": "Platinum Ring",
+"ko": "백금 반지",
+"keep": true
+},
+{
+"en": "Polar Fur Cloak",
+"ko": "극지 털 망토",
+"keep": true
+},
+{
+"en": "Poor Leather Helmet",
+"ko": "허름한 가죽 투구",
+"keep": true
+},
+{
+"en": "Possessed Bow",
+"ko": "홀린 활",
+"keep": true
+},
+{
+"en": "Pot",
+"ko": "항아리",
+"keep": true
+},
+{
+"en": "Potted Plant",
+"ko": "화분",
+"keep": true
+},
+{
+"en": "Purging Crystal",
+"ko": "정화 수정",
+"keep": true
+},
+{
+"en": "Pustulant Greaves",
+"ko": "고름 정강이 보호대",
+"keep": true
+},
+{
+"en": "Putrified Gauntlets",
+"ko": "썩은 건틀릿",
+"keep": true
+},
+{
+"en": "Quicksilver Bulwark",
+"ko": "수은 방패",
+"keep": true
+},
+{
+"en": "Quicksilver Sandals",
+"ko": "수은 샌들",
+"keep": true
+},
+{
+"en": "Radiant Belt",
+"ko": "빛나는 허리띠",
+"keep": true
+},
+{
+"en": "Radiant Boots",
+"ko": "빛나는 장화",
+"keep": true
+},
+{
+"en": "Radiant Gauntlets",
+"ko": "빛나는 건틀릿",
+"keep": true
+},
+{
+"en": "Radiant Greaves",
+"ko": "빛나는 정강이 보호대",
+"keep": true
+},
+{
+"en": "Radiant Plate",
+"ko": "빛나는 판금 갑옷",
+"keep": true
+},
+{
+"en": "Radiant Shortblade",
+"ko": "빛나는 단검",
+"keep": true
+},
+{
+"en": "Radiant Soulblade",
+"ko": "빛나는 영혼검",
+"keep": true
+},
+{
+"en": "Rat Tail Band",
+"ko": "쥐꼬리 팔찌",
+"keep": true
+},
+{
+"en": "Ratskin Helmet",
+"ko": "쥐가죽 투구",
+"keep": true
+},
+{
+"en": "Ratskin Shawl",
+"ko": "쥐가죽 숄",
+"keep": true
+},
+{
+"en": "Reflecting Shield",
+"ko": "반사 방패",
+"keep": true
+},
+{
+"en": "Reflective Pants",
+"ko": "반사 바지",
+"keep": true
+},
+{
+"en": "Robe",
+"ko": "로브",
+"keep": true
+},
+{
+"en": "Robe of the Magi",
+"ko": "마법사의 로브",
+"keep": true
+},
+{
+"en": "Rock",
+"ko": "돌",
+"keep": true
+},
+{
+"en": "Rod of Alacrity",
+"ko": "기민함의 로드",
+"keep": true
+},
+{
+"en": "Rod of Battle",
+"ko": "전투의 로드",
+"keep": true
+},
+{
+"en": "Rod of Defense",
+"ko": "방어의 로드",
+"keep": true
+},
+{
+"en": "Rod of Succor",
+"ko": "구원의 로드",
+"keep": true
+},
+{
+"en": "Roll",
+"ko": "두루마리",
+"keep": true
+},
+{
+"en": "Rolling Pin",
+"ko": "밀대",
+"keep": true
+},
+{
+"en": "Rope",
+"ko": "밧줄",
+"keep": true
+},
+{
+"en": "Ruby",
+"ko": "루비",
+"keep": true
+},
+{
+"en": "Ruby Breastplate",
+"ko": "루비 흉갑",
+"keep": true
+},
+{
+"en": "Ruby Chain",
+"ko": "루비 사슬",
+"keep": true
+},
+{
+"en": "Ruby Necklace",
+"ko": "루비 목걸이",
+"keep": true
+},
+{
+"en": "Runed Greaves",
+"ko": "룬 정강이 보호대",
+"keep": true
+},
+{
+"en": "Runed Helm",
+"ko": "룬 투구",
+"keep": true
+},
+{
+"en": "Runed Jade Necklace",
+"ko": "룬 옥 목걸이",
+"keep": true
+},
+{
+"en": "Runed Plate",
+"ko": "룬 판금 갑옷",
+"keep": true
+},
+{
+"en": "Rusty Helmet",
+"ko": "녹슨 투구",
+"keep": true
+},
+{
+"en": "Sage's Longbow",
+"ko": "현자의 장궁",
+"keep": true
+},
+{
+"en": "Samaritan Sandals",
+"ko": "사마리아인의 샌들",
+"keep": true
+},
+{
+"en": "Sandals",
+"ko": "샌들",
+"keep": true
+},
+{
+"en": "Saw",
+"ko": "톱",
+"keep": true
+},
+{
+"en": "Scales",
+"ko": "비늘",
+"keep": true
+},
+{
+"en": "Scalpel",
+"ko": "메스",
+"keep": true
+},
+{
+"en": "Scissors",
+"ko": "가위",
+"keep": true
+},
+{
+"en": "Scroll - Acid Shower",
+"ko": "두루마리 - 산성 샤워",
+"keep": true
+},
+{
+"en": "Scroll - Domination",
+"ko": "두루마리 - 지배",
+"keep": true
+},
+{
+"en": "Scroll - Group Heal",
+"ko": "두루마리 - 집단 치유",
+"keep": true
+},
+{
+"en": "Scroll - Lightning",
+"ko": "두루마리 - 번개",
+"keep": true
+},
+{
+"en": "Scroll - Powerlash",
+"ko": "두루마리 - 강력한 채찍",
+"keep": true
+},
+{
+"en": "Scroll - Radiate Ice",
+"ko": "두루마리 - 얼음 방사",
+"keep": true
+},
+{
+"en": "Scroll - Recovery",
+"ko": "두루마리 - 회복",
+"keep": true
+},
+{
+"en": "Scroll - Return Life",
+"ko": "두루마리 - 생명 되돌리기",
+"keep": true
+},
+{
+"en": "Scroll - Speed Burst",
+"ko": "두루마리 - 속도 폭발",
+"keep": true
+},
+{
+"en": "Scroll - Spellward",
+"ko": "두루마리 - 주문 방어",
+"keep": true
+},
+{
+"en": "Scroll - Spineshield",
+"ko": "두루마리 - 가시 방패",
+"keep": true
+},
+{
+"en": "Scroll - Steelward",
+"ko": "두루마리 - 강철의 수호",
+"keep": true
+},
+{
+"en": "Seeking Rapier",
+"ko": "추적 레이피어",
+"keep": true
+},
+{
+"en": "Serpentskin Helmet",
+"ko": "뱀가죽 투구",
+"keep": true
+},
+{
+"en": "Shackles",
+"ko": "족쇄",
+"keep": true
+},
+{
+"en": "Shadow Band",
+"ko": "그림자 팔찌",
+"keep": true
+},
+{
+"en": "Shadowstep Chitin",
+"ko": "그림자 걸음 외피",
+"keep": true
+},
+{
+"en": "Sheet of Papyrus",
+"ko": "파피루스 종이",
+"keep": true
+},
+{
+"en": "Shield Ring",
+"ko": "방패 반지",
+"keep": true
+},
+{
+"en": "Shielding Knife",
+"ko": "보호막 칼",
+"keep": true
+},
+{
+"en": "Shielding Potion",
+"ko": "보호막 물약",
+"keep": true
+},
+{
+"en": "Shining Golden Band",
+"ko": "빛나는 황금 팔찌",
+"keep": true
+},
+{
+"en": "Shining Silk Robe",
+"ko": "빛나는 비단 로브",
+"keep": true
+},
+{
+"en": "Shining Silver Band",
+"ko": "빛나는 은 팔찌",
+"keep": true
+},
+{
+"en": "Shovel",
+"ko": "삽",
+"keep": true
+},
+{
+"en": "Silk-Woven Cord",
+"ko": "비단으로 짠 끈",
+"keep": true
+},
+{
+"en": "Silver Coins",
+"ko": "은화",
+"keep": true
+},
+{
+"en": "Silver Necklace",
+"ko": "은 목걸이",
+"keep": true
+},
+{
+"en": "Singing Rapier",
+"ko": "노래하는 레이피어",
+"keep": true
+},
+{
+"en": "Skull",
+"ko": "두개골",
+"keep": true
+},
+{
+"en": "Slime-Stained Tunic",
+"ko": "슬라임 얼룩 튜닉",
+"keep": true
+},
+{
+"en": "Slith Bloodspear",
+"ko": "슬리스 핏빛 창",
+"keep": true
+},
+{
+"en": "Slith Spear",
+"ko": "슬리스 창",
+"keep": true
+},
+{
+"en": "Slith Warspear",
+"ko": "슬리스 전쟁 창",
+"keep": true
+},
+{
+"en": "Sniper's Vest",
+"ko": "저격수의 조끼",
+"keep": true
+},
+{
+"en": "Spear of the Fen",
+"ko": "늪지의 창",
+"keep": true
+},
+{
+"en": "Spectral Boots",
+"ko": "유령 장화",
+"keep": true
+},
+{
+"en": "Spectral Falchion",
+"ko": "유령 장검",
+"keep": true
+},
+{
+"en": "Spectral Gloves",
+"ko": "유령 장갑",
+"keep": true
+},
+{
+"en": "Spectral Robe",
+"ko": "유령 로브",
+"keep": true
+},
+{
+"en": "Speed Elixir",
+"ko": "속도 영약",
+"keep": true
+},
+{
+"en": "Speed Potion",
+"ko": "속도 물약",
+"keep": true
+},
+{
+"en": "Spiritual Herbs",
+"ko": "영적 약초",
+"keep": true
+},
+{
+"en": "Spoon",
+"ko": "숟가락",
+"keep": true
+},
+{
+"en": "Stability Bauble",
+"ko": "안정 장신구",
+"keep": true
+},
+{
+"en": "Stability Girdle",
+"ko": "안정의 허리띠",
+"keep": true
+},
+{
+"en": "Starlight Greaves",
+"ko": "별빛 정강이 보호대",
+"keep": true
+},
+{
+"en": "Static Band",
+"ko": "정전기 팔찌",
+"keep": true
+},
+{
+"en": "Steel Breastplate",
+"ko": "강철 흉갑",
+"keep": true
+},
+{
+"en": "Steel Broadsword",
+"ko": "강철 브로드소드",
+"keep": true
+},
+{
+"en": "Steel Greaves",
+"ko": "강철 정강이 보호대",
+"keep": true
+},
+{
+"en": "Steel Halberd",
+"ko": "강철 할버드",
+"keep": true
+},
+{
+"en": "Steel Helmet",
+"ko": "강철 투구",
+"keep": true
+},
+{
+"en": "Steel Javelin",
+"ko": "강철 투창",
+"keep": true
+},
+{
+"en": "Steel Shield",
+"ko": "강철 방패",
+"keep": true
+},
+{
+"en": "Steel Shortsword",
+"ko": "강철 숏소드",
+"keep": true
+},
+{
+"en": "Steel Spear",
+"ko": "강철 창",
+"keep": true
+},
+{
+"en": "Stein",
+"ko": "맥주잔",
+"keep": true
+},
+{
+"en": "Stick",
+"ko": "막대기",
+"keep": true
+},
+{
+"en": "Stone Blocks",
+"ko": "돌 블록",
+"keep": true
+},
+{
+"en": "Stone Crescent",
+"ko": "돌 초승달",
+"keep": true
+},
+{
+"en": "Stone Limb",
+"ko": "돌 팔다리",
+"keep": true
+},
+{
+"en": "Stout Oak Shield",
+"ko": "튼튼한 참나무 방패",
+"keep": true
+},
+{
+"en": "Strange Cloak",
+"ko": "기묘한 망토",
+"keep": true
+},
+{
+"en": "Studded Belt",
+"ko": "징 박힌 허리띠",
+"keep": true
+},
+{
+"en": "Suede Gloves",
+"ko": "스웨이드 장갑",
+"keep": true
+},
+{
+"en": "Swamp Boots",
+"ko": "늪 장화",
+"keep": true
+},
+{
+"en": "Swampwalker Leather",
+"ko": "늪 보행자 가죽",
+"keep": true
+},
+{
+"en": "Symbiotic Cloak",
+"ko": "공생 망토",
+"keep": true
+},
+{
+"en": "Talisman of Might",
+"ko": "위력의 부적",
+"keep": true
+},
+{
+"en": "Tarnished Chain",
+"ko": "변색된 사슬",
+"keep": true
+},
+{
+"en": "Teacup",
+"ko": "찻잔",
+"keep": true
+},
+{
+"en": "Teapot",
+"ko": "찻주전자",
+"keep": true
+},
+{
+"en": "Temperate Necklace",
+"ko": "온화한 목걸이",
+"keep": true
+},
+{
+"en": "Ten Blessings Band",
+"ko": "열 가지 축복의 팔찌",
+"keep": true
+},
+{
+"en": "Terror Wand",
+"ko": "공포 완드",
+"keep": true
+},
+{
+"en": "Thick Leather Gloves",
+"ko": "두꺼운 가죽 장갑",
+"keep": true
+},
+{
+"en": "Thick Wool Tunic",
+"ko": "두꺼운 모직 튜닉",
+"keep": true
+},
+{
+"en": "Thread",
+"ko": "실",
+"keep": true
+},
+{
+"en": "Thrice-Blessed Shield",
+"ko": "세 번 축복받은 방패",
+"keep": true
+},
+{
+"en": "Thug's Cap",
+"ko": "깡패의 모자",
+"keep": true
+},
+{
+"en": "Tinker's Bauble",
+"ko": "땜장이의 장신구",
+"keep": true
+},
+{
+"en": "Tinker's Gloves",
+"ko": "땜장이의 장갑",
+"keep": true
+},
+{
+"en": "Tongs",
+"ko": "집게",
+"keep": true
+},
+{
+"en": "Tools",
+"ko": "도구",
+"keep": true
+},
+{
+"en": "Towel",
+"ko": "수건",
+"keep": true
+},
+{
+"en": "Trash",
+"ko": "쓰레기",
+"keep": true
+},
+{
+"en": "Treated Carapace",
+"ko": "처리한 갑각",
+"keep": true
+},
+{
+"en": "Treated Leather",
+"ko": "처리한 가죽",
+"keep": true
+},
+{
+"en": "Tribal Symbol",
+"ko": "부족 상징",
+"keep": true
+},
+{
+"en": "Trowel",
+"ko": "흙손",
+"keep": true
+},
+{
+"en": "Tunic",
+"ko": "튜닉",
+"keep": true
+},
+{
+"en": "UNUSED Gremlin Wine",
+"ko": "미사용 그렘린 와인",
+"keep": true
+},
+{
+"en": "UNUSED Knowledge Brew",
+"ko": "미사용 지식의 약",
+"keep": true
+},
+{
+"en": "UNUSED Knowledge Elixir",
+"ko": "미사용 지식의 영약",
+"keep": true
+},
+{
+"en": "UNUSED Skribbane",
+"ko": "미사용 스크리베인",
+"keep": true
+},
+{
+"en": "UNUSED Tinker's Crystal",
+"ko": "미사용 땜장이의 수정",
+"keep": true
+},
+{
+"en": "Unused",
+"ko": "미사용",
+"keep": true
+},
+{
+"en": "Vampiric Knife",
+"ko": "흡혈의 칼",
+"keep": true
+},
+{
+"en": "Vase",
+"ko": "꽃병",
+"keep": true
+},
+{
+"en": "Venomous Blade",
+"ko": "독 칼날",
+"keep": true
+},
+{
+"en": "Viperskin Boots",
+"ko": "살모사 가죽 장화",
+"keep": true
+},
+{
+"en": "Wand of Carrunos",
+"ko": "카루노스의 완드",
+"keep": true
+},
+{
+"en": "Wand of Death",
+"ko": "죽음의 완드",
+"keep": true
+},
+{
+"en": "Wand of the Inferno",
+"ko": "지옥불의 완드",
+"keep": true
+},
+{
+"en": "Warmth Ring",
+"ko": "온기 반지",
+"keep": true
+},
+{
+"en": "Warrior's Cloak",
+"ko": "전사의 망토",
+"keep": true
+},
+{
+"en": "Warrior's Greaves",
+"ko": "전사의 정강이 보호대",
+"keep": true
+},
+{
+"en": "Waveblade",
+"ko": "물결검",
+"keep": true
+},
+{
+"en": "Whip",
+"ko": "채찍",
+"keep": true
+},
+{
+"en": "Wine",
+"ko": "와인",
+"keep": true
+},
+{
+"en": "Wisdom Crystal",
+"ko": "지혜 수정",
+"keep": true
+},
+{
+"en": "Wooden Shield",
+"ko": "나무 방패",
+"keep": true
+},
+{
+"en": "Worgskin Cloak",
+"ko": "워그 가죽 망토",
+"keep": true
+},
+{
+"en": "Woven Golden Chain",
+"ko": "금실 엮은 사슬",
+"keep": true
+},
+{
+"en": "Woven Silver Chain",
+"ko": "은실 엮은 사슬",
+"keep": true
+},
+{
+"en": "Yew Bow",
+"ko": "주목 활",
+"keep": true
+},
+{
+"en": "Yew Longbow",
+"ko": "주목 장궁",
+"keep": true
+},
+{
+"en": "Anvil ND",
+"ko": "모루 ND",
+"keep": true
+},
+{
+"en": "Armor D",
+"ko": "갑옷 D",
+"keep": true
+},
+{
+"en": "Art",
+"ko": "예술품",
+"keep": true
+},
+{
+"en": "Bale of Hay",
+"ko": "건초 더미",
+"keep": true
+},
+{
+"en": "Barrel C D",
+"ko": "통 C D",
+"keep": true
+},
+{
+"en": "Barrel ND NC",
+"ko": "통 ND NC",
+"keep": true
+},
+{
+"en": "Basin of Water DS",
+"ko": "물 대야 DS",
+"keep": true
+},
+{
+"en": "Basket D NC",
+"ko": "바구니 D NC",
+"keep": true
+},
+{
+"en": "Basket ND NC",
+"ko": "바구니 ND NC",
+"keep": true
+},
+{
+"en": "Bed D",
+"ko": "침대 D",
+"keep": true
+},
+{
+"en": "Blue Box",
+"ko": "파란 상자",
+"keep": true
+},
+{
+"en": "Boat",
+"ko": "보트",
+"keep": true
+},
+{
+"en": "Book Stand S",
+"ko": "책받침 S",
+"keep": true
+},
+{
+"en": "Bookshelves D",
+"ko": "책장 D",
+"keep": true
+},
+{
+"en": "Boom Barrier",
+"ko": "차단기",
+"keep": true
+},
+{
+"en": "Brazier D",
+"ko": "화로 D",
+"keep": true
+},
+{
+"en": "Bush D",
+"ko": "덤불 D",
+"keep": true
+},
+{
+"en": "Caldera S",
+"ko": "칼데라 S",
+"keep": true
+},
+{
+"en": "Candles",
+"ko": "양초",
+"keep": true
+},
+{
+"en": "Case",
+"ko": "케이스",
+"keep": true
+},
+{
+"en": "Chair D",
+"ko": "의자 D",
+"keep": true
+},
+{
+"en": "Chair ND",
+"ko": "의자 ND",
+"keep": true
+},
+{
+"en": "Clay Jar D C",
+"ko": "점토 항아리 D C",
+"keep": true
+},
+{
+"en": "Cloaks on Wall D",
+"ko": "벽에 걸린 망토 D",
+"keep": true
+},
+{
+"en": "Closed Gate",
+"ko": "닫힌 관문",
+"keep": true
+},
+{
+"en": "Coffin ND",
+"ko": "관 ND",
+"keep": true
+},
+{
+"en": "Control Panel S",
+"ko": "조종반 S",
+"keep": true
+},
+{
+"en": "Crate D",
+"ko": "나무 상자 D",
+"keep": true
+},
+{
+"en": "Crossed Swords ND",
+"ko": "교차한 검 ND",
+"keep": true
+},
+{
+"en": "Crys No Use S",
+"ko": "쓸모없는 수정 S",
+"keep": true
+},
+{
+"en": "Crystal Formation S",
+"ko": "수정 덩어리 S",
+"keep": true
+},
+{
+"en": "Curtain D",
+"ko": "커튼 D",
+"keep": true
+},
+{
+"en": "Desk C",
+"ko": "책상 C",
+"keep": true
+},
+{
+"en": "Dock Post ND",
+"ko": "부두 기둥 ND",
+"keep": true
+},
+{
+"en": "Door 1 N",
+"ko": "문 1 N",
+"keep": true
+},
+{
+"en": "Door 1 W",
+"ko": "문 1 W",
+"keep": true
+},
+{
+"en": "Door 2 N",
+"ko": "문 2 N",
+"keep": true
+},
+{
+"en": "Door 2 W",
+"ko": "문 2 W",
+"keep": true
+},
+{
+"en": "Egg Sac S",
+"ko": "알주머니 S",
+"keep": true
+},
+{
+"en": "Fence D",
+"ko": "울타리 D",
+"keep": true
+}
+]
