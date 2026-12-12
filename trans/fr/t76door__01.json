@@ -1,0 +1,18 @@
+{
+ "0": "Fermer la porte : un personnage bloque la porte.",
+ "1": "Fermer la porte : un ennemi proche vous empêche de la fermer.",
+ "2": "Fermer la porte : vous fermez la porte.",
+ "3": "Ouvrir la porte : vous déverrouillez la porte avec une clé.",
+ "4": "Ouvrir la porte : la porte est verrouillée, mais vous parvenez à crocheter la serrure.",
+ "5": "Ouvrir la porte : la porte est verrouillée. Vous n’avez pas la clé, et",
+ "6": "  le mécanisme est trop complexe pour vous. Il vous faudra trouver un moyen d’en venir à bout.",
+ "7": "Ouvrir la porte : la porte est verrouillée. Vous n’avez pas la clé, et votre compétence Usage d’outils",
+ "8": "  n’est pas assez élevée pour la crocheter. (Difficulté : ",
+ "10": "Ouvrir la porte : la porte est verrouillée, et votre compétence Usage d’outils n’est pas assez",
+ "11": "  élevée pour la crocheter. (Difficulté : ",
+ "13": "Ouvrir la porte : vous ouvrez la porte.",
+ "14": "Sort de déverrouillage : la porte est déjà ouverte.",
+ "15": "Sort de déverrouillage : la porte est déjà déverrouillée.",
+ "16": "Sort de déverrouillage : le sort brise la serrure.",
+ "17": "Sort de déverrouillage : le sort est trop faible pour affecter la serrure."
+}

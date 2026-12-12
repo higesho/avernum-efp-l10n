@@ -1,0 +1,23 @@
+{
+ "0": "Fermer la porte : un personnage bloque la porte.",
+ "1": "Fermer la porte : un ennemi proche vous empêche de la fermer.",
+ "2": "Fermer la porte : vous fermez la porte.",
+ "3": "Ouvrir la porte : vous déverrouillez la porte avec une clé.",
+ "4": "Ouvrir la porte : la porte est maintenue close par des liens magiques. À moins",
+ "5": "  de trouver la clé, il vous faudra les briser avec un sort.",
+ "6": "Ouvrir la porte : la porte est maintenue close par des liens magiques. Il vous",
+ "7": "  faudra les briser avec un sort.",
+ "8": "Ouvrir la porte : la porte est verrouillée, mais vous parvenez à crocheter la serrure.",
+ "9": "Ouvrir la porte : la porte est verrouillée. Vous n’avez pas la clé et",
+ "10": "  la serrure est trop complexe pour être crochetée.",
+ "11": "Ouvrir la porte : la porte est verrouillée. Vous n’avez pas la clé et votre compétence Usage d’outils",
+ "12": "  n’est pas assez élevée pour la crocheter. (Difficulté : ",
+ "14": "Ouvrir la porte : la porte est verrouillée et votre compétence Usage d’outils n’est pas assez",
+ "15": "  élevée pour la crocheter. (Difficulté : ",
+ "17": "Ouvrir la porte : vous ouvrez la porte.",
+ "18": "Sort de déverrouillage : la porte est déjà ouverte.",
+ "19": "Sort de déverrouillage : la porte est déjà déverrouillée.",
+ "20": "Sort de déverrouillage : le sort brise la serrure.",
+ "21": "Sort de déverrouillage : le sort est trop faible pour affecter la serrure.",
+ "_voices": {}
+}

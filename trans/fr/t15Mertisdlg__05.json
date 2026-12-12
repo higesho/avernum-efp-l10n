@@ -1,0 +1,23 @@
+{
+ "196": "Bertraud",
+ "197": "Vous trouvez un homme caché là. Il semble très effrayé par vous. Il vous faut quelques minutes pour le calmer et le convaincre que vous ne voulez pas l’assassiner.",
+ "198": "« Je… je suis Bertrand. Que… que voulez-vous ? »",
+ "199": "Vous parlez de nouveau à Bertrand. Heureusement, il se souvient de vous, et que vous ne lui voulez aucun mal.",
+ "200": "« Que faites-vous ici ? »",
+ "201": "« Je me cache. Ne parlez de moi à personne. »",
+ "202": "« Pourquoi vous cachez-vous ? »",
+ "203": "« Je suis censé repartir avec une caravane vers la Grande Caverne. Mais les morts-vivants, c’est trop pour moi ! Ils sont horribles ! Les petits yeux et tout ça ! Je reste ici, où c’est sûr ! Maintenant, allez-vous-en. »",
+ "204": "« Avez-vous la broche d’Eldin ? »",
+ "205": "Il pousse un glapissement d’horreur. « Elle est à moi, pas à Eldin ! Quoi qu’il dise ! Elle est à moi ! » Il vous examine et sourit d’un air sournois. « Mais vous pourriez l’acheter. Cent pièces d’or seulement. »",
+ "206": "« Bon, calmez-vous, nous achetons votre broche. » (Vous lui payez 100 pièces.)",
+ "207": "Vous lui payez la somme et il vous remet une minuscule amulette de platine, magnifiquement ouvragée. « Merci. J’en avais assez de traîner cette chose. Elle ne m’a servi à rien. Alors que l’argent, ça, c’est utile ! Je dois m’en aller maintenant. Laissez-moi ! »",
+ "208": "Il secoue la tête. « Vous n’avez pas l’argent. Allez-vous-en ! »",
+ "209": "Vous possédez déjà cet objet.",
+ "210": "Vous le laissez tranquille.",
+ "211": "« À qui irions-nous le dire ? »",
+ "212": "« Eh bien, j’avais un ami nommé Eldin. La dernière fois que je l’ai vu, il était à Dharmon. Et je ne tiens vraiment pas à le revoir, merci bien. Allez-vous-en ! Laissez-moi tranquille ! »",
+ "213": "Vous le laissez tranquille.",
+ "_voices": {
+  "Bertraud (Bertrand)": "vous to the party; terrified, jumpy coward hiding from undead, greedy. Party → him: vous"
+ }
+}

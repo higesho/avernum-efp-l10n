@@ -1,0 +1,30 @@
+{
+ "163": "Zagat",
+ "164": "Un homme est assis, les jambes sur la table. Il aiguise une hache.",
+ "165": "Il ne lève pas les yeux vers vous. « Vous voulez participer aux jeux ? C’est ici. »",
+ "166": "« Votre combat est prêt. Passez la porte. »",
+ "167": "« Savez-vous à quoi sert ce bâtiment ? »",
+ "168": "« C’est l’Arène. Je suis le Maître de l’Arène. »",
+ "169": "« Que se passe-t-il dans l’Arène ? »",
+ "170": "« Je ne m’attends pas à ce que des campagnols comme vous apprécient le grand art du sport sanglant, mais nous nous en délectons. Des combats entre criminels. Des gladiateurs affrontant des Sliths et des géants captifs. C’est une belle, une très belle chose. »",
+ "171": "« Et on a toujours besoin de gladiateurs. Si vous voulez vous inscrire, dites-le-moi. »",
+ "172": "« Nous voulons participer aux jeux. »",
+ "173": "« Bien ! Franchissez la porte ouverte. Une fois que vous serez bien à l’intérieur, nous lâcherons quelques monstres. Survivez au combat et sortez par la porte de l’autre côté, et vous aurez une récompense. Vous mourez, et vous devenez pâture à monstres. »",
+ "174": "« La porte est ouverte et vous attend. »",
+ "175": "« Vous avez tué tous les monstres que nous avions. Vous ne pouvez plus rien faire ici, pas avant que nous trouvions de nouvelles proies. »",
+ "176": "« Nous ne voulons pas participer aux jeux. »",
+ "177": "« À votre guise. Je respecte votre droit d’être des lâches. » Il se remet à aiguiser sa hache.",
+ "178": "Tara",
+ "179": "Vous rencontrez une jeune femme frêle aux traits anguleux. Elle est assise et boit. Beaucoup.",
+ "180": "« Qu’est-ce qui vous amène en ville ? »",
+ "181": "« Pas grand-chose. J’attends que mon cimeterre soit réparé. »",
+ "182": "« Icare. »",
+ "183": "Elle sourit. « Je ne peux pas beaucoup vous aider. Meena n’aime pas les gens comme nous. Elle possède un diadème magique que nous voudrions lui prendre, mais il est bien protégé, et nous ne pouvons pas l’atteindre. Il paraît que Scab en sait quelque chose. Maintenant, partez. Je ne veux pas qu’on me voie vous parler. »",
+ "184": "Elle sourit. « Je ne peux pas beaucoup vous aider. Il y avait un diadème magique ici. Nous pensions pouvoir l’utiliser pour combattre l’Empire. Maintenant qu’il a disparu, il ne se passe plus grand-chose. »",
+ "185": "« Oh. Est-ce une belle arme ? »",
+ "186": "Ce n’est visiblement pas ce qu’elle voulait entendre. Elle vous ignore.",
+ "_voices": {
+  "Zagat": "vous to the party; cold, bloodthirsty, contemptuous Arena Master; party → him: vous",
+  "Tara": "vous to the party; young, guarded, tipsy rebel, whispers; party → her: vous"
+ }
+}

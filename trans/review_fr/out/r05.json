@@ -1,0 +1,5 @@
+[
+{"key": "t17AthronsLairdlg__01#9", "type": "register", "why": "Party must speak as nous, not je (je ai fait / j'exige)", "fr": "« Salutations, ver de terre. Nous avons fait un long chemin et nous exigeons de vous parler. »"},
+{"key": "t17AthronsLairdlg__01#52", "type": "register", "why": "Party must speak as nous, not je/moi", "fr": "« Voudriez-vous partager avec nous un peu de votre immense sagesse ? »"},
+{"key": "t15Mertisdlg__04#155", "type": "grammar", "why": "Ungrammatical inversion after 'Matt et vous'; needs a comma (subject doubled by the pronoun)", "fr": "« Matt et vous, avez-vous été jetés en Avernum ensemble ? »"}
+]

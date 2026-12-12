@@ -1,0 +1,14 @@
+{
+ "585": "Vous pouvez effectuer n’importe quelle action tant qu’il vous reste des points d’action (vous pouvez donc lancer un sort ou boire une potion avec un seul point d’action). Le nombre de points d’action restants est indiqué dans la liste du groupe. Quand tous les points d’action sont épuisés, c’est au personnage suivant d’agir.",
+ "586": "Pour terminer le tour d’un personnage plus tôt (si vous ne voulez pas qu’il fasse autre chose), cliquez sur lui ou appuyez sur la barre d’espace.",
+ "587": "Pour attaquer un ennemi, sélectionnez-le. Vous l’attaquerez avec votre attaque par défaut actuelle.",
+ "588": "Vous pouvez aussi attaquer des personnages au clavier. Tapez A pour demander/attaquer, puis tapez la lettre au-dessus du personnage que vous voulez frapper.",
+ "600": "  Déplacements, attaques par défaut",
+ "601": "$Attaques par défaut",
+ "602": "Les deux boutons tout à gauche au bas de l’écran déterminent votre attaque par défaut. Si vous appuyez sur le bouton de gauche, chaque fois que vous attaquerez, vous utiliserez votre arme de mêlée équipée (épée ou arme d’hast). Si vous appuyez sur le bouton de droite, chaque fois que vous attaquerez, vous utiliserez votre arme à distance (arc, javelot, etc.).",
+ "604": "$Se déplacer en combat, échanger les places",
+ "605": "Pour déplacer un personnage en combat, cliquez sur la case où l’envoyer. Quand vous choisissez d’attaquer un ennemi, cliquez dessus et votre personnage, s’il utilise une arme de corps à corps, ira jusqu’à lui et attaquera.",
+ "606": "Parfois, cependant, ce trajet peut éloigner nettement votre personnage. C’est particulièrement probable dans un passage encombré, où le seul chemin dégagé vers la cible est un détour.",
+ "607": "Pour qu’un personnage aille directement au combat, vous devrez peut-être lui faire échanger sa place avec celle d’un autre de vos personnages. Pour que le personnage actif échange sa place avec un autre, cliquez sur le personnage avec qui échanger.",
+ "_voices": {}
+}

@@ -1,0 +1,80 @@
+[
+ {
+  "key": "t5Cotradlg__05#222",
+  "type": "grammar",
+  "why": "je m'alterne is ungrammatical",
+  "fr": "« Oh oui, c’est mon jour de congé. D’habitude, j’alterne les jours avec Elspeth. Nous sommes propriétaires de la boutique d’armes et nous la tenons ensemble. »"
+ },
+ {
+  "key": "t60Fort Remotedlg__01#21",
+  "type": "meaning",
+  "why": "'Remote' is an adjective (secluded), not the fort name",
+  "fr": "« Redoutable. Mortel. Riche. Isolé. À l’ouest d’ici. Il ne nous dérange pas. Nous ne le dérangeons pas. »"
+ },
+ {
+  "key": "t60Fort Remotedlg__01#46",
+  "type": "grammar",
+  "why": "missing article before Fort Remote; subjunctive/awkward clause",
+  "fr": "« Rien n’a jamais attaqué le Fort Remote. Je ne crois pas que ça arrive un jour. Mais nous nous occupons. J’ai mon propre passe-temps. »"
+ },
+ {
+  "key": "t60Fort Remotedlg__02#89",
+  "type": "grammar",
+  "why": "sequence of tenses: I'd been gossiping -> j'avais cancané",
+  "fr": "« Non. Si elle apprenait que j’avais cancané sur elle, elle ne me le pardonnerait jamais. Elle dit toujours qu’il y a déjà trop de commérages dans ce petit fort. »"
+ },
+ {
+  "key": "t61FortRemoteRuintxt__01#24",
+  "type": "grammar",
+  "why": "missing article: ruines du Fort Remote",
+  "fr": "Vous vous tenez devant les ruines du Fort Remote. Ce fort a été attaqué, violemment et récemment. En fait, “attaqué” ne semble pas le mot juste. “Dévasté” est plus exact. Un feu magique a fracassé les murs et fait fondre la pierre."
+ },
+ {
+  "key": "t61FortRemoteRuintxt__01#25",
+  "type": "meaning",
+  "why": "'coups de feu' means gunshots; fiery blows meant",
+  "fr": "Le mur d’entrée a été fracassé par trois puissants coups enflammés. Vous sentez encore la fumée. Des corps sont étalés dans une macabre exposition au nord. Quoi qu’il se soit passé ici, c’était impossible à arrêter et indubitablement mortel."
+ },
+ {
+  "key": "t62GremlinsGolddlg__01#2",
+  "type": "register",
+  "why": "NPC must address the party with vous",
+  "fr": "Le seigneur Chuckles n’a pas l’air fatigué, mais il est agacé. « J’en ai assez, humain. Maintenant, je vais fuir vers un endroit où vous n’irez jamais, jamais ! »"
+ },
+ {
+  "key": "t62GremlinsGolddlg__01#4",
+  "type": "register",
+  "why": "NPC must address the party with vous",
+  "fr": "Le seigneur Chuckles semble surpris de vous voir. « J’avais dit que j’irais là où vous ne pourriez jamais aller. C’est la sortie. Je pensais que vous ne vous échapperiez jamais ! Je suis si malin que je me suis même berné moi-même ! »"
+ },
+ {
+  "key": "t62GremlinsGolddlg__01#5",
+  "type": "register",
+  "why": "NPC must address the party with vous",
+  "fr": "« Venez, butor ! Nous allons livrer maintenant le combat épique, final et mortel ! »"
+ },
+ {
+  "key": "t62GremlinsGolddlg__01#27",
+  "type": "register",
+  "why": "NPC must address the party with vous",
+  "fr": "Le seigneur Chuckles sort du coin, indifférent à vos fanfaronnades. « Faites de votre mieux, humain agaçant, puant et gras. Mes amis, mes serviteurs, venez servir votre seigneur ! »"
+ },
+ {
+  "key": "t63Skarragathdlg__01#14",
+  "type": "term",
+  "why": "magical wards = égides, not sceaux (seals)",
+  "fr": "« Il y a longtemps, une guerre a opposé nos forces à une armée de démons et d’esprits immondes. Avec d’autres, j’ai mené nos troupes, et je suis tombé, un jet de flammes des Haakai brisant mes égides et fracassant ma poitrine. Je suis ici maintenant, tentant sans fin d’empêcher les ignorants de libérer le seigneur démon Grah-Hoth. »"
+ },
+ {
+  "key": "t66ErikasTowerdlg__01#49",
+  "type": "meaning",
+  "why": "right-hand wizard = bras droit, not 'sorcier de droite'",
+  "fr": "« Ma malédiction vient de Garzahd en personne, le sorcier qui est le bras droit de l’empereur Hawthorne. Une main moins habile n’aurait pu créer une malédiction que je ne puisse lever. »"
+ },
+ {
+  "key": "t66ErikasTowerdlg__02#93",
+  "type": "meaning",
+  "why": "doubting != défier (challenging)",
+  "fr": "« Les champignons d’ici ? Ceux qui sont comestibles, nourrissants, et poussent avec le moindre rai de lumière ? C’est moi qui les ai créés ! Ces pitoyables Avernites devraient m’adorer au lieu de douter de moi ! Ils me doivent la vie ! Mais m’en sont-ils reconnaissants ? Non ! »"
+ }
+]

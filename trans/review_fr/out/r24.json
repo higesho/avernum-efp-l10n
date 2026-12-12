@@ -1,0 +1,6 @@
+[
+{"key": "textquests__05#240", "type": "meaning", "why": "Pack of fire-breathing lizards is a meute (as the body text says), not a sac (bag)", "fr": "La meute ardente"},
+{"key": "textquests__04#207", "type": "meaning", "why": "Iron bars are barres de fer (metal stock, per the body text), not barreaux (window bars)", "fr": "Barres de fer"},
+{"key": "textquests__07#423", "type": "meaning", "why": "Bars are iron bars (barres de fer in the body text), not barreaux", "fr": "Barres et marteaux"},
+{"key": "textquests__08#466", "type": "omission", "why": "'sneaking into the Great Library and chewing up' was reduced; the rats' intent to sneak in and chew tomes is restored", "fr": "Des rats ont été repérés dans les tunnels sous Formello. Ils répandent leur saleté et leurs maladies et grignotent nos maigres provisions. Pis encore, ils ont manifesté l’envie de s’introduire dans la Grande Bibliothèque pour réduire en charpie nos précieux tomes."}
+]

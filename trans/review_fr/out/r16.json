@@ -1,0 +1,12 @@
+[
+{"key":"t57TowerofBarrierdlg__01#22","type":"term","why":"wards (magical) = protections, not sceaux (seals); consistent with Khoth's lines","fr":"« C’est un dragon. Il a construit cette tour. Il a créé les protections qui l’emprisonnent. »"},
+{"key":"t57TowerofBarrierdlg__01#23","type":"term","why":"wards = protections, not sceaux","fr":"« Savez-vous comment franchir ces protections ? »"},
+{"key":"t58Fort Saffrondlg__01#20","type":"term","why":"wards = protections, not sceaux","fr":"« Je... Je suppose qu’il le faut bien. Nous manquons toujours de ressources. De guerriers, surtout. Un mage de plus ne serait pas de refus non plus. Il me faut toute mon énergie pour maintenir les protections qui nous défendent. »"},
+{"key":"t58Fort Saffrondlg__01#21","type":"term","why":"wards = protections, not sceaux","fr":"« Quelles protections ? »"},
+{"key":"t58Fort Saffrondlg__01#22","type":"grammar","why":"'les faire incinérer quiconque' is ungrammatical (leur faire incinérer); also keeps the English double space","fr":"« Les symboles sur le sol du passage, dehors.  Ils sont inoffensifs pour l’instant, mais je peux leur faire incinérer quiconque les touche, si le fort est attaqué. Et ça pourrait arriver. »"},
+{"key":"t58Fort Saffrondlg__01#36","type":"term","why":"wards = protections, not sceaux","fr":"Il se tourne vers vous. Son visage est couvert de cicatrices de brûlures. « J’ai l’air d’aller bien ? Je me suis porté volontaire pour entretenir ce fort. Je m’occupe surtout des protections. C’est plus sûr que d’autres choses que je pourrais faire. » "},
+{"key":"t58Fort Saffrondlg__01#38","type":"term","why":"wards = protections, not sceaux","fr":"« Quelles protections, où ça ? »"},
+{"key":"t58Fort Saffrondlg__01#44","type":"register","why":"party speaks as nous, never je","fr":"« Oh, cette bestiole ? Nous l’avons tuée. »"},
+{"key":"t58Fort Saffron__01#16","type":"term","why":"wards = protections, not sceaux","fr":"Surveiller les protections."},
+{"key":"t55Lair of Khothdlg__01#40","type":"grammar","why":"'Le reste, je m’occupe des intrus' is ungrammatical","fr":"Il renifle. De la fumée et des flammes jaillissent. « J’accrois ma sagesse, la plupart du temps. Pour le reste, je m’occupe des intrus. »"}
+]

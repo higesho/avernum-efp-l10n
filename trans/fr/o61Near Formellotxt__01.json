@@ -1,0 +1,21 @@
+{
+ "0": "Vous découvrez des signes qu’un petit groupe de créatures a campé ici récemment. Votre œil perçant repère des touffes de poils parmi le gravier voisin. Ceux qui ont campé ici n’étaient pas humains.",
+ "3": "Vous entrez dans une vaste caverne, entièrement colonisée par les Avernites. La plupart des espaces libres et plats sont occupés par des champs de champignons bien entretenus et de vastes fermes de pierre. Des gardes patrouillent, tenant à distance les hordes d’humanoïdes hostiles des environs.",
+ "4": "Au centre de la caverne, vous voyez une grande ville, pleine d’activité. C’est manifestement une région vivante et productive, bien plus que vous ne vous y attendiez lorsque vous avez été envoyés à Avernum.",
+ "6": "Vous êtes à l’entrée d’une caverne chaude et emplie de vapeur. Au sud, des aiguilles de basalte et de pierre ponce émergent de mares de magma. Une étroite corniche de basalte entoure la fumerolle sifflante.",
+ "8": "Un groupe de marchands ambulants, menant deux chariots tirés par des lézards géants, vous hèle. Après s’être assurés que vous n’êtes pas des bandits, ils s’approchent.",
+ "9": "« Eh bien », dit leur chef, « nous voyons que vous avez déjà fait un long chemin et qu’il vous en reste encore beaucoup à faire. Pouvons-nous vous vendre quelques marchandises pour vous aider dans votre voyage ? »",
+ "12": "L’eau de la mare vous procure une merveilleuse sensation de fraîcheur et d’énergie. Vos doigts se mettent à fourmiller, comme s’ils brûlaient de sentir le pouvoir magique les parcourir.",
+ "14": "Vous rencontrez un groupe de lézards géants, enchaînés ensemble et qui errent en troupeau. Ils appartiennent sans doute à des fermiers des environs. Leurs dents et leurs griffes ont été limées, et ils ont été marqués au fer.",
+ "15": "Ils survivent en attrapant et en mangeant de plus petits lézards, plutôt que des gens et des vaches. Les lézards géants ne peuvent pas être apprivoisés, bien sûr, mais ils peuvent être contrôlés. Les habitants d’Avernum ont fait preuve de beaucoup d’ingéniosité en matière d’élevage.",
+ "16": "Vous passez sous un nid d’énormes chauves-souris carnivores. Elles fondent sur vous en poussant des cris aigus et en montrant leurs longs crocs.",
+ "18": "Une fontaine jaillit d’une fissure du sol. L’eau est étincelante et très tentante.",
+ "24": "L’eau est fraîche et agréable à boire. Vous vous désaltérez. Quelques minutes plus tard, l’eau tourne dans vos estomacs. Vous avez des nausées. Il ne se passe rien d’autre.",
+ "27": "L’eau de la mare vous procure une merveilleuse sensation de fraîcheur et d’énergie. Vos doigts fourmillent d’énergie magique. Vous brûlez d’envie de courir frapper quelque chose.",
+ "30": "Une ferme en ruine se dresse dans un coin de cette petite caverne. Des détritus et des os rongés jonchent le sol tout autour. Quand vous approchez, un jeune ogre sort vous accueillir.",
+ "31": "Il vous grogne : « Ça, ma caverne ! Moi ! Moi ! Vous partir maintenant. Moi pas partir ! »",
+ "34": "L’ogre et ses bêtes gisent devant vous. La créature était petite, mais elle serait devenue bien plus grande. Elle aurait alors causé toutes sortes d’ennuis. Les frontières de Formello sont maintenant sûres.",
+ "35": "Dans les ruines de la maison, vous trouvez quelques objets volés. Il y a quelques pièces et une hallebarde rouillée.",
+ "40": "Le passage devant vous est bloqué par d’énormes amas de gravats, détachés du plafond par un récent séisme de caverne. Vous ne pourrez pas avancer tant que quelqu’un ne sera pas venu les dégager.",
+ "41": "(C’est aussi loin que vous pouvez aller dans cette direction dans la démo. Une fois Avernum: Escape From the Pit enregistré, le Château enverra des ouvriers dégager cet obstacle gênant.)"
+}

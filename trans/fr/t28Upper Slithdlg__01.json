@@ -1,0 +1,19 @@
+{
+ "0": "Vous affrontez la grande prêtresse du temple slith. Cette cultiste est encore très jeune, mais un pouvoir brut irradie d’elle. Elle jette un regard à l’autel pour s’assurer que le fragment de lame brisée s’y trouve toujours en sécurité.",
+ "1": "Puis elle vous désigne du doigt et siffle : « La prêtressse Puruass vous l’ordonne ! Détruisez ! Détruisez les intrusss ! Vengez les disparusss ! »",
+ "2": "La prêtresse désigne sa cible. « Hors d’ici, humains ! Quittez ce lieu ! » L’espace se tord, et vous vous retrouvez ailleurs.",
+ "4": "Kell",
+ "5": "Vous voyez ce qui, en Avernum, est un spectacle vraiment rare : une enfant. Une véritable petite fille qui joue au milieu des champignons et de la vase comme si c’était normal.",
+ "6": "« Salut. Qu’est-ce que tu fais ? »",
+ "7": "« Oh, je joue, c’est tout. »",
+ "8": "« Tu joues ? Avec qui ? »",
+ "9": "« Avec… euh… mes amis. » Elle vous adresse un sourire espiègle. ",
+ "10": "« Qui sont tes amis ? »",
+ "11": "« Les statues ! C’est avec elles que je dois jouer, alors je joue avec elles ! C’est ici que maman me laisse quand elle travaille ! » ",
+ "12": "« Qui sont tes parents ? »",
+ "13": "« Maman, c’est Rhiannon. Papa, c’est Julio. Ils font des trucs ! » Elle a l’air de s’inquiéter de parler à des inconnus lourdement armés. « Faut que j’y aille. Au revoir ! » Elle s’enfuit en courant.",
+ "_voices": {
+  "Puruass (priestess)": "hisses; imperious young slith priestess, vous to the party",
+  "Kell": "child girl, playful, chatty; party → her: tu"
+ }
+}

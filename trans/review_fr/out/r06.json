@@ -1,0 +1,13 @@
+[
+{"key": "t19Tower of Magidlg__07#329", "type": "register", "why": "Party addresses Adze-Haakai with vous per sheet (was tu)", "fr": "« Qui êtes-vous ? »"},
+{"key": "t19Tower of Magidlg__07#332", "type": "register", "why": "Party addresses Adze-Haakai with vous per sheet (was tu)", "fr": "« Vous croyez que nous allons parlementer avec vous ? »"},
+{"key": "t19Tower of Magidlg__07#335", "type": "register", "why": "Party addresses Adze-Haakai with vous per sheet (was tu)", "fr": "« Qu’avez-vous à dire ? »"},
+{"key": "t19Tower of Magidlg__07#340", "type": "register", "why": "Party addresses Adze-Haakai with vous per sheet (was tu)", "fr": "« Qui vous a lié ? »"},
+{"key": "t19Tower of Magidlg__07#344", "type": "register", "why": "Party addresses Adze-Haakai with vous per sheet (was tu)", "fr": "« Vous n’allez pas simplement partir ? »"},
+{"key": "t19Tower of Magidlg__07#346", "type": "register", "why": "Party addresses Adze-Haakai with vous per sheet (was tu)", "fr": "« Que voulez-vous ? »"},
+{"key": "t19Tower of Magidlg__07#350", "type": "register", "why": "Party addresses Adze-Haakai with vous per sheet (was tu)", "fr": "« Nous ne nous soumettrons jamais à vous. »"},
+{"key": "t19Tower of Magidlg__07#354", "type": "register", "why": "Party addresses Adze-Haakai with vous per sheet (was tu)", "fr": "« Nous allons vous chasser, monstre ! »"},
+{"key": "t19Tower of Magidlg__03#123", "type": "meaning", "why": "'yet' = now/at last, not 'soon'", "fr": "« Acceptez-vous à présent de nous enseigner de puissants sorts de prêtre ? »"},
+{"key": "t19Tower of Magidlg__06#286", "type": "grammar", "why": "'quelque chose pour lequel nous pourrions aider' is ungrammatical", "fr": "« Avez-vous d’autres tâches administratives pour les écoles ? Ou quelque chose où nous pourrions aider ? Contre de l’argent ? Ou de la magie ? »"},
+{"key": "t19Tower of Magitxt__01#19", "type": "grammar", "why": "'ne ... pas là que' is incorrect negation of 'only'", "fr": "Vous entrez dans les jardins de la Tour des Mages. Ces plantes ne sont pas là uniquement pour la décoration. Ici, on modifie les plantes par magie pour créer des hybrides utiles dans l’environnement rude et sombre d’Avernum."}
+]

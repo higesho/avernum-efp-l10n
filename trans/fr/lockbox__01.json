@@ -1,0 +1,14 @@
+{
+ "0": "Ouvrir la boîte : l’une de vos clés déverrouille la boîte. Vous l’ouvrez.",
+ "1": "Ouvrir la boîte : vous parvenez à crocheter la serrure.",
+ "2": "Ouvrir la boîte : la boîte est verrouillée. Vous n’avez pas la clé et ",
+ "3": "  la serrure est trop complexe pour être crochetée.",
+ "4": "Ouvrir la boîte : la boîte est verrouillée. Vous n’avez pas la clé et votre compétence Usage d’outils",
+ "5": "  n’est pas assez élevée pour l’ouvrir. (Difficulté : ",
+ "7": "Ouvrir la boîte : la boîte est verrouillée et votre compétence Usage d’outils n’est pas assez ",
+ "8": "  élevée pour l’ouvrir. (Difficulté : ",
+ "10": "Sort de déverrouillage : la boîte est déjà déverrouillée.",
+ "11": "Sort de déverrouillage : le sort desserre la serrure. La boîte est déverrouillée.",
+ "12": "Sort de déverrouillage : le sort est trop faible pour affecter la serrure.",
+ "_voices": {}
+}

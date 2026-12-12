@@ -1,0 +1,2048 @@
+[
+{
+"en": "Glow Stand S",
+"fr": "Support lumineux S",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Glowing Crystal S",
+"fr": "Cristal luisant S",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Gong S",
+"fr": "Gong S",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Humanoid Body ND",
+"fr": "Corps humanoïde ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Job Board S",
+"fr": "Offres d’emploi S",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Ladder",
+"fr": "Échelle",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Lava Vat ND",
+"fr": "Cuve de lave ND",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Lever S",
+"fr": "Levier S",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Locked Lever S",
+"fr": "Levier verrouillé S",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Machinery S",
+"fr": "Machinerie S",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Mage Body ND",
+"fr": "Corps de mage ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Magic Barrier S",
+"fr": "Barrière magique S",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Magic Brazier D",
+"fr": "Brasero magique D",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Magic Lamppost",
+"fr": "Lampadaire magique",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Magic Portal S",
+"fr": "Portail magique S",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Meat on Hooks ND",
+"fr": "Viande suspendue ND",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Metal Lamppost",
+"fr": "Lampadaire en métal",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Metal Totem S",
+"fr": "Totem en métal S",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Obelisk D",
+"fr": "Obélisque D",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Odd Box",
+"fr": "Boîte étrange",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Oven D",
+"fr": "Four D",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Painting ND",
+"fr": "Tableau ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Peasant Body ND",
+"fr": "Corps de paysan ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pedestal ND",
+"fr": "Piédestal ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pile of Eggs D",
+"fr": "Tas d’œufs D",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pit",
+"fr": "fosse",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Pot C ND",
+"fr": "Pot C ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pot ND",
+"fr": "Pot ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pot ND NC",
+"fr": "Pot ND NC",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pot of coals ND",
+"fr": "Pot de braises ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pots 2 D",
+"fr": "Pots 2 D",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Pots D",
+"fr": "Pots D",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Potted Plant D",
+"fr": "Plante en pot D",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Produce D",
+"fr": "Produits frais D",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Produce DAlt",
+"fr": "Produits frais DAlt",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Pylon S",
+"fr": "Pylône S",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Sacks C ND",
+"fr": "Sacs C ND",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Sacks of Meal D",
+"fr": "Sacs de farine D",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Sarcophagus D",
+"fr": "Sarcophage D",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scroll Rack ND",
+"fr": "Range-parchemins ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Sealed Vat S",
+"fr": "Cuve scellée S",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Shelves Cloth DAlt",
+"fr": "Étagères tissu DAlt",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Shelves Jars D",
+"fr": "Étagères bocaux D",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Shelves Tools D",
+"fr": "Étagères outils D",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Skulls C ND",
+"fr": "Crânes C ND",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Soldier Body ND",
+"fr": "Corps de soldat ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Stairs",
+"fr": "Escalier",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Stone Chair D",
+"fr": "Chaise en pierre D",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Stone Marker ND",
+"fr": "Borne de pierre ND",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Stone Nest ND",
+"fr": "Nid de pierre ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Stone Post ND",
+"fr": "Poteau de pierre ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Stone Shelves D",
+"fr": "Étagères pierre D",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Straw Nest ND",
+"fr": "Nid de paille ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Stretched Skin D",
+"fr": "Peau tendue D",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Switch S",
+"fr": "Interrupteur S",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Symbol",
+"fr": "Symbole",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Torch",
+"fr": "Torche",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Torture D",
+"fr": "Torture D",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Totem ND",
+"fr": "Totem ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Trap S",
+"fr": "Piège S",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Trapdoor",
+"fr": "Trappe",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Trophy ND",
+"fr": "Trophée ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "UNUSED Crystal",
+"fr": "Cristal INUTILISÉ",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Vahnatai Case C ND",
+"fr": "Boîte vahnatai C ND",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Vat D",
+"fr": "Cuve D",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Wall Shelves D",
+"fr": "Étagères murales D",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Wall Shield ND",
+"fr": "Bouclier mural ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Wall1 Stair D East",
+"fr": "Mur1 Marche D Est",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Wall1 Stair D North",
+"fr": "Mur1 Marche D Nord",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Wall1 Stair D South",
+"fr": "Mur1 Marche D Sud",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Wall1 Stair D West",
+"fr": "Mur1 Marche D Ouest",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Wall1 Stair East",
+"fr": "Mur1 Marche Est",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Wall1 Stair North",
+"fr": "Mur1 Marche Nord",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Wall1 Stair South",
+"fr": "Mur1 Marche Sud",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Wall1 Stair West",
+"fr": "Mur1 Marche Ouest",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Weapon Rack D",
+"fr": "Râtelier d’armes D",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Webs ND",
+"fr": "Toiles ND",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Wheel S",
+"fr": "Roue S",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Wood Chair D",
+"fr": "Chaise en bois D",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Wood Shelves D",
+"fr": "Étagères bois D",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Wooden Lamppost",
+"fr": "Lampadaire en bois",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Acacia",
+"fr": "Acacia",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ach-Schah",
+"fr": "Ach-Schah",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ahss",
+"fr": "Ahss",
+"keep": true,
+"g": ""
+},
+{
+"en": "Alice",
+"fr": "Alice",
+"keep": true,
+"g": ""
+},
+{
+"en": "Anji",
+"fr": "Anji",
+"keep": true,
+"g": ""
+},
+{
+"en": "Aspa",
+"fr": "Aspa",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bahk-Shah",
+"fr": "Bahk-Shah",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bantam",
+"fr": "Bantam",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bartholomew",
+"fr": "Bartholomew",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bass-Astha",
+"fr": "Bass-Astha",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bela",
+"fr": "Bela",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bernie",
+"fr": "Bernie",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bertraud",
+"fr": "Bertraud",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bevan",
+"fr": "Bevan",
+"keep": true,
+"g": ""
+},
+{
+"en": "Brith",
+"fr": "Brith",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bronwen",
+"fr": "Bronwen",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bruce",
+"fr": "Bruce",
+"keep": true,
+"g": ""
+},
+{
+"en": "Cabanero",
+"fr": "Cabanero",
+"keep": true,
+"g": ""
+},
+{
+"en": "Captain Granby",
+"fr": "Capitaine Granby",
+"keep": true,
+"g": ""
+},
+{
+"en": "Captain Houghton",
+"fr": "Capitaine Houghton",
+"keep": true,
+"g": ""
+},
+{
+"en": "Captain Scarlet",
+"fr": "Capitaine Scarlet",
+"keep": true,
+"g": ""
+},
+{
+"en": "Carlos",
+"fr": "Carlos",
+"keep": true,
+"g": ""
+},
+{
+"en": "Cheeseball",
+"fr": "Cheeseball",
+"keep": true,
+"g": ""
+},
+{
+"en": "Chevyn the Lizard",
+"fr": "Chevyn le Lézard",
+"keep": true,
+"g": ""
+},
+{
+"en": "Chuck",
+"fr": "Chuck",
+"keep": true,
+"g": ""
+},
+{
+"en": "Cliff",
+"fr": "Cliff",
+"keep": true,
+"g": ""
+},
+{
+"en": "Commander Novak",
+"fr": "Commandant Novak",
+"keep": true,
+"g": ""
+},
+{
+"en": "Cynthia",
+"fr": "Cynthia",
+"keep": true,
+"g": ""
+},
+{
+"en": "Demon",
+"fr": "Démon",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Diane",
+"fr": "Diane",
+"keep": true,
+"g": ""
+},
+{
+"en": "Dilbert",
+"fr": "Dilbert",
+"keep": true,
+"g": ""
+},
+{
+"en": "Doc",
+"fr": "Doc",
+"keep": true,
+"g": ""
+},
+{
+"en": "Eath",
+"fr": "Eath",
+"keep": true,
+"g": ""
+},
+{
+"en": "Eleanor",
+"fr": "Eleanor",
+"keep": true,
+"g": ""
+},
+{
+"en": "Erik Threescars",
+"fr": "Erik Trois-Balafres",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ether",
+"fr": "Ether",
+"keep": true,
+"g": ""
+},
+{
+"en": "Eunice",
+"fr": "Eunice",
+"keep": true,
+"g": ""
+},
+{
+"en": "Eustace",
+"fr": "Eustace",
+"keep": true,
+"g": ""
+},
+{
+"en": "Evelyn",
+"fr": "Evelyn",
+"keep": true,
+"g": ""
+},
+{
+"en": "Frank",
+"fr": "Frank",
+"keep": true,
+"g": ""
+},
+{
+"en": "Giant",
+"fr": "Géant",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Glenda",
+"fr": "Glenda",
+"keep": true,
+"g": ""
+},
+{
+"en": "Glogroth Von Bloov",
+"fr": "Glogroth Von Bloov",
+"keep": true,
+"g": ""
+},
+{
+"en": "Golizar",
+"fr": "Golizar",
+"keep": true,
+"g": ""
+},
+{
+"en": "Good Witch Marian",
+"fr": "Sorcière Marian",
+"keep": true,
+"g": ""
+},
+{
+"en": "Gooley",
+"fr": "Gooley",
+"keep": true,
+"g": ""
+},
+{
+"en": "Grimmet",
+"fr": "Grimmet",
+"keep": true,
+"g": ""
+},
+{
+"en": "Groovilla Dar Trog",
+"fr": "Groovilla Dar Trog",
+"keep": true,
+"g": ""
+},
+{
+"en": "Gypsy",
+"fr": "Gitane",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Harry",
+"fr": "Harry",
+"keep": true,
+"g": ""
+},
+{
+"en": "Hestia",
+"fr": "Hestia",
+"keep": true,
+"g": ""
+},
+{
+"en": "Imprisoned Human",
+"fr": "Humain prisonnier",
+"keep": true,
+"g": "m"
+},
+{
+"en": "J.R.",
+"fr": "J.R.",
+"keep": true,
+"g": ""
+},
+{
+"en": "Janice",
+"fr": "Janice",
+"keep": true,
+"g": ""
+},
+{
+"en": "Jason",
+"fr": "Jason",
+"keep": true,
+"g": ""
+},
+{
+"en": "Jeff",
+"fr": "Jeff",
+"keep": true,
+"g": ""
+},
+{
+"en": "Johnston",
+"fr": "Johnston",
+"keep": true,
+"g": ""
+},
+{
+"en": "Jonnhalyn",
+"fr": "Jonnhalyn",
+"keep": true,
+"g": ""
+},
+{
+"en": "Josh",
+"fr": "Josh",
+"keep": true,
+"g": ""
+},
+{
+"en": "Kathy",
+"fr": "Kathy",
+"keep": true,
+"g": ""
+},
+{
+"en": "Kell",
+"fr": "Kell",
+"keep": true,
+"g": ""
+},
+{
+"en": "Kneedler",
+"fr": "Kneedler",
+"keep": true,
+"g": ""
+},
+{
+"en": "Krantz",
+"fr": "Krantz",
+"keep": true,
+"g": ""
+},
+{
+"en": "Liaison Randall",
+"fr": "Agent Randall",
+"keep": true,
+"g": ""
+},
+{
+"en": "Living Statue",
+"fr": "Statue vivante",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Malka",
+"fr": "Malka",
+"keep": true,
+"g": ""
+},
+{
+"en": "Marco",
+"fr": "Marco",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mark",
+"fr": "Mark",
+"keep": true,
+"g": ""
+},
+{
+"en": "Marlowe",
+"fr": "Marlowe",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mayor DeBry",
+"fr": "Maire DeBry",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mayor Jonathan",
+"fr": "Maire Jonathan",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mayor Maher",
+"fr": "Maire Maher",
+"keep": true,
+"g": ""
+},
+{
+"en": "Moe",
+"fr": "Moe",
+"keep": true,
+"g": ""
+},
+{
+"en": "Molly",
+"fr": "Molly",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mona",
+"fr": "Mona",
+"keep": true,
+"g": ""
+},
+{
+"en": "Nance",
+"fr": "Nance",
+"keep": true,
+"g": ""
+},
+{
+"en": "Nephil Prisoner",
+"fr": "Prisonnier néphil",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Nixa",
+"fr": "Nixa",
+"keep": true,
+"g": ""
+},
+{
+"en": "Prince Chevyn",
+"fr": "Prince Chevyn",
+"keep": true,
+"g": ""
+},
+{
+"en": "Prisoner",
+"fr": "Prisonnier",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Ramirez",
+"fr": "Ramirez",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ramone",
+"fr": "Ramone",
+"keep": true,
+"g": ""
+},
+{
+"en": "Renee",
+"fr": "Renee",
+"keep": true,
+"g": ""
+},
+{
+"en": "Renn",
+"fr": "Renn",
+"keep": true,
+"g": ""
+},
+{
+"en": "Reynold",
+"fr": "Reynold",
+"keep": true,
+"g": ""
+},
+{
+"en": "Rhiannon",
+"fr": "Rhiannon",
+"keep": true,
+"g": ""
+},
+{
+"en": "Rosemary",
+"fr": "Rosemary",
+"keep": true,
+"g": ""
+},
+{
+"en": "Royce",
+"fr": "Royce",
+"keep": true,
+"g": ""
+},
+{
+"en": "Scott",
+"fr": "Scott",
+"keep": true,
+"g": ""
+},
+{
+"en": "Sianonn",
+"fr": "Sianonn",
+"keep": true,
+"g": ""
+},
+{
+"en": "Slith Prisoner",
+"fr": "Prisonnier slith",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Smart Lizard",
+"fr": "Lézard malin",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Sss-Bahss",
+"fr": "Sss-Bahss",
+"keep": true,
+"g": ""
+},
+{
+"en": "Sss-Hass",
+"fr": "Sss-Hass",
+"keep": true,
+"g": ""
+},
+{
+"en": "Sss-Kass",
+"fr": "Sss-Kass",
+"keep": true,
+"g": ""
+},
+{
+"en": "Sss-Schai",
+"fr": "Sss-Schai",
+"keep": true,
+"g": ""
+},
+{
+"en": "Sss-Tass",
+"fr": "Sss-Tass",
+"keep": true,
+"g": ""
+},
+{
+"en": "Sss-Voss",
+"fr": "Sss-Voss",
+"keep": true,
+"g": ""
+},
+{
+"en": "Sthah",
+"fr": "Sthah",
+"keep": true,
+"g": ""
+},
+{
+"en": "Sue",
+"fr": "Sue",
+"keep": true,
+"g": ""
+},
+{
+"en": "Sylow",
+"fr": "Sylow",
+"keep": true,
+"g": ""
+},
+{
+"en": "Tara",
+"fr": "Tara",
+"keep": true,
+"g": ""
+},
+{
+"en": "Terri",
+"fr": "Terri",
+"keep": true,
+"g": ""
+},
+{
+"en": "Tesik",
+"fr": "Tesik",
+"keep": true,
+"g": ""
+},
+{
+"en": "Twink",
+"fr": "Twink",
+"keep": true,
+"g": ""
+},
+{
+"en": "Undead Wizard",
+"fr": "Sorcier mort-vivant",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Vicky",
+"fr": "Vicky",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ward Allison",
+"fr": "Prévôt Allison",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ward Renee",
+"fr": "Prévôt Renee",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ward Sylow",
+"fr": "Prévôt Sylow",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ward Tesik",
+"fr": "Prévôt Tesik",
+"keep": true,
+"g": ""
+},
+{
+"en": "Wendy",
+"fr": "Wendy",
+"keep": true,
+"g": ""
+},
+{
+"en": "William",
+"fr": "William",
+"keep": true,
+"g": ""
+},
+{
+"en": "Windell",
+"fr": "Windell",
+"keep": true,
+"g": ""
+},
+{
+"en": "Witch",
+"fr": "Sorcière",
+"keep": true,
+"g": "f"
+},
+{
+"en": "X",
+"fr": "X",
+"keep": true,
+"g": ""
+},
+{
+"en": "Yong-Mi",
+"fr": "Yong-Mi",
+"keep": true,
+"g": ""
+},
+{
+"en": "Zagat",
+"fr": "Zagat",
+"keep": true,
+"g": ""
+},
+{
+"en": "Zanthia",
+"fr": "Zanthia",
+"keep": true,
+"g": ""
+},
+{
+"en": "Zed",
+"fr": "Zed",
+"keep": true,
+"g": ""
+},
+{
+"en": "Zeld",
+"fr": "Zeld",
+"keep": true,
+"g": ""
+},
+{
+"en": "A Tuft of Graymold.",
+"fr": "Touffe de moisissure grise",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Abyss Delivery.",
+"fr": "Livraison à l’Abîme",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Aid To Kyass",
+"fr": "Secours à Kyass",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Alequest.",
+"fr": "Quête de la bière",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Alexi's Message",
+"fr": "Message d’Alexi",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Anti-Poison Brew.",
+"fr": "Breuvage antipoison",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Aranea Fangs.",
+"fr": "Crocs d’Aranea",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Bandit Irritation.",
+"fr": "Bandits gênants",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Bandit Keep.",
+"fr": "Donjon des bandits",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Bandit Raiders.",
+"fr": "Bandits pillards",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Banish Adze-Haakai.",
+"fr": "Bannir Adze-Haakai",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bargha's Library.",
+"fr": "Bibliothèque de Bargha",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Barghan Diplomacy.",
+"fr": "Diplomatie barghane",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Bars & Hammers.",
+"fr": "Barreaux et marteaux",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Basilisk Hunt.",
+"fr": "Chasse au basilic",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Bat Cave Assassin.",
+"fr": "Assassin de la grotte aux chauves-souris",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Bat Swarms.",
+"fr": "Nuées de chauves-souris",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Black Drake Fang.",
+"fr": "Croc de drake noir",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Bounty - Lord Chuckles.",
+"fr": "Prime – Seigneur Chuckles",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Bounty - Rat Nest.",
+"fr": "Prime – Nid de rats",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Bounty - Sewer Presence.",
+"fr": "Prime – Présence des égouts",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Bounty - Sewer Slimes.",
+"fr": "Prime – Gelées des égouts",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Brigand Extortion.",
+"fr": "Racket des brigands",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Brigands on the Road.",
+"fr": "Brigands sur la route",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Chevyn's Ring.",
+"fr": "Anneau de Chevyn",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Chief of the Giants.",
+"fr": "Chef des géants",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Crone's Herbs.",
+"fr": "Herbes de la vieille",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Cure Hathwisa.",
+"fr": "Guérir Hathwisa",
+"keep": true,
+"g": ""
+},
+{
+"en": "Delivery - Formello.",
+"fr": "Livraison – Formello",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Delivery - Fort Draco.",
+"fr": "Livraison – Fort Draco",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Delivery - Motrax.",
+"fr": "Livraison – Motrax",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Destroy Grah-Hoth!",
+"fr": "Détruire Grah-Hoth !",
+"keep": true,
+"g": ""
+},
+{
+"en": "Dranlon's Vengeance.",
+"fr": "Vengeance de Dranlon",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Drath's Spellbook.",
+"fr": "Grimoire de Drath",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Drath's Tome.",
+"fr": "Tome de Drath",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Drive Kyass Away.",
+"fr": "Chasser Kyass",
+"keep": true,
+"g": ""
+},
+{
+"en": "Erika the Archmage.",
+"fr": "Erika l’archimage",
+"keep": true,
+"g": ""
+},
+{
+"en": "Erika's Tower.",
+"fr": "Tour d’Erika",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Escape the Arrival Caves.",
+"fr": "Échapper aux Cavernes d’arrivée",
+"keep": true,
+"g": ""
+},
+{
+"en": "Escape the Underworld!",
+"fr": "Échapper au monde souterrain !",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ethridge's Ghosts.",
+"fr": "Fantômes d’Ethridge",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Evict Cenac.",
+"fr": "Expulser Cenac",
+"keep": true,
+"g": ""
+},
+{
+"en": "Find Anastasia.",
+"fr": "Trouver Anastasia",
+"keep": true,
+"g": ""
+},
+{
+"en": "Find Solberg.",
+"fr": "Trouver Solberg",
+"keep": true,
+"g": ""
+},
+{
+"en": "Find the Exit.",
+"fr": "Trouver la sortie",
+"keep": true,
+"g": ""
+},
+{
+"en": "Formello's Mayor.",
+"fr": "Maire de Formello",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Fort Draco Wine.",
+"fr": "Vin de Fort Draco",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Fort Saffron Bandits.",
+"fr": "Bandits de Fort Safran",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Graymold Recipe.",
+"fr": "Recette de la moisissure grise",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Herbs For Ether.",
+"fr": "Herbes pour Ether",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Hot Springs?",
+"fr": "Sources chaudes ?",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Hunting Darklings.",
+"fr": "Chasse aux Ténébrins",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Intentions Of Kyass.",
+"fr": "Intentions de Kyass",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Invading Giant.",
+"fr": "Géant envahisseur",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Invading Ogre.",
+"fr": "Ogre envahisseur",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Investigate Bandits.",
+"fr": "Enquêter sur les bandits",
+"keep": true,
+"g": ""
+},
+{
+"en": "Investigate Fort Remote.",
+"fr": "Enquêter sur Fort Remote",
+"keep": true,
+"g": ""
+},
+{
+"en": "Iron Bars.",
+"fr": "Barreaux de fer",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Kelner's Note.",
+"fr": "Note de Kelner",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Khoth's Scroll.",
+"fr": "Parchemin de Khoth",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Lost Bahssikava.",
+"fr": "Bahssikava perdue",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Lost Shipment.",
+"fr": "Cargaison perdue",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Meet Silvar's Mayor.",
+"fr": "Rencontrer le maire de Silvar",
+"keep": true,
+"g": ""
+},
+{
+"en": "Message - Bargha",
+"fr": "Message – Bargha",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Message - Cormac.",
+"fr": "Message – Cormac",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Message - Fort Dranlon.",
+"fr": "Message – Fort Dranlon",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Message - Fort Duvno.",
+"fr": "Message – Fort Duvno",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Message - Shaynee.",
+"fr": "Message – Shaynee",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Message For Elizabeth.",
+"fr": "Message pour Elizabeth",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Misplaced Knowledge.",
+"fr": "Savoir égaré",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Murdering Mentta.",
+"fr": "Meurtre de Mentta",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Mushroom Meal.",
+"fr": "Repas de champignons",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Nepharim Prisoners.",
+"fr": "Prisonniers népharim",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Nephilim Encampment.",
+"fr": "Campement néphilim",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Nephilim Raiders.",
+"fr": "Pillards néphilim",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Passing Sulfras's Tower.",
+"fr": "Passer la Tour de Sulfras",
+"keep": true,
+"g": ""
+},
+{
+"en": "Picks & Shovels.",
+"fr": "Pioches et pelles",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Pyrog's Knowledge.",
+"fr": "Savoir de Pyrog",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pyrog's Papers.",
+"fr": "Papiers de Pyrog",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Recruitment: Abyss Mage.",
+"fr": "Recrutement : mage de l’Abîme",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Recruitment: Patrick's Tower.",
+"fr": "Recrutement : Tour de Patrick",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Release Grah-Hoth.",
+"fr": "Libérer Grah-Hoth",
+"keep": true,
+"g": ""
+},
+{
+"en": "Repair Demonslayer.",
+"fr": "Réparer Pourfendeur de démons",
+"keep": true,
+"g": ""
+},
+{
+"en": "Rescue a Spider.",
+"fr": "Sauver une Araignée",
+"keep": true,
+"g": ""
+},
+{
+"en": "Savage Gardening.",
+"fr": "Jardinage sauvage",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scout the Sliths.",
+"fr": "Épier les Sliths",
+"keep": true,
+"g": ""
+},
+{
+"en": "Silvar Sewer Worms!",
+"fr": "Vers des égouts de Silvar !",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Slay Sss-Thsss.",
+"fr": "Tuer Sss-Thsss",
+"keep": true,
+"g": ""
+},
+{
+"en": "Slay the Emperor.",
+"fr": "Tuer l’empereur",
+"keep": true,
+"g": ""
+},
+{
+"en": "Slith Assassin!",
+"fr": "Assassin slith !",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Slith Fort Intel.",
+"fr": "Renseignements sur le fort slith",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Slith Fortress Key.",
+"fr": "Clé de la forteresse slith",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Slithzerikai Arcana.",
+"fr": "Arcanes slithzerikai",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Solberg's Message",
+"fr": "Message de Solberg",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Sugar.",
+"fr": "Sucre",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Thantria's Note.",
+"fr": "Note de Thantria",
+"keep": true,
+"g": "f"
+},
+{
+"en": "The Castle.",
+"fr": "Le Château",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Crystal Cavern.",
+"fr": "La caverne de cristal",
+"keep": true,
+"g": "f"
+},
+{
+"en": "The Deadly Crypt.",
+"fr": "La crypte mortelle",
+"keep": true,
+"g": "f"
+},
+{
+"en": "The Empire Orb.",
+"fr": "L’orbe de l’Empire",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Exit Password.",
+"fr": "Le mot de passe de la sortie",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Fiery Pack.",
+"fr": "Le sac ardent",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Five Brooches.",
+"fr": "Les cinq broches",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "The Gap Drake.",
+"fr": "Le Drake de la brèche",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Graymold Patch.",
+"fr": "Le carré de moisissure grise",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Largest Anvil.",
+"fr": "La plus grande enclume",
+"keep": true,
+"g": "f"
+},
+{
+"en": "The Nephilim Problem.",
+"fr": "Le problème néphilim",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Ogre Mage.",
+"fr": "Le mage ogre",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Onyx Scepter.",
+"fr": "Le sceptre d’onyx",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Orb of Thralni.",
+"fr": "L’Orbe de Thralni",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Royal Seal.",
+"fr": "Le Sceau royal",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Scimitar.",
+"fr": "Le Cimeterre",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Serpent Ring.",
+"fr": "L’anneau du serpent",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Silver Circlet.",
+"fr": "Le diadème d’argent",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Slith Menace.",
+"fr": "La menace slith",
+"keep": true,
+"g": "f"
+},
+{
+"en": "The Stolen Necklace.",
+"fr": "Le collier volé",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Tower Ritual.",
+"fr": "Le rituel de la tour",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Undead Curse.",
+"fr": "La malédiction des morts-vivants",
+"keep": true,
+"g": "f"
+},
+{
+"en": "The Valorim Bestiary.",
+"fr": "Le Bestiaire de Valorim",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Walking Dead.",
+"fr": "Les morts-vivants",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "The Wisdom of Khoth.",
+"fr": "La sagesse de Khoth",
+"keep": true,
+"g": "f"
+},
+{
+"en": "The Wisdom of Motrax.",
+"fr": "La sagesse de Motrax",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Tongs & Pincers.",
+"fr": "Tenailles et pinces",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Visit Aydin.",
+"fr": "Rendre visite à Aydin",
+"keep": true,
+"g": ""
+},
+{
+"en": "Works of Magery.",
+"fr": "Œuvres de magie",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Yet Another Demon.",
+"fr": "Encore un démon",
+"keep": true,
+"g": "m"
+},
+{
+"en": "'X' Industries",
+"fr": "Industries ‘X’",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Ambrin the Mage",
+"fr": "Ambrin le mage",
+"keep": true,
+"g": ""
+},
+{
+"en": "Anastasia's Armor",
+"fr": "Armures d’Anastasia",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Archery Training",
+"fr": "Entraînement au tir à l’arc",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Bernie's Brews",
+"fr": "Breuvages de Bernie",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Bernie's Papers",
+"fr": "Papiers de Bernie",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Boutell's Smithy",
+"fr": "Forge de Boutell",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Brantford's Stuff",
+"fr": "Affaires de Brantford",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Bruce the Fletcher",
+"fr": "Bruce le fléchier",
+"keep": true,
+"g": ""
+},
+{
+"en": "Carlos's Munchies",
+"fr": "Gâteries de Carlos",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Carol's Bakery",
+"fr": "Boulangerie de Carol",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Carol's Healing",
+"fr": "Soins de Carol",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Cliff the Smith",
+"fr": "Cliff le forgeron",
+"keep": true,
+"g": ""
+}
+]

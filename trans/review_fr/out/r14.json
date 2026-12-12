@@ -1,0 +1,8 @@
+[
+{"key": "t49RuinedBanditdlg__01#32", "type": "register", "why": "Party must not say je; 'like' is a filler, not 'I don't know'", "fr": "« Tu ne pourrais pas simplement, disons, monter une ferme ou un truc du genre ? »"},
+{"key": "t51Fort Spiredlg__01#16", "type": "register", "why": "Party speaks as nous (me -> nous)", "fr": "« Que pouvez-vous nous dire sur l’Abîme ? »"},
+{"key": "t51Fort Spiredlg__01#22", "type": "register", "why": "Party speaks as nous (me -> nous)", "fr": "« Est-ce sans danger pour nous d’y aller ? »"},
+{"key": "t51Fort Spiredlg__01#26", "type": "register", "why": "Party speaks as nous (I -> nous)", "fr": "« Devrons-nous nous présenter de nouveau à l’avenir ? »"},
+{"key": "t51Fort Spiredlg__01#28", "type": "register", "why": "Party speaks as nous (I -> nous)", "fr": "« Nous devons nous présenter. »"},
+{"key": "t51Fort Spiredlg__03#130", "type": "grammar", "why": "'bien que' requires the subjunctive, not the conditional", "fr": "Il vous fait signe de vous asseoir en face de lui, bien qu’il préfère manifestement rester seul."}
+]

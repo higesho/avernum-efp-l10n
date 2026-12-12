@@ -1,0 +1,1802 @@
+[
+{
+"en": "Avernum",
+"fr": "Avernum",
+"keep": true,
+"g": ""
+},
+{
+"en": "Empire",
+"fr": "Empire",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Abyss",
+"fr": "Abîme",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Grah",
+"fr": "Grah",
+"keep": true,
+"g": ""
+},
+{
+"en": "Castle",
+"fr": "Château",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Great Cave",
+"fr": "Grande Caverne",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Kyass",
+"fr": "Kyass",
+"keep": true,
+"g": ""
+},
+{
+"en": "Tower of Magi",
+"fr": "Tour des Mages",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Formello",
+"fr": "Formello",
+"keep": true,
+"g": ""
+},
+{
+"en": "Sss",
+"fr": "Sss",
+"keep": true,
+"g": ""
+},
+{
+"en": "Avernites",
+"fr": "Avernites",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Erika",
+"fr": "Erika",
+"keep": true,
+"g": ""
+},
+{
+"en": "Scimitar",
+"fr": "Cimeterre",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Avernite",
+"fr": "Avernite",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Freehold",
+"fr": "Terre franche",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Motrax",
+"fr": "Motrax",
+"keep": true,
+"g": ""
+},
+{
+"en": "Emperor Hawthorne",
+"fr": "Empereur Hawthorne",
+"keep": true,
+"g": ""
+},
+{
+"en": "Spider",
+"fr": "Araignée",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Hawthorne",
+"fr": "Hawthorne",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bargha",
+"fr": "Bargha",
+"keep": true,
+"g": ""
+},
+{
+"en": "Dharmon",
+"fr": "Dharmon",
+"keep": true,
+"g": ""
+},
+{
+"en": "Silvar",
+"fr": "Silvar",
+"keep": true,
+"g": ""
+},
+{
+"en": "First Expedition",
+"fr": "Première expédition",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Khoth",
+"fr": "Khoth",
+"keep": true,
+"g": ""
+},
+{
+"en": "Cotra",
+"fr": "Cotra",
+"keep": true,
+"g": ""
+},
+{
+"en": "Door",
+"fr": "porte",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Pyrog",
+"fr": "Pyrog",
+"keep": true,
+"g": ""
+},
+{
+"en": "Spire",
+"fr": "Spire",
+"keep": true,
+"g": ""
+},
+{
+"en": "Demonslayer",
+"fr": "Pourfendeur de démons",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Fort Draco",
+"fr": "Fort Draco",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Drath",
+"fr": "Drath",
+"keep": true,
+"g": ""
+},
+{
+"en": "Fort Avernum",
+"fr": "Fort Avernum",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Almaria",
+"fr": "Almaria",
+"keep": true,
+"g": ""
+},
+{
+"en": "Patrick",
+"fr": "Patrick",
+"keep": true,
+"g": ""
+},
+{
+"en": "King Micah",
+"fr": "Roi Micah",
+"keep": true,
+"g": ""
+},
+{
+"en": "Spell",
+"fr": "sort",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Haakai",
+"fr": "Haakai",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Sulfras",
+"fr": "Sulfras",
+"keep": true,
+"g": ""
+},
+{
+"en": "Fort Duvno",
+"fr": "Fort Duvno",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Fort Remote",
+"fr": "Fort Remote",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Micah",
+"fr": "Micah",
+"keep": true,
+"g": ""
+},
+{
+"en": "Eastern Gallery",
+"fr": "Galerie orientale",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Fort Dranlon",
+"fr": "Fort Dranlon",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Solberg",
+"fr": "Solberg",
+"keep": true,
+"g": ""
+},
+{
+"en": "Fort Emerald",
+"fr": "Fort Émeraude",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Ghost",
+"fr": "Fantôme",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Lagran",
+"fr": "Lagran",
+"keep": true,
+"g": ""
+},
+{
+"en": "Meena",
+"fr": "Meena",
+"keep": true,
+"g": ""
+},
+{
+"en": "Triad",
+"fr": "Triade",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Emperor",
+"fr": "Empereur",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Mertis",
+"fr": "Mertis",
+"keep": true,
+"g": ""
+},
+{
+"en": "Patrick's Tower",
+"fr": "Tour de Patrick",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Aydin",
+"fr": "Aydin",
+"keep": true,
+"g": ""
+},
+{
+"en": "Blosk",
+"fr": "Blosk",
+"keep": true,
+"g": ""
+},
+{
+"en": "Gnass",
+"fr": "Gnass",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ward",
+"fr": "Prévôt",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Adze",
+"fr": "Adze",
+"keep": true,
+"g": ""
+},
+{
+"en": "Athron",
+"fr": "Athron",
+"keep": true,
+"g": ""
+},
+{
+"en": "Cloak",
+"fr": "Cape",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Dexter",
+"fr": "Dexter",
+"keep": true,
+"g": ""
+},
+{
+"en": "Akhronath",
+"fr": "Akhronath",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bill",
+"fr": "Bill",
+"keep": true,
+"g": ""
+},
+{
+"en": "Rone",
+"fr": "Rone",
+"keep": true,
+"g": ""
+},
+{
+"en": "Split",
+"fr": "Queue-fendue",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Statue",
+"fr": "Statue",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Tool Use",
+"fr": "Usage d’outils",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Box",
+"fr": "Boîte",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Linda",
+"fr": "Linda",
+"keep": true,
+"g": ""
+},
+{
+"en": "Tower",
+"fr": "Tour",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Ur-Basilisk",
+"fr": "Ur-basilic",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Valorim Bestiary",
+"fr": "Bestiaire de Valorim",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Zemera",
+"fr": "Zemera",
+"keep": true,
+"g": ""
+},
+{
+"en": "Claudette",
+"fr": "Claudette",
+"keep": true,
+"g": ""
+},
+{
+"en": "Crown Token",
+"fr": "Jeton de la Couronne",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Garzahd",
+"fr": "Garzahd",
+"keep": true,
+"g": ""
+},
+{
+"en": "Houghton",
+"fr": "Houghton",
+"keep": true,
+"g": ""
+},
+{
+"en": "Key",
+"fr": "clé",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Leith",
+"fr": "Leith",
+"keep": true,
+"g": ""
+},
+{
+"en": "Lethem",
+"fr": "Lethem",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mentta",
+"fr": "Mentta",
+"keep": true,
+"g": ""
+},
+{
+"en": "Thantria",
+"fr": "Thantria",
+"keep": true,
+"g": ""
+},
+{
+"en": "Anastasia",
+"fr": "Anastasia",
+"keep": true,
+"g": ""
+},
+{
+"en": "Andrew",
+"fr": "Andrew",
+"keep": true,
+"g": ""
+},
+{
+"en": "Archmage Erika",
+"fr": "Archimage Erika",
+"keep": true,
+"g": ""
+},
+{
+"en": "Curing",
+"fr": "Guérison",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Fort Spire",
+"fr": "Fort Spire",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Royal Seal",
+"fr": "Sceau royal",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Spider Hatchling",
+"fr": "Petit d’araignée",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Spider Lord",
+"fr": "Seigneur araignée",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Chance",
+"fr": "Hasard",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Chevyn",
+"fr": "Chevyn",
+"keep": true,
+"g": ""
+},
+{
+"en": "Chuckles",
+"fr": "Chuckles",
+"keep": true,
+"g": ""
+},
+{
+"en": "Clan",
+"fr": "clan",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Council",
+"fr": "Conseil",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Dispel Barrier",
+"fr": "Briser la barrière",
+"keep": true,
+"g": ""
+},
+{
+"en": "Eduardo",
+"fr": "Eduardo",
+"keep": true,
+"g": ""
+},
+{
+"en": "Elixir",
+"fr": "élixir",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Hathwisa",
+"fr": "Hathwisa",
+"keep": true,
+"g": ""
+},
+{
+"en": "Heal",
+"fr": "Soin",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Kai",
+"fr": "Kai",
+"keep": true,
+"g": ""
+},
+{
+"en": "Lava Lizard",
+"fr": "Lézard de lave",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Lost Bahssikava",
+"fr": "Bahssikava perdue",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Orb of Thralni",
+"fr": "Orbe de Thralni",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Royal Seal of the Empire",
+"fr": "Sceau royal de l’Empire",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Slavering Imp",
+"fr": "Diablotin bavant",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Tor",
+"fr": "Tor",
+"keep": true,
+"g": ""
+},
+{
+"en": "Walner",
+"fr": "Walner",
+"keep": true,
+"g": ""
+},
+{
+"en": "Arachnid Servitor",
+"fr": "Serviteur arachnide",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Bahssikava",
+"fr": "Bahssikava",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bohman",
+"fr": "Bohman",
+"keep": true,
+"g": ""
+},
+{
+"en": "Captain Johnson",
+"fr": "Capitaine Johnson",
+"keep": true,
+"g": ""
+},
+{
+"en": "Control",
+"fr": "Ctrl",
+"keep": false,
+"g": ""
+},
+{
+"en": "Damage Dealt",
+"fr": "Dégâts infligés",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Damage Taken",
+"fr": "Dégâts subis",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Drake",
+"fr": "Drake",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Efram",
+"fr": "Efram",
+"keep": true,
+"g": ""
+},
+{
+"en": "Eldin",
+"fr": "Eldin",
+"keep": true,
+"g": ""
+},
+{
+"en": "Elizabeth",
+"fr": "Elizabeth",
+"keep": true,
+"g": ""
+},
+{
+"en": "Fort Saffron",
+"fr": "Fort Safran",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Gilbert",
+"fr": "Gilbert",
+"keep": true,
+"g": ""
+},
+{
+"en": "Legare",
+"fr": "Legare",
+"keep": true,
+"g": ""
+},
+{
+"en": "Matthias",
+"fr": "Matthias",
+"keep": true,
+"g": ""
+},
+{
+"en": "Merchant",
+"fr": "Marchand",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Miles",
+"fr": "Miles",
+"keep": true,
+"g": ""
+},
+{
+"en": "Nephilim",
+"fr": "Néphilim",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Paul",
+"fr": "Paul",
+"keep": true,
+"g": ""
+},
+{
+"en": "Quickghast",
+"fr": "Goule véloce",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Skarragath",
+"fr": "Skarragath",
+"keep": true,
+"g": ""
+},
+{
+"en": "Archmage Solberg",
+"fr": "Archimage Solberg",
+"keep": true,
+"g": ""
+},
+{
+"en": "Arena",
+"fr": "Arène",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Blessed Athame",
+"fr": "Athamé béni",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Blow",
+"fr": "coup",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Boutell",
+"fr": "Boutell",
+"keep": true,
+"g": ""
+},
+{
+"en": "Carol",
+"fr": "Carol",
+"keep": true,
+"g": ""
+},
+{
+"en": "Cave Lore",
+"fr": "Savoir des cavernes",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Cenac",
+"fr": "Cenac",
+"keep": true,
+"g": ""
+},
+{
+"en": "Cliff Imp",
+"fr": "Diablotin rocheux",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Combat",
+"fr": "combat",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Draco",
+"fr": "Draco",
+"keep": true,
+"g": ""
+},
+{
+"en": "Endurance",
+"fr": "Endurance",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Freehold of Kyass",
+"fr": "Terre franche de Kyass",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Gremlin's Gold",
+"fr": "Or du gremlin",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Hero",
+"fr": "héros",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Hodgson",
+"fr": "Hodgson",
+"keep": true,
+"g": ""
+},
+{
+"en": "Huge Basilisk",
+"fr": "Basilic géant",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Intelligence",
+"fr": "Intelligence",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Items",
+"fr": "objets",
+"keep": false,
+"g": "mpl"
+},
+{
+"en": "Johnson",
+"fr": "Johnson",
+"keep": true,
+"g": ""
+},
+{
+"en": "Josie",
+"fr": "Josie",
+"keep": true,
+"g": ""
+},
+{
+"en": "Kelner",
+"fr": "Kelner",
+"keep": true,
+"g": ""
+},
+{
+"en": "Konig",
+"fr": "Konig",
+"keep": true,
+"g": ""
+},
+{
+"en": "Lizard",
+"fr": "Lézard",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Mage",
+"fr": "Mage",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Mairwen",
+"fr": "Mairwen",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mick",
+"fr": "Mick",
+"keep": true,
+"g": ""
+},
+{
+"en": "Minor Heal",
+"fr": "Soin mineur",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Nyryssa",
+"fr": "Nyryssa",
+"keep": true,
+"g": ""
+},
+{
+"en": "Quick Spell",
+"fr": "Sort rapide",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scab",
+"fr": "Scab",
+"keep": true,
+"g": ""
+},
+{
+"en": "Scree Caves",
+"fr": "Cavernes d’éboulis",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Settings",
+"fr": "Paramètres",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Shedding Mass",
+"fr": "Masse en mue",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Slithzerikai",
+"fr": "Slithzerikai",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Smite",
+"fr": "Châtiment",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Spells",
+"fr": "sorts",
+"keep": false,
+"g": "mpl"
+},
+{
+"en": "Spouting Slime",
+"fr": "Gelée jaillissante",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Thairl",
+"fr": "Thairl",
+"keep": true,
+"g": ""
+},
+{
+"en": "Third Circle",
+"fr": "Troisième Cercle",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Thralni",
+"fr": "Thralni",
+"keep": true,
+"g": ""
+},
+{
+"en": "Tyoarik",
+"fr": "Tyoarik",
+"keep": true,
+"g": ""
+},
+{
+"en": "Warrick",
+"fr": "Warrick",
+"keep": true,
+"g": ""
+},
+{
+"en": "Arrival Caves",
+"fr": "Cavernes d’arrivée",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Ashworth",
+"fr": "Ashworth",
+"keep": true,
+"g": ""
+},
+{
+"en": "Barrier",
+"fr": "barrière",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Bertrand",
+"fr": "Bertrand",
+"keep": true,
+"g": ""
+},
+{
+"en": "Brooch",
+"fr": "broche",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Caius",
+"fr": "Caius",
+"keep": true,
+"g": ""
+},
+{
+"en": "Clive",
+"fr": "Clive",
+"keep": true,
+"g": ""
+},
+{
+"en": "Curse",
+"fr": "malédiction",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Dexterity",
+"fr": "Dextérité",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Droknarr",
+"fr": "Droknarr",
+"keep": true,
+"g": ""
+},
+{
+"en": "Elspeth",
+"fr": "Elspeth",
+"keep": true,
+"g": ""
+},
+{
+"en": "Empire Infiltrator",
+"fr": "Espion de l’Empire",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Ethridge",
+"fr": "Ethridge",
+"keep": true,
+"g": ""
+},
+{
+"en": "Gad",
+"fr": "Gad",
+"keep": true,
+"g": ""
+},
+{
+"en": "Gap Drake",
+"fr": "Drake de la brèche",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Gary",
+"fr": "Gary",
+"keep": true,
+"g": ""
+},
+{
+"en": "Haakai Lord",
+"fr": "Seigneur haakai",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Helena",
+"fr": "Helena",
+"keep": true,
+"g": ""
+},
+{
+"en": "Hrethra",
+"fr": "Hrethra",
+"keep": true,
+"g": ""
+},
+{
+"en": "Icy Rain",
+"fr": "Pluie glaciale",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Jasmine",
+"fr": "Jasmine",
+"keep": true,
+"g": ""
+},
+{
+"en": "Julio",
+"fr": "Julio",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ko",
+"fr": "Ko",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mage Spells",
+"fr": "Sorts de mage",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Malville",
+"fr": "Malville",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mandvi",
+"fr": "Mandvi",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mayor Evelyn",
+"fr": "Maire Evelyn",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mother Claudette",
+"fr": "Mère Claudette",
+"keep": true,
+"g": ""
+},
+{
+"en": "Nizzrek",
+"fr": "Nizzrek",
+"keep": true,
+"g": ""
+},
+{
+"en": "Phyllea",
+"fr": "Phyllea",
+"keep": true,
+"g": ""
+},
+{
+"en": "Priest",
+"fr": "Prêtre",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Priest Spells",
+"fr": "Sorts de prêtre",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Prynne",
+"fr": "Prynne",
+"keep": true,
+"g": ""
+},
+{
+"en": "Rogow",
+"fr": "Rogow",
+"keep": true,
+"g": ""
+},
+{
+"en": "Rosie",
+"fr": "Rosie",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ruby Skeleton",
+"fr": "Squelette de rubis",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Shaynee",
+"fr": "Shaynee",
+"keep": true,
+"g": ""
+},
+{
+"en": "Spiral Pit",
+"fr": "Gouffre en spirale",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Starcap",
+"fr": "Starcap",
+"keep": true,
+"g": ""
+},
+{
+"en": "Trained Basilisk",
+"fr": "Basilic dressé",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Vermeers",
+"fr": "Vermeers",
+"keep": true,
+"g": ""
+},
+{
+"en": "Watchlizard",
+"fr": "Lézard de garde",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Ach",
+"fr": "Ach",
+"keep": true,
+"g": ""
+},
+{
+"en": "Adam",
+"fr": "Adam",
+"keep": true,
+"g": ""
+},
+{
+"en": "Aid",
+"fr": "secours",
+"keep": false,
+"g": "mpl"
+},
+{
+"en": "Aife",
+"fr": "Aife",
+"keep": true,
+"g": ""
+},
+{
+"en": "Aimee",
+"fr": "Aimee",
+"keep": true,
+"g": ""
+},
+{
+"en": "Alexi",
+"fr": "Alexi",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ambrin",
+"fr": "Ambrin",
+"keep": true,
+"g": ""
+},
+{
+"en": "Aranea Watcher",
+"fr": "Guetteur Aranea",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Arcane",
+"fr": "arcanique",
+"keep": false,
+"g": ""
+},
+{
+"en": "Arcane Lore",
+"fr": "Savoir arcanique",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Asp",
+"fr": "Asp",
+"keep": true,
+"g": ""
+},
+{
+"en": "Avernite Prisoner",
+"fr": "Prisonnier avernite",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Belinda",
+"fr": "Belinda",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bench ND",
+"fr": "Banc ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Benth",
+"fr": "Benth",
+"keep": true,
+"g": ""
+},
+{
+"en": "Bestiary",
+"fr": "Bestiaire",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Bolt of Fire",
+"fr": "Trait de feu",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Brandon",
+"fr": "Brandon",
+"keep": true,
+"g": ""
+},
+{
+"en": "Brantford",
+"fr": "Brantford",
+"keep": true,
+"g": ""
+},
+{
+"en": "Calder",
+"fr": "Calder",
+"keep": true,
+"g": ""
+},
+{
+"en": "Character Editor",
+"fr": "Éditeur de personnage",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Chasm Drake",
+"fr": "Drake des crevasses",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Church Of The All",
+"fr": "Église du Tout",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Cleese",
+"fr": "Cleese",
+"keep": true,
+"g": ""
+},
+{
+"en": "Cloak of Blades",
+"fr": "Cape de lames",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Cloak of Bolts",
+"fr": "Cape d’éclairs",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Cloak of Curses",
+"fr": "Cape de malédiction",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Cloak of the Arcane",
+"fr": "Cape des arcanes",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Commander Rosie",
+"fr": "Commandante Rosie",
+"keep": true,
+"g": ""
+},
+{
+"en": "Cortath",
+"fr": "Cortath",
+"keep": true,
+"g": ""
+},
+{
+"en": "Darklake Pub",
+"fr": "Taverne du Lac noir",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Darklings",
+"fr": "Ténébrins",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Daze",
+"fr": "Étourdissement",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Death Curse",
+"fr": "Malédiction mortelle",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Demel",
+"fr": "Demel",
+"keep": true,
+"g": ""
+},
+{
+"en": "Draconic Sentinel",
+"fr": "Veilleur draconique",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Dread Curse",
+"fr": "Malédiction funeste",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Dunbar",
+"fr": "Dunbar",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ellen",
+"fr": "Ellen",
+"keep": true,
+"g": ""
+},
+{
+"en": "Elmer",
+"fr": "Elmer",
+"keep": true,
+"g": ""
+},
+{
+"en": "Empire Dervish",
+"fr": "Derviche impérial",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Entwhistle",
+"fr": "Entwhistle",
+"keep": true,
+"g": ""
+},
+{
+"en": "Evysss",
+"fr": "Evysss",
+"keep": true,
+"g": ""
+},
+{
+"en": "Fire",
+"fr": "feu",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Fireblast",
+"fr": "Déflagration",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Focus",
+"fr": "concentration",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Frenzied Spider",
+"fr": "Araignée frénétique",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Garthass",
+"fr": "Garthass",
+"keep": true,
+"g": ""
+},
+{
+"en": "Goodness",
+"fr": "Bonté",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Grant",
+"fr": "Grant",
+"keep": true,
+"g": ""
+},
+{
+"en": "Healing Herbs",
+"fr": "Herbes de soin",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Hrror of the Fang",
+"fr": "Hrror du Croc",
+"keep": true,
+"g": ""
+},
+{
+"en": "Inventory",
+"fr": "Inventaire",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Jay",
+"fr": "Jay",
+"keep": true,
+"g": ""
+},
+{
+"en": "Jen",
+"fr": "Jen",
+"keep": true,
+"g": ""
+},
+{
+"en": "Jenny",
+"fr": "Jenny",
+"keep": true,
+"g": ""
+},
+{
+"en": "Junk Bag",
+"fr": "Sac de bric-à-brac",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Ken",
+"fr": "Ken",
+"keep": true,
+"g": ""
+},
+{
+"en": "Lamp",
+"fr": "Lampe",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Matt",
+"fr": "Matt",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mayor Steele",
+"fr": "Maire Steele",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mertis Arms",
+"fr": "Auberge de Mertis",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Part",
+"fr": "partie",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Path of the True Way",
+"fr": "Chemin de la Vraie Voie",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Portal Guard",
+"fr": "Garde du portail",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Protection",
+"fr": "Protection",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Punishment Golem",
+"fr": "Golem punisseur",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Quicksave",
+"fr": "Sauvegarde rapide",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Remote",
+"fr": "Remote",
+"keep": true,
+"g": ""
+},
+{
+"en": "Return Life",
+"fr": "Retour à la vie",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Rita",
+"fr": "Rita",
+"keep": true,
+"g": ""
+},
+{
+"en": "Sabrina",
+"fr": "Sabrina",
+"keep": true,
+"g": ""
+},
+{
+"en": "Shelves D",
+"fr": "Étagères D",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Silverio",
+"fr": "Silverio",
+"keep": true,
+"g": ""
+},
+{
+"en": "Skatha",
+"fr": "Skatha",
+"keep": true,
+"g": ""
+},
+{
+"en": "Smith",
+"fr": "forgeron",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Speakers of Holy Chance",
+"fr": "Orateurs du Hasard sacré",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Spellbook",
+"fr": "grimoire",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Summon",
+"fr": "invocation",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Throndell",
+"fr": "Throndell",
+"keep": true,
+"g": ""
+},
+{
+"en": "Tina",
+"fr": "Tina",
+"keep": true,
+"g": ""
+},
+{
+"en": "Toddric",
+"fr": "Toddric",
+"keep": true,
+"g": ""
+},
+{
+"en": "Vennel",
+"fr": "Vennel",
+"keep": true,
+"g": ""
+},
+{
+"en": "Wall Hanging D",
+"fr": "Tenture murale D",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Ward of Elements",
+"fr": "Égide des éléments",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Ward of Steel",
+"fr": "Égide d’acier",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Ward of Thoughts",
+"fr": "Égide des pensées",
+"keep": true,
+"g": "f"
+}
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "key": "t6Undergrounddlg__01#22",
+  "type": "grammar",
+  "why": "'Le mur est s'effrite' is ungrammatical; east wall is crumbling",
+  "fr": "« Dans le bâtiment juste après la porte. Le mur de l’est s’effrite. Ce serait bien s’il y avait un autre moyen d’entrer dans les cellules sans être vu, mais si c’est le cas, je ne l’ai pas encore trouvé. Ah, et faites attention près de cette crypte. »"
+ },
+ {
+  "key": "t67Ruined Forttxt__01#24",
+  "type": "meaning",
+  "why": "'Quoi qu'ait ravagé cet endroit' makes the place the subject; the thing that devastated it is the subject",
+  "fr": "C’était le plus grand bâtiment du fort. Ce qui a ravagé cet endroit l’a fendu, a méthodiquement mis chaque pièce à nu et a embrasé tout ce qu’elle contenait d’un feu intense."
+ },
+ {
+  "key": "t69FortressofGrahdlg__01#35",
+  "type": "register",
+  "why": "Tyoarik speaks broken toi-form; 'Vous bien faire' breaks it",
+  "fr": "Il rit. « Bien fait pour lui ! Toi bien faire ! Au revoir ! » Il disparaît."
+ },
+ {
+  "key": "t69FortressofGrahdlg__01#51",
+  "type": "meaning",
+  "why": "'You did!' mistranslated as 'Vrai !'; broken imp speech",
+  "fr": "« Toi réussir ! Hourra ! Maintenant vie de diablotin reprendre bien, avec viande et amusement ! » Il renverse joyeusement un tas de provisions et s’en va."
+ }
+]

@@ -1,0 +1,7 @@
+[
+{"key": "mobfrenzy__01#2", "type": "grammar", "why": "Name has unknown gender: 'est épuisé' agrees with it; use a verb", "fr": "s’épuise. Ses attaques ralentissent pendant un court instant."},
+{"key": "mobnature__01#2", "type": "grammar", "why": "'semble nerveux' forces masculine agreement with an unknown-gender name", "fr": "montre des signes de nervosité, mais vous parvenez à le calmer."},
+{"key": "mobtwopts__01#0", "type": "omission", "why": "Verb 'don't learn' (n’apprenez) missing; the next fragment is 'rien d’intéressant.'", "fr": "Discussion : Vous échangez quelques banalités, mais n’apprenez"},
+{"key": "o12Southern Abystxt__01#42", "type": "term", "why": "The militia calls the party 'les taupes' (character sheet), not campagnols", "fr": "L’un d’eux tend une main crasseuse. « Allez, les taupes. Vous voulez visiter nos terres ? Il faut payer le péage. Dix pièces, ou vous le regretterez. »"},
+{"key": "o13NearChasmtxt__01#43", "type": "grammar", "why": "Wrong auxiliary: 'n’ont pas encore revenus' should be 'ne sont pas encore revenus'", "fr": "Vous trouvez tout de même une chose de valeur qu’ils ne sont pas encore revenus chercher. C’est un gros tas de barres de fer. Elles sont à l’arrière d’un chariot, sous une bâche. Le chariot s’affaisse sous leur poids."}
+]

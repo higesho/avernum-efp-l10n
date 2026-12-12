@@ -1,0 +1,18 @@
+{
+ "76": "Cheeseball",
+ "77": "Vous voyez un gros chat calico paresseux. Il vous regarde avec un profond dédain.",
+ "78": "« Je… » dit-il d’un ton impérial, « … suis Cheeseball. »",
+ "79": "Cheeseball rôde dans les couloirs de cette tour infernalement chaude, en quête d’une proie convenable. Son poil se dresse sans cesse de façon peu seyante.",
+ "80": "« Tu sais parler ? »",
+ "81": "« Oui, bien sûr, humains. Vous ne reconnaissez donc pas un familier quand vous en voyez un ? »",
+ "82": "« Qu’est-ce qu’un familier ? »",
+ "83": "« Je suis le fidèle serviteur de Solberg. Je l’assiste, je veille sur lui et je l’accompagne, même quand il m’emmène au fond du dernier gouffre de l’enfer. »",
+ "84": "« Tu es allé au fond du dernier gouffre de l’enfer ? »",
+ "85": "Il tousse et secoue la suie de sa fourrure. « Pour quoi prenez-vous cet endroit ? On ne peut jamais partir. Pas de souris. Pas de dignité. Si je n’étais pas lié par magie à rester avec le Chauve, je serais déjà parti. Mais la tour… voilà un lieu pour un chat. »",
+ "86": "« Tu parles de la Tour des Mages ? »",
+ "87": "Il ronronne. « Et comment ! Voilà l’endroit pour un chat ! Du prestige ! De l’excitation ! Des souris ! De l’herbe à chat mutante ! D’autres chats, dont certains d’un autre sexe que moi ! Qu’importe s’il y avait des démons ? Je pouvais m’en occuper ! Je veux rentrer chez moi. Je le mérite. » ",
+ "88": "Cheeseball s’agite, dans une démonstration de fureur parfaitement peu intimidante. Puis il s’éloigne, sans perdre de temps à dire au revoir.",
+ "_voices": {
+  "Cheeseball": "vous to the party ('humains'); imperious, vain, grumbling talking cat (male), familiar of Solberg, calls Solberg 'le Chauve'. Party → him: tu (animal, mocking)"
+ }
+}

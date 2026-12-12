@@ -1,0 +1,26 @@
+{
+ "0": "Nizzrek",
+ "1": "Un minuscule diablotin est assis sur l’immense trône. Il lance nonchalamment de petites boules de flamme d’une griffe à l’autre.",
+ "2": "En vous voyant, il ricane, complètement indifférent à sa propre sécurité. « Seigneur Nizzrek ! Nizzrek c’est moi ! C’est ma forteresse maintenant ! Forteresse de Nizzrek pour toujours ! »",
+ "3": "Nizzrek est assis sur le trône et ricane. « Vous dans forteresse de Nizzrek maintenant ! Fort Nizzrek ! Moi toujours su que je ferais quelque chose de ma vie ! »",
+ "4": "« Qu’es-tu ? Pourquoi es-tu ici ? »",
+ "5": "Il glapit de joie. « On m’a laissé pour vous donner un petit message. Juste un tout petit message ! Hiiii ! » Il sourit, découvrant une multitude de minuscules dents rouges, tranchantes comme des rasoirs.",
+ "6": "« Crache le morceau, alors. » ",
+ "7": "« Le puissant Grah-Hoth vous invite cordialement à lui rendre visite dans son nouveau fort ! »",
+ "8": "« Vraiment ? Pourquoi ? »",
+ "9": "« Pour pouvoir vous geler. »",
+ "10": "« Pourquoi ferait-il cela ? »",
+ "11": "« Pour vous infliger les mille tourments des damnés, l’un après l’autre. Vous supplierez qu’on vous laisse la chance de trahir tout Avernum, ne serait-ce que pour obtenir un instant de répit à vos souffrances. »",
+ "12": "« Où est son nouveau fort ? »",
+ "13": "Il se roule dans le trône, secoué de tressaillements d’excitation et d’amusement. « Nord-ouest. Au-delà du lac de lave ! Il vous convoque là-bas, pour un combat loyal ! Vous feriez mieux d’y aller, ou vous êtes perdus ! »",
+ "14": "« C’est Grah-Hoth qui est perdu. »",
+ "15": "Le diablotin pousse un cri strident, un bruit hideux et perçant, à la fois douloureux et dérangeant. « Non, noooon. Il va vous tuer tous ! Tous ! Il aura sa vengeance. Il vous gèlera sur place, et nous vous maltraiterons pendant des années et des années. »",
+ "16": "« Vous mourrez tous, et lentement. »",
+ "17": "« Nous le tuerons, comme nous allons te tuer. »",
+ "18": "« Et lui, il esquivera vos lames, comme je vais le faire. » Il rit de nouveau et disparaît. Seule sa voix reste dans l’air, un bref instant. « Bientôt, votre tourment commence ! »",
+ "19": "« Nous en avons assez de tes railleries. » (Vous vous éloignez.)",
+ "20": "Vous vous détournez. Le diablotin rit d’un air moqueur pendant que vous partez.",
+ "_voices": {
+  "Nizzrek": "vous to the party (plural); tiny, gleeful, mocking imp, broken French (infinitives, no articles) only where the English is broken. Party → him: tu (monster)"
+ }
+}

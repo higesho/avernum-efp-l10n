@@ -1,0 +1,23 @@
+{
+ "0": "Des bandits ont caché un butin dans une grotte ici. Il y a un tas d’or et un beau casque. Rien ne justifie de les laisser le garder.",
+ "6": "Blottie dans le recoin le plus éloigné de cette lointaine caverne, vous découvrez une tour de pierre ronde. L’unique entrée est couverte d’une épaisse pièce de cuir. Une femme à l’intérieur vous appelle. « Entrez ! Entrez ! »",
+ "7": "Un panneau près de l’entrée indique : « Le Bazar de Shaynee. »",
+ "12": "La tour est petite, parfumée d’encens, et remplie à craquer d’objets de toutes sortes. Il y a des armes, des armures et des objets artisanaux, fabriqués par des humains, des Sliths et des Néphilim.",
+ "13": "Entre les objets s’affaire une femme petite, trapue, incroyablement animée, aux cheveux noirs. « Bienvenue dans mon bazar ! » dit-elle. « Je suis Shaynee. Et quand quelqu’un cherche quelque chose, il vient chez moi ! Voulez-vous voir ma marchandise ? »",
+ "15": "L’endroit est petit, parfumé d’encens, et rempli à craquer d’objets de toutes sortes. Il y a des armes, des armures et des objets artisanaux, fabriqués par des humains, des Sliths et des Néphilim.",
+ "16": "Entre les objets s’affaire une femme petite, trapue, incroyablement animée, aux cheveux noirs. « Bienvenue dans mon bazar ! » dit-elle. « Je suis Shaynee. » Vous lui dites que vous avez un message pour elle. Elle le prend et le lit.",
+ "17": "Après un moment, elle lève les yeux vers vous. Elle semble contrariée. « Vous n’auriez pas pu me le faire parvenir plus vite ? C’était une affaire de commerce. Urgente ! Leith et moi, nous aurions pu faire fortune, s’il n’est pas trop tard. »",
+ "18": "« Bon, je suppose que je ferais bien de vous récompenser. J’ai de vieux parchemins magiques. Vous pouvez les parcourir, si vous voulez. Vous pourriez peut-être y apprendre quelque chose. Ou alors, vous pouvez faire des achats. »",
+ "24": "Un petit réseau de fermes très prospères a surgi autour de cette source. Des champignons à l’air délicieux et de gros lézards bien juteux sont surveillés par des fermiers armés et vigilants.",
+ "25": "La plupart des fermes que vous avez vues dans la Grande Caverne étaient plutôt maigres. Cette région riche est une agréable exception.",
+ "30": "Au pied d’un énorme monticule de pierre, vous trouvez une halle de pierre qui sert de forge. Des hommes et des femmes en sueur, couverts de suie, extraient le minerai et le traitent pour en faire des armes destinées à combattre les nombreux ennemis d’Avernum.",
+ "31": "Près de la fonderie, vous trouvez un forgeron qui vend un large choix d’armures de qualité. Elles sont bien plus belles que pratiquement toutes celles que vous avez vues jusqu’ici à Avernum.",
+ "34": "Vous croisez une troupe de soldats avernites. Le bruit de vos aventures s’est répandu. Ils vous reconnaissent et vous saluent joyeusement. Après avoir échangé quelques mots, ils reprennent leur patrouille sur les routes.",
+ "36": "Vous croisez un troupeau de vaches des cavernes pâles. Elles semblent un peu maigres et maladives, mais toutes les vaches d’Avernum ont cet air-là. Une jeune bergère s’occupe des pauvres bêtes. Elle vous salue d’un signe de tête et poursuit son chemin.",
+ "38": "Vous croisez un troupeau de lézards géants. Les créatures vicieuses ont été privées de griffes et de crocs, comme le veut l’usage. Un jeune berger veille sur les reptiles. Il les surveille de près et les pique de son bâton pour les tenir en rang.",
+ "40": "Vous croisez une patrouille de gardes d’Avernum. Ils disent qu’ils guettent des gremlins et qu’ils sont de plus en plus nombreux à venir du sud. Vous les remerciez du conseil et poursuivez votre route.",
+ "_voices": {
+  "Shaynee": "bazaar owner; vous to the party; brisk, bustling, talkative, a bit brusque (annoyed at late message); party → her: vous",
+  "Gardes d’Avernum": "vous to the party; matter-of-fact; party → them: vous"
+ }
+}

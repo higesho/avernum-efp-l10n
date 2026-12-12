@@ -1,0 +1,7 @@
+[
+{"key": "t32Slith Fortdlg__01#21", "type": "grammar", "why": "subjunctive required after 'déçue que'", "fr": "La chamane semble déçue que vous la priviez d’un peu de belle posture d’avant-combat. Le manque de drame la contrarie visiblement, mais elle le supporte avec dignité. Elle commence à lancer un sort."},
+{"key": "t32Slith Forttxt__01#8", "type": "grammar", "why": "ungrammatical 'de ce qui sont'; scrolls bear pictograms of demons", "fr": "Leur signification vous est entièrement étrangère. Ils portent de nombreux pictogrammes représentant, à l’évidence, des démons de toutes sortes."},
+{"key": "t35The Castledlg__01#38", "type": "register", "why": "party speaks as nous, not je", "fr": "« Ce fut difficile, mais nous avons commencé à voir combien ce pays est beau. »"},
+{"key": "t35The Castledlg__01#59", "type": "register", "why": "party speaks as nous, not je", "fr": "« Nous avons tué Sss-Thsss, le roi des Sliths maléfiques. » (Vous lui donnez le torque que vous avez obtenu.)"},
+{"key": "t35The Castledlg__03#101", "type": "register", "why": "party speaks as nous, not je", "fr": "« Pouvons-nous vous demander ce que vous faites ? »"}
+]

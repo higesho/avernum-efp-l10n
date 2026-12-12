@@ -1,0 +1,30 @@
+{
+ "0": "Cette immense caverne est dominée par un gouffre long de plusieurs milles et extrêmement profond. Le grondement d’une eau tumultueuse monte de très loin en contrebas. Un vent froid et humide souffle du fond. Le spectacle est stupéfiant.",
+ "1": "Un étroit pont de pierre naturel, incroyablement long, s’arque au-dessus du gouffre. Il est solidement soutenu par plusieurs piliers de granit naturels. Vous vous demandez si la magie a joué un rôle dans le façonnage de la pierre. Si c’est le cas, ce fut il y a des siècles.",
+ "2": "À mi-chemin sur le pont, vous voyez que quelqu’un a taillé l’un des énormes piliers de pierre en forme de tour. Elle barre le pont. Quiconque veut traverser doit la franchir.",
+ "6": "Cette vaste caverne compte quelques rares plaques de moisissure et de champignons, mais ce n’est que gravats et roche nue. C’est un no man’s land stérile qui sépare la Grande Caverne de l’Abîme et des régions sauvages du nord.",
+ "8": "Il y a ici un curieux carré de champignons. Ils sont très jolis. Cependant, vous ne savez pas quoi en faire.",
+ "9": "Il y a ici un curieux carré de champignons. Ils sont très jolis. Grâce à votre Savoir des cavernes, vous savez aussi que cette espèce de champignon pousse souvent près de la mandragore.",
+ "10": "En fouillant dans les éboulis, vous parvenez à trouver un petit pied de cet ingrédient précieux pour les potions.",
+ "12": "Dans un recoin isolé de ce large replat, vous trouvez un bâtiment en ruine et abandonné. À l’intérieur, vous découvrez une réserve de bandits. Vous faites un rapide inventaire. Il y a une bourse de pièces diverses, quelques armes grossières (que vous laissez) et une gourde.",
+ "18": "Vous voyez un groupe nombreux d’hommes et de femmes en armure. Ils sont assis autour d’un feu de camp au bord de la route, à quelque distance. Ils ne vous ont pas remarqués.",
+ "20": "Vous surgissez de la brume, armes au poing, en hurlant comme des fous. Puis, en approchant, vous voyez que la troupe en face est composée de soldats d’Avernum. Il faut parler très vite pour éviter que vous vous tailliez tous en pièces.",
+ "21": "Alors que vous vous éloignez, gênés, vous entendez les soldats dire des choses désagréables sur les aventuriers en général et sur vous en particulier.",
+ "24": "Vous approchez avec prudence, craignant une embuscade de bandits. Puis vous voyez que ces gens portent l’insigne de l’armée d’Avernum. Une fois qu’ils vous ont bien regardés, ils se montrent assez amicaux.",
+ "25": "Encore méfiants, vous les saluez. La commandante vous dit qu’ils guettent les bandits. Elle vous avertit que les bandits ont plusieurs repaires cachés dans les environs. Vous la remerciez et partez.",
+ "27": "Cette route est constamment patrouillée par des soldats avernites. En passant, ils vous mettent en garde contre les raids de bandits. Curieusement, ils ne semblent pas vous soupçonner d’en être. Ils ont dû entendre parler de vous.",
+ "29": "Vous croisez une troupe de soldats avernites en explorant ce tunnel. Leur chef vous arrête. « Silence », chuchote-t-il. « Nous tendons une embuscade à un groupe de bandits. Ils passent souvent par ce chemin. »",
+ "30": "« Vous êtes des aventuriers, n’est-ce pas ? Nous avons un combat difficile devant nous. Un coup de main nous serait utile. Vous pouvez nous aider. Ou bien vous pouvez faire les lâches et filer. Qu’en dites-vous ? »",
+ "32": "Il renifle avec mépris et retourne à son embuscade. Quand vous essayez de continuer dans le passage, il vous arrête. « Restez en arrière », siffle-t-il. « Sinon, vous allez trahir notre position. » Vous faites demi-tour.",
+ "34": "Vous attendez plusieurs heures avec les soldats, en partageant du pain rassis et en discutant de politique locale. Ils soupçonnent les bandits de travailler pour l’Abîme, au nord, et de voler les biens d’honnêtes Avernites.",
+ "35": "Puis, comme promis, les bandits arrivent par l’est. Heureusement que vous avez décidé d’aider. Ce petit groupe de soldats est de toute évidence dépassé.",
+ "37": "Vous êtes victorieux, bien que plusieurs soldats soient gravement blessés. Après vous avoir remerciés de votre aide, ils rassemblent leurs affaires et reprennent à vive allure le chemin du Fort Spire, où ils seront en sécurité.",
+ "39": "Ouf. Dur combat. Vous laissez les soldats à leur sort et fuyez vers un lieu sûr.",
+ "42": "Vous découvrez les débris d’une caravane de marchands. À votre avis, elle a été attaquée par des bandits, traînée jusqu’à cet endroit caché et pillée. Ils ont pris tout ce qui était facile à emporter et laissé le reste.",
+ "43": "Vous trouvez tout de même une chose de valeur qu’ils ne sont pas encore revenus chercher. C’est un gros tas de barres de fer. Elles sont à l’arrière d’un chariot, sous une bâche. Le chariot s’affaisse sous leur poids.",
+ "44": "Elles sont trop lourdes et encombrantes pour que vous les rapportiez seuls jusqu’à la civilisation, mais quelqu’un quelque part paiera peut-être cher pour savoir où elles se trouvent.",
+ "_voices": {
+  "Commandante avernite": "vous to the party; friendly once they recognize you; party → her: vous",
+  "Chef de l’embuscade (soldat avernite)": "vous to the party; whispering, curt, military, a bit contemptuous; party → him: vous"
+ }
+}

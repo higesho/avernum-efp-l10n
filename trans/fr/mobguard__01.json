@@ -1,0 +1,14 @@
+{
+ "0": "Zzzz.",
+ "1": "Haaaa…",
+ "2": "Quel ennui.",
+ "3": "Pas de vague.",
+ "4": "Je vous ai à l’œil.",
+ "5": "Vous avez entendu ?",
+ "6": "Une petite pause.",
+ "7": "Discussion : Vous bavardez un moment avec le garde, mais vous",
+ "8": "  n’apprenez rien d’intéressant.",
+ "_voices": {
+  "Garde": "curt, bored; party → guard: vous"
+ }
+}

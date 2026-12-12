@@ -1,0 +1,11 @@
+[
+{"key": "t7Cave of Motraxdlg__01#47", "type": "grammar", "why": "Party speaks as nous, not je/me (EN 'me')", "fr": "« Vous nous trouvez intéressants ? »"},
+{"key": "t7Cave of Motraxdlg__01#63", "type": "grammar", "why": "Party speaks as nous, not je", "fr": "« Quelqu’un à Formello veut que nous trouvions un certain parchemin sur l’histoire religieuse. »"},
+{"key": "t7Cave of Motraxdlg__02#84", "type": "grammar", "why": "Party speaks as nous, not je", "fr": "« Nous avons prononcé votre nom devant Ko. Cela l’a rendu plutôt nerveux. »"},
+{"key": "t7Cave of Motraxdlg__02#105", "type": "term", "why": "Fort X is masculine: au Fort Dranlon (style sheet)", "fr": "« Pour y aller, prenez un bateau jusqu’au Fort Dranlon et cinglez vers l’ouest. Puis continuez vers l’ouest, bien au-delà des forteresses des sliths. »"},
+{"key": "t8Formellodlg__01#15", "type": "grammar", "why": "Party speaks as nous, not je", "fr": "« Pouvons-nous faire quelque chose pour aider ? »"},
+{"key": "t8Formellodlg__01#17", "type": "grammar", "why": "Party speaks as nous, not je", "fr": "« Nous avons ici un bon lot de farine de champignons. Voulez-vous l’acheter ? »"},
+{"key": "t8Formellodlg__04#154", "type": "term", "why": "Fort X is masculine: du Fort Avernum (style sheet)", "fr": "« Cherchez dans les réserves du Fort Avernum. Les denrées spéciales envoyées par le portail y sont souvent entreposées, avant d’être distribuées aux, eh bien, nécessiteux ou à qui l’on veut. Ou aux puissants et bien en cour. »"},
+{"key": "t8Formellodlg__04#176", "type": "grammar", "why": "Party speaks as nous, not je", "fr": "« Pouvons-nous vous demander ce que vous faites ? »"},
+{"key": "t8Formellodlg__05#203", "type": "grammar", "why": "Party speaks as nous, not je", "fr": "« En quoi pouvons-nous vous être utiles ? »"}
+]

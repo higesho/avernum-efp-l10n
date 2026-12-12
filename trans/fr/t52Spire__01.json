@@ -1,0 +1,33 @@
+{
+ "10": "Entrer dans une ville amie soigne vos blessures",
+ "11": "  et restaure votre énergie magique.",
+ "12": "N’attendez pas d’aide ici.",
+ "13": "Circule, campagnol.",
+ "14": "Je commerce si je dois.",
+ "15": "Pas de questions.",
+ "16": "Je commercerai avec vous.",
+ "17": "Tchac ! Tchac !",
+ "18": "Beurk !",
+ "19": "Encore de la moisissure.",
+ "20": "Bon, c’est mangeable.",
+ "21": "Assez bon pour cette clique.",
+ "22": "Toux !",
+ "23": "Toux. Toux.",
+ "24": "Crachat.",
+ "25": "On vous surveille.",
+ "26": "Faites vos affaires et partez.",
+ "27": "Pas de campagnols ici.",
+ "28": "La Chaise vous attend.",
+ "29": "Frotte, frotte.",
+ "30": "Du calme, du calme.",
+ "31": "J’arrive !",
+ "32": "Hihi !",
+ "33": "Lalala !",
+ "34": "Tavernier !",
+ "35": "Encore de la bière !",
+ "36": "J’attends !",
+ "37": "Servez-moi !",
+ "_voices": {
+  "Spire townsfolk": "short bubble barks; hostile, curt, scornful of Avernites (voles = campagnols); party → them: vous"
+ }
+}

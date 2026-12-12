@@ -1,0 +1,24 @@
+{
+ "0": "Un corps desséché et lacéré a été adossé au mur, entouré de quelques chauves-souris de lave mortes. Une épée rouillée gît à proximité, et une gourde de métal pend à une ceinture de cuir pourrie. Tout le reste, ce qui aurait pu servir, a fini de rouiller.",
+ "5": "Lorsque vous approchez de cette ombre, elle vous salue. Puis elle commence à s’estomper. En quelques instants, elle a disparu.",
+ "12": "Un esprit lumineux se tient devant vous. Sa lueur douce et rassurante offre un répit bienvenu face à l’éclat cruel de la lave. Il vous fait signe d’approcher.",
+ "18": "Il s’approche en flottant. Vous voyez qu’il s’agit du fantôme, ou de l’ombre, d’un jeune homme. Il sourit. « Bienvenue, humains. Nous avons été envoyés pour vous aider contre Grah-Hoth. Sa libération a causé une grande consternation dans les sphères. »",
+ "19": "« Je ne peux pas rester longtemps. Nous devons déjà lutter pour échapper au regard de Grah-Hoth. Mais je peux vous dire une chose. L’une des nôtres est allée l’espionner dans sa tour. Elle peut vous aider. Elle est cachée. Près d’ici. Allez la trouver. Bonne chance. » L’esprit s’évanouit.",
+ "24": "Une immense forteresse de basalte barre le couloir. Aucune porte n’est visible. Ce n’est qu’une vaste paroi de roche, d’un mur à l’autre et du sol au plafond.",
+ "25": "De grands mots, aux lettres hautes de cinq pieds, ont été gravés dans la roche : « Royaume infernal infesté, scellé par ordre du roi Micah. Nul ne passera. »",
+ "29": "Elle s’approche en flottant. Vous voyez qu’il s’agit du fantôme, ou de l’ombre, d’une jeune femme. Elle sourit, visiblement ravie de vous voir. « Salutations. Nous avons été appelés et envoyés par le magicien Solberg. Nous pouvons vous aider. »",
+ "30": "Puis une expression pressante apparaît sur son visage. « Je sens qu’on me suit. Je dois fuir. J’ai été dans la forteresse de notre ennemi commun ! Les barrières peuvent être franchies ! » Elle vous tend une clé de fer noir, tordue.",
+ "31": "Elle brille un instant plus fort. « Si vous ne pouvez pas atteindre le fort de Grah-Hoth, allez à la Garenne de la cascade. L’Orbe de Thralni vous aidera. Maintenant, je dois partir. Solberg vous adresse ses meilleurs vœux. »",
+ "32": "Elle disparaît dans un mur. Quelques instants plus tard, vous entendez un rugissement, et plusieurs traits de lumière rouge s’abattent dans le mur à sa suite. Vous empochez la clé noire et reculez.",
+ "35": "Une immense forteresse de basalte barre le couloir. Une paire de grilles de fer tordues, fermées, vous empêche d’avancer.",
+ "36": "Pendant que vous regardez, les grilles s’ouvrent, et une énorme bande de démons et d’autres créatures étranges en sort. Ils vous attendent de pied ferme, visiblement prêts à se battre contre des humains. Ils vous huent et vous mettent au défi de leur résister.",
+ "38": "Vous tombez sur une patrouille démoniaque. La horde de créatures vicieuses se jette aussitôt sur vous, avide de chair fraîche.",
+ "42": "Vous vous élancez vers la barricade. Les démons ravis vous accablent de sorts à mesure que vous approchez.",
+ "48": "Vous découvrez un massif autel de basalte. Il est couvert de lourdes taches et de gravures inquiétantes. Il domine un féroce tumulte de magma et de flammes. D’énormes chauves-souris griffues traversent les nuages sulfureux. Leurs hurlements résonnent jusqu’à vous à travers la vapeur.",
+ "49": "Voici le royaume de Grah-Hoth, le seigneur démon, que vous avez libéré et qui attend à présent votre venue.",
+ "_voices": {
+  "Grah-Hoth": "demon lord; no speech in this chunk; party → him: vous, pleading, as nous",
+  "Esprit (young man shade)": "vous to the party; gentle, urgent, respectful; party → him: vous",
+  "Ombre (young woman shade)": "vous to the party; pleased, urgent; party → her: vous"
+ }
+}

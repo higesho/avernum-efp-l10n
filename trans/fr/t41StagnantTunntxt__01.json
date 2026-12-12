@@ -1,0 +1,20 @@
+{
+ "0": "Il y a un puits dans cette petite salle. Un vent humide, porteur d’une odeur fétide et troublante, en monte lentement. Vous y projetez votre lumière, mais vous n’en voyez pas le fond. Vous jetez une pierre dans ses profondeurs et tendez l’oreille, mais vous ne l’entendez pas toucher le fond.",
+ "1": "Les parois du puits sont beaucoup trop abruptes pour qu’on y descende. Une formation géologique très intéressante, mais il n’y a pas grand-chose à faire ici.",
+ "3": "Le grimoire de la liche contient divers rituels magiques, chacun tracé dans une écriture très archaïque et étrange. Vous déchiffrez les instructions les plus simples, mais ne parvenez pas à comprendre les sorts plus complexes.",
+ "4": "(Grâce aux passages que vous comprenez, ceux d’entre vous qui ont la compétence Sorts de mage apprennent les sept premiers sorts au niveau 2. Seuls les sorts que vous pouvez encore améliorer auprès des entraîneurs sont augmentés.)",
+ "6": "En regardant de l’autre côté de l’eau, vous voyez deux statues d’un réalisme stupéfiant. Elles sont identiques : un ogre arborant une expression de surprise extrême.",
+ "7": "Pourquoi diable quelqu’un aurait-il mis des statues ici ? Étrange.",
+ "9": "Le grimoire de la liche contient divers rituels magiques, chacun tracé dans une écriture très archaïque et étrange. Vous ne comprenez rien à ces écrits. Ils sont bien trop compliqués pour vous.",
+ "12": "Le tunnel débouche sur un tronçon de rivière coupé depuis longtemps des rapides tumultueux du dehors. L’eau y est immobile et stagnante depuis longtemps, et une odeur fétide emplit le lieu. Vous devez lutter pour ne pas avoir de haut-le-cœur.",
+ "13": "Devant vous, vous voyez plusieurs squelettes humains, entourés des débris presque entièrement pourris de petits bateaux. Un grand groupe de gens a connu une fin déplaisante dans ces cavernes. Seul le froid intense les a empêchés de pourrir tout à fait.",
+ "15": "Le grimoire de la liche contient divers rituels magiques, chacun tracé dans une écriture très archaïque et étrange. Vous déchiffrez les instructions les plus simples, mais ne parvenez pas à comprendre les sorts plus complexes.",
+ "16": "(Grâce aux passages que vous comprenez, ceux d’entre vous qui ont la compétence Sorts de prêtre apprennent les sept premiers sorts au niveau 2. Seuls les sorts que vous pouvez encore améliorer auprès des entraîneurs sont augmentés.)",
+ "18": "Vous découvrez une scène de destruction intense. Un tunnel mène hors de la caverne vers l’est. Quelqu’un a déclenché un piège là-bas. Les flammes de l’explosion qui s’en est suivie se sont déversées dans cette salle.",
+ "19": "La plupart des provisions sur les corps ont pourri ou rouillé. Quelques objets subsistent pourtant, ultime témoignage de la qualité de fabrication des armures de l’armée de l’Empire.",
+ "20": "Le plus intéressant, cependant, aux yeux cupides de vos aventuriers, est l’éclat de lumière dans l’angle sud-est de la caverne. Quelque chose brille là-bas, tout juste visible sous l’un des corps.",
+ "23": "Vous trouvez le corps d’un mage. L’explosion l’a projeté à travers la pièce. Sa robe est calcinée, mais vous distinguez encore les symboles complexes qui indiquent son rang précis dans la hiérarchie des mages de l’Empire.",
+ "24": "Il y a quelque chose sous lui, encore serré dans sa main squelettique. Vous écartez le corps, révélant un orbe de cristal d’environ cinq pouces de diamètre. Il brille d’une faible lueur.",
+ "25": "C’est un artefact de quelque nature, et ses longues années ici n’ont rien enlevé à sa puissance.",
+ "_voices": {}
+}

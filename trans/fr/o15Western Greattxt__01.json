@@ -1,0 +1,33 @@
+{
+ "0": "Vous êtes dans une forêt clairsemée d’arbres rabougris et tordus, comme ceux qui poussent à Avernum. Combinés aux champignons vénéneux qui abondent, ils composent un paysage sinistre et hostile.",
+ "1": "Il y a beaucoup de souches. Beaucoup d’arbres ont été abattus. C’est probablement la principale source de bois de la région. Heureusement, ces « arbres » fongiques repoussent vite.",
+ "6": "Toute cette zone n’est qu’une immense ruine. Il semble qu’à une époque, des gens aient tenté d’y bâtir une ville. Vous trouvez des chaumières de pierre en ruine, des carcasses de fermes et des touffes déchiquetées de champignons comestibles, étouffées par les champignons vénéneux envahissants.",
+ "7": "Il semble que tout ce qui avait de la valeur ait été emporté il y a longtemps. Vous n’avez pas le temps de fouiller toute la ruine.",
+ "9": "Vous êtes tombés sur une bande de gremlins. Ils mesurent quatre pieds, sont de couleurs vives, musclés et, à tous points de vue, fous. Les créatures se ruent sur vous, griffes sorties, en riant comme des déments.",
+ "12": "En marchant dans le tunnel, vous entendez un rire hystérique et aigu, qui se répercute dans les passages étroits. Vous avez le sentiment que quelqu’un vous observe à chaque pas.",
+ "14": "Vous croisez une patrouille de soldats d’Avernum, qui surveillent les routes de cette région désolée et abandonnée. Ils vous saluent. Leur commandant dit : « Bienvenue, amis. Ça fait toujours plaisir de voir des visages amis par ici. »",
+ "15": "« Si vous avez besoin d’un repas et d’un bon lit, le Fort Remote se trouve au sud-ouest. On y aide toujours volontiers les voyageurs dans le besoin. »",
+ "18": "Il y a ici une ferme en ruine. Les cultures de champignons, laissées à l’abandon depuis longtemps, se sont décomposées en un bourbier nauséabond.",
+ "19": "Un petit feu fumant brûle près de la ferme en ruine. Un homme seul est assis sur un tapis de couchage près du feu. ",
+ "21": "Vous croisez une patrouille de soldats d’Avernum, qui surveillent les routes de cette région désolée et abandonnée. Ils sont visiblement troublés. Leur commandant dit : « Bienvenue, amis. Vous feriez bien de faire attention. »",
+ "22": "« Le Fort Remote, au sud-ouest, a été détruit. Par des démons, probablement. Nous surveillons toujours ces routes, mais nous avons l’ordre de fuir vers le Château dès que nous voyons quoi que ce soit. »",
+ "23": "« Bonne chance à vous. Nous ne voulons nous attarder nulle part. » Il secoue la tête, et ils s’en vont.",
+ "24": "Il bondit en vous voyant approcher, la main sur son arc. Puis, quand il comprend que vous n’êtes ni des bandits ni des gremlins, il se calme et vous invite à vous asseoir près de son feu.",
+ "25": "« Bienvenue ! Je suis Alexi ! Que c’est bon de voir un visage humain ! Ça fait une semaine que je suis ici, et la nourriture commençait à manquer. J’en avais beaucoup, mais il y a des gremlins dans le coin. Oh, les ennuis que j’ai eus ! »",
+ "26": "Vous vous asseyez et bavardez un moment avec lui. Il finit par vous expliquer la nature de ses ennuis. « Je suis messager. Je porte des messages importants de fort en fort. Je transportais une missive précieuse du Fort Remote au Château. »",
+ "27": "« Puis le malheur s’est abattu ! Des gremlins nous ont attaqués, moi et les gardes qui m’accompagnaient. Nous avons réussi à fuir, mais le message a disparu. S’ils découvrent que je l’ai perdu, on me jettera en prison ! Les gardes m’ont laissé un tas de vivres, et je suis parti à sa recherche. »",
+ "28": "« Les gremlins ont un repaire au sud. Je pense qu’ils l’y ont emporté. Les gremlins ne sont pas coriaces. Si vous pouviez aller là-bas me rapporter le message, je vous récompenserais bien ! J’en suis capable, croyez-moi. Mais s’il vous plaît, aidez-moi ! »",
+ "30": "Vous dégainez vos armes et chargez. Malheureusement, il vous a vus approcher et s’apprêtait à fuir. Il abandonne ses affaires et détale.",
+ "31": "Il vous échappe sans peine. Vous fouillez ses provisions. Malheureusement, il n’a rien laissé de valeur. Juste un tas de sacs vides et des miettes de pain.",
+ "36": "Vous retournez au camp d’Alexi. Il est toujours là. Il accourt vers vous. « Avez-vous retrouvé mon message ? » Vous répondez que non. « Oh, bon », dit-il. « Ce n’est pas comme si ma vie en dépendait. Même si elle en dépend. »",
+ "37": "« Il est toujours dans le repaire des gremlins, au sud. Vous savez, je crois qu’ils ont d’autres trésors aussi. Aidez-moi, je vous en prie. » Vous partez.",
+ "42": "Vous retournez au camp d’Alexi, avec le message. Il vous le prend des mains avec avidité. « Et voici votre récompense ! Je n’ai pas d’argent, mais j’ai ceci… » Il sort une paire de gantelets. ",
+ "43": "« Je les ai gagnés aux cartes. Le type jurait ses grands dieux qu’ils étaient magiques. Enfin, même s’ils ne le sont pas, ils sont très beaux. Prenez-les, avec mes compliments ! »",
+ "44": "« Oh », ajoute-t-il, « merci de m’avoir sauvé la vie ! » Il plie bagage en vitesse et part vers l’est.",
+ "47": "Parmi les débris du camp des gremlins, vous trouvez quelques pièces ternies éparpillées et une gourde de céramique.",
+ "_voices": {
+  "Alexi": "messenger; vous to the party; effusive, talkative, anxious, grateful; party → him: vous",
+  "Commandant de patrouille d’Avernum": "vous to the party; friendly, then troubled and urgent; party → him: vous",
+  "Gremlins": "no speech, maniacal laughter"
+ }
+}

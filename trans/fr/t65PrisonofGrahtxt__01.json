@@ -1,0 +1,24 @@
+{
+ "0": "Vous trouvez un cristal luisant, entouré d’un cercle de runes gravées. Quand vous approchez du cristal, il se met à rougeoyer. L’air se réchauffe.",
+ "6": "Quand vous approchez du cristal, il cesse de luire. L’air redevient frais. Il ne se passe rien d’autre que vous puissiez voir.",
+ "12": "C’était peut-être votre imagination, mais vous jureriez avoir entendu un bref bourdonnement venir de la flèche de pierre à côté de vous.",
+ "15": "Vous trouvez une cuve de plomb, à hauteur de taille, entourée d’un cercle de runes gravées. Même de loin, vous devinez que la cuve est incroyablement chaude. Curieusement, elle est assez chaude pour faire fondre le plomb, et pourtant la cuve reste intacte.",
+ "16": "Le couvercle de la cuve est maintenu fermé par un sceau de cire (qui, là encore, n’est pas affecté par la forte chaleur). Une petite fissure marque le sceau, mais il est par ailleurs presque intact. Il porte le sceau du soleil d’Avernum.",
+ "17": "À mesure que vous approchez de la cuve, elle commence à vous brûler. Pas seulement par sa chaleur, mais par un puissant sentiment de pure malveillance. Il y a quelque chose à l’intérieur, quelque chose de puissant. Il sent votre présence, et vous ressentez sa haine absolue.",
+ "24": "Il y a ici un piédestal de marbre. Une simple cuve d’argile y est posée. Elle est couverte, de haut en bas, de minuscules runes d’argent finement ouvragées, et le bouchon de liège porte un gros sceau de plomb.",
+ "26": "Vous essayez de déplacer la cuve, mais elle est incroyablement lourde. Malgré tous vos efforts, vous ne parvenez pas à la bouger.",
+ "30": "Vos connaissances en magie sont suffisantes pour reconnaître dans les runes de la cuve des runes de liaison et d’emprisonnement. Le sceau de plomb est sans ornement et paraît plutôt peu imposant.",
+ "31": "Le sceau semble magique. Il vous faudra un couteau puissamment enchanté pour le couper. La Tour des Mages, ou une autre source de recherche magique d’Avernum, en possède peut-être un.",
+ "36": "Le sceau paraissait plutôt mou et facile à briser. Cependant, quand vous le coupez avec l’une de vos armes, il se referme aussitôt.",
+ "37": "Vous essayez le feu, les lames, les coups et les sorts. Rien n’ouvre la cuve. Vous n’avez aucune lame capable d’ouvrir ce sceau.",
+ "42": "Vous prenez avec précaution l’Athamé béni et coupez le sceau. Au début, rien ne se passe. Puis une explosion soudaine et puissante vous projette contre les murs. Des gaz fétides s’échappent de la cuve et vous étouffent.",
+ "43": "Puis, dans un hurlement à vous glacer l’échine, une monstruosité énorme, griffue et enflammée apparaît, flottant au-dessus de la cuve. La bête infernale est un pilier de muscles et de griffes d’une vingtaine de pieds de haut. Elle étire ses bras, visiblement heureuse d’être libérée de sa prison.",
+ "44": "À peu près au moment où vous reprenez vos esprits, il commence à étudier les lieux. Il vous regarde avec mépris et amusement. « Merci, mortels. Je pouvais semer un grand chaos depuis l’intérieur, mais seulement au hasard. Je pouvais frapper, mais sans vraiment savoir qui étaient mes victimes. Ce n’était rien comparé à ce que je peux faire maintenant ! »",
+ "45": "« Je ne vous tuerai pas encore, pas avant d’avoir recouvré ma puissance. Mais un jour, je crois que vous viendrez à moi. Et alors, je vous paierai pleinement vos services ! » Puis il rugit, fracasse la cuve d’un éclair lancé avec insouciance, et disparaît.",
+ "46": "Maintenant qu’il est parti, tout est calme. Vous avez déchaîné Grah-Hoth sur le monde. Tant qu’il ne sera pas détruit, personne n’est en sécurité à Avernum.",
+ "48": "Sur le côté du pilier, vous trouvez un petit bouton rouge. Il est terne et opaque.",
+ "54": "Sur le côté du pilier, vous trouvez un petit bouton rouge. Il est translucide et luisant.",
+ "_voices": {
+  "Grah-Hoth": "vous to the party (plural); mighty demon lord, contemptuous, gloating, authoritative. Party → him: vous"
+ }
+}

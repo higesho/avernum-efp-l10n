@@ -1,0 +1,20 @@
+{
+ "142": "Un homme silencieux est assis à la table, sirotant son thé.",
+ "143": "« Bonjour. »",
+ "144": "Il hoche la tête.",
+ "145": "« Qui êtes-vous ? »",
+ "146": "Il garde le silence. Puis il lève les yeux vers vous. « Combattez-vous pour Avernum ? »",
+ "147": "« Seulement quand on nous y force. »",
+ "148": "Il acquiesce. « Une attitude courante. Compréhensible. Prudente. Je vous félicite de votre prudence. » Il retourne à son thé et ne dit plus rien.",
+ "149": "« Chaque fois que nous le pouvons. »",
+ "150": "« Et si cela signifiait combattre l’Empire ? »",
+ "151": "« Non. Nous sommes courageux, pas fous. »",
+ "152": "Il acquiesce. « Vous êtes sages et prudents. Je vous en félicite. Excusez-moi. Je dois me préparer à reprendre la route. » Il retourne à son thé et ne dit plus rien.",
+ "153": "« Oui. Nous aspirons à la vengeance. »",
+ "154": "« Alors vous êtes fous. Mais peut-être êtes-vous mon genre de fous. Si vous souhaitez rencontrer ceux qui partagent votre folie, ceux qui brandissent le Cimeterre avec courage, interrogez le tavernier de Bargha. »",
+ "155": "« Nous aimerions en savoir plus. »",
+ "156": "« J’imagine. Mais je n’en dirai pas davantage. Excusez-moi. Je dois me préparer à reprendre la route. » Il retourne à son thé et ne dit plus rien.",
+ "_voices": {
+  "Quiet man (Scimitar contact)": "vous to the party; quiet, cryptic, formal, secretive. Party → him: vous"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "0": "Rien ne pousse dans cette zone morne et stérile de la Grande Caverne, pas même du lichen ni le plus petit champignon. Elle sert, à la place, de gigantesque cimetière.",
+ "1": "Des cairns jonchent le paysage, chacun portant une plaque indiquant le nom du défunt, la raison pour laquelle il ou elle fut envoyé à Avernum, la date du décès et sa cause. Vous remarquez que beaucoup de morts récentes sont l’œuvre des Slithzerikai.",
+ "6": "Un petit village de pêcheurs se trouve sur cette île et tire du lac des prises maigres mais honnêtes de poissons pâles et visqueux. Il y a ici non seulement des humains, mais aussi quelques Sliths, qui vivent en paix fragile avec leurs voisins.",
+ "7": "La nouvelle de vos exploits est parvenue jusqu’à ces gens simples. Ils vous invitent à manger du ragoût de poisson et à leur conter vos aventures. À la fin, réchauffés et rassasiés, vous repartez.",
+ "8": "Vous croisez un groupe de marchands très affairés, qui s’enrichissent en transportant des marchandises entre les nombreuses villes et les avant-postes de la Grande Caverne.",
+ "9": "En passant près de vous, ces entrepreneurs affairés essaient de vous vendre une partie de leurs marchandises.",
+ "12": "Il y a ici un poste de garde slith. Vous approchez lentement, prêts à une bataille rangée, et êtes surpris de les voir s’écarter pour vous laisser passer. Ils gardent une barrière de pierre, érigée pour empêcher les pillards du nord d’atteindre Gnass.",
+ "13": "Vous passez sans encombre.",
+ "18": "Une petite tour se dresse au sommet de cette colline et domine les marais sulfureux en contrebas. Elle est entourée d’un petit jardin de champignons bien tenu. Des touffes de moisissure et de lichen aux couleurs vives égayent les murs et les chemins.",
+ "19": "Les plantes poussent très bien dans ce milieu rude et malodorant.",
+ "21": "Personne ne répond.",
+ "24": "Une femme au physique saisissant, au large sourire et aux longs cheveux tressés d’un blanc neigeux, ouvre la porte. « Ah ! Des clients ! Il y avait si longtemps ! Je suis Silverlocke. Entrez prendre le thé et goûter à ma marchandise ! Vous ne serez pas déçus ! »",
+ "26": "Une pauvre vieille mendiante est assise à ce carrefour, tendant une sébile. Quand vous passez, elle dit : « Salutations, héros ! Pouvez-vous donner quelques pièces à une femme plongée dans la misère ? »",
+ "27": "Vous lui donnez quelques pièces. « Merci, aventuriers ! Vous êtes aussi bons et sages qu’on me l’a dit. » Elle se lève et part en direction de Blosk.",
+ "28": "En la frôlant, vous l’entendez marmonner entre ses dents de vilaines choses sur vous. Espérons que ses méchants propos sur votre manque de générosité ne se répandront pas.",
+ "30": "L’occupante de la tour secoue tristement la tête, vous maudit et lève la main. Une rafale de vent fétide vous projette hors de sa tour. La porte claque derrière vous.",
+ "36": "La sorcière vous fait asseoir devant du thé et des biscuits et papote joyeusement avec vous pendant une heure ou deux.  Les biscuits sont faits de champignons séchés et broyés, sans rien qui ressemble à du sucre. Beurk.",
+ "37": "Puis elle sort sa réserve de potions et essaie de vous les vendre. Elles bouillonnent et sifflent dans leurs flacons de céramique.",
+ "38": "Vous retournez à la hutte de Silverlocke et frappez à la porte. Après quelques instants, elle s’ouvre en grinçant. Elle est toujours là.",
+ "39": "Elle se souvient de vous et, après une période bien plus courte à boire du thé et à vous faire avaler de force des biscuits aux champignons, elle vous montre ses potions.",
+ "42": "Cette colline est une gigantesque fumerolle. De l’eau bouillante, fumante et sulfureuse jaillit de nombreuses crevasses étroites et se déverse vers le sud. Le sol est couvert d’épais dépôts jaunes.",
+ "43": "L’air empeste l’œuf pourri. Quelqu’un a construit une hutte au sommet de cette colline. Vous ne savez pas qui choisirait de vivre dans un endroit pareil.",
+ "_voices": {
+  "Silverlocke": "witch in the tower; vous to the party; bright, chatty, falsely cheerful, pushy saleswoman; party → her: vous",
+  "Mendiante": "old beggar woman (Blosk-bound); vous to the party; whining, flattering, then sly and spiteful; party → her: vous"
+ }
+}

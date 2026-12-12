@@ -1,0 +1,28 @@
+{
+ "0": "special",
+ "1": "Vous ouvrez la boîte et y trouvez un fouillis de parchemins déchirés. Certains sont en papyrus. D’autres en fin vélin venu de la surface. Tous ont été déchirés et malmenés (et répugnamment tachés) par les gobelins.",
+ "2": "Vous souvenant de ce que vous avez appris sur le tableau des missions de Silvar, vous fouillez au fond du tas. En dessous, vous trouvez plusieurs parchemins qui ont, on ne sait comment, résisté au vandalisme des gobelins.",
+ "3": "Les parchemins sont couverts de runes et de diagrammes étranges. Vous les essuyez, les roulez et les rangez.",
+ "4": "Name",
+ "5": "Un jeune mage sort de ses appartements pour vous affronter, marmonnant les débuts d’un sort de protection. Un bref regard vous apprend qu’il n’est qu’un apprenti inexpérimenté. Mais parmi ces humbles brigands, ses humbles pouvoirs lui ont valu une position de chef.",
+ "6": "Tandis qu’il vous examine, sa lèvre se retrousse en un sourire arrogant. « Un jour de plus. Un nouveau groupe d’aventuriers avernites. Un nouveau lot de trésors pour nos réserves. Je suis l’arcaniste Perigin, et vous avez mérité votre perte ! »",
+ "7": "« Arcaniste ? Tu n’es pas un sorcier, gamin. »",
+ "8": "Perigin est assez malin pour faire de la magie, mais trop bête pour voir ses propres limites. Qui sont considérables. « Vous osez mettre mes talents en doute ? Pour cela, vous mourrez par le feu ! »",
+ "9": "« Dis, un brigand nommé Lagran nous a attaqués. Tu l’as déjà vu ? »",
+ "10": "Perigin paraît surpris. « Oui, Lagran est venu ici. Il a tenté de se joindre à nous. Je l’ai renvoyé. J’ai vu l’ambition nue dans ses yeux. Il est parti vers le sud. Probablement mort, à l’heure qu’il est. »",
+ "11": "« Nous allons débarrasser Avernum de ta pernicieuse présence ! » (Vous attaquez.)",
+ "12": "Perigin lève les mains, et une boule de flammes apparaît entre elles. « Faites de votre pire ! »",
+ "13": "« Il n’est pas nécessaire de verser davantage de sang. »",
+ "14": "Perigin est amusé. Sans baisser sa garde, il dit : « Parlementez donc, alors. Je serais curieux de voir si vous pouvez dire quelque chose que mes victimes n’ont pas encore dit. Allez-y. »",
+ "15": "« Pitié ! Ayez pitié de nous ! »",
+ "16": "Perigin secoue la tête. « Non, non. J’ai entendu cela mille fois. Sans intérêt. Mourez. » Il lève les mains, et une boule de flammes apparaît entre elles.",
+ "17": "« Nous te paierons bien si tu nous laisses partir. »",
+ "18": "Perigin secoue la tête. « Très peu créatif. Et peu convaincant. Vous allez tous nous payer, tout de suite. Mourez. » Il lève les mains, et une boule de flammes apparaît entre elles.",
+ "19": "« Nous venons te rejoindre. »",
+ "20": "« En fait, c’est ce que j’entends le plus souvent. Parfois, je l’accepte même. Mais vous avez sur vous la puanteur de la vertu, alors vous mourrez. » Il lève les mains, et une boule de flammes apparaît entre elles.",
+ "21": "« Non. Nous avons changé d’avis. Nous allons te tuer, maintenant. » (Vous attaquez.)",
+ "22": "Perigin paraît surpris. « Vraiment ? Vous ne supplierez pas ? Vous ne marchanderez pas ? Voilà qui est bien nouveau. Je pourrais même… Aaaahhhhh ! » Quand il comprend que vous attaquez pour de bon, il est sincèrement abasourdi.",
+ "_voices": {
+  "Perigin": "vous to the party; arrogant, sneering young apprentice mage, thinks himself a great wizard, mocking and cruel but amused by novelty (written Peregin in some English lines; unified as Perigin). Party → him: tu (brigand/enemy)"
+ }
+}

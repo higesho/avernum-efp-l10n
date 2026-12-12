@@ -1,0 +1,21 @@
+{
+ "0": "spécial",
+ "1": "Mandvi dit quelque chose. Vous ne l’entendez pas. C’était à peine un murmure. Puis il regarde vers l’une de ses alcôves, comme s’il s’attendait à voir arriver de l’aide…",
+ "2": "Nom",
+ "3": "Soudain, Mandvi se retourne et vous fait face. La main du cultiste vole vers sa dague. Vous voyez bien son visage à la lueur des braseros. Il est pâle, maigre et entièrement fou. Fou même selon les critères des Cultistes du sang, qui sont plutôt indulgents en la matière.",
+ "4": "Il gronde : « Ainsi, deux chasseurs se retrouvent face à face. Voici venu le moment de faire couler le sang, n’est-ce pas ? Quel plaisir ! »",
+ "5": "« C’est Thantria qui nous envoie te chercher. »",
+ "6": "« Thantria ? Cette… » Mandvi la désigne d’un terme particulièrement injurieux. « Pourquoi, vous autres Avernites, ne lui avez-vous pas encore pris son sang ? Elle vous achète, et vous prenez ses breloques comme des cabots geignards. »",
+ "7": "« Tu as tué un fonctionnaire de l’Empire ? »",
+ "8": "« Non. J’ai tué un être dont la vie était un affront, dont l’esprit criait et troublait la Grande Paix. Que ce fauteur de troubles fût l’un des laquais assermentés de Hawthorne n’avait aucune importance pour moi. »",
+ "9": "Il réfléchit. « Bien que je suppose que cela ne m’a pas déplu. »",
+ "10": "« Que comptes-tu faire en Avernum ? »",
+ "11": "« Je répandrai le Grand Silence ! Vos braillements troublent l’un des rares lieux de paix de notre monde immonde. Je me battrai pour le Silence, car nul autre ne le fera. »",
+ "12": "« Nous n’avons peut-être pas besoin de nous battre. »",
+ "13": "« Quoi ? Bien sûr que nous devons nous battre ! Vous vous battez contre le Grand Silence. Moi, je me bats pour lui. Maintenant, j’apporterai la paix à cet espace abîmé, troublé par vos grandes gueules stupides ! » Il commence à psalmodier…",
+ "14": "« Tu es notre prime, et nous comptons l’encaisser. » (Vous attaquez.)",
+ "15": "« Oui ! Maintenant je peux mettre fin à votre vacarme ! Maintenant je peux rétablir le bienheureux Silence ! » Il commence à psalmodier…",
+ "_voices": {
+  "Mandvi": "Blood Cultist assassin, mad, lofty, obsessed with the Great Silence and blood, vicious politeness; vous to the party. Party → Mandvi: tu (villain/bounty, as nous)"
+ }
+}

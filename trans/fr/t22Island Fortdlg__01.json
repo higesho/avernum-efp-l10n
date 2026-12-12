@@ -1,0 +1,18 @@
+{
+ "0": "Devant vous se tient le maître de cette forteresse, un guerrier slithzerikai massif à la musculature effrayante. Il pointe sur vous sa lance à deux dents et rugit : « Je suis Tassik-Schai, loyal guerrier de Sss-Thsss. Le puissant roi guerrier me donne ce fort, et je le garde au prix de ma vie ! »",
+ "1": "« Venez, humains. Vous avez massacré de faibles serviteurssss. Voyez maintenant comment sssse bat un vrai guerrier slithzerikai ! »",
+ "2": "Tassik-Schai pousse un mugissement féroce et plante le talon de sa lance dans le sol. Derrière vous, la pierre se fracasse. L’odeur vinaigrée de la bave devient bien plus forte.",
+ "3": "Tassik-Schai s’effondre, mortellement blessé. Il halète : « Sss-Thsss, je vous ai fait défaut. Vengez… Vengez-moi ! » Puis le commandant de ce fort meurt.",
+ "4": "Vous avez rendu un grand service aux Avernites de la région. Le Fort Dranlon et Cotra subiront bien moins de raids désormais.",
+ "5": "Et, bien sûr, les chances que Sss-Thsss le venge sont très, très faibles.",
+ "13": "Nom",
+ "59": "Nom",
+ "96": "Nom",
+ "127": "Nom",
+ "134": "Nom",
+ "141": "Nom",
+ "148": "Nom",
+ "_voices": {
+  "Tassik-Schai": "vous to the party; fierce, stiff, formal Slithzerikai warrior (male), hisses only where the English does (servantsss, fightsss). Party → him: vous"
+ }
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "key": "t59Dharmondlg__01#2",
+  "type": "register",
+  "why": "party speaks as nous, never je (M'entendez-vous)",
+  "fr": "« Qu’êtes-vous ? Nous entendez-vous ? »"
+ },
+ {
+  "key": "t59Dharmondlg__01#24",
+  "type": "register",
+  "why": "party speaks as nous, never je",
+  "fr": "« Nous supposons que cela se tient. »"
+ },
+ {
+  "key": "t59Dharmondlg__03#144",
+  "type": "register",
+  "why": "party addresses Mentta with tu",
+  "fr": "« Cent pièces ? Tu plaisantes. »"
+ },
+ {
+  "key": "t59Dharmondlg__03#171",
+  "type": "grammar",
+  "why": "party is plural: oubliés",
+  "fr": "Elle hoche la tête et, un instant plus tard, s’occupe d’un autre client. Vous voilà oubliés."
+ },
+ {
+  "key": "t59Dharmontxt__01#32",
+  "type": "grammar",
+  "why": "party is plural: plantés",
+  "fr": "Vous restez plantés là, dans l’attente d’une récompense. DeBry lève les yeux vers vous. « Vous avez rendu un grand service à Avernum. Je suis certain que vous êtes très fiers de vos efforts. » Et il semble que ce sera votre seule récompense."
+ },
+ {
+  "key": "t5Cotradlg__05#211",
+  "type": "register",
+  "why": "party speaks as nous, never je",
+  "fr": "« Continuez, s’il vous plaît. »"
+ }
+]

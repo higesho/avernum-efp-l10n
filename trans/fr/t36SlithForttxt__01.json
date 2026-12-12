@@ -1,0 +1,17 @@
+{
+ "0": "Vous vous tenez juste devant un grand fort de pierre, occupé par une importante force de Sliths. Les Sliths ne sont pas de grands bâtisseurs. Ils ont volé cette forteresse aux humains qui y vivaient jadis.",
+ "1": "Cet avant-poste a clairement subi un rude pilonnage, en partie physique, en partie magique. Il est étonnant qu’il tienne aussi bien, vu les énormes fissures qui courent le long de ses murs.",
+ "2": "Les Sliths parviennent à peine à maintenir le fort intact. Les plus grandes brèches des murs ont été bouchées par des barrières magiques.",
+ "6": "Dans une petite boîte de pierre, dans un coin, vous trouvez divers parchemins. Ils ont été laissés là par les humains qui occupaient auparavant ce fort, et la moisissure et l’humidité les ont rendus illisibles.",
+ "7": "Les papiers ne valent rien, vous les laissez donc là. Vous êtes toutefois tentés de prendre la bourse de gemmes que vous trouvez sous les parchemins.",
+ "9": "Le chef des Sliths de la garnison était une brute puissante, porteur d’un bouclier de fer et d’une lance à deux pointes longue de sept pieds. Un gaillard impressionnant, mais pas assez pour lui éviter de tomber sous vos coups.",
+ "12": "Ce coin du fort a été brisé par un lourd bombardement de boules de feu, probablement lancées par une troupe de raid humaine. La plus grande brèche est obstruée par une rangée irrégulière de barrières magiques luisantes.",
+ "15": "Dans une petite boîte de pierre, dans un coin, vous trouvez diverses cartes. La plupart n’ont guère de sens pour vous, mais vous déterminez qu’un immense et important château slith se dresse sur une île presque plein est d’ici.",
+ "16": "Au fond de la pile, vous trouvez quelque chose de bien plus intéressant. C’est une carte aux bords roussis, qui détaille les plans d’une attaque contre le Fort Émeraude, au sud. Cet assaut comprendra un raid sanglant sur ce que la carte nomme « Gnass l’Exécré ».",
+ "17": "L’essentiel de la carte a survécu aux flammes qui l’ont endommagée, et quelqu’un pourrait la trouver fort instructive.",
+ "20": "Un énorme Slith vous a repérés. C’est le chef de la bande de Sliths qui s’est emparée de ce fort. Il pointe sa grande lance à deux pointes et pousse un rugissement furieux. « Sssss ! Intrusss ! Tuer ! Tuer ! »",
+ "22": "Le chef des Slithzerikai marmonne une prière à ses dieux barbares. Malheureusement, sa supplique est exaucée. De brillantes arabesques d’éclairs se mettent à courir le long de sa lance massive.",
+ "_voices": {
+  "Chef slith": "hissing barbarian slith chieftain, hostile; no address needed"
+ }
+}

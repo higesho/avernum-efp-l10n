@@ -1,0 +1,28 @@
+{
+ "0": "Fantôme",
+ "1": "Il y a un fantôme ici, à peine visible dans l’ombre de la pièce. Un humain, semble-t-il. Bien vêtu. Très pâle.",
+ "2": "Il se met à parler. Vous devez vous pencher pour entendre ce qu’il dit. « Est-il… Est-il parti ? A-t-il détruit le fort ? »",
+ "3": "« Que s’est-il passé dans ce fort ? »",
+ "4": "« Je n’ai pas pu me cacher. Il m’a attrapé… brûlé. Il s’est vengé. » Sa voix n’est qu’un murmure à peine perceptible.",
+ "5": "« Se venger de quoi ? »",
+ "6": "« Nous avions pris son parchemin. Un parchemin sacré, pour la protec… les protections. Le serpent est venu pour nous tous. Si fort… si fort. Il a apporté les flammes. »",
+ "7": "« Quel serpent vous a attaqués ? »",
+ "8": "« Dragon. Khoth. Puissant dragon. Haïssait l’Empire. Nous le croyions faible. Nous avions pris son parchemin. Un parchemin sacré, pour la protec… les protections. Pour percer le secret du cristal. »",
+ "9": "« Il a apporté les flammes ? Comment ? »",
+ "10": "« Si chaud. Mais si vite. Je me suis vu brûler… brûler… la douleur… tant de douleur. » Le pitoyable murmure du fantôme s’éteint et revient par instants.",
+ "11": "« Contre quoi ce parchemin vous aurait-il protégés ? »",
+ "12": "« Vous ne pouvez pas le savoir. »",
+ "13": "« Qu’est devenu le parchemin ? »",
+ "14": "« Emporté, emporté au nouveau fort. S’il avait été ici, nous aurions pu vivre, vivre, oh oui, vivre. » Vous entendez un faible gémissement.",
+ "15": "« Où se trouve le nouveau fort ? »",
+ "16": "« Nouveau fort. Secret. Contrôler Avernum. Ne peux pas vous le… le dire. »",
+ "17": "« Un cristal ? »",
+ "18": "« Cristal magique bleu, avec un esprit à l’intérieur. Trouvé dans une caverne près des géants. Caverne où nous avons bâti le nouveau fort. »",
+ "19": "« Un cristal avec un esprit à l’intérieur ? »",
+ "20": "« Vous ne devez pas en savoir plus. C’est un secret, un puissant secret, et je n’en dirai pas davantage. »",
+ "21": "« Il y a un fort secret près des géants ? »",
+ "22": "« Oh, sot, sot que je suis, de vous avoir parlé de notre fort secret. Ne pas trahir l’Empire. Ne pas… oh, la brûlure… ohhhhh… » Il frémit et s’efface.",
+ "_voices": {
+  "Ghost": "human ghost of an Empire soldier/mage, faint, broken, whispering, trailing off, terrified of burning; vous to the party. Party → ghost: vous"
+ }
+}

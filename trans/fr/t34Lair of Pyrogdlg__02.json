@@ -1,0 +1,11 @@
+{
+ "42": "Géant",
+ "43": "Vous rencontrez un garde géant, sentinelle du repaire du dragon. Il tient une énorme massue hérissée de pointes. Il vous toise avec mépris.",
+ "44": "« Que fais-tu ici ? »",
+ "45": "« Je vous tuerai et vous dévorerai, bientôt. Il ne nous faut que la parole du dragon. » Le géant se détourne.",
+ "46": "« Nous voulons en savoir plus sur le dragon. »",
+ "47": "« Alors parlez-lui. Elle mange les petites choses comme vous. Nous, on aide. » Le géant se détourne.",
+ "_voices": {
+  "Giant guard": "vous to the party; contemptuous, brutish, short sentences. Party → giant: tu"
+ }
+}

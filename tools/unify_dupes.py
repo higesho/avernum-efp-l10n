@@ -45,7 +45,7 @@ def main(argv):
     known, changed = {}, set()
     n = 0
     for en, lst in occ.items():
-        if l10n.L == 'de' and re.search(r"\byou(?:r|rs|rself|selves|'re|'ve|'ll|'d)?\b", en, re.I):
+        if l10n.L in ('de', 'fr') and re.search(r"\byou(?:r|rs|rself|selves|'re|'ve|'ll|'d)?\b", en, re.I):
             continue  # German: the address (du / ihr / Ihr) depends on the speaker, so these are not shared
         votes = collections.Counter(ja for _, _, ja in lst)
         best = max(votes, key=lambda j: (votes[j], -min(i for i, (c, _, x) in enumerate(lst) if x == j)))

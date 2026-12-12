@@ -1,0 +1,23 @@
+{
+ "0": "Ce petit bâtiment rempli de vapeur est une pouponnière de Sliths. De jeunes Slithzerikai de tous âges s’ébattent dans des bassins beaucoup trop petits, tandis que des braseros peinent à les garder assez au chaud pour survivre.",
+ "1": "Les frêles créatures emplissent l’air de bruits de jeux et de rires sifflants. Vous remarquez cependant qu’elles vous surveillent toujours de près. Elles espèrent peut-être que vous trébucherez, pour pouvoir vous sauter à la gorge.",
+ "2": "Les gosses. Qu’y faire ?",
+ "3": "Sss-Schai est extrêmement satisfait. « Ah, ouiii. Je ne suis pas triste qu’un des miens meure, s’il est perverti et dans l’erreur. » Il s’éloigne un instant, puis revient avec un sac et une ceinture de cuir tressé. Il vous donne les deux.",
+ "4": "Le sac contient des pièces d’argent. « Voici vos récompenses. Notre gratitude est grande. Voyagez en sécurité, sous le regard bienveillant des dieux. »",
+ "6": "Un petit sanctuaire se dresse sur cette île soigneusement entretenue. Il n’a rien de sombre ni de sanglant, comme on pourrait l’attendre de ces étranges créatures, mais il est simple et paisible. Des nattes de prière l’entourent.",
+ "12": "En vous agenouillant, vous remarquez que des bassins ont été prévus pour vous laver. Vous vous purifiez les mains et les pieds, puis revenez.",
+ "13": "Un sentiment de paix vous envahit aussitôt. Vous êtes réconfortés et apaisés. Après tout ce temps passé à errer dans ces terres violentes, il est étrange de se sentir si détendus. Puis une petite voix douce se met à parler depuis l’autel.",
+ "14": "« Ne craignez rien, humains. Vous devez tenter de ne pas haïr mon peuple. Tous ne sont pas pervertis, vicieux et cruels. Seulement certains, menés par quelqu’un qui ne mérite pas de mener… »",
+ "15": "Vous voyez la vision d’un gigantesque Slith mâle, haut de sept pieds, qui prie dans une sombre salle du trône, tandis qu’une étrange brume rouge se tord devant lui. Puis la vision disparaît.",
+ "16": "« C’est Sss-Thsss, et bien que cela m’attriste de le dire, il n’y aura ni paix ni bonheur pour mon peuple ici tant qu’il ne sera pas tombé. Je sens que vous pourriez être ceux qui accompliront l’acte final. Je vous en prie, aidez-les. » La voix et la sensation s’estompent. Vous vous relevez.",
+ "18": "Vous vous purifiez et priez. Un sentiment de paix et de calme vous envahit, puis s’efface. Vous vous relevez.",
+ "20": "En vous agenouillant, vous remarquez que des bassins ont été prévus pour vous laver. Vous vous purifiez les mains et les pieds, puis revenez.",
+ "21": "Un sentiment de paix vous envahit aussitôt. Vous êtes réconfortés et apaisés. Après tout ce temps passé à errer dans ces terres violentes, il est étrange de se sentir si détendus. Puis une petite voix douce se met à parler depuis l’autel.",
+ "22": "« Ne craignez rien, humains. Vous vous êtes montrés de vrais amis pour mon peuple. La plupart des Slithzerikai sont bons et sages. »",
+ "23": "« Le cruel Sss-Thsss était le chef de ceux qui ne l’étaient pas. Maintenant qu’il est mort, mon peuple en ces terres a enfin l’espoir de trouver le bonheur. Je souhaite vous récompenser de votre bonté et de votre courage. »",
+ "24": "Un instant, vous vous sentez pleins d’énergie. « Maintenant allez, et bonne chance à vous. Votre pays vous doit une grande dette. Moi aussi. Voyagez en paix. » Revigorés, vous vous relevez.",
+ "_voices": {
+  "Sss-Schai": "slith chieftain; regal, grateful, fluent with light hissing. Party → him: vous",
+  "Shrine voice": "soft, peaceful voice of the slith god at the shrine; kind, pleading; vous to the party"
+ }
+}

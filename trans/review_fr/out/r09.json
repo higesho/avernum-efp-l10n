@@ -1,0 +1,6 @@
+[
+{"key": "t29Almariadlg__03#153", "type": "meaning", "why": "'hit the island' means attack it (cf. #155 'someone to hit it'), not reach it", "fr": "« Pfff. Je ne vois pas comment nous, les humains, nous allons jamais attaquer l’île. »"},
+{"key": "t29Almariadlg__04#238", "type": "meaning", "why": "fletcher = arrow maker, 'armurier de flèches' is wrong (armourer)", "fr": "« Il s’appelle Dexter. Un voleur et un fripon de premier ordre. Il fait semblant d’être fabricant de flèches, mais quiconque lui demande des “outils” apprend vite sa véritable nature. »"},
+{"key": "t2Fort Duvno__01#40", "type": "register", "why": "NPC addresses the party: vous, not tu (plural party)", "fr": "Êtes-vous de vrais guerriers !"},
+{"key": "t2Fort Duvnodlg__03#166", "type": "meaning", "why": "'learn more holy rituals' = learn additional rituals, not learn more about them", "fr": "« Nous aimerions apprendre d’autres rituels sacrés. »"}
+]

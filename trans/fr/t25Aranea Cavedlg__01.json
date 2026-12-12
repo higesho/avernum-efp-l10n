@@ -1,0 +1,28 @@
+{
+ "0": "Vous portez le coup fatal à l’énorme et grotesque reine araignée. Plus jamais les voyageurs de ces contrées ne seront vidés de leur sang pour ajouter à son immense carcasse.",
+ "1": "Une fois qu’elle s’est effondrée, vous remarquez qu’elle possède deux grands crocs blancs et cruels. Peut-être un fabricant de potions ou un collectionneur y verrait-il son intérêt. Vous les arrachez et les rangez dans votre sac.",
+ "2": "La reine arachnide lance un puissant sort. Vous vous retrouvez ailleurs. Quelque part entouré d’œufs d’araignée. Dont plusieurs éclosent.",
+ "3": "Le défenseur sans cervelle de la reine aranea vous observe en silence, attendant le signal pour vous attaquer.",
+ "11": "Name",
+ "12": "Vous vous retrouvez face à la reine de cette ruche d’araignées difformes et malveillantes. C’est une aranea antique et desséchée, déformée et marquée par des décennies de règne sur son antre. Tordue et difforme, elle est aussi massive, engraissée par les nombreux mâles venus ici oser s’accoupler avec elle.",
+ "13": "En vous voyant, elle vous observe avec méfiance. Ses yeux à mille facettes brillent, et ses pédipalpes tressaillent. Elle est tiraillée entre l’envie de votre chair et la peur d’être blessée (ou tuée). Elle émet des cliquètements en vous regardant, attendant de voir ce que vous allez faire.",
+ "14": "« Ouah. Tu es moche. »",
+ "15": "Elle émet un sifflement irrité. Elle ne peut parler votre langue, mais elle la comprend très bien.",
+ "16": "« Nous voulons parlementer avec toi. »",
+ "17": "Elle reste immobile et silencieuse. Elle ne parle pas aux humains.",
+ "18": "Attendre.",
+ "19": "Elle attend aussi. Vous attendez. Vous attendez encore.",
+ "20": "« Meurs, abomination ! » Attaquer.",
+ "21": "La reine aranea s’y attendait et ne recule pas. Elle pousse un sifflement féroce et commence à tisser un sort.",
+ "22": "« Nous allons y aller. » Partir.",
+ "23": "La reine aranea vous regarde partir, sans qu’aucune émotion ne se lise sur son visage d’arachnide couturé de cicatrices.",
+ "24": "Name",
+ "61": "Name",
+ "92": "Name",
+ "99": "Name",
+ "106": "Name",
+ "113": "Name",
+ "_voices": {
+  "Aranea queen": "does not speak; party → her: tu (hated monster)"
+ }
+}

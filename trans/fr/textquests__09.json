@@ -1,0 +1,27 @@
+{
+ "490": "Des brigands infiltrés venus de l’Abîme ont été repérés dans la Grande Caverne. L’un de leurs groupes sévit sur les routes au sud-est de Dharmon. Une prime est offerte au chasseur qui les traquera.",
+ "491": "Une fois la besogne accomplie, la prime peut être touchée auprès du maire DeBry de Dharmon.",
+ "492": "Donjon des bandits",
+ "493": "Un nouveau groupe de bandits a été repéré dans la région des ruines au nord-ouest de Fort Safran. Le prévôt Allison de la Forteresse de la Spire a reçu l’ordre de les traquer avant qu’ils ne s’installent dans les ruines et n’y bâtissent des défenses.",
+ "494": "Si un chasseur de primes trouve ce petit groupe de gredins et applique une justice implacable à leur chef, qu’il se présente à Allison pour toucher une prime.",
+ "495": "Message – Bargha",
+ "496": "Quelqu’un a cloué une feuille de parchemin au tableau. Elle dit seulement : « Calder de Bargha. Paiement à la livraison. » Le parchemin ne porte aucune autre marque. Étrange.",
+ "498": "Cargaison perdue",
+ "499": "Une caravane transportant de précieuses barres de fer a été attaquée par des brigands alors qu’elle se dirigeait vers le sud depuis la Forteresse de la Spire. Les marchands et les gardes ont pu fuir, mais les chariots ont été perdus.",
+ "500": "Tout voyageur qui découvrira où les chariots ont été emmenés pourra recevoir une récompense en indiquant l’endroit à Clive de Dharmon.",
+ "501": "Prime – Seigneur Chuckles",
+ "502": "Depuis trop longtemps, nos laborieux fermiers sont tourmentés par les farces cruelles et les plaisanteries du célèbre bouffon gremlin, Seigneur Chuckles. Ses méfaits doivent cesser !",
+ "503": "Seigneur Chuckles a été vu pour la dernière fois se cachant dans les tunnels labyrinthiques de l’Or du gremlin. La prime économisée par nos fermiers peut être touchée auprès de Leith de Blosk.",
+ "504": "Renseignements sur le fort slith",
+ "505": "Message de la maire Vicky : nous devons déterminer quels mauvais coups nos ennemis slith préparent. Notre besoin est si grand que nous engagerons, pour cette fois, des mercenaires.",
+ "506": "Les vaillants pillards sont dirigés vers le fort slith au nord de Fort Émeraude. Si vous obtenez le moindre renseignement sur leurs projets, apportez-le au capitaine Scarlet de Fort Émeraude pour toucher une récompense.",
+ "507": "Les morts-vivants",
+ "508": "Un groupe important et grandissant de morts-vivants a été aperçu dans les Cavernes d’éboulis, au nord de Blosk. Ces hideux zombies ajoutent chaque jour des cadavres à leur nombre et pourraient errer jusque dans la Grande Caverne à tout moment.",
+ "509": "Tout chasseur de primes qui trouvera et détruira ces créatures pourra toucher une prime auprès de la maire Vicky de Blosk.",
+ "510": "Jardinage sauvage",
+ "511": "Des fermiers de la Grande Caverne ont signalé une nouvelle touffe de champignons mortels dans la paroi de la Grande Caverne, au sud du Château. Une prime est offerte à qui les extirpera avec rage et par le feu. Sinon, ils se propageront.",
+ "512": "Une fois qu’ils auront été détruits, le paiement peut être obtenu auprès de Demel de Blosk.",
+ "_voices": {
+  "Vicky": "note writer (mayor), formal announcement; mentioned"
+ }
+}

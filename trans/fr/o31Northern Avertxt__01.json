@@ -1,0 +1,28 @@
+{
+ "0": "C’est une immense carrière, creusée dans la roche par les géants. Un grand groupe de géants taille des blocs de pierre au fond d’une énorme fosse. Heureusement, vous ne pensez pas qu’ils vous aient vus.",
+ "1": "Près de vous, au bord de la carrière, vous apercevez un petit tas de pierres colorées. De cette distance, elles ressemblent à des gemmes brutes.",
+ "3": "Vous examinez l’affleurement rocheux à la source de ce cours d’eau. Il est couvert de grandes plaques de moisissure duveteuse. Elle est verte, mais d’une teinte grisâtre étrange.",
+ "6": "Vous vous faufilez et ramassez les pierres, qui sont bien une impressionnante variété de gemmes brutes, non taillées.",
+ "7": "Alors que vous essayez de vous éclipser, les géants vous voient et se précipitent pour les reprendre. Vous n’aviez pas assez l’habitude de voyager dans les cavernes pour vous éloigner sans être vus.",
+ "8": "Grâce à votre connaissance approfondie des déplacements dans les cavernes, vous parvenez à vous éclipser avec les gemmes sans être vus. ",
+ "12": "Vous trouvez de grandes plaques d’une moisissure d’un vert grisâtre à l’odeur douce. C’est de la moisissure grise, l’un des ingrédients de potions les plus rares et les plus utiles.",
+ "14": "De nombreuses offrandes ont été laissées près de la grande entrée de la caverne, au nord. Il y a des bouts de nourriture pourrie, de vieilles armes, des sculptures de pierre grossières et d’autres présents pitoyables. ",
+ "15": "On dirait qu’on a fouillé dedans. Tout ce qui avait de la valeur a été pris, et tout le reste a été laissé à pourrir. Une forte odeur de soufre flotte dans l’air.",
+ "18": "Vous trouvez les restes ravagés d’un carré de moisissure grise. Peut-être qu’un jour, une partie repoussera.",
+ "22": "Vous fouillez la demeure des géants pêcheurs. Vous trouvez une poignée de pièces de cuivre et de beaux poissons de caverne bien frais. Rien d’autre de valeur.",
+ "24": "Une immense cabane de pierre se dresse sur la rive, demeure de quelques géants pêcheurs. Ils sont occupés à haler de longs poissons pâles dans des filets grossiers tissés de longs brins de lichen.",
+ "25": "Bien que les géants soient des créatures stupides et violentes, ces pêcheurs ne sont que cela. Des pêcheurs. Ils ne veulent pas vous combattre. Ils vous observent, attendant de voir ce que vous allez faire.",
+ "26": "Ils ne veulent pas se battre contre vous, mais ils ne veulent pas non plus faire la conversation. Ils rugissent contre vous jusqu’à ce que vous reculiez.",
+ "29": "Vous croisez un berger géant. Il pousse son bétail avec un énorme bâton grossièrement taillé dans le tronc d’un arbre de caverne.",
+ "30": "Ses bêtes ne sont ni des moutons ni des vaches des cavernes, mais d’énormes lézards vicieux. Le géant porte les cicatrices et les brûlures de toutes les fois où ses bêtes l’ont attaqué.",
+ "31": "Nourrir des créatures aussi voraces doit être très difficile. Cela explique sans doute pourquoi il les pousse vers vous dès qu’il vous voit. Il veut les « faire paître » sur vous.",
+ "32": "Vous vous tenez à l’orée d’un village de géants. De rudes maisons de pierre, hautes de plusieurs fois votre taille, vous dominent. Les géants sont rassemblés au milieu du village, autour d’un lézard géant qui rôtit à la broche.",
+ "33": "Impossible d’approcher de leur village en toute discrétion. Ils vous ont vus venir de très loin. Ils s’en fichaient, tout simplement. À peine semblent-ils vous remarquer.",
+ "34": "Quand vous approchez, leur chef sort de la foule et s’avance vers vous. Il grogne : « Vous, humains. Humains mauvais. Humains nourriture. Vous partir maintenant. Partir ! » Vous obéissez, heureux que les créatures ne se soient pas lancées dans leur violence irréfléchie habituelle.",
+ "35": "Vous attaquez. Certains géants dégainent leurs armes. D’autres sortent en courant des huttes de pierre pour vous attaquer. Même les femmes et les enfants saisissent des gourdins et des couteaux, impatients de prendre part au carnage.",
+ "36": "Le village est maintenant en ruine. Vous fouillez les huttes et trouvez plusieurs crânes humains et les armures déchiquetées et mêlées d’au moins six soldats avernites.",
+ "37": "Vos efforts contre ces ennemis d’Avernum sont récompensés par un joli tas de pièces et de marchandises monnayables. Vous trouvez aussi un arc accroché au mur de l’une de leurs huttes. Il est de fabrication humaine, mais très ancien. Il semble encore utilisable, alors vous le prenez.",
+ "_voices": {
+  "Chef des géants": "broken French (infinitives, no articles) as in the English; curt, hostile, dismissive; party → him: no direct address (would be tu for a brute, not used)"
+ }
+}

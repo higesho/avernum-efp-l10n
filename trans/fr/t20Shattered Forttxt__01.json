@@ -1,0 +1,23 @@
+{
+ "0": "Vous approchez de ce qui ressemble à un pilier. Mais, une fois près, vous voyez ce que c’est vraiment. C’est un être humain, un homme, vêtu d’une armure en lambeaux. Il est figé en stase et recouvert d’une épaisse carapace de suie. Vous ne savez pas s’il était mort ou non quand il a été figé.",
+ "1": "Un médaillon d’or pend à son cou. Il porte le symbole de la couronne de la royauté de l’Empire.",
+ "3": "Vous tournez la roue. À l’ouest, vous entendez la pierre racler la pierre.",
+ "6": "En approchant, vous voyez que le médaillon est un Sceau royal ! En tirant bien fort, vous le détachez du corps. Ce mouvement fait tomber toute la silhouette en poussière. La réanimation n’est pas envisageable. L’homme était mort depuis longtemps.",
+ "7": "Au moment où vous empochez le sceau, un bourdonnement monte tout autour de vous. Cet homme n’était pas le seul être figé dans cette salle. Maintenant que le sort qui le maintenait en stase est rompu, d’autres choses commencent à apparaître…",
+ "8": "Vous commencez à tourner la roue, mais vous constatez bientôt qu’elle ne bouge que de quelques pouces. Vous découvrez vite pourquoi. Un petit cadenas d’or bloque le mécanisme.",
+ "9": "Vous essayez de crocheter la serrure. Puis vous essayez de la briser. Au bout d’une heure d’efforts, vous devez renoncer. Le cadenas doit être enchanté. Il est trop solide pour vous, et vous n’avez pas la clé.",
+ "10": "Vous commencez à tourner la roue, mais vous constatez que le mécanisme est bloqué par un petit cadenas d’or. Heureusement, vous avez la clé du mécanisme.",
+ "11": "Vous tournez la roue d’environ trois tours ; tandis qu’elle tourne, vous entendez la pierre racler la pierre à l’ouest. Quand vous partez, le cadenas se remet de lui-même sur la roue et se verrouille tout seul.",
+ "12": "Vous vous tenez au point le plus bas d’un paysage tordu et fracassé, près d’un bassin de lave tumultueux. En levant les yeux, vous voyez un spectacle grandiose.",
+ "13": "Cette immense caverne abritait autrefois un immense fort, puissant édifice de basalte. Puis il a été fracassé par un énorme cataclysme. Peut-être un gigantesque séisme de caverne, une immense bataille magique, ou les deux. Des flèches de murs en ruine émergent de la roche volcanique fumante en contrebas. Des piliers tordus sont à peine visibles à travers la suie.",
+ "14": "De très loin viennent d’affreux hurlements et sifflements. Les ruines ont été abandonnées depuis longtemps aux infernaux, qui apprécient sans doute l’atmosphère chaude et sulfureuse.",
+ "16": "Vous déverrouillez la roue et essayez de la tourner. Elle refuse de bouger.",
+ "18": "Il y a ici un autel. Ancien. Très ancien. Antique. Il pourrait même précéder l’arrivée des humains dans le monde souterrain. D’étranges runes incompréhensibles sont gravées sur chaque surface de la pierre. Vous éprouvez une étrange sensation nerveuse en les fixant.",
+ "20": "La roche volcanique de l’autel est étonnamment tendre. Il suffit de quelques minutes pour défigurer complètement les runes maléfiques avec vos armes. ",
+ "21": "Ensuite, vous êtes très contents de vous. Puis la dernière malédiction de l’autel vous frappe. Un étrange symbole apparaît sur votre front. Quiconque le verra se sentira légèrement mal à l’aise.",
+ "22": "Ce n’est pas une grande malédiction. Certainement rien dont vous ne puissiez vous accommoder. Mais cela n’améliorera pas votre réputation.",
+ "24": "Les runes forment d’inquiétants pictogrammes et des mots tordus dans un alphabet inconnu. En les examinant, vous constatez que leurs motifs sont très hypnotiques. Bientôt, vous êtes tous penchés tout près de l’autel, à le fixer.",
+ "25": "Finalement, vous vous arrachez à cette contemplation. Regarder les gravures vous a rendus très malades un instant, comme un vertige. La sensation est passée, toutefois, et vous vous sentez maintenant pleins d’énergie !",
+ "28": "Alors que vous franchissez ce pont étroit, la lave autour de vous se met à bouillonner. Des créatures sifflantes et jacassantes en émergent, tenant des globules de lave dans leurs mains écailleuses.",
+ "_voices": {}
+}

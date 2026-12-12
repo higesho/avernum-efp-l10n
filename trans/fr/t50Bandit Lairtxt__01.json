@@ -1,0 +1,16 @@
+{
+ "0": "Le livre lui-même est illisible. L’humidité de la chambre a fait couler les pages. Cependant, plusieurs bouts de papier intéressants ont été cachés au dos.",
+ "1": "Ce sont des lettres d’une certaine Meena, donnant des instructions aux voleurs qui vivent là. Ils ont reçu l’ordre de piller autant de provisions que possible dans la Grande Caverne et de les apporter dans l’Abîme, au nord.",
+ "2": "Les lettres précisent qu’ils doivent éviter de tuer en chemin, mais que si quelqu’un est tué, ce n’est pas bien grave. Information intéressante. Vous en prenez note.",
+ "4": "Les pages de ce livre sont illisibles. L’humidité de cette chambre a fait couler la plupart des mots.",
+ "5": "Peut-être pourriez-vous faire quelque chose pour rendre les mots lisibles. Vous ne savez pas quoi.",
+ "7": "Cet homme cruel et couturé de cicatrices était le chef des brigands. Maintenant qu’il est mort, peut-être cette bande ne pourra-t-elle plus poursuivre ses raids sur les cavernes du sud. Bien joué.",
+ "10": "Vous vous faufilez dans le repaire d’un groupe de bandits. Par miracle, vous avez réussi à entrer sans être vus. Vous entendez un groupe de voyous juste derrière le coin, en train de boire et de chanter une chanson de bandits grivoise.",
+ "13": "La cheffe de ces bandits sort de ses appartements privés pour vous affronter. Son armure est déchirée et cabossée, et vous remarquez qu’elle a cousu sur l’épaule l’insigne à la couronne de l’Empire.",
+ "14": "« Je suis Alera, guerrière de l’Empire ! Je me battrai pour notre puissant empereur, qu’il le veuille ou non ! »",
+ "15": "« Vous, les vers, êtes devenus trop forts, et j’ai fait le peu que je pouvais pour vous garder faibles. Enfin, je peux vous tuer en personne. Puis nous quitterons ces lieux et poursuivrons notre grande œuvre ! »",
+ "18": "La cheffe de cette tribu de bandits est tombée. Sa campagne de guérilla négligeable et délirante contre Avernum a pris fin.",
+ "_voices": {
+  "Alera": "vous to the party (plural), contemptuous; fanatical imperial loyalist turned bandit leader, haughty, pompous; calls the party worms. Party → her: tu (enemy, no reply here)"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "0": "Dans cette alcôve, vous trouvez le corps momifié d’un humanoïde. Il était grand et mince, avec une tête large et bien arrondie. Il n’appartient à aucune espèce que vous connaissiez.",
+ "1": "Vous le fouillez, mais ne trouvez rien de valeur.",
+ "6": "Quand vous êtes à mi-chemin du pont, il s’effondre soudain sous vos pas, basculant sur des charnières bien huilées. Vous plongez dans les profondeurs.",
+ "8": "Quand vous êtes à mi-chemin du pont, vous comprenez qu’il est piégé. Une longue section est articulée, de façon à pouvoir se dérober sous vos pieds si vous continuez. Vous contournez prudemment le déclencheur et poursuivez votre chemin.",
+ "12": "Le passage devant vous est bloqué par une massive grille de fer. Une serrure, soigneusement sculptée dans le marbre, est fixée en son milieu. Vous placez la clé de pierre dans la serrure et la tournez. Un léger déclic se fait entendre, et la porte est déverrouillée.",
+ "18": "Le passage devant vous est bloqué par une massive grille de fer. Une serrure, soigneusement sculptée dans le marbre, est fixée en son milieu. Aucune de vos clés ne rentre dans la serrure.",
+ "24": "Un grand sarcophage se trouve dans un coin. À l’intérieur, au lieu de restes humains ou de fluides desséchés, vous trouvez une liasse de vélin. La plupart des feuilles ont pâli avec l’âge, mais vous parvenez à y comprendre quelque chose.",
+ "25": "Elles ont été laissées par une troupe de soldats du monde de la surface, qui se cachaient ici d’une bande de Slithzerikai. Ils s’apprêtaient à partir, ne trouvant pas les morts-vivants tapis dans ces cryptes préférables.",
+ "26": "Lors de leur brève exploration de la crypte, ils ont découvert (en déchiffrant magiquement la plaque de l’entrée) qu’elle avait été construite par/pour quelqu’un nommé Drath. Ils ont aussi trouvé une petite clé de marbre, qu’ils ont décidé d’emporter.",
+ "27": "Ils écrivent qu’ils allaient partir rejoindre un autre groupe à l’est. Il est dit qu’ils séjournaient chez un dragon nommé Motrax et qu’ils emportaient la clé. Intéressant.",
+ "29": "Vous vous glissez par une fissure dans un mur de pierre ancien, probablement causée par un tremblement de terre il y a quelques années. À l’intérieur, vous vous mettez aussitôt à frissonner. Il y fait un froid glacial.",
+ "30": "Cette chambre est très ancienne, et en grande partie en ruine. Il y avait jadis de nombreuses peintures murales et fresques sur ces murs. Elles se sont toutes effritées, et vous ne distinguez plus que des formes vagues.",
+ "31": "Le silence est total, mortel.",
+ "33": "C’est une sinistre morgue, où l’on rassemble les corps, les traite et les conserve, avant de les transformer en morts-vivants.",
+ "34": "Cet endroit porte des signes inquiétants d’un usage récent. Quelqu’un l’a remis en service après de nombreuses années d’abandon.",
+ "37": "Un squelette se tient à l’extrémité nord du pont. Ou un fantôme. Ou un squelette fantôme. Il est translucide et flotte à un pied du sol. Il vous fixe de ses orbites noires et osseuses.",
+ "38": "Bien qu’il ne soit pas entièrement là, vous sentez tout de même des vagues de malveillance étrangère vous submerger. Il ne parle pas. Son crâne nu ne montre aucune émotion. Et pourtant, vous êtes certains que cette créature vous hait.",
+ "39": "Il vous observe tandis que vous approchez, vous évaluant. Puis, quand il en a assez vu de l’intrus dans sa crypte, il s’efface. Quelque part en dessous, il vous attend.",
+ "_voices": {}
+}

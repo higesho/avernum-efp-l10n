@@ -1,0 +1,6 @@
+[
+{"key": "o23The Scree Pittxt__01#15", "type": "grammar", "why": "'L’un ou deux' is ungrammatical; should be 'Un ou deux'", "fr": "Les marchands sont morts. Un ou deux d’entre eux ont peut-être filé dans la mêlée, mais vous en doutez. Vous éventrez avidement leurs sacs et y trouvez une grande variété de marchandises utiles. Vous remplissez vos sacs de provisions autant que possible."},
+{"key": "o33Slithzerikai txt__01#17", "type": "grammar", "why": "Plural 'Sliths' needed after 'deux importants'", "fr": "Vous ouvrez la porte et découvrez, sans surprise, qu’il s’agit de la crypte de deux importants Sliths défunts."},
+{"key": "o40Northern Avertxt__01#6", "type": "meaning", "why": "'Peut-être en reviendrez-vous' is wrong ('maybe if you return later'); en revenir means something else", "fr": "Vous trouvez un massif de champignons de soin, mais aucun n’est assez mûr pour être cueilli. Peut-être en repassant plus tard."},
+{"key": "o51Northeastern txt__01#25", "type": "term", "why": "Game title must stay exactly 'Avernum: Escape From the Pit' (no space before colon)", "fr": "(C’est aussi loin que vous pouvez aller dans cette direction dans la démo. Une fois Avernum: Escape From the Pit enregistré, le Château enverra des ouvriers dégager cet obstacle gênant.)"}
+]

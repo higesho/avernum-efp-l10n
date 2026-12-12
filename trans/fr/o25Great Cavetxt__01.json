@@ -1,0 +1,29 @@
+{
+ "0": "Au cours de vos voyages dans les cavernes d’Avernum, vous avez constamment remarqué la quantité et la variété des formes de vie, tant végétales qu’animales.",
+ "1": "Ici, ce miraculeux et riche écosystème prend fin brutalement. La Grande Caverne est, dans cette zone, bien plus proche de ce qu’on attend d’une caverne. C’est une étendue de roche nue et dévastée, sans relief hormis quelques gravats.",
+ "2": "Aussi loin que porte votre regard dans cette zone, rien ne vit. Rien ne pousse. Pas même de la moisissure. L’air est particulièrement humide et étrangement inodore.",
+ "6": "Rien ne vit dans ce lac. C’est un bassin profond, d’eau sulfureuse à l’odeur fétide, tout juste sortie de la source au nord. Il est entouré de dépôts jaunes et croûteux.",
+ "8": "Vous passez devant de nombreux ossements. Dans cette niche isolée du mur, vous trouvez ce qui les a amenés là. Vous voyez une créature sphérique flotter près de la paroi ouest, suivie d’un groupe d’êtres immatériels.",
+ "9": "Vous soupçonnez que la créature flottante est un scrutateur, l’un des habitants du monde souterrain bien plus dangereux. Bien qu’il vous ait vus avec plusieurs de ses nombreux yeux, il ne semble pas d’humeur à se battre. Vu la puissance de ces créatures, c’est une bonne chose.",
+ "12": "Cette île est couverte d’un épais miasme de brouillard sulfureux. Il vous donne mal à la tête et fait pleurer vos yeux. Vous commencez à vous sentir mal. ",
+ "13": "Au milieu de l’île, vous trouvez les ruines d’une halle de pierre isolée. En regardant à l’intérieur, vous voyez des nids de pierre, faits de gravats arrachés aux murs d’un bâtiment en ruine. La structure est inoccupée par les humains depuis un certain temps.",
+ "15": "Il y a ici une bande de bandits. Ils ne cherchent pas à vous importuner. La raison en est simple : ils sont en train d’attaquer un groupe de marchands qu’ils ont piégés dans cette caverne.",
+ "16": "Vous vous éclipsez. Espérons qu’ils se contenteront de tout prendre aux marchands sans les tuer. Alors que vous vous éloignez, vous croyez voir l’un d’eux vous observer.",
+ "17": "Les marchands vous sont très reconnaissants de votre aide. Pendant qu’ils bandent leurs blessés, l’un d’eux vous donne une petite bourse. Elle contient un parchemin. Ce n’est pas une très bonne récompense, mais la plupart de leurs provisions ont été détruites dans l’attaque.",
+ "18": "Quand vous entrez dans la halle, vous apercevez de petits éclats d’or parmi les pierres des nids. En vous approchant, une partie des gravats se met à bouger légèrement. Avant que vous ayez le temps de fouiller les nids, leurs propriétaires surgissent pour vous affronter.",
+ "20": "Maintenant que le puissant scrutateur est mort, vous fouillez les lieux, dans l’espoir de trouver de glorieux trésors parmi les ossements. Vous ne trouvez qu’une poignée de jolis cristaux. Rien d’autre. Décevant.",
+ "24": "Vous trouvez plusieurs nids de pierre dans les ruines de cette halle de pierre. En les fouillant, vous trouvez diverses pièces et des lambeaux d’armure, tous venus du monde de la surface, tous anciens. Il y a aussi un bouclier de métal brillant.",
+ "30": "Vous trouvez plusieurs nids de pierre dans les ruines de cette halle de pierre, tous pillés et abandonnés.",
+ "33": "Un petit groupe de soldats avernites patrouille sur la route. Du moins, vous pensez que ce sont des soldats avernites. Leurs armures portent le bon insigne du soleil. Cependant, leurs armes et armures sont atrocement mal entretenues, et ils sont sales et affreusement mal lavés.",
+ "34": "Quand ils sont assez près pour bien vous voir, ils s’écartent en silence de la route pour vous laisser passer.",
+ "36": "Ils vous suivent froidement du regard pendant que vous passez. Puis ils reprennent leur chemin.",
+ "38": "Quand vous vous tournez pour leur parler, ils deviennent instantanément nerveux. Leur réponse à votre question n’est qu’un murmure indistinct, et ils n’ont rien à vous demander en retour. Ils ne peuvent détacher les yeux de vos armes.",
+ "39": "À la fin, vous renoncez et poursuivez votre route.",
+ "41": "Quand vous vous tournez pour leur parler, ils deviennent instantanément nerveux. Plus vous les interrogez sur les bandits dont vous avez entendu parler à Dharmon, plus ils sont mal à l’aise.",
+ "42": "Enfin, leur chef dit : « On nous a découverts, les gars. Mais nos chasseurs ont l’air de proies faciles. Servons-nous de ce bel équipement. » Puis, sans un mot de plus, ils vous attaquent.",
+ "44": "C’étaient bien les bandits dont vous avez entendu parler à Dharmon. Vous pouvez maintenant retourner toucher votre prime.",
+ "_voices": {
+  "Marchands piégés": "vous to the party; grateful, modest; party → them: vous",
+  "Faux soldats avernites (bandits)": "vous to the party; nervous, mumbling, then rough and predatory; party → them: vous"
+ }
+}

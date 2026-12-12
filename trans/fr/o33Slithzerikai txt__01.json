@@ -1,0 +1,20 @@
+{
+ "0": "Une grande porte de crypte en pierre est encastrée dans le mur ici. L’image d’un puissant Slith armé d’une lance y est gravée. Vous pensez pouvoir parvenir à ouvrir la porte.",
+ "2": "Vous essayez d’ouvrir la porte, mais vous n’en avez pas la force. Après avoir beaucoup transpiré et peiné, vous finissez par abandonner.",
+ "5": "Vous ouvrez la porte et découvrez, sans surprise, qu’il s’agit de la crypte d’un important Slith défunt.",
+ "6": "À l’intérieur, sur une civière funéraire, vous trouvez le corps momifié d’un gigantesque Slith. Les offrandes de nourriture ont pourri depuis longtemps, et la gigantesque lance à deux pointes que tient le corps est rongée de rouille.",
+ "7": "Cependant, la bague d’argent au doigt du Slith est toujours belle et brillante.",
+ "12": "Vous quittez la crypte, satisfaits de votre nouvel objet. Puis la malédiction de la crypte commence à vous affecter. Vous vous sentez lents et confus.",
+ "13": "Puis, pour couronner le tout, un Slith luminescent sort du tombeau derrière vous. Il est très grand et très en colère.",
+ "17": "Vous ouvrez la porte et découvrez, sans surprise, qu’il s’agit de la crypte de deux importants Sliths défunts.",
+ "18": "Un couple de Sliths repose dans la crypte, sur des civières assorties. Le mâle ne porte que des bandelettes funéraires. La femelle, en revanche, porte une cuirasse ouvragée aux gravures complexes. Elle est taillée dans la chitine de quelque gros insecte du monde souterrain.",
+ "24": "Il y a ici un petit village, peuplé de Slithzerikai barbares. Il est petit, mais fortement défendu. Ils vous ont aisément repérés quand vous approchiez.",
+ "25": "Quand vous approchez, les défenseurs du village sortent et vous font face. Chacun tient l’une des traditionnelles lances slith à deux pointes. Ils ne semblent pas vouloir vous combattre, mais ils sont prêts à se défendre.",
+ "27": "Ces Slithzerikai étaient très pauvres. Vous ne trouvez dans les ruines de leur village que des outils de pierre et du poisson séché.",
+ "30": "Quelque vil malotru s’est livré ici à une orgie de pillage de tombes. Vous ne trouvez rien de valeur.",
+ "32": "Vous êtes près d’une petite île dominée par une flèche massive de pierre noire. Des portes sont percées dans les flancs de la flèche, et des guerriers sliths y entrent et en sortent. Un quai s’avance depuis le côté sud.",
+ "33": "Ce doit être le cœur des terres sliths, le centre de la vicieuse armée slith qui a terrorisé une grande partie d’Avernum. Si vous voulez y entrer et en ressortir vivants, il faudra être très, très prudents.",
+ "_voices": {
+  "Défenseurs du village slithzerikai": "no speech; wary, ready to defend"
+ }
+}

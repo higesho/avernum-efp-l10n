@@ -1,0 +1,12 @@
+[
+{"key": "t45Fort Emeralddlg__04#173", "type": "term", "why": "glossary: Gods = Dieux (capitalized)", "fr": "« Sss-Thsss, notre chef, est plus puissant que vous tous, humains, réunis, » dit-il d’une voix faible. « Nos Dieux sont puissants. Notre allié est un être de dévastation. » Ses mots suintent, sifflants et mesurés. "},
+{"key": "t45Fort Emeralddlg__04#204", "type": "meaning", "why": "girlish tricks, not scheming (manigances)", "fr": "« Une danseuse ? Pfff ! Nous n’avons que faire de ces tours de fillette. »"},
+{"key": "t45Fort Emeraldtxt__01#9", "type": "grammar", "why": "participle agrees with émeraude (feminine)", "fr": "Un piédestal se dresse au centre de cette petite salle, entouré de nattes d’agenouillement pour la méditation. Sur le piédestal est montée la plus grande émeraude que vous ayez jamais vue. Elle brille de l’intérieur d’une lueur étrange."},
+{"key": "t46Gnass__01#26", "type": "register", "why": "NPC addresses the party with vous, not toi", "fr": "Vous faire quoi ?"},
+{"key": "t46Gnass__01#42", "type": "register", "why": "NPC addresses the party with vous, not tu", "fr": "Humain, n’écrasez pas les petitsss."},
+{"key": "t46Gnass__01#44", "type": "register", "why": "NPC addresses the party with vous, not tu", "fr": "Ça fait plaisirsss de vous voir."},
+{"key": "t46Gnassdlg__02#56", "type": "meaning", "why": "avoir le sang froid means keeping calm; cold-blooded needs être à sang froid", "fr": "Aspa est assise près de son feu et tente d’absorber toute la chaleur possible. Les Slithzerikai sont à sang froid, et vivre dans les régions les plus fraîches d’Avernum leur est pénible."},
+{"key": "t46Gnassdlg__03#106", "type": "grammar", "why": "missing elision (Je écrire)", "fr": "« Moi écrire parchemins. Vous pouvoir acheter, si vous voulez. Je craindre ce que humainsss pourraient un jour faire à noussss, mais nous les aider maintenant du mieux, dans espoir que paix dure plusss longtemps. »"},
+{"key": "t46Gnassdlg__03#159", "type": "grammar", "why": "reflexive pronoun missing: nous nous dépouillons", "fr": "« Nous nous réformons, nous pensons, nous rêvons, nous espérons, nous nous dépouillons de notre soif de sang dans le rêve qu’un jour nous retournions au grand foyer, qu’on nous pardonne, qu’on nous accueille. »"},
+{"key": "t46Gnassdlg__04#179", "type": "register", "why": "party speaks as nous, never je", "fr": "« Nous parions que Sss-Thsss n’a pas aimé être rejeté. »"}
+]

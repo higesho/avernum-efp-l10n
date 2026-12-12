@@ -1,0 +1,28 @@
+{
+ "0": "Le corps lacéré et déchiqueté d’un soldat a été abandonné ici. Il a probablement été tué au cours de l’année écoulée, brûlé par des traits de feu. ",
+ "1": "Les fragments d’armure qui restent sur le corps semblent venir du monde de la surface. Vous fouillez les environs.",
+ "2": "Quelle chance ! En vous éloignant, vous remarquez quelque chose qui dépasse de sous un rocher voisin. Étonnamment, vous trouvez dessous une baguette intacte.",
+ "6": "En avançant dans ce long passage sinueux, vous devez franchir une plate-forme de pierre construite entre deux énormes piliers de pierre. À l’instant où vous y posez le pied, un groupe de démons apparaît devant vous !",
+ "12": "Vous trouvez un petit ensemble de fermes entourées de murs épais, de fosses et de champs de chausse-trapes. Les gens qui s’occupent des rangées de champignons sont aux aguets, effrayés et prêts à se défendre à tout instant.",
+ "13": "Ils ont énormément de mal à gagner leur vie. Ces cavernes sont très marécageuses et envahies de champignons vénéneux. L’eau est salée et sulfureuse. Les fermiers obtiennent très peu de nourriture pour leurs efforts.",
+ "14": "Vous commencez à approcher des fermiers, mais, puisque vous venez d’Avernum, ils ne veulent rien avoir à faire avec vous.",
+ "17": "Il y a ici une massive porte de pierre. Ce n’est pas une construction récente. À en juger par la moisissure et l’usure, vous pensez qu’elle date peut-être d’un siècle.",
+ "18": "Elle est bloquée par un mur d’énergie violet et chatoyant. Dans le sol, devant la barrière, est incrustée une mosaïque représentant une couronne : le sceau royal de l’Empire.",
+ "19": "Apparemment, la seule façon d’aller plus loin est de le traverser. La chaleur est intense. Cela semble très dangereux.",
+ "24": "À l’instant où vous touchez le champ, des filaments de lumière bleue se faufilent autour de vous, comme à la recherche de quelque chose. Ils ne le trouvent pas.",
+ "25": "Puis, quelques instants plus tard, des vagues d’énergie jaillissent de la barrière ! Vous bondissez en arrière et n’échappez à l’incinération que de justesse.",
+ "30": "Vous avancez et le champ vous engloutit. Chaud, un peu inconfortable, mais sans danger réel. Votre sceau royal se met à briller tandis que vous continuez. Vous atteignez l’autre côté sain et sauf.",
+ "36": "Un cimeterre rouge est peint sur la paroi de la caverne. Il fallait s’approcher du mur pour le voir. Sous le dessin, un seul mot a été gravé dans la pierre : « PRENEZ GARDE »",
+ "38": "Un important groupe de géants a établi son camp ici et bloque tout passage vers et depuis la ville de Bargha. Ils n’ont pas l’air le moins du monde effrayés par vous. Pour passer, il faudra les combattre.",
+ "39": "Ces géants doivent être là depuis un moment, et ils s’ennuient ferme. Ils vous attaquent avec enthousiasme.",
+ "40": "Les géants sont tous morts. La route est dégagée, et les habitants de Bargha ont désormais moins de géants à combattre.",
+ "42": "Vous croyez voir quelques fantômes s’attarder près du bord de cette caverne. Pourtant, en vous approchant, vous ne voyez rien. Ce devait être votre imagination.",
+ "44": "Vous trouvez les fantômes dont Ethridge vous a parlé. Il y en a de toutes sortes. Des Néphilim, des Slithzerikai, des humains. Tous les esprits arborent d’affreuses blessures, et tous ont l’air très en colère.",
+ "45": "Ils ont l’air plus agacés qu’autre chose quand vous approchez. Vous n’êtes pas celui qu’ils veulent combattre. Pourtant, ils n’hésiteront pas à vous tuer si vous continuez à les importuner.",
+ "47": "Les fantômes ont disparu, renvoyés dans le lieu obscur d’où ils sont issus. Ethridge en est libérée. Nul doute qu’elle vous en sera reconnaissante.",
+ "49": "Vous croisez une patrouille de soldats de Bargha, la ville située au nord. Ils vous mettent en garde. Il y a des géants hostiles et des brigands de la ville de Spire, au sud.",
+ "50": "Puis, rassurés de constater que vous ne représentez un danger ni pour eux ni pour Bargha, ils continuent de patrouiller sur la route.",
+ "_voices": {
+  "Soldats de Bargha": "vous to the party; brief, wary, then reassured; party → them: vous"
+ }
+}

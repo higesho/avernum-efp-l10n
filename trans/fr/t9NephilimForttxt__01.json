@@ -1,0 +1,19 @@
+{
+ "0": "Cette zone a accumulé ce qui semble être des mois de détritus du fort. Certains ossements proviennent manifestement d’autres humanoïdes. Ou d’humains. Un tunnel descend en pente raide vers l’ouest.",
+ "2": "Vous vous tenez à l’entrée de la forteresse néphilim. Cette grossière ruine de pierre a été occupée par eux et constitue désormais le centre de leur occupation dans le nord-est d’Avernum. C’est ici que leurs guerriers reçoivent leurs ordres et partent semer le chaos.",
+ "3": "C’est aussi l’un des forts les mieux gardés d’Avernum. Le sombre passage devant vous empeste l’huile, et des meurtrières bordent les couloirs. Nul besoin d’être sorcier pour deviner qu’à partir d’ici, le danger est grand.",
+ "4": "Vous vous demandez s’il n’existerait pas un autre moyen de vous glisser à l’intérieur, moins bien gardé.",
+ "6": "Vous êtes entrés dans la salle des trophées du fort. Vous êtes entourés de souvenirs pris aux victimes des hommes-chats. Certains objets sont des armes cabossées et des morceaux d’armure. D’autres sont bien moins agréables.",
+ "8": "Vous vous trouvez à l’entrée dérobée de cette forteresse en ruine, aujourd’hui occupée par les Néphilim. C’est la base des activités de ce peuple félin et cruel dans le nord-est d’Avernum. Le passage vous rejette dans une fosse à ordures crasseuse, pleine de rats et d’autre vermine.",
+ "9": "À l’intérieur, vous entendez les sinistres humanoïdes hurler et faire bombance. Vous aurez l’avantage de la surprise, mais si vous n’y prenez garde, vous pouvez très facilement le perdre.",
+ "12": "Cette salle est une petite salle des trophées. Des têtes tranchées et des armes brisées couvrent les murs. ",
+ "13": "Un collier est accroché à une patère toute proche. Ravis, vous tendez la main, pour constater qu’il est en laiton. Sans valeur.",
+ "18": "Dans ce réduit se trouve un bureau couvert de papiers. La plupart sont dans la langue des Néphilim et donc incompréhensibles, mais l’un est rédigé en langue commune. Il dit :|",
+ "19": "Thinshadow – Je veux que le collier me soit rendu, et vite. Ce sont mes guerriers qui ont mené le raid, et ce seront mes guerriers qui en récolteront les fruits. Si vous m’y forcez, je peux pénétrer dans votre temple. Il me suffit de prendre la clé dans le repaire des gobelins de la Galerie orientale. – Zemera",
+ "24": "C’est un petit cabinet dissimulé où l’on revêt les robes du temple. Des robes rouges et grises, ainsi que diverses capuches, bâtons et autres, bordent les murs.",
+ "30": "C’est un couloir étroit et bien gardé. Des meurtrières bordent les murs, et le plafond au-dessus est percé de plusieurs trous sinistres. Vous entendez des hurlements félins par ces trous. Puis vous sentez l’huile. Puis le feu pleut d’en haut.",
+ "31": "Heureusement, le déluge enflammé ne dure que peu de temps. Vous ne savez pas combien de temps les Néphilim d’en haut mettront à remplir de nouveau leurs chaudrons.",
+ "_voices": {
+  "Zemera": "Nephilim warlord in a note; curt, threatening"
+ }
+}

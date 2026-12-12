@@ -1,0 +1,29 @@
+{
+ "214": "Grant",
+ "215": "Vous voyez une vieille femme en robes noires en lambeaux. Elle prend un verre et du pain au bar, mais elle regarde sans cesse par-dessus son épaule. Elle semble surveiller quelque chose.",
+ "216": "Distraite, elle dit : « Je suis Grant. Sage errante. Je ne peux pas parler maintenant. »",
+ "217": "Grant est toujours assise au bar. Elle regarde sans cesse par-dessus son épaule.",
+ "218": "« Vous êtes une sage ? »",
+ "219": "« Oui. Et pas de cette sorte-là, alors ne demandez pas. Je ne peux pas vous enseigner de sorts, ni comment trouver des herbes, ni comment frapper plus efficacement, ni rien de ce genre. »",
+ "220": "« Si c’est ce que vous cherchez, et j’en suis sûre, allez à l’est, à Formello. »",
+ "221": "« Que cherchez-vous ? »",
+ "222": "« Je cherche mon familier en ce moment. Il est très vilain. Ensuite, nous irons rencontrer le dragon. »",
+ "223": "« Un dragon ? Où ça ? »",
+ "224": "« Le puissant et antique Motrax vit dans une caverne à l’est. Il accueille tous les humains. Il nous aime bien, en fait. Des mages de partout vont apprendre auprès de lui. Je suis en route, si seulement je retrouve ce vilain, vilain familier. » Elle se détourne pour continuer ses recherches.",
+ "225": "Elle aperçoit un lézard sous une table et bondit après lui. Il lui échappe.",
+ "226": "« Vous essayez de retrouver votre familier ? »",
+ "227": "« Oui, mon petit lézard. Mon ami ! Mon aide ! Que je ne punirai pas d’être allé se cacher ! Pas du tout ! » Elle se met à chercher plus vite en criant. ",
+ "228": "Vous entendez, derrière vous, quelque chose dire : « Ouais. C’est ça. » Elle bondit et court après le bruit.",
+ "229": "Lézard malin",
+ "230": "Vous voyez un petit lézard vert. Il porte un ruban autour de la queue et une clochette au cou.",
+ "231": "« Euh… Bonjour. Lézard. Qu’es-tu ? »",
+ "232": "« Ssss. Je suis un familier. Ssss. Ssss. » Il essaie de secouer le ruban.",
+ "233": "« Tu es un familier ? De quel magicien ? »",
+ "234": "« Ssss. De Sa Seigneurie, Grant. Celle qui fait de ma vie un long chapelet de tourments et d’humiliations. Ssss. Je dis, ssss. Ssss ? »",
+ "235": "« Ssss ? »",
+ "236": "« Ouais. Peu importe. » Il s’éloigne.",
+ "_voices": {
+  "Grant": "vous to the party; eccentric, distracted old wandering sage, brusque. Party → her: vous",
+  "Smart Lizard (Lézard malin)": "sardonic talking familiar, hisses; vous to the party (plural). Party → him: tu"
+ }
+}

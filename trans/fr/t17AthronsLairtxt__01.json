@@ -1,0 +1,18 @@
+{
+ "0": "Un gigantesque mur barre le couloir. C’est du marbre massif, haut de trente pieds, hérissé de pointes rouillées et de runes sinistres.",
+ "1": "Ce mur est un signe certain que celui qui vit ici ne veut pas être dérangé. Vous devrez trouver un moyen de le contourner.",
+ "3": "Athron sourit brièvement. « Je vis isolée, mais je ne suis pas mal informée. Vos actes sont considérables, pour des humains, et ils nuisent à l’Empire. Cela me plaît. De plus, même les dragons doivent, de temps à autre, s’attirer les faveurs d’êtres d’importance. Je vais donc vous récompenser. »",
+ "4": "Athron murmure un unique mot de commande. La tête vous tourne un instant. Puis, en regardant autour de vous, vous vous rendez compte que la pièce a changé.",
+ "6": "Vous êtes à l’entrée d’une immense galerie. Le chemin est bordé de nombreuses statues, certaines d’humains, d’autres de Slithzerikai, d’autres encore de créatures étranges et étrangères que vous n’avez jamais vues.",
+ "7": "De longs sifflements lents et sibilants vous parviennent du fond de la galerie. L’air y est encore plus chaud et plus fétide qu’à l’extérieur.",
+ "11": "Derrière vous, vous entendez un rugissement de colère reptilienne. Athron n’apprécie pas du tout votre intrusion. Pas du tout.",
+ "13": "D’un dernier coup, l’énorme créature s’effondre, morte. La force de son corps heurtant le sol fait trembler la pierre. Le monde compte un dragon de moins.",
+ "17": "Vous êtes à l’extrémité est d’une longue et étroite crête de pierre qui traverse un bassin d’eau profonde. Une ligne de crânes barre le sol et vous empêche d’avancer. Cela semble dangereux. Tandis que vous regardez vers l’ouest, vous entendez Athron dire : « Avancez davantage, et affrontez ma colère. »",
+ "18": "C’est un avertissement très sincère et sans équivoque.",
+ "23": "Vous pénétrez dans une immense salle voûtée et voyez, pour la première fois, la dragonne Athron. Dire que c’est une bête impressionnante ne serait pas exagéré.",
+ "24": "Elle mesure cinquante pieds, de la tête à la queue, et tout en elle n’est que muscles, écailles semblables à une armure, énormes griffes et crocs. Heureusement, bien que votre intrusion lui déplaise visiblement, elle n’a pas encore décidé de vous attaquer.",
+ "25": "Au contraire, elle paraît curieuse. Elle semble prête à discuter avec vous, ne serait-ce qu’un moment. Peut-être que sa solitude extrême l’a lassée.",
+ "_voices": {
+  "Athron": "vous to the party; haughty dragon (female). Party → her: vous"
+ }
+}

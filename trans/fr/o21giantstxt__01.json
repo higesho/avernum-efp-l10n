@@ -1,0 +1,26 @@
+{
+ "0": "Cet immense gouffre béant s’étend très, très loin vers l’ouest. Des détritus éparpillés alentour révèlent son principal usage : les fosses à ordures des géants.",
+ "1": "Loin à l’ouest, à travers la brume, vous apercevez une étroite corniche qui longe le bord du gouffre.",
+ "3": "Vous tombez sur une petite bande de gobelins égarés. Ils sont manifestement terrifiés, à la fois par vous et par les géants qui chassent dans ces cavernes.",
+ "4": "Quand ils vous voient, l’un d’eux dit : « Pitié ! S’il vous plaît, ne nous faites pas de mal ! Nous vous donnerons tout notre argent si vous nous laissez partir ! Ne nous tuez pas, par pitié ! »",
+ "6": "Au pied de cette paroi, vous trouvez un petit bassin paisible, alimenté par un minuscule ruisseau. Vous y voyez très nettement votre reflet.",
+ "8": "Les gobelins vous donnent quelques pièces et s’enfuient, terrorisés.",
+ "9": "Les gobelins s’apprêtent à se défendre de leur mieux, sachant très bien qu’ils sont condamnés.",
+ "12": "Au début, vous ne voyez que votre reflet. Puis l’image se met à changer, lentement d’abord, puis plus vite. Vous voyez d’abord la caverne où vous vous trouvez, puis les environs à des milles à la ronde dans toutes les directions. Puis vous revoyez vos reflets.",
+ "13": "Ces instants de perspective radicalement changée ont été très instructifs. Vous avez l’impression de bien mieux connaître les cavernes où vous êtes.",
+ "15": "Vous vous penchez sur le bassin et voyez votre propre visage. Vous arrangez vos cheveux et essuyez une traînée verte sur votre joue, ce qui vous rend bien plus présentables.",
+ "18": "Le passage est bloqué par un énorme mur qui s’étend sur près d’un mille d’est en ouest, du sol au plafond. Il comporte deux immenses portes, fermées par de gigantesques cadenas. Gigantesques au sens où ils sont très grands et où ils ont été fabriqués par des géants.",
+ "24": "La clé d’étain que vous avez volée aux géants ouvre le cadenas. Avec beaucoup de mal, vous tirez la porte et passez.",
+ "30": "Les cadenas sont bien plus solides que leur aspect grossier ne le laisserait croire. Vous essayez les crochets, puis la magie, puis la force brute, mais rien ne les ouvre.",
+ "31": "Vous ne savez pas où trouver la clé, mais l’immense château des géants, à l’ouest, serait peut-être une bonne piste.",
+ "36": "Dans le bosquet, vous voyez une troupe de chasse de géants, en quête de lézards géants. Quand ils vous voient, ils décident que vous ferez une proie convenable.",
+ "40": "Vous retournez à ce rare et précieux carré de mandragore. Hélas, aucune des petites racines difformes n’est assez mûre pour la récolte.",
+ "42": "Dans ce minuscule bosquet, vous trouvez un petit carré de plantes difformes, d’un gris verdâtre. Vous en savez assez sur le savoir des cavernes pour les reconnaître. C’est de la mandragore, le plus rare des ingrédients pour potions.",
+ "43": "Dans ce minuscule bosquet, vous trouvez un petit carré de plantes difformes, d’un gris verdâtre. Vous ne connaissez pas assez le savoir des cavernes pour leur trouver une utilité.",
+ "45": "Vous cueillez quelques pousses de mandragore. Deux d’entre elles semblent d’assez bonne qualité et assez frétillantes pour donner des potions efficaces. Il n’en reste plus dans ce carré.",
+ "48": "Vous trouvez un carré de mandragore, le plus rare des ingrédients pour potions. Elle n’a pas encore assez repoussé pour vous être utile.",
+ "54": "Un géant mort gît ici, apparemment pris en embuscade par une bande de lézards géants. Parmi ses affaires, vous trouvez une épée large humaine, dont il devait se servir comme d’une dague.",
+ "_voices": {
+  "Gobelins": "terrified, pleading, vous to the party; normal (non-broken) French as the English is not broken; party → them: vous"
+ }
+}

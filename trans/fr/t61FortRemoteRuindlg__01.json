@@ -1,0 +1,23 @@
+{
+ "0": "L’ombre démoniaque murmure : « Plus près... Approchez... »",
+ "1": "Fantôme",
+ "2": "L’ombre d’une jeune femme se tapit pitoyablement dans un coin. Elle est recroquevillée sur le sol et gémit. Au début, vous pensez qu’elle ne s’est pas rendu compte de votre présence. Puis elle lève les yeux vers vous.",
+ "3": "« Que s’est-il passé ici ? »",
+ "4": "« Protégez-moi ! »",
+ "5": "« Vous protéger ? De qui ? »",
+ "6": "« Des démons ! »",
+ "7": "« Il n’y a aucun démon par ici. »",
+ "8": "Elle pousse un cri, un long hurlement pitoyable et terrifié. « Ils ne s’arrêtaient pas ! Nous les avons vus arriver ! Nous avions le temps. Nous étions prêts, mais ils ont fait sauter les murs ! Que pouvions-nous faire ? Et puis les massacres ! »",
+ "9": "« Comment tout le monde a-t-il été tué ? »",
+ "10": "Elle sanglote. « Pauvre, pauvre Mick. Nous tous. Nous ne pouvions pas nous battre jusqu’à la mort. Ils les ont figés. Ils les ont emmenés, et oh, les choses qu’ils ont faites ! Mais moi, j’étais à l’abri ! »",
+ "11": "« Comment êtes-vous restée à l’abri ? »",
+ "12": "« Je me suis cachée ici. Ils ne m’ont pas vue. Alors j’ai pu me tuer moi-même, plutôt qu’ils me tuent. J’ai si froid. Aidez-moi. Aidez-moi, je vous en prie. »",
+ "13": "« D’accord, calmez-vous, nous allons vous aider. »",
+ "14": "Elle hurle. « Aidez-moi ! » Sous vos yeux, elle commence lentement à s’estomper.",
+ "15": "« Attendez ! Ne partez pas ! »",
+ "16": "« Je vous en prie ! Aidez-moi ! » Elle s’estompe, et disparaît.",
+ "_voices": {
+  "Fantôme (Ghost)": "vous to the party; terrified, whimpering, pleading ghost of a young woman. Party → her: vous",
+  "Ombre démoniaque (demonic shade)": "vous to the party; sinister whisper, lures closer"
+ }
+}

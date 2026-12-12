@@ -1,0 +1,6 @@
+[
+{"key": "t52Spiredlg__03#122", "type": "grammar", "why": "'je ne crois pas non' is a garbled double negation of 'I don't think you will'", "fr": "« Non, je ne crois pas. » Il se détourne et s’éloigne."},
+{"key": "t52Spiredlg__03#142", "type": "register", "why": "Party speaks as nous (Help me -> Aidez-nous)", "fr": "« Vous nous avez vus combattre, n’est-ce pas ? Vous savez que nous sommes coriaces. Nous aiderez-vous à prendre le diadème ? »"},
+{"key": "t52Spiretxt__01#46", "type": "grammar", "why": "plural noun: plusieurs piloris", "fr": "Plusieurs piloris ont été dressés ici. Les fautifs y sont attachés et bombardés d’ordures, de pierres et pire encore. C’est une ville plutôt dure."},
+{"key": "t53Barghadlg__04#159", "type": "register", "why": "Party speaks as nous (I guess -> nous imaginons)", "fr": "« Nous imaginons que la vie est plus dure ici, dans l’Abîme. »"}
+]

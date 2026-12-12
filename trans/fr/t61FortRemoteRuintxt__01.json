@@ -1,0 +1,19 @@
+{
+ "0": "Il y avait là jadis deux belles sources d’eau douce. Les assaillants du fort les ont souillées. Une odeur fétide monte de l’eau, et des champignons tordus poussent tout autour.",
+ "6": "Quelqu’un a eu la bonne idée de s’enfermer dans cette pièce quand le fort a été attaqué. Puis quelque chose a percé un trou dans le mur ouest et envoyé un jet de flammes magiques dans la pièce. Même la moisissure n’a pas survécu.",
+ "12": "Vous trouvez un corps carbonisé. Il tenait une sorte de baguette à la main. Elle est bonne à jeter, maintenant.",
+ "18": "Les anciens habitants de ce fort sont au nord. Leurs corps ont été laissés empalés sur les petites stalagmites. Vous ne pouvez pas les regarder longtemps. Ils sont morts dans d’horribles souffrances.",
+ "24": "Vous vous tenez devant les ruines du Fort Remote. Ce fort a été attaqué, violemment et récemment. En fait, “attaqué” ne semble pas le mot juste. “Dévasté” est plus exact. Un feu magique a fracassé les murs et fait fondre la pierre.",
+ "25": "Le mur d’entrée a été fracassé par trois puissants coups enflammés. Vous sentez encore la fumée. Des corps sont étalés dans une macabre exposition au nord. Quoi qu’il se soit passé ici, c’était impossible à arrêter et indubitablement mortel.",
+ "26": "À l’intérieur du fort, vous voyez un cercle de runes vertes luisantes. Pendant que vous les regardez, elles pulsent doucement. Elles sont récentes, intactes sous la crasse et la cendre. Elles méritent peut-être qu’on s’y attarde.",
+ "30": "Vous voyez, au milieu de ce curieux cercle de runes, une brume rouge luisante. Quand vous avancez pour mieux voir, elle se dilate soudain en l’image d’un démon deux fois plus grand que vous. Il vous regarde de haut et éclate de rire.",
+ "31": "« Oh, quel régal ! J’attendais que des mortels viennent ici, pour m’en servir comme messagers. Ils auraient pu annoncer votre perte à vous autres humains. Mais voilà que je vous ai, vous ! Les meurtriers de mon serviteur ! Sss-Thsss était mon animal de compagnie personnel, et maintenant il n’est plus. »",
+ "32": "« Écoutez-moi bien, insectes, minuscules choses négligeables. Je suis Grah-Hoth ! Je reviens, je frappe depuis ma prison, et j’aurai ma vengeance sur vous, sur vous tous ! Il n’y a pas d’appel. Il n’y a pas de défense. Il n’y a pas d’espoir ! »",
+ "33": "« Mais rien de tout cela ne vous concerne. Quelqu’un d’autre rapportera le message. Vous allez mourir. Mais avant de partir, qu’avez-vous à dire dans l’espoir d’obtenir grâce ? »",
+ "36": "Grah-Hoth rit de votre défi et disparaît. Vous entendez un grondement sourd, venant de tout autour de vous. Cela ne présage rien de bon.",
+ "38": "Vous faites demi-tour et courez. Avant d’aller bien loin, vous entendez un grondement sourd, venant de tout autour de vous.",
+ "42": "« Vers de terre ! Il n’y a aucun plaisir à tuer des êtres aussi pitoyables que vous ! » L’image illusoire agite la main, et vous êtes envahis de terreur. Puis elle disparaît. Vous entendez un grondement sourd, venant de tout autour de vous.",
+ "_voices": {
+  "Grah-Hoth": "vous to the party (plural); mighty demon lord, arrogant, contemptuous, archaic and authoritative, calls the party insectes, vers. Party → him: vous"
+ }
+}

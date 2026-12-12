@@ -8,6 +8,12 @@
 #define V_BLOCK "040704B0"
 #define V_LANG 0x0407
 #define V_NAME "Avernum: Escape From the Pit – Deutsche Übersetzung (inoffiziell)"
+#elif defined(L10N_FR)
+#define V_BIN 0,1,0,0
+#define V_STR "0.1.0"
+#define V_BLOCK "040C04B0"
+#define V_LANG 0x040C
+#define V_NAME "Avernum: Escape From the Pit – traduction française (non officielle)"
 #elif defined(L10N_ZH_HANS)
 #define V_BIN 0,1,0,0
 #define V_STR "0.1.0"

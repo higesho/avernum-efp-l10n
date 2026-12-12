@@ -1,0 +1,24 @@
+{
+ "0": "Vous trouvez les ruines effondrées d’une vieille tour de pierre, vieille d’une cinquantaine d’années peut-être. Il y a une grande variété de statues dedans et autour, toutes d’humains aux expressions horrifiées. Ce sont d’excellentes statues, incroyablement détaillées.",
+ "1": "Qui plus est, peut-être pour accentuer le réalisme, l’une des statues porte encore une magnifique bague en or.",
+ "4": "Au moment où vous prenez la bague, votre savoir des cavernes vous fait comprendre ce que sont ces statues. Ce sont des gens, changés en pierre par des basilics. Vous fuyez les ruines en emportant la bague, avant que les créatures ne reviennent.",
+ "5": "Quand vous êtes à bonne distance, vous jetez un regard en arrière sur les ruines. Vous croyez voir quelques lézards bouger parmi les statues. Vous vous en êtes sortis sains et saufs.",
+ "6": "Vous détachez la bague de la statue. Après l’avoir empochée, vous regardez encore un peu autour de vous. Bientôt, les auteurs des statues arrivent pour vous accueillir.",
+ "12": "Vous trouvez une maison de pierre en ruine près de l’épave d’un bateau. Il s’est échoué là il y a longtemps. La maison ne contient que des détritus. Il ne reste presque rien d’intéressant, hormis un cristal vert fixé à la proue du bateau en ruine.",
+ "14": "Plusieurs prêtres sliths errent sur cette île. Vous ne savez pas pourquoi. Ils ne sont pas amicaux. Ce sont des chamans barbares, engagés dans une sorte de pèlerinage ou de rituel de purification. Ils vous attaquent aussitôt.",
+ "15": "Vous fouillez les Sliths morts. L’un d’eux portait une boîte contenant trois potions. Ils voyageaient peut-être pour les offrir quelque part.",
+ "16": "Peu importe. Vous vous servez en potions.",
+ "18": "Il y a ici un petit village slith. Une douzaine de ces hommes-reptiles survivent ici de poissons de caverne et de lézards maigres. C’est un groupe pauvre et maigre, mais bien armé.",
+ "19": "Ils ne vous ont pas remarqués. Vous pouvez les approcher de manière violente ou non violente.",
+ "20": "Vous vous élancez à découvert en hurlant. Les Sliths saisissent leurs lances à deux pointes et se précipitent pour vous combattre.",
+ "21": "Vous fouillez les ruines du village slith et trouvez une poignée de cristaux et d’autres marchandises monnayables.",
+ "22": "Étonnamment, les Sliths n’attaquent pas quand ils vous voient. Ils doivent faire partie de la faction amie des humains. Malheureusement, ils ne parlent aucune langue que vous comprenez.",
+ "23": "Cependant, quand ils commencent à sortir leurs marchandises, vous comprenez ce qu’ils veulent. Vous pouvez commercer avec eux si vous le souhaitez.",
+ "24": "Vous retournez au petit village slith. Voulez-vous commercer avec eux ?",
+ "27": "En approchant du large tunnel devant vous, vous entendez un rugissement assourdissant. D’énormes rapides dévalent le tunnel vers le sud. Ce n’est cependant pas un obstacle infranchissable. Un étroit sentier longe la paroi, sur le côté.",
+ "28": "Ce sentier est un portage, qui vous permet de déplacer votre bateau en amont et en aval des rapides. C’est la seule chose qui rend ce passage navigable.",
+ "29": "(Pour utiliser le portage, amenez votre embarcation au bord nord ou sud des rapides.)",
+ "_voices": {
+  "Sliths (village)": "no speech; they do not speak a language the party understands"
+ }
+}

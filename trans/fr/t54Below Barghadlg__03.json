@@ -1,0 +1,27 @@
+{
+ "98": "Vennel",
+ "99": "Un homme en haillons est assis dans sa cellule et mâchonne un morceau de pain rassis. Quand vous jetez un coup d’œil par la fenêtre, il relève brusquement la tête vers vous, et vous voyez qu’il est terrifié.",
+ "100": "« Je suis Vennel. Soldat de l’Empire. Êtes-vous venus me libérer ? S’il vous plaît ? Je ne sais rien. »",
+ "101": "Vennel est toujours assis dans sa cellule, attendant le sort funeste qui l’attend.",
+ "102": "« Pourquoi es-tu enfermé ? »",
+ "103": "« Je suis votre prisonnier. Enfin, le prisonnier du Cimeterre. Donc le vôtre aussi, j’imagine. »",
+ "104": "« Tu connais bien le Cimeterre ? »",
+ "105": "« Oh, je ne sais rien de ça ! Je ne sais rien de vous ni de ce que vous faites ni de rien du tout ! Ne me tuez pas ! »",
+ "106": "« Qu’as-tu fait pour mériter la prison ? »",
+ "107": "« Je suppose que c’est parce que je suis soldat de l’Empire. Pas un derviche ni rien. Juste un simple troufion. Vous m’avez capturé quand je me suis séparé de mon groupe. Je leur ai déjà dit tout ce que je sais. Maintenant, j’ai juste le mal du pays. »",
+ "108": "« Un derviche ? »",
+ "109": "« Les plus forts, les plus loyaux des soldats de l’Empire sont les derviches. Je n’en suis pas un, et je n’en serai jamais un. Je veux juste rentrer chez moi. »",
+ "110": "« Où est ta maison ? »",
+ "111": "« Oh, nulle part dont vous ayez entendu parler, j’en suis sûr. Je faisais partie d’un groupe qu’on a téléporté ici pour vous surveiller, mais je me suis perdu dans tous ces tunnels. Je leur ai déjà parlé du fort. Je n’ai pas grand-chose d’autre à dire. Ne me tuez pas, s’il vous plaît. »",
+ "112": "« Détends-toi, nous n’allons pas te tuer. »",
+ "113": "Il se met à trembler. « C’est ce qui va arriver, n’est-ce pas ? On m’a dit que vous étiez tous inoffensifs, et que je serais loin de ma famille pendant six mois. Maintenant je vais mourir dans ce trou ! » Il commence à être pris d’hystérie, puis se reprend.",
+ "114": "« Parle-nous de ce fort. »",
+ "115": "« Ah, d’accord. Il y a un fort caché dans la grotte des Esprits. C’est là que nous gardons l’orbe qui nous sert à communiquer avec la surface. Je leur ai déjà tout dit. Ils n’ont pas eu besoin de me torturer ni rien. Vous n’allez pas me torturer, n’est-ce pas ? »",
+ "116": "« Pas de torture. »",
+ "117": "« Ouf. Je voulais juste m’en assurer. J’espère que vous m’épargnerez. Je suis vraiment inoffensif. Je ne voulais pas venir ici. Je veux juste rentrer chez moi. » Vous le laissez seul dans la cellule.",
+ "118": "« Nous pourrions te torturer, si nécessaire. »",
+ "119": "Il panique. C’est un spectacle pitoyable. Si tous les soldats de l’Empire sont aussi faibles, Avernum n’aura aucun problème.",
+ "_voices": {
+  "Vennel": "vous to the party; terrified, whining, pathetic Empire grunt, homesick; party → him: tu (enemy prisoner)"
+ }
+}

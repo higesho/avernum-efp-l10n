@@ -1,0 +1,26 @@
+{
+ "0": "Vous trouvez une minuscule touffe de moisissure violacée. Ce doit être l’ingrédient que la sorcière vous a demandé.",
+ "2": "Vous retournez à la hutte. Elle est toujours en ruine et abandonnée.",
+ "4": "Il y a ici une petite hutte de pierre. C’est une ruine. Elle est abandonnée depuis longtemps.",
+ "6": "Vous retournez à la hutte, mais elle est désormais en ruine et abandonnée. Vous ne trouvez aucune trace de la vieille femme, hormis un petit mot. Il dit : « Maintenant que vous êtes entrés dans ma tour, vous n’avez plus à passer mon épreuve. La moisissure est sans importance. – Erika »",
+ "12": "Chose étrange, quelqu’un a bâti une hutte dans cette contrée reculée et hostile. Vous approchez et vous êtes accueillis par sa propriétaire : une vieille femme ratatinée, toute seule, qui remue un chaudron bouillonnant sur un feu de lichen.",
+ "13": "Quand elle vous voit, elle vous fait signe d’approcher.",
+ "18": "Vous commencez à avancer, mais vous sentez alors les vapeurs qui montent du chaudron. La tête vous tourne. Vous vous arrêtez.",
+ "19": "La sorcière dit : « Ça suffit, mes marionnettes. J’ai besoin d’une faveur. » Elle brandit une touffe de moisissure violacée. « Il me faut encore six touffes de cette chose pour achever la mixture spéciale que je prépare. Si vous pouvez m’en fournir, je vous accorderai une faveur ! »",
+ "20": "« Il y a six touffes tout près d’ici. Je les sens. Maintenant, allez. » Elle vous chasse d’un geste, et vous repartez en titubant, la tête embrumée. Quand vous êtes à bonne distance de la hutte, les vertiges se dissipent.",
+ "24": "Quand vous approchez, les vapeurs vous submergent de nouveau. La sorcière dit : « Non, mes petits chéris, vous n’avez pas fini. J’ai dit six touffes ! » Elle vous chasse d’un geste, et vous obéissez en silence.",
+ "30": "Vous approchez de la sorcière et, une fois de plus, les vapeurs de son chaudron vous submergent. La sorcière s’avance, vous prend la mousse, retourne à son chaudron et la jette dedans.",
+ "31": "Alors, un nuage de fumée jaillit et l’enveloppe. Quand il se dissipe, vous voyez une grande femme d’âge mûr, d’une sévérité et d’une beauté effrayantes.",
+ "32": "Elle vous toise lentement et dit : « Bonjour, voyageurs. Je suis Erika, maître incantatrice d’Avernum. Vos voyages vous ont enfin menés jusqu’ici, et vous avez maintenant fait vos preuves. Je peux vous aider dans votre quête, quelle qu’elle soit. »",
+ "33": "« Ma tour est tout près d’ici, à l’ouest. Certaines des portes qu’elle renferme s’ouvriront désormais pour vous. Cela vous permettra de passer certains des gardiens les plus déplaisants. »",
+ "34": "Sur ces mots, elle et le chaudron disparaissent sans laisser trace de leur présence. Les illusions qui recouvraient la hutte se dissipent. Vous voyez que c’est une ruine. Un tas de pierres qui s’effritent, abandonné depuis longtemps.",
+ "36": "Lorsque ces gens s’approchent de vous, vous vous rendez compte qu’il s’agit d’une bande de bandits exceptionnellement nombreuse. Ils ne sont pas ravis de vous voir sur leur territoire. ",
+ "37": "Heureusement, ils ne vous attaquent pas tout de suite. Leur chef exige 100 pièces en échange de votre passage sans encombre.",
+ "39": "Vous leur payez les 100 pièces. Le chef dit : « Maintenant, quittez nos terres, ou la prochaine fois que nous vous croiserons, vous paierez encore. » Ils s’en vont.",
+ "41": "Comme vous n’avez pas 100 pièces, ils prennent tout l’argent que vous avez. Le chef dit : « Maintenant, quittez nos terres, ou la prochaine fois que nous vous croiserons, vous paierez encore. » Ils s’en vont.",
+ "43": "Un combat difficile. Avernum est débarrassé d’une horde de bandits de plus. Leur chef portait un beau casque d’acier. Vous le prenez.",
+ "_voices": {
+  "Erika (disguised as the witch / crone)": "vous to the party; as the witch: mocking, domineering (calls them mes marionnettes, mes petits chéris); as Erika: haughty, sardonic, curt; party → her: vous",
+  "Chef des bandits": "vous to the party; rough, threatening, curt; party → him: vous"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "0": "Vous êtes au pied d’un gigantesque puits qui s’élève bien au-delà de la portée de votre lumière. Une rampe étroite en spirale grimpe le long de ses parois. Elle est manifestement très ancienne. Elle est trop usée pour qu’on puisse dire si elle est naturelle ou taillée de main d’homme.",
+ "2": "Alors que vous approchez de cet étroit pont de terre, une foule d’esprits se dresse devant vous, surgie de la roche solide du sol de la caverne. Chacun a l’air d’un aventurier massacré avec brutalité il y a bien des années. Ils vous observent et attendent que vous agissiez.",
+ "3": "Des morts-vivants ? Il n’y a qu’une façon de s’en occuper. Vous dégainez vos armes et chargez.",
+ "4": "Vous approchez des ombres. L’une d’elles dit : « Nous sommes les gardiens des portes de Khoth. Le puissant dragon qui se trouve plus loin envisagera peut-être de vous laisser l’approcher. Passez, afin d’être mis à l’épreuve. »",
+ "5": "« Et ne volez pas, comme nous l’avons fait dans nos vies insensées, ou votre sort sera semblable au nôtre. » Les ombres s’enfoncent dans la pierre. Vous pouvez passer.",
+ "6": "Vous avancez prudemment parmi les rochers entassés de la caverne, en essayant d’éviter le plus possible les groupes de drakes. Beaucoup d’entre eux semblent se désintéresser de vous.",
+ "7": "Soudain, quelques-uns des reptiles s’intéressent à vous. Vous essayez de les éviter, mais en vain.",
+ "9": "Vous approchez des ombres. L’une d’elles dit : « Nous sommes les gardiens des portes de Khoth. Le puissant dragon qui se trouve plus loin ne vous juge pas dignes de le voir. Vos hauts faits ne sont pas encore suffisants. »",
+ "10": "C’est tout ce qu’elles disent. Elles ne s’écartent pas, mais restent immobiles et vous barrent la route.",
+ "12": "Dans le recoin le plus éloigné de cette vaste caverne des drakes, vous trouvez une immense tour, grossièrement dressée avec des dalles de basalte. Peut-être l’ont-ils bâtie, peut-être quelqu’un ou quelque chose d’autre. ",
+ "13": "Ses portes vous sont ouvertes. Vous remarquez qu’aucun des lézards ne s’en approche. Vous pouvez entrer librement.",
+ "18": "L’énorme salle intérieure est dominée par une statue brute de dragon, couverte de traces de griffes. Ce sont les drakes qui ont façonné cette statue il y a très, très longtemps, en la dégageant patiemment de la roche vive.",
+ "19": "En aventuriers que vous êtes, vous ne pouvez vous empêcher de remarquer que les yeux et les crocs de la statue sont de grandes émeraudes qui semblent précieuses.",
+ "24": "Vous escaladez la statue et prenez les gemmes. En ressortant, vous découvrez vite que non seulement aucun des lézards ne s’approche du temple, mais qu’ils n’apprécient pas non plus que d’autres y entrent…",
+ "30": "Cette caverne reculée, chaude et humide, est emplie d’une odeur de décomposition et étouffée par le musc que dégagent volontiers les lézards géants.",
+ "31": "En tournant au coin, vous découvrez d’où vient l’odeur. Cette caverne encombrée de gravats et de stalagmites regorge de lézards géants, de lézards de feu et, de temps à autre, d’un drake.",
+ "32": "Heureusement, ils semblent se contenter de se reposer sur des rochers plats, de chasser des lézards plus petits et de s’attaquer de temps à autre les uns les autres. Bien que beaucoup puissent vous voir, ils ne semblent pas pressés de vous attaquer.",
+ "36": "Vous grimpez, grimpez, osant espérer que vous avez enfin trouvé une sortie d’Avernum.",
+ "37": "Vos espoirs s’effondrent quand vous atteignez un point où la pierre du puits semble avoir coulé et fondu, vous enfermant sous des millions de tonnes de roche. Vous redescendez.",
+ "42": "Vous fouillez encore une fois le temple, pour constater que vous avez déjà pris tout ce qui avait de la valeur la dernière fois.",
+ "_voices": {
+  "Ombres (doorkeepers of Khoth)": "vous to the party; solemn, ghostly, warning; party → them: vous"
+ }
+}

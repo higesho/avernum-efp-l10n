@@ -1,0 +1,6 @@
+[
+{"key": "t8Formellodlg__06#272", "type": "meaning", "why": "'Not that good a reward' rendered with an incomplete, unidiomatic phrase", "fr": "« Ce serait une récompense trop belle. Votre bannissement dans le monde souterrain est à vie. En revanche, nous rendons votre exil plus sûr et plus agréable. »"},
+{"key": "t8Formellodlg__06#292", "type": "register", "why": "Party speaks as nous, not je", "fr": "« Mais nous aiderons ainsi l’Empire ? »"},
+{"key": "t8Formellodlg__07#325", "type": "grammar", "why": "Subject switches between elle (expedition) and ils; the lich 'it' ambiguous; make consistent", "fr": "« Quand la Première expédition a exploré Avernum pour la première fois, elle a trouvé l’antre d’une liche nommée Drath, mais a décidé de la laisser tranquille quand celle-ci s’est mise à tuer ses membres. »"},
+{"key": "textcheevos__01#1", "type": "grammar", "why": "Fort X is masculine with article: sous le Fort Avernum", "fr": "Échapper aux tunnels sous le Fort Avernum."}
+]

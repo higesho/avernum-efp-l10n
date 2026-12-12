@@ -1,0 +1,19 @@
+{
+ "0": "Cette longue caverne est tapissée de toiles. Elles ne semblent destinées ni au sommeil ni à la capture de proies. Des runes y sont finement tissées. Ces toiles doivent être des livres d’aranea !",
+ "2": "Lorsque vous marchez sur cette rune, le mur de toile au sud se dissout.",
+ "4": "Lorsque vous entrez dans ce cercle, les runes qui le forment brillent d’une vive lueur verte. Les runes des toiles scintillent devant vous, et la pièce devient très chaude.",
+ "6": "De fines runes sont gravées dans le sol, ici. Au milieu du cercle, vous voyez une plate-forme de pierre basse. On dirait qu’elle attend que quelqu’un y monte.",
+ "9": "Un squelette est caché au fond de ce passage. Il est très ancien, et il n’est assurément pas humain. C’est un humanoïde grand et très mince, au crâne énorme.",
+ "10": "Vous n’avez jamais vu de créature semblable, et les os sont si vieux qu’ils tombent presque en poussière sous vos yeux. Très étrange.",
+ "12": "De fines runes sont gravées dans le sol, ici.",
+ "13": "Au sud gisent divers corps, chacun enfermé dans un épais cocon de toile. Un spectacle sinistre.",
+ "15": "La rune s’illumine quand vous marchez dessus. De longs fils de toile collants jaillissent du sol et vous recouvrent.",
+ "16": "Il doit s’agir d’une sorte de mécanisme que les aranea utilisent pour accélérer la momification de leurs victimes.",
+ "18": "Une araignée géante était emprisonnée dans cette cellule, un peu plus petite que l’aranea moyenne. En vous voyant, elle saute sur place et se met à babiller joyeusement.",
+ "19": "« Youpiii ! On m’a sauvée ! Génial ! Ces aranea étaient méchantes ! Elles allaient me sacrifier ! Ou un truc du genre. Je dirai à mes amis que vous avez été gentils avec moi ! Merci ! »",
+ "20": "Elle accourt vers vous, vous donne un baiser d’araignée sur la jambe et file hors de la caverne en poussant des cris de joie.",
+ "21": "Un instant, vous ne savez pas si vous devez être fiers de vous ou franchement déconcertés.",
+ "_voices": {
+  "Captive spider": "cheerful, childlike, grateful"
+ }
+}

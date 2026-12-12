@@ -1,0 +1,11 @@
+{
+ "224": "Mentta",
+ "225": "Une femme armée d’une grande lance se tient près de la porte. Vous ne semblez lui faire aucune impression.",
+ "226": "« Qu’y a-t-il là-derrière ? »",
+ "227": "« La prison de Dharmon. Vous ne voulez pas y aller. Nous veillons à ce que quiconque est dans nos cellules regrette ce qu’il a fait. »",
+ "228": "« Pouvons-nous rendre visite à quelqu’un ? »",
+ "229": "« Non. Seuls les soldats de Dharmon sont admis. Partez. »",
+ "_voices": {
+  "Garde de la prison (jail guard)": "vous to the party; curt, unimpressed female guard. Party → her: vous"
+ }
+}

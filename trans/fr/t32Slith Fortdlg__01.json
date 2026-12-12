@@ -1,0 +1,26 @@
+{
+ "0": "Les formes démoniaques qui entourent la chamane sont presque entièrement solides, à présent. Bientôt, elle les fera surgir de l’éther pour vous dévorer…",
+ "10": "Name",
+ "11": "Une chamane slithzerikai vous grogne dessus lorsque vous entrez dans son atelier. Elle se tourne vers vous.",
+ "12": "Elle semble totalement indifférente au démon sauvage qui rôde dans son laboratoire. Celui-ci cesse un instant ses attaques, intrigué par votre confrontation.",
+ "13": "« Un intrus ? Et un humain ? Dans le lieu sacré de l’invocation ? Vous paierez cette insolence de votre vie ! Supplier ne vous sauvera pas ! »",
+ "14": "Tandis qu’elle parle, la pièce se réchauffe sensiblement. Des formes immatérielles commencent à apparaître autour de la chamane. Ce ne sont pour l’instant que des distorsions de l’air, mais elles se solidifient à chaque instant.",
+ "15": "« Nous cherchons une clé du château slith. Donne-nous-en une et nous t’épargnerons. »",
+ "16": "« Quoi ? Vous voulez que je trahisse mon serment sacré envers le puissant Sss-Thsss ? Je vous tuerai pour cette seule insulte ! Jamais vous n’aurez la clé ! » Elle commence à lancer un sort.",
+ "17": "« À quoi sert cet endroit ? »",
+ "18": "« À maîtriser l’art d’invoquer les démons. Nous avons tué les pitoyables cultistes humains qui vivaient ici. Nous avons pris leurs secrets. Bientôt, notre armée d’infernaux incendiera votre Galerie orientale ! »",
+ "19": "« Mais vous ne survivrez pas pour rapporter le secret. Préparez-vous à mourir… » Elle commence à lancer un sort.",
+ "20": "« Des sliths ! Tuez-les ! » Attaquer.",
+ "21": "La chamane semble déçue que vous la priviez d’un peu de belle posture d’avant-combat. Le manque de drame la contrarie visiblement, mais elle le supporte avec dignité. Elle commence à lancer un sort.",
+ "22": "« Oh non ! Des démons ! Pitié ! »",
+ "23": "La chamane rit. « Non ! Jamais ! On ne peut vous laisser rapporter à Avernum les secrets de notre capacité d’invocation de démons. Vous mourrez sur place ! » Elle commence à lancer un sort.",
+ "24": "Name",
+ "61": "Name",
+ "92": "Name",
+ "99": "Name",
+ "106": "Name",
+ "113": "Name",
+ "_voices": {
+  "Slith shaman (female)": "vous to the party; proud, theatrical, disdainful. Party → her: tu (enemy)"
+ }
+}

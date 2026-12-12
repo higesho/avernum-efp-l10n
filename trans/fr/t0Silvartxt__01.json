@@ -1,0 +1,25 @@
+{
+ "0": "Ce passage dissimulé n’a pas été visité depuis longtemps. Une épaisse couche de poussière recouvre tout. Étrange. Une partie du sol, juste devant, est légèrement surélevée.",
+ "1": "(Le couloir devant vous est bloqué par un piège. Sélectionnez-le pour tenter de le désamorcer.)",
+ "2": "Le bruit de vos nombreux exploits héroïques et palpitants s’est répandu. Quand les habitants de Silvar vous reconnaissent, ils organisent un bref défilé spontané en votre honneur.",
+ "6": "Dans la caisse, vous trouvez une très belle épée courte, recouverte d’une fine couche d’huile protectrice.",
+ "12": "Vous trouvez un morceau de papier miteux, manifestement très ancien, glissé dans un livre. Il porte d’étranges symboles.",
+ "18": "Vous voyez des formes devant vous, tapies dans les ombres omniprésentes. Vous essayez de reculer sans être remarqués, mais elles vous flairent. Ce sont des espions gobelins !",
+ "19": "Les gobelins étaient un fléau courant à la surface jusqu’à ce que l’Empire se mette à les exterminer. La plupart ont été tués, mais un grand nombre ont été jetés à Avernum. Une fois ici, ils se sont reproduits comme des fous. Maintenant, c’est votre problème.",
+ "24": "Un petit parc singulier occupe le milieu de cette ville. Plusieurs arbres d’Avernum, mi-bois, mi-champignon, entourent un petit étang. Il n’y a ni nénuphars ni canards. Il y a en revanche beaucoup de lichen, et de minuscules lézards y gambadent.",
+ "25": "Étrange. Vous entendez quelqu’un fredonner tout près, mais le son ne semble venir d’aucun des habitants.",
+ "30": "« Excellent. Merci de votre aide. En échange de vos services, voici 100 pièces d’or. » Il vous paie et vous offre aussi une tournée de bière de champignon. « J’espère qu’un jour, j’y aurai un lieu de villégiature, proposant des services coûteux à tous les Avernites. »",
+ "31": "Vous l’invitez à vous rejoindre.",
+ "34": "Vous entrez dans l’une des cités d’Avernum. Enfin, c’est ainsi qu’ils l’appellent. Selon les critères de l’Empire, c’est un misérable amas de masures de pierre délabrées, perchées sur la rive d’une rivière noire et glacée. La faible lueur verte de la mousse luminescente au-dessus donne à tout un air sinistre.",
+ "35": "En entrant, l’un des gardes marmonne : « Bienvenue à Silvar, nouveaux venus. Les étrangers sont les bienvenus ici, s’ils se tiennent à carreau. » Ils vous font signe de passer.",
+ "39": "Un panneau de bois des cavernes est suspendu à deux poteaux, à l’extrémité sud de ce chemin. Plusieurs feuilles de papyrus y ont été clouées. Ce doit être un tableau des contrats, où les gens qui ont besoin d’aide peuvent afficher leurs appels.",
+ "40": "(Sélectionnez le tableau pour le lire et voir quels travaux sont disponibles.)",
+ "43": "Vous entrez dans les tunnels sous Silvar. Des ouvriers ont peiné à creuser vers l’eau, au sud, pour offrir un canal fort nécessaire à l’évacuation des déchets et ordures des gens d’en haut.",
+ "44": "Aucun ouvrier n’est visible, cependant. Les tunnels ont été abandonnés. Ils sont d’un silence sinistre. Vous remarquez une petite flaque de bave verte et visqueuse sur le sol. Elle est désagréablement fraîche.",
+ "47": "Quand vous franchissez cette porte, vos cheveux se dressent aussitôt sur votre tête. Une puissante magie est toute proche. Au nord-est, vous voyez un pylône de pierre. De petites décharges de puissance sont faiblement visibles autour de lui.",
+ "48": "Curieusement, vous ressentez une puissante envie d’aller toucher le pylône. Bien sûr, il pourrait s’agir d’un simple tour de magie habile qui vous laisserait un moignon fumant à la place d’un bras.",
+ "_voices": {
+  "Jonathan (id 30)": "vous to the party; courteous mayor, formal. Party → him: vous",
+  "Silvar guards": "vous to the party; curt, wary but polite"
+ }
+}

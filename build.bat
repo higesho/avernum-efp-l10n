@@ -16,7 +16,7 @@ if "%1"=="test" (
 if not exist %O% mkdir %O%
 rem rc macro names: upper case, "-" -> "_" (zh-hant -> L10N_ZH_HANT)
 set RCL=%L10N_LANG:-=_%
-for %%U in (KO DE ZH_HANS ZH_HANT) do if /i "%RCL%"=="%%U" set RCL=%%U
+for %%U in (KO DE FR ZH_HANS ZH_HANT) do if /i "%RCL%"=="%%U" set RCL=%%U
 rc /nologo /dL10N_%RCL% /fo %O%\avernum_l10n.res avernum_l10n.rc || exit /b 1
 cl /nologo /O2 /W3 /D_CRT_SECURE_NO_WARNINGS /utf-8 /LD /MT %DEF% /Fo%O%\ avernum_l10n.c %O%\avernum_l10n.res /link /DEF:dsound.def /OUT:%OUT% /IMPLIB:%O%\dsound.lib || exit /b 1
 echo BUILD OK %OUT%

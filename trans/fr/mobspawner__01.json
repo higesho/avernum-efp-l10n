@@ -1,0 +1,7 @@
+{
+ "0": "crée un nouvel ennemi !",
+ "1": "Discussion : Il ne répond pas. Il ne sait pas parler.",
+ "_voices": {
+  "(monster)": "no speech"
+ }
+}

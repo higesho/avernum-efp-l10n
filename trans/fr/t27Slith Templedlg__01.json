@@ -1,0 +1,31 @@
+{
+ "0": "D’un geste vif et fluide, Nyryssa sort un globe de sa sacoche de ceinture et le jette sur le sol de pierre. Il éclate, et une fumée fétide s’en échappe. Mêlée à la fumée d’encens, elle vous donne un violent vertige.",
+ "10": "Nyryssa",
+ "11": "Une guerrière slithzerikai se tient dans l’ombre. Elle tient sa lance à deux pointes prête à servir, mais ne fait aucun geste pour attaquer. Elle vous évalue avec soin.",
+ "12": "Quand elle voit que vous l’avez remarquée, elle dit : « Ahssss. Je suis Nyryssa, un Fléau du puissant Sss-Thsss. Vous avez envahi un lieu sacré. »",
+ "13": "« Sss-Thsss ? »",
+ "14": "« Notre puissant roi, seigneur des slithzerikai, qui vous apporte la mort, petites créaturesss roses, depuis sa puissante forteresse insulaire. »",
+ "15": "« Quel est cet endroit ? »",
+ "16": "« Un sanctuaire sacré, le tombeau des puissants guerriersss slith perdusss aux âgesss où notre race n’avait pas encore été chassée des cavernesss. Et maintenant nous sommes de retour, et cet endroit est désormais à jamais le nôtre. »",
+ "17": "« Nyryssa ? On nous a envoyés pour te traquer. »",
+ "18": "« Je m’en doutais. J’ai tué beaucoup des vôtres. Certains au combat. D’autres dans leur sommeil. Quand j’en aurai fini avec vous, j’en tuerai beaucoup d’autres. »",
+ "19": "Elle découvre une gueule pleine de crocs. « Alors dites-moi, faibles créatures. Êtes-vous prêts à affronter un Fléau, l’un des plus mortels de notre espèce ? »",
+ "20": "« Tu pourrais simplement te rendre. »",
+ "21": "« Et affronter ensuite la connaissance de mes faiblessesss ? Je me déchirerais plutôt la gorge à coups de griffes. »",
+ "22": "« Vous m’insultez rien qu’en le suggérant. Pas de pourparlers. Je vais vous tuer et dévorer votre cœur. » Elle s’avance…",
+ "23": "« Nous… nous préférerions ne pas nous battre, en fait. »",
+ "24": "« Je m’en doutais. Alors je continuerai ce que je fais, j’irai où bon me semble, je tuerai qui je veux. Adieu, lâches. »",
+ "25": "Vous tentez de répondre, mais les ombres semblent s’épaissir et l’envelopper. Puis elles se dissipent, et elle a disparu. Vous ne pouvez qu’espérer que, si vous cherchez un jour à la traquer de nouveau, elle reviendra dans sa cachette d’ici.",
+ "26": "« Nous te défions, Nyryssa. » (Vous attaquez.)",
+ "27": "Elle sourit avec un plaisir sincère. « Yesss. Vous n’êtes ni des paysans ni des gamins geignards, mais des ennemis dignes d’être combattus. »",
+ "28": "« Je vais vous tuer et dévorer votre cœur. » Elle s’avance…",
+ "29": "Name",
+ "66": "Name",
+ "97": "Name",
+ "104": "Name",
+ "111": "Name",
+ "118": "Name",
+ "_voices": {
+  "Nyryssa": "vous to the party; slith Scourge warrior, proud, menacing, hisses (extra s). Party → her: tu (enemy)"
+ }
+}

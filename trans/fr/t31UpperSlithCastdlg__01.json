@@ -1,0 +1,18 @@
+{
+ "0": "Vous êtes parvenus à terrasser le plus puissant slith d’Avernum, Sss-Thsss, chef des sliths barbares qui ravageaient votre terre.",
+ "1": "Tous les sliths ne sont pas mauvais. Sss-Thsss disparu, il est possible que la faction la plus bienveillante gagne en force. Et même sinon, les sliths malfaisants ont subi un coup terrible.",
+ "2": "Vous prenez le torque de commandement sur son cadavre, en preuve de votre exploit.",
+ "3": "Sss-Thsss cesse soudain d’attaquer. Il plie le genou et tourne le torse. Il s’apprête manifestement à porter un coup de balayage furieux qui fracassera tous ceux qui l’entourent.",
+ "4": "Vous vous tenez au milieu du carnage de la salle du trône, vos ennemis vaincus. Vous cherchez Sss-Thsss. Il n’est pas difficile à trouver. Il est assis sur son trône et vous observe. Vous ne savez pas comment il a pu s’y rendre sans être vu. Peut-être y était-il caché depuis le début, dissimulé par des illusions et des diversions.",
+ "5": "Il ne parle pas. Il se contente de hocher la tête. Il se lève, avance, brandit sa lance et adopte une posture de combat.",
+ "13": "Name",
+ "59": "Name",
+ "96": "Name",
+ "127": "Name",
+ "134": "Name",
+ "141": "Name",
+ "148": "Name",
+ "_voices": {
+  "Sss-Thsss": "silent here; hisses in txt; party → him: tu (enemy slith king)"
+ }
+}

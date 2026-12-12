@@ -1,0 +1,30 @@
+{
+ "0": "Le chef de cet avant-poste a été détruit, ainsi que la plupart de ses alliés. C’est un revers énorme pour les tribus du nord qui combattent Avernum.",
+ "1": "Un chaman gobelin se dresse de toute sa hauteur (enfin, aussi haut que possible) devant cet autel sombre et taché. Il chancelle sous le poids de tous les trophées et fétiches sculptés qu’il porte.",
+ "2": "Il vous désigne du doigt depuis son perchoir. « Vous humains, si arrogants ! Toujours penser tuer gobelins facile ! Eh bien, chaman Dorva dire c’est fin pour vous ! Nous combattre avec Néphilim, et eux grands ! »",
+ "3": "Les guerriers néphilim derrière lui grognent férocement. Puis tous attaquent.",
+ "4": "Hinthek",
+ "5": "Vous rencontrez un humain en armure en lambeaux. Il est visiblement sous-alimenté, et les gobelins l’ont aussi battu.",
+ "6": "Il est, sans surprise, ravi de vous voir. « Un sauvetage ! Enfin ! Je suis Hinthek. Peut-on fuir sans danger ? »",
+ "7": "Hinthek se cache toujours dans la cellule. Il semble désespéré de fuir. « Peut-on partir sans danger, maintenant ? »",
+ "8": "« Que faites-vous ici ? »",
+ "9": "« Je faisais partie d’un groupe qui attaquait ces cavernes. Nous pensions qu’ils ne savaient pas que nous venions, mais ils ont dû nous voir, parce qu’ils nous ont cueillis quand nous sommes entrés dans la caverne principale. Je ne sais pas ce qui est arrivé aux autres. »",
+ "10": "« Où se trouve la caverne principale ? »",
+ "11": "« Je ne sais pas trop où elle est depuis ici. Je sais qu’elle est juste après l’entrée. Il y a une source au centre, avec un bassin. Puisque vous êtes ici, vous l’avez forcément vue. »",
+ "12": "« Qui vous a attaqués ? »",
+ "13": "« Des gobelins. Des Néphilim. Même un chaman. J’ai fui quand l’un des autres a pris un trait de flamme en pleine poitrine. »",
+ "14": "« Combien étiez-vous dans votre groupe ? »",
+ "15": "« Nous étions dix. Beaucoup sont morts dans l’embuscade. D’autres se sont cachés dans les tunnels. Cet endroit est truffé de passages cachés. Deux d’entre nous ont été capturés. Je suis le seul à avoir survécu. »",
+ "16": "« Des passages cachés ? »",
+ "17": "« Les gobelins ont construit quelques portes dissimulées. Cherchez des taches de couleur étrange sur les murs. Puis poussez-les. »",
+ "18": "« Eh bien, considérez-vous comme libéré. »",
+ "19": "« Merci ! Je n’oublierai jamais votre aide ! » Il réfléchit. « Vous savez, j’ai entendu l’un d’eux parler d’un chaman dans une des pièces du fond, et d’une clé qu’il gardait. Je me suis dit que vous voudriez le savoir. »",
+ "20": "Il s’enfuit de la cellule et se dirige vers la sortie aussi vite qu’il le peut. Vous avez accompli votre bonne action du jour.",
+ "21": "« C’est encore dangereux dehors. Vous devriez rester ici pour l’instant. »",
+ "22": "« Entendu. Bonne chance pour tuer ces gobelins. » Il réfléchit. « Vous savez, j’ai entendu l’un d’eux parler d’un chaman dans une des pièces du fond, et d’une clé qu’il gardait. Je me suis dit que vous voudriez le savoir. »",
+ "23": "Il se cache derrière des gravats dans le coin.",
+ "_voices": {
+  "Hinthek": "vous to the party; human prisoner, scared, grateful, eager to flee; party → him: vous",
+  "Shaman Dorva": "broken French (infinitives), arrogant goblin shaman, speaks of himself in 3rd person; party hears only his taunt"
+ }
+}

@@ -1,0 +1,7 @@
+[
+{"key": "o60Northeastern txt__01#6", "type": "grammar", "why": "'de quelque sorte' is not French; 'some sort of' = d'une sorte ou d'une autre", "fr": "Cette immense caverne était jadis une immense mine d’une sorte ou d’une autre. Du matériel en ruine est éparpillé partout."},
+{"key": "t0Silvardlg__01#34", "type": "meaning", "why": "'Damned expensive' mistranslated as 'Maudit prix'", "fr": "« Il vous en faudra si vous comptez voyager par ici. Ne comptez pas trouver d’armure de fer ou d’acier, par contre. Sacrément cher. Difficile à fabriquer ici. Le cuir, lui, ne coûte pas cher. Le bronze, ça va. Et la magie ? Oubliez ça. »"},
+{"key": "t0Silvardlg__03#145", "type": "grammar", "why": "'une colonie d’eux' is ungrammatical", "fr": "« Non. Les Slithzerikai, pour autant que je sache, ne vivent qu’ici-bas. Tous ne sont pas mauvais. Il paraît qu’il y a une colonie de ces créatures dans la Grande Caverne qui s’entend bien avec les humains. La plupart, pourtant, convoitent notre chair. »"},
+{"key": "t0Silvardlg__04#162", "type": "register", "why": "party must say nous, not je", "fr": "« Nous supposons qu’il faut se débrouiller avec ce qu’on a. »"},
+{"key": "t0Silvardlg__04#179", "type": "meaning", "why": "'Make this quick' is an imperative to the mayor, not 'let us be quick'", "fr": "« Nous voici. Faites vite. Que voulez-vous savoir ? »"}
+]

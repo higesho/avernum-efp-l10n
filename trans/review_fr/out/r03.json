@@ -1,0 +1,206 @@
+[
+ {
+  "key": "t0Silvardlg__05#248",
+  "type": "grammar",
+  "why": "pronoun switches from elle to il for the same figure",
+  "fr": "Une silhouette souple et humanoïde sort de l’ombre. Elle se place au centre du cercle magique grossier qu’elle a gravé dans le sol. Vous comprenez que c’est un Néphil. Et, à en juger par les nombreux talismans, bibelots et morceaux d’os qu’elle porte, c’est un chaman."
+ },
+ {
+  "key": "t10UpperNephilimtxt__01#11",
+  "type": "meaning",
+  "why": "\"them\" = the tribe (plural), not the chief",
+  "fr": "Par son habileté et ses menaces, elle s’est acquis de l’influence auprès du chef de cette tribu. Elle les a aidés de sa magie et de ses conseils en échange de protection et de richesses."
+ },
+ {
+  "key": "t11UnderNephilimdlg__01#5",
+  "type": "meaning",
+  "why": "\"a prisoner\" not \"the prisoner\"",
+  "fr": "Kneedler s’adosse au mur et se nettoie les ongles avec un éclat d’obsidienne. Il paraît bien détendu pour un prisonnier de sauvages néphilim."
+ },
+ {
+  "key": "t11UnderNephilimdlg__01#16",
+  "type": "register",
+  "why": "party must say nous, not me/je",
+  "fr": "« Euh… si vous nous permettez, pourquoi ne pas vous évader pour de bon ? »"
+ },
+ {
+  "key": "t12Spider Cavedlg__01#5",
+  "type": "register",
+  "why": "party says nous",
+  "fr": "« Pourquoi nous regardes-tu ? »"
+ },
+ {
+  "key": "t12Spider Cavedlg__01#7",
+  "type": "register",
+  "why": "party says nous",
+  "fr": "« Attends. C’est de nous que tu parles ? »"
+ },
+ {
+  "key": "t12Spider Cavedlg__01#11",
+  "type": "register",
+  "why": "party says nous",
+  "fr": "« Aaaah ! Éloigne-toi de nous ! Horrible, horrible bestiole ! »"
+ },
+ {
+  "key": "t12Spider Cavedlg__01#14",
+  "type": "grammar",
+  "why": "male web-builder spider: elle/il inconsistent within same NPC",
+  "fr": "Vous voyez une très grande araignée. Il s’affaire sur une grande toile, mais un de ses yeux semble fixé sur vous. Vous regardez un moment ses pattes avant agiles tisser les fils en un mur solide et complexe."
+ },
+ {
+  "key": "t12Spider Cavedlg__01#15",
+  "type": "grammar",
+  "why": "male web-builder spider: elle/il inconsistent",
+  "fr": "Puis il recule et contemple son ouvrage. « Joli, hein ! Salut. Je suis Araignée ! »"
+ },
+ {
+  "key": "t12Spider Cavedlg__01#51",
+  "type": "grammar",
+  "why": "enseigner + direct person object is wrong here (teach the little spiders)",
+  "fr": "« Que le Seigneur araignée vous bénisse, jeunes gens. Je récitais les articles de vie du Seigneur araignée. Voyez-vous, j’instruis les petites araignées du grand Seigneur araignée ! »"
+ },
+ {
+  "key": "t12Spider Cavedlg__01#56",
+  "type": "register",
+  "why": "party says nous",
+  "fr": "« Ton Seigneur araignée a l’air vraiment stupide. Nous n’arrivons pas à croire que tu prennes ça au sérieux. »"
+ },
+ {
+  "key": "t12Spider Cavedlg__01#61",
+  "type": "grammar",
+  "why": "hunter spider is male (matches later lines)",
+  "fr": "Vous voyez une araignée. Il vous fixe joyeusement de ses grands yeux ronds. « Salut ! » dit-il. « Je suis Araignée ! »"
+ },
+ {
+  "key": "t12Spider Cavedlg__01#64",
+  "type": "grammar",
+  "why": "dit-elle then il in same unit; male spider",
+  "fr": "« Ouaip, je cherche une jolie demoiselle araignée ! » dit-il de sa voix gazouillante et enjouée. Il vous fait un clin d’œil. « J’avais une grande mission, mais je l’ai terminée. »"
+ },
+ {
+  "key": "t12Spider Cavedlg__02#109",
+  "type": "register",
+  "why": "party says nous",
+  "fr": "« Sais-tu où nous pourrions apprendre des sorts magiques ? »"
+ },
+ {
+  "key": "t12Spider Cavedlg__02#128",
+  "type": "register",
+  "why": "party says nous",
+  "fr": "« Toujours en plein travail de chant, à ce que nous voyons. »"
+ },
+ {
+  "key": "t10UpperNephilimdlg__01#16",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "« Je partage le commandement avec plusieurs autres, plus ou moins brillants. Les Néphilim haïssent l’Empire avec passion, mais ils peuvent s’entendre avec les humains quand ils y trouvent leur intérêt. »"
+ },
+ {
+  "key": "t10UpperNephilimdlg__01#30",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "« Vous voulez bavarder ? Brièvement ? Soit. » Derrière elle, les Néphilim poussent de longs grondements sourds, impatients de vous attaquer. « J’ai été bannie en Avernum pour avoir montré une soif de savoir magique bien au-delà de mon jeune âge. »"
+ },
+ {
+  "key": "t10UpperNephilimdlg__01#34",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "Puis elle ronronne un ordre doux, et les Néphilim attaquent."
+ },
+ {
+  "key": "t10UpperNephilimdlg__01#41",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "« Que s’est-il passé quand vous avez rencontré les Néphilim ? »"
+ },
+ {
+  "key": "t10UpperNephilimdlg__01#46",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "« Oh, les Néphilim ont de nombreux clans. Les Queue-fendue sont le groupe le plus important dans la région. Assez important pour menacer les Avernites. »"
+ },
+ {
+  "key": "t10UpperNephilimdlg__01#52",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "Zemera y réfléchit. « J’imagine que c’est possible. Des informations. Un trésor. Je ne sais pas. Peu importe. Si vous vous montrez utiles, les Néphilim vous adopteront peut-être, comme ils m’ont adoptée. Je n’aime pas partager. »"
+ },
+ {
+  "key": "t10UpperNephilimtxt__01#9",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "L’Empire extermine les Néphilim à la surface depuis longtemps. Quelques gouverneurs cléments ont rassemblé ces hommes-chats pour les jeter en Avernum."
+ },
+ {
+  "key": "t10UpperNephilimtxt__01#10",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "Zemera était une mage de la surface. Avide de pouvoir, bien plus que l’Empire ne voulait lui en accorder, elle s’est tournée vers des bandes de Néphilim cachées pour apprendre les sorts de leurs chamans. Ces activités lui ont valu d’être bannie en Avernum, où elle n’a pas tardé à chercher d’autres Néphilim avec lesquels s’allier."
+ },
+ {
+  "key": "t10UpperNephilimtxt__01#48",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "D’un dernier coup, vous tuez Zemera, puissante mage et traîtresse à l’humanité. Elle ne guidera plus ce clan néphilim. Vous avez porté un coup sévère aux projets des Néphilim d’Avernum."
+ },
+ {
+  "key": "t11UnderNephilimdlg__01#0",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "En tournant le coin, vous vous retrouvez nez à nez avec un jeune drake. Ces reptiles sont les petits cousins des dragons. Forts, arrogants et magiques, mais, heureusement, pas aussi grands que des maisons. Celui-ci est très jeune, ce qui explique qu’il ait lié son sort à celui des Néphilim."
+ },
+ {
+  "key": "t11UnderNephilimdlg__01#1",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "Il vous examine et siffle : « Vous êtes un piètre sacrifice. Les Néphilim savent que Darkhaz préfère sesss victimesss ligotées, impuissantes et gémissantes. J’ai faim, alors je m’en contenterai. »"
+ },
+ {
+  "key": "t11UnderNephilimdlg__01#3",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "Vous trouvez un prisonnier humain des Néphilim. Bien que sa captivité l’ait épuisé et affamé, il semble étrangement serein."
+ },
+ {
+  "key": "t11UnderNephilimdlg__01#7",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "« Eh bien, je suis prisonnier des Néphilim. Mais ce que je fais surtout, c’est m’évader. »"
+ },
+ {
+  "key": "t11UnderNephilimdlg__01#15",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "« Oh, ça, c’en est une. Une gentille, pourtant. Elle vit au plus haut niveau du fort. Si vous la tuez, prévenez-moi, je vous prie. Une fois morte, les Néphilim n’auront plus aucune raison de me garder en vie. »"
+ },
+ {
+  "key": "t11UnderNephilimdlg__01#21",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "« Je me dirigeais vers le Fort Draco. Au nord d’ici. Assez isolé. On l’appelle ainsi parce que l’un des dragons, le gentil, vit près de là. Enfin bref. Les Néphilim m’ont attrapé, et j’ai fini ici à la place. »"
+ },
+ {
+  "key": "t11UnderNephilimdlg__01#28",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "« Vraiment ? Oh, mon Dieu. Elle morte, les Néphilim ne me laisseront plus vivre. Vous ne pensez pas qu’il vaudrait mieux que je m’évade ? »"
+ },
+ {
+  "key": "t11UnderNephilimtxt__01#7",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "En tendant l’oreille, vous entendez une respiration profonde et rauque venant du sud. Les Néphilim ont réussi à se procurer un allié affamé et exigeant."
+ },
+ {
+  "key": "t11UnderNephilimtxt__01#12",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "C’est une petite salle de torture. Elle est mal équipée, mais vous êtes sûrs que les Néphilim compensent le manque de matériel par un grand enthousiasme."
+ },
+ {
+  "key": "t11UnderNephilimtxt__01#13",
+  "type": "term",
+  "why": "peoples capitalised: Néphilim (STYLE section 6), as elsewhere",
+  "fr": "Heureusement, cette pièce ne sert pas souvent à son véritable usage. Tout le matériel est poussiéreux, et les taches de sang sont sèches. Les Néphilim ont eu peu de chance avec les prisonniers ces derniers temps."
+ }
+]

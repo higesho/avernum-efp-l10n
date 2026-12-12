@@ -1,0 +1,33 @@
+{
+ "165": "Sss-Schai",
+ "166": "Un puissant Slithzerikai à la riche peau vert sombre patrouille en ville avec vigilance. Il a un port fier et royal, et une lance massive. Il vous salue d’un signe de tête en vous voyant. « Je suis Sss-Schai », dit-il. « Je suis le chef, celui qui dirige Gnass. Nous ne vous voulons que la paix. »",
+ "167": "Le chef de Gnass attend patiemment que vous parliez. Il tient son énorme lance à deux pointes sur l’épaule comme si elle ne pesait rien.",
+ "168": "« Que guettez-vous ? »",
+ "169": "« Je veille sur mon peuple. Je traque ceux qui nous attaquent, parmi les deux grandes forces qui nous entourent. Les humains et les Ténébrins. »",
+ "170": "« Que pensez-vous des humains ? »",
+ "171": "« Je ne veux que l’amitié et n’ai que bienvenue pour les vôtres. Vous semblez vivre bien plus près des vrais idéaux sliths que les Ténébrins. »",
+ "172": "« Et pourtant, certains des vôtres nous haïssent. Je dois donc rester vigilant. »",
+ "173": "« Qui sont les Ténébrins ? »",
+ "174": "« Ah, ouiii. Je raconte cette histoire à tout humain que je peux, afin que vous nous compreniez. Les Sliths d’ici sont des réfugiés, des exilés comme vous, venus des puissants royaumes sliths des cavernes profondes. Les royaumesss sont gouvernés avec sagesse et justice. Et paix. »",
+ "175": "« Nous estimions ce que vous, humains, estimiez. Mais il y avait des rebelles. »",
+ "176": "« Des rebelles contre quoi ? »",
+ "177": "Son visage s’assombrit de colère. « Une bande qui suivait des puissances sombres, menée par Sss-Thoss, grand-père de Sss-Thsss. Ils furent expulsés, par la clémence des dirigeantsss, et vinrent ici, sous peine de mort s’ils revenaient. Puis les humains arrivèrent. »",
+ "178": "« Quand la guerre a commencé, des décennies après notre arrivée, certains d’entre nous ont enfin rejeté Sss-Thsss. »",
+ "179": "« Nous parions que Sss-Thsss n’a pas aimé être rejeté. »",
+ "180": "« Non, mais nous devions suivre notre propre esprit. Nous avions appris les usages du monde dont nous avions été chassés, et puisque nous ne pourrions jamais y retourner, nous avons décidé de le recréer. Alors nous sommes venus aux humains en paix, et avons bâti cette ville, afin que vous puissiez entendre ceci. »",
+ "181": "« Je vous en prie. Ne nous jugez pas sur ce que font d’autres des nôtres. Il y a autant d’âmes sliths que de Sliths. »",
+ "182": "« Nous avons tué Sss-Thsss. »",
+ "183": "« C’est ce que nous avons entendu. Nous nous inclinons devant vous, et nous honorerons à jamais votre mémoire pour avoir tué celui qui nous tourmentait et a noirci le bon nom de tous les Slithzerikai. Votre courage ne sera jamais oublié. »",
+ "184": "« Nous sommes des aventuriers. Y a-t-il quelque chose que nous pourrions faire pour vous ? »",
+ "185": "Il réfléchit. « Ouiii. Il y a. Près de nous se trouve un fort, au nord-est, rempli de Ténébrinsss. Il nous menace, ainsi que les humainsss des environs. Tuez leur chef et revenez me voir, et je vous récompenserai du mieuxxx que je pourrai. »",
+ "186": "« Comment y aller ? »",
+ "187": "« Le plus simple est de traverser le Fort Émeraude, juste au sud-est. Entrez, puis ressortez par la porte nord. L’ennemi n’est pas loin au nord. »",
+ "188": "« Nous n’avons pas encore pu tuer le chef ennemi. »",
+ "189": "« Cela m’attriste. C’est le petit fort au nord-est. Si vous tuez leur chef et brisez leur pouvoir, vous ferez un grand bien aux vôtres. »",
+ "190": "« Nous avons tué le chef ennemi, comme vous le souhaitiez. »",
+ "191": "« Pouvons-nous faire autre chose pour vous ? »",
+ "192": "« Heureusement, non. Nous nous débrouillons bien seuls. Nous espérons que cela durera. »",
+ "_voices": {
+  "Sss-Schai": "slith chieftain of Gnass; regal, formal, measured, fluent French with light hissing (-sss); peaceful but watchful. Party → him: vous"
+ }
+}

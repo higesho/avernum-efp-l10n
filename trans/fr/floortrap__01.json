@@ -1,0 +1,12 @@
+{
+ "0": "Désamorcer le piège : vous parvenez à le désamorcer.",
+ "1": "Désamorcer le piège : vous voyez bien qu’il y a un piège, mais votre",
+ "2": "  compétence Usage d’outils est insuffisante pour le désamorcer. Réessayez pour",
+ "3": "  avancer malgré tout.",
+ "4": "Désamorcer le piège : vous déclenchez un piège !",
+ "5": "Une alarme retentit ! Les environs sont en alerte !",
+ "6": "Le piège projette un nuage de brume. Il prend la forme d’une créature !",
+ "7": "Le piège projette un nuage de brume. Il prend la forme de plusieurs créatures !",
+ "8": "Sort de déverrouillage : une zone du sol toute proche luit. Il doit y avoir un piège.",
+ "_voices": {}
+}

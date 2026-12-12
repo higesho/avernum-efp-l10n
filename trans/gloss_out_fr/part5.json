@@ -1,0 +1,2024 @@
+[
+{
+"en": "Clive's Weaponry",
+"fr": "Armes de Clive",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Demel's Mill",
+"fr": "Moulin de Demel",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Dexter the Fletcher",
+"fr": "Dexter, fléchier",
+"keep": true,
+"g": ""
+},
+{
+"en": "Dexter's 'Tools'",
+"fr": "“Outils” de Dexter",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Doc's Inn",
+"fr": "Auberge de Doc",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Duvno Inn",
+"fr": "Auberge de Duvno",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Efram's Blades",
+"fr": "Lames d’Efram",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Eleanor the Actress",
+"fr": "Eleanor, actrice",
+"keep": true,
+"g": ""
+},
+{
+"en": "Elspeth's armor",
+"fr": "Armures d’Elspeth",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Elspeth's weapons",
+"fr": "Armes d’Elspeth",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Erika the Sorceress",
+"fr": "Erika, sorcière",
+"keep": true,
+"g": ""
+},
+{
+"en": "Eunice's Apothecary",
+"fr": "Apothicairerie d’Eunice",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Eustace's Food Shop",
+"fr": "Épicerie d’Eustace",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Evysss the Sage",
+"fr": "Evysss, sage",
+"keep": true,
+"g": ""
+},
+{
+"en": "Fort Draco Foundry",
+"fr": "Fonderie du Fort Draco",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Gary's Ale",
+"fr": "Bière de Gary",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Glenda's Magic Shop",
+"fr": "Magie de Glenda",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Grimmett's Smithy",
+"fr": "Forge de Grimmett",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Hestia's Tasty Treats",
+"fr": "Délices d’Hestia",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "J.R.'s Archery",
+"fr": "Arcs de J.R.",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Jasmine's Armor",
+"fr": "Armures de Jasmine",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Jasmine's Fine Foods",
+"fr": "Mets fins de Jasmine",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Jasmine's Weapons",
+"fr": "Armes de Jasmine",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Jason's Supplies",
+"fr": "Fournitures de Jason",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Jen's Rations",
+"fr": "Rations de Jen",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Jenny's Alchemy",
+"fr": "Alchimie de Jenny",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Johnston the Fletcher",
+"fr": "Johnston, fléchier",
+"keep": true,
+"g": ""
+},
+{
+"en": "Jonnhalyn's Armor",
+"fr": "Armures de Jonnhalyn",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Jonnhalyn's Weapons",
+"fr": "Armes de Jonnhalyn",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Julio the Sage",
+"fr": "Julio, sage",
+"keep": true,
+"g": ""
+},
+{
+"en": "Khoth Lessons",
+"fr": "Leçons de Khoth",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Leith-of-all-Trades",
+"fr": "Leith touche-à-tout",
+"keep": true,
+"g": ""
+},
+{
+"en": "Marlowe's Rations",
+"fr": "Rations de Marlowe",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Matt's Armor Shoppe",
+"fr": "Armurerie de Matt",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Miles the Mage",
+"fr": "Miles, mage",
+"keep": true,
+"g": ""
+},
+{
+"en": "Powerful Spells",
+"fr": "Sorts puissants",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Ramirez's Weapons",
+"fr": "Armes de Ramirez",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Rosemary's Armor",
+"fr": "Armures de Rosemary",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Scimitar Safehouse",
+"fr": "Refuge du Cimeterre",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Skatha the Smith",
+"fr": "Skatha, forgeron",
+"keep": true,
+"g": ""
+},
+{
+"en": "Solberg's Training",
+"fr": "Entraînement de Solberg",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Sue's Supplies",
+"fr": "Fournitures de Sue",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Sylow's Supplies",
+"fr": "Fournitures de Sylow",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Terri's Supplies",
+"fr": "Fournitures de Terri",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "The Dark Pinnacle",
+"fr": "Pic sombre",
+"keep": true,
+"g": "m"
+},
+{
+"en": "The Rocky Vintner",
+"fr": "Vigneron rocailleux",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Throndell's Spells",
+"fr": "Sorts de Throndell",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Tina's Fine Weaponry",
+"fr": "Armes fines de Tina",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Bows",
+"fr": "Arcs",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Call Storm",
+"fr": "Appel de la tempête",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Dual Wielding",
+"fr": "Combat à deux armes",
+"keep": true,
+"g": "m"
+},
+{
+"en": "First Aid",
+"fr": "Premiers secours",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Gymnastics",
+"fr": "Gymnastique",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Hardiness",
+"fr": "Robustesse",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Lethal Blow",
+"fr": "Coup mortel",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Luck",
+"fr": "Chance",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Magical Efficiency",
+"fr": "Efficacité magique",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Melee Weapons",
+"fr": "Armes de mêlée",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Parry",
+"fr": "Parade",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Pole Weapons",
+"fr": "Armes d’hast",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Quick Action",
+"fr": "Action rapide",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Resistance",
+"fr": "Résistance",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Riposte",
+"fr": "Riposte",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Sniper",
+"fr": "Tireur embusqué",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Spellcraft",
+"fr": "Art des sorts",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Strength",
+"fr": "Force",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Thrown Missiles",
+"fr": "Armes de jet",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Answering Stone",
+"fr": "Pierre de réponse",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Aranea Queen Fangs",
+"fr": "Crocs de reine aranea",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Black Fang",
+"fr": "Croc noir",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Black Iron Key",
+"fr": "Clé de fer noir",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Bone Key",
+"fr": "Clé d’os",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Bronze Key",
+"fr": "Clé de bronze",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Chalcedony Brooch",
+"fr": "Broche de calcédoine",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Charred Map",
+"fr": "Carte calcinée",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Cotra Mage Package",
+"fr": "Colis du mage de Cotra",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Crystal",
+"fr": "Cristal",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Crystal Key",
+"fr": "Clé de cristal",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Demonslayer Blade",
+"fr": "Lame du Pourfendeur de démons",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Demonslayer Pommel",
+"fr": "Pommeau du Pourfendeur de démons",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Demonslayer Tip",
+"fr": "Pointe du Pourfendeur de démons",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Diamond Key",
+"fr": "Clé de diamant",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Dragon Scroll",
+"fr": "Parchemin du dragon",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Drath's Spellbook",
+"fr": "Grimoire de Drath",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Filthy Scrolls",
+"fr": "Parchemins souillés",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Gold Key",
+"fr": "Clé en or",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Graymold Salve Recipe",
+"fr": "Recette de baume gris",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Iron Key",
+"fr": "Clé de fer",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Ivory Brooch",
+"fr": "Broche d’ivoire",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Lost Message",
+"fr": "Message perdu",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Malachite Brooch",
+"fr": "Broche de malachite",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Message For Bargha",
+"fr": "Message pour Bargha",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Metal Triangle",
+"fr": "Triangle de métal",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Mold",
+"fr": "Moisissure",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Onyx Key",
+"fr": "Clé d’onyx",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Onyx Scepter",
+"fr": "Sceptre d’onyx",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Password: First Part",
+"fr": "Mot de passe : 1re partie",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Password: Fourth Part",
+"fr": "Mot de passe : 4e partie",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Password: Second Part",
+"fr": "Mot de passe : 2e partie",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Password: Third Part",
+"fr": "Mot de passe : 3e partie",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pearl Brooch",
+"fr": "Broche de perle",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Platinum Brooch",
+"fr": "Broche de platine",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Pyrog's Spellbook",
+"fr": "Grimoire de Pyrog",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Serpent Ring",
+"fr": "Anneau du serpent",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Silver Circlet",
+"fr": "Diadème d’argent",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Silver Key",
+"fr": "Clé d’argent",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Slith Amulet",
+"fr": "Amulette slith",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Slith Plans",
+"fr": "Plans des Sliths",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Slith Tome",
+"fr": "Tome slith",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Small Package",
+"fr": "Petit colis",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Stone Key",
+"fr": "Clé de pierre",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Tin Key",
+"fr": "Clé d’étain",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Torc of Sss-Thsss",
+"fr": "Torque de Sss-Thsss",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Acid",
+"fr": "Acide",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Blade Shield",
+"fr": "Bouclier de lames",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Charmed",
+"fr": "Charmé",
+"keep": true,
+"g": ""
+},
+{
+"en": "Dazed",
+"fr": "Étourdi",
+"keep": true,
+"g": ""
+},
+{
+"en": "Enduring Armor",
+"fr": "Armure durable",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Enduring Shield",
+"fr": "Bouclier durable",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Enlightened",
+"fr": "Éclairé",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ensnared",
+"fr": "Entravé",
+"keep": true,
+"g": ""
+},
+{
+"en": "Fatigue",
+"fr": "Fatigue",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Hasted",
+"fr": "Hâté",
+"keep": true,
+"g": ""
+},
+{
+"en": "Immobile",
+"fr": "Immobile",
+"keep": true,
+"g": ""
+},
+{
+"en": "Invulnerable",
+"fr": "Invulnérable",
+"keep": true,
+"g": ""
+},
+{
+"en": "Light",
+"fr": "Lumière",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Lightning",
+"fr": "Foudre",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Poison",
+"fr": "Poison",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Regenerating",
+"fr": "Régénération",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Shield Chant",
+"fr": "Chant du bouclier",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Slowed",
+"fr": "Ralenti",
+"keep": true,
+"g": ""
+},
+{
+"en": "Spine Shield",
+"fr": "Bouclier d’épines",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Stunned",
+"fr": "Assommé",
+"keep": true,
+"g": ""
+},
+{
+"en": "Terrified",
+"fr": "Terrifié",
+"keep": true,
+"g": ""
+},
+{
+"en": "War Chant",
+"fr": "Chant de guerre",
+"keep": true,
+"g": "m"
+},
+{
+"en": "War Curse",
+"fr": "Malédiction de guerre",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Weakness Curse",
+"fr": "Malédiction de faiblesse",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Adept",
+"fr": "Adepte",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Allison",
+"fr": "Allison",
+"keep": true,
+"g": ""
+},
+{
+"en": "Almarian",
+"fr": "Almarien",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Arcanist of the Third Circle",
+"fr": "Arcaniste du Troisième Cercle",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Arch",
+"fr": "Archi",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Athame",
+"fr": "Athamé",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Attacks",
+"fr": "Attaques",
+"keep": false,
+"g": "fpl"
+},
+{
+"en": "Autosave",
+"fr": "Sauvegarde automatique",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Avernum Council",
+"fr": "Conseil d’Avernum",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Battle Discipline",
+"fr": "Discipline de combat",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Beast",
+"fr": "Bête",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Black Spire",
+"fr": "Spire noire",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Blades",
+"fr": "Lames",
+"keep": false,
+"g": "fpl"
+},
+{
+"en": "Blessing",
+"fr": "Bénédiction",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Blood Cultist",
+"fr": "Cultiste du sang",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Bolts",
+"fr": "Carreaux",
+"keep": false,
+"g": "mpl"
+},
+{
+"en": "Buttons",
+"fr": "Boutons",
+"keep": false,
+"g": "mpl"
+},
+{
+"en": "Captain",
+"fr": "Capitaine",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Castle Cells",
+"fr": "Cachots du Château",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Casual",
+"fr": "Détente",
+"keep": true,
+"g": ""
+},
+{
+"en": "Chant",
+"fr": "Chant",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Character",
+"fr": "Personnage",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Character Roster",
+"fr": "Liste des personnages",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Command",
+"fr": "Commande",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Commander",
+"fr": "Commandant",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Crimes",
+"fr": "Crimes",
+"keep": false,
+"g": "mpl"
+},
+{
+"en": "Crown Prince",
+"fr": "Prince héritier",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Curses",
+"fr": "Malédictions",
+"keep": false,
+"g": "fpl"
+},
+{
+"en": "Darklingsss",
+"fr": "Ténébrinsss",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "De",
+"fr": "De",
+"keep": true,
+"g": ""
+},
+{
+"en": "Delete",
+"fr": "Supprimer",
+"keep": true,
+"g": ""
+},
+{
+"en": "Delivery",
+"fr": "Livraison",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Disciplines",
+"fr": "Disciplines",
+"keep": false,
+"g": "fpl"
+},
+{
+"en": "Dranlon",
+"fr": "Dranlon",
+"keep": true,
+"g": ""
+},
+{
+"en": "Duvno",
+"fr": "Duvno",
+"keep": true,
+"g": ""
+},
+{
+"en": "Elements",
+"fr": "Éléments",
+"keep": false,
+"g": "mpl"
+},
+{
+"en": "End Combat",
+"fr": "Fin du combat",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Erika Redmark",
+"fr": "Erika Redmark",
+"keep": true,
+"g": ""
+},
+{
+"en": "Erika the Archmage",
+"fr": "Erika l’archimage",
+"keep": true,
+"g": ""
+},
+{
+"en": "Escape",
+"fr": "Échap",
+"keep": false,
+"g": ""
+},
+{
+"en": "Fang",
+"fr": "Croc",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Fang Clan",
+"fr": "Clan du Croc",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Fortune",
+"fr": "Fortune",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Freeholders",
+"fr": "Habitants de Terre franche",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Frenzy",
+"fr": "Frénésie",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Game",
+"fr": "Partie",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Game Menu",
+"fr": "Menu du jeu",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Gods",
+"fr": "Dieux",
+"keep": false,
+"g": "mpl"
+},
+{
+"en": "Great Library",
+"fr": "Grande Bibliothèque",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Great Silence",
+"fr": "Grand Silence",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Guardian of Skarragath",
+"fr": "Gardien de Skarragath",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Health",
+"fr": "Santé",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Honeycomb",
+"fr": "Nid d’abeilles",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Host",
+"fr": "Hôte",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Houghton of the Castle",
+"fr": "Houghton du Château",
+"keep": true,
+"g": ""
+},
+{
+"en": "Indie",
+"fr": "indépendants",
+"keep": false,
+"g": ""
+},
+{
+"en": "Info",
+"fr": "Info",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Inventory Window",
+"fr": "Fenêtre d’inventaire",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Job Board",
+"fr": "Tableau des missions",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Jonathan",
+"fr": "Jonathan",
+"keep": true,
+"g": ""
+},
+{
+"en": "Journal",
+"fr": "Journal",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Karzoth",
+"fr": "Karzoth",
+"keep": true,
+"g": ""
+},
+{
+"en": "Keep of the Spire",
+"fr": "Donjon de la Spire",
+"keep": true,
+"g": "m"
+},
+{
+"en": "King",
+"fr": "Roi",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Knowledge",
+"fr": "Savoir",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Kyass's Freehold",
+"fr": "Terre franche de Kyass",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Level",
+"fr": "Niveau",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Levels",
+"fr": "Niveaux",
+"keep": false,
+"g": "mpl"
+},
+{
+"en": "Lever",
+"fr": "Levier",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Life",
+"fr": "Vie",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Liked",
+"fr": "Apprécié",
+"keep": false,
+"g": ""
+},
+{
+"en": "Linda of the Triad",
+"fr": "Linda de la Triade",
+"keep": true,
+"g": ""
+},
+{
+"en": "Load Game",
+"fr": "Charger une partie",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Load Saved Game",
+"fr": "Charger une partie sauvegardée",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Loading",
+"fr": "Chargement",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Lore",
+"fr": "Savoir",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Macintosh",
+"fr": "Macintosh",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mage Spell",
+"fr": "Sort de mage",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Magery",
+"fr": "Magie",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Maher",
+"fr": "Maher",
+"keep": true,
+"g": ""
+},
+{
+"en": "Map",
+"fr": "Carte",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Marian",
+"fr": "Marian",
+"keep": true,
+"g": ""
+},
+{
+"en": "Master",
+"fr": "Maître",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Mastery",
+"fr": "Maîtrise",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Mayor",
+"fr": "Maire",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Mayor De",
+"fr": "Maire De",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mayor Vicky",
+"fr": "Maire Vicky",
+"keep": true,
+"g": ""
+},
+{
+"en": "Melee",
+"fr": "Mêlée",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Message",
+"fr": "Message",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Micah of Avernum",
+"fr": "Micah d’Avernum",
+"keep": true,
+"g": ""
+},
+{
+"en": "Mind",
+"fr": "Esprit",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Nature Lore",
+"fr": "Savoir de la nature",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Normal",
+"fr": "Normal",
+"keep": true,
+"g": ""
+},
+{
+"en": "Northern Islands",
+"fr": "Îles du Nord",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Northern Isles",
+"fr": "Îles du Nord",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Note",
+"fr": "Note",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Novak",
+"fr": "Novak",
+"keep": true,
+"g": ""
+},
+{
+"en": "Options",
+"fr": "Options",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Papers",
+"fr": "Papiers",
+"keep": false,
+"g": "mpl"
+},
+{
+"en": "Party",
+"fr": "Groupe",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Patrick Padraig",
+"fr": "Patrick Padraig",
+"keep": true,
+"g": ""
+},
+{
+"en": "Popular",
+"fr": "Populaire",
+"keep": false,
+"g": ""
+},
+{
+"en": "Preferences",
+"fr": "Préférences",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Priest Spell",
+"fr": "Sort de prêtre",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Puruass",
+"fr": "Puruass",
+"keep": true,
+"g": ""
+},
+{
+"en": "Raiders",
+"fr": "Pillards",
+"keep": false,
+"g": "mpl"
+},
+{
+"en": "Rain",
+"fr": "Pluie",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Randall",
+"fr": "Randall",
+"keep": true,
+"g": ""
+},
+{
+"en": "Redmark",
+"fr": "Redmark",
+"keep": true,
+"g": ""
+},
+{
+"en": "Restoration",
+"fr": "Restauration",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Retribution",
+"fr": "Rétribution",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Ring",
+"fr": "Anneau",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Ritual of Safety",
+"fr": "Rituel de sécurité",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Royal Token",
+"fr": "Jeton royal",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Saffron",
+"fr": "Safran",
+"keep": true,
+"g": ""
+},
+{
+"en": "Sage",
+"fr": "Sage",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Sathis",
+"fr": "Sathis",
+"keep": true,
+"g": ""
+},
+{
+"en": "Save Game",
+"fr": "Sauvegarder la partie",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Scarlet",
+"fr": "Scarlet",
+"keep": true,
+"g": ""
+},
+{
+"en": "Scourge",
+"fr": "Fléau",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Scree Pits",
+"fr": "Fosses d’éboulis",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Scroll",
+"fr": "Parchemin",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Seal",
+"fr": "Sceau",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Shield",
+"fr": "Bouclier",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Shot",
+"fr": "Tir",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Silence",
+"fr": "Silence",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Silverlocke",
+"fr": "Silverlocke",
+"keep": true,
+"g": ""
+},
+{
+"en": "Sixth Circle",
+"fr": "Sixième Cercle",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Skills",
+"fr": "Compétences",
+"keep": false,
+"g": "fpl"
+},
+{
+"en": "Sovereign of Avernum",
+"fr": "Souverain d’Avernum",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Spire Fortress",
+"fr": "Forteresse de la Spire",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Spray",
+"fr": "Jet",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Start New Game",
+"fr": "Nouvelle partie",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Steel",
+"fr": "Acier",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Steele",
+"fr": "Steele",
+"keep": true,
+"g": ""
+},
+{
+"en": "Storm",
+"fr": "Tempête",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Sweep",
+"fr": "Balayage",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Switch",
+"fr": "Interrupteur",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Temple",
+"fr": "Temple",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Temple of the Holy Sun",
+"fr": "Temple du Soleil sacré",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Terror",
+"fr": "Terreur",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Testers",
+"fr": "Testeurs",
+"keep": false,
+"g": "mpl"
+},
+{
+"en": "Text Area",
+"fr": "Zone de texte",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Thoughts",
+"fr": "Pensées",
+"keep": false,
+"g": "fpl"
+},
+{
+"en": "Thralni's Orb",
+"fr": "Orbe de Thralni",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Threescars",
+"fr": "Trois-Balafres",
+"keep": true,
+"g": ""
+},
+{
+"en": "Thsss",
+"fr": "Thsss",
+"keep": true,
+"g": ""
+},
+{
+"en": "Tome",
+"fr": "Tome",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Torment",
+"fr": "Supplice",
+"keep": true,
+"g": ""
+},
+{
+"en": "Tower of the Magi",
+"fr": "Tour des Mages",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Training",
+"fr": "Entraînement",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Trap",
+"fr": "Piège",
+"keep": false,
+"g": "m"
+},
+{
+"en": "True Path",
+"fr": "Vrai Chemin",
+"keep": true,
+"g": "m"
+},
+{
+"en": "True Way",
+"fr": "Vraie Voie",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Underworld",
+"fr": "Monde souterrain",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Use",
+"fr": "Usage",
+"keep": false,
+"g": "m"
+},
+{
+"en": "Walking Dead",
+"fr": "Morts-vivants",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Water",
+"fr": "Eau",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Waterfall Warren",
+"fr": "Garenne de la cascade",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Weapons",
+"fr": "Armes",
+"keep": false,
+"g": "fpl"
+},
+{
+"en": "Wheel",
+"fr": "Roue",
+"keep": false,
+"g": "f"
+},
+{
+"en": "Wisdom",
+"fr": "Sagesse",
+"keep": false,
+"g": "f"
+},
+{
+"en": "World Map",
+"fr": "Carte du monde",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Zavlek",
+"fr": "Zavlek",
+"keep": true,
+"g": ""
+},
+{
+"en": "Ambidextrous",
+"fr": "Ambidextre",
+"keep": true,
+"g": ""
+},
+{
+"en": "Backstab",
+"fr": "Coup dans le dos",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Blessing Focus",
+"fr": "Concentration de bénédiction",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Challenger",
+"fr": "Esprit de défi",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Deadeye",
+"fr": "Œil de lynx",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Drath's Knowledge",
+"fr": "Savoir de Drath",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Dual Blade Mastery",
+"fr": "Maîtrise des deux lames",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Elemental Focus",
+"fr": "Concentration élémentaire",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Energy Blessing",
+"fr": "Bénédiction d’énergie",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Energy Boon",
+"fr": "Don d’énergie",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Fast Recovery",
+"fr": "Récupération rapide",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Good Fortune",
+"fr": "Bonne fortune",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Good Health",
+"fr": "Bonne santé",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Great Fortune",
+"fr": "Grande fortune",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Great Wisdom",
+"fr": "Grande sagesse",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Healing Focus",
+"fr": "Concentration de soin",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Improved Dexterity",
+"fr": "Dextérité accrue",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Improved Endurance",
+"fr": "Endurance accrue",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Improved Intelligence",
+"fr": "Intelligence accrue",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Improved Strength",
+"fr": "Force accrue",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Mighty Blows",
+"fr": "Coups puissants",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Negotiator",
+"fr": "Négociateur",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Nimble Fingers",
+"fr": "Doigts agiles",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Parry Mastery",
+"fr": "Maîtrise de la parade",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Perfect Health",
+"fr": "Santé parfaite",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Quick Learning",
+"fr": "Apprentissage rapide",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Recovery",
+"fr": "Récupération",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Riposte Mastery",
+"fr": "Maîtrise de la riposte",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Robust Health",
+"fr": "Santé robuste",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Sage Lore",
+"fr": "Savoir des sages",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Strong Back",
+"fr": "Dos solide",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Summoning Focus",
+"fr": "Concentration d’invocation",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Sure Aim",
+"fr": "Visée sûre",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Sure Hand",
+"fr": "Main sûre",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Swordmage",
+"fr": "Mage-épée",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Unending Mana",
+"fr": "Énergie infinie",
+"keep": true,
+"g": "f"
+}
+]

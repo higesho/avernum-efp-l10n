@@ -1,0 +1,11 @@
+{
+ "0": "Ouvrir la boîte : Vous ne pouvez pas désamorcer de pièges pendant un combat.",
+ "1": "Ouvrir la boîte : Elle est piégée, mais vous parvenez à la désamorcer.",
+ "2": "Ouvrir la boîte : Vous voyez bien qu’il y a un piège, mais votre",
+ "3": "  compétence Usage d’outils est insuffisante pour le désamorcer. Réessayez pour",
+ "4": "  l’ouvrir malgré tout.",
+ "5": "Ouvrir la boîte : La boîte est piégée !",
+ "6": "Ouvrir la boîte : Vous déclenchez un piège !",
+ "7": "Sort de déverrouillage : Un conteneur rougeoie. Il doit être piégé.",
+ "_voices": {}
+}

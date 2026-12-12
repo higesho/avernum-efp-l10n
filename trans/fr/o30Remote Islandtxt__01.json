@@ -1,0 +1,28 @@
+{
+ "0": "Au bord de ce lac isolé, vous trouvez une ancienne tour de pierre. À l’intérieur, vous découvrez un autel moisi. D’étranges marques couvrent sa surface.",
+ "1": "Vous ne reconnaissez aucune de ces marques. Elles ne semblent pas avoir été faites par des humains, des Néphilim ni aucune autre race dont vous ayez entendu parler.",
+ "3": "Vous rencontrez plusieurs esprits agités, les fantômes en colère de colons qui ont connu ici une fin atroce il y a longtemps.",
+ "6": "Tandis que vous fracassez l’étrange autel, une merveilleuse onde d’énergie vous traverse. Puis l’air autour de vous devient chaud et se met à empester la viande pourrie. Les gardiens de l’autel apparaissent pour exiger vengeance.",
+ "8": "Vous tombez sur une grande meute de lézards et de vers. Ils sont longs, couverts d’écailles, verts, et ils vous reniflent avec appétit. Leur bave éclabousse le sol de pierre.",
+ "9": "Vous leur jetez de la nourriture. Pendant qu’ils la dévorent avec fureur, vous vous esquivez.",
+ "10": "Quand les créatures affamées comprennent qu’aucune nourriture ne viendra, elles attaquent.",
+ "12": "Vous vous agenouillez et priez. Vous ressentez un étrange vertige un instant, puis il passe. Vous vous sentez revigorés !",
+ "18": "Dans cette petite crique isolée, vous trouvez une tour de pierre ronde. Elle est très propre et bien rangée, haute d’environ deux étages. De minces volutes de fumée s’échappent de la cheminée, et un beau jardin de champignons pousse tout près.",
+ "24": "Dans la hutte, vous trouvez une jeune magicienne humaine assise, plongée dans la méditation. Elle ne semble pas savoir que vous êtes là.",
+ "26": "Dans la hutte, vous retrouvez Aimee. Elle est en transe. Cette fois, elle n’en sort pas. Elle doit explorer des royaumes lointains, voyager sans jamais quitter sa demeure.",
+ "27": "Au bout d’un moment, vous vous lassez de regarder une femme inconsciente. Vous partez.",
+ "30": "Vous lui touchez l’épaule, et elle se réveille aussitôt. Elle se lève, et vous voyez que c’est une femme très petite aux yeux très brillants. « Bienvenue chez moi », dit-elle. « Je suis Aimee Grand-Voyageuse. Il est vraiment rare d’avoir des visiteurs amicaux ici. »",
+ "31": "Elle vous demande qui vous êtes et pourquoi vous êtes là. Quand elle apprend vos voyages et comment vous êtes arrivés à Avernum, elle dit : « Je suis descendue ici pour voyager entre les plans, proches ou lointains, sans ingérence humaine. J’y ai eu beaucoup de succès. »",
+ "32": "« J’ai vu des spectacles d’une horreur sublime et d’une beauté surnaturelle. J’ai appris bien des choses. J’attendais que des Avernites viennent à moi, afin de les partager avec eux. » ",
+ "33": "« Je sais que certains humains veulent quitter ces cavernes. Si c’est votre cas, sachez qu’au cours de mes voyages astraux, j’ai surpris une partie du mot de passe à utiliser à la sortie cachée. La deuxième syllabe est “Bas”. Rapportez ce savoir au monde. »",
+ "34": "« Je ne sais pas où se trouve la voie d’évasion d’Avernum. Mais cette partie du mot de passe pourrait vous aider à partir. » Vous la remerciez chaleureusement et partez.",
+ "36": "Vous dégainez vos armes et tentez de vous approcher d’elle. Vous faites un seul pas. Elle ouvre les yeux et lève la main. Vous ne parvenez même pas à l’approcher.",
+ "37": "Un instant plus tard, vous vous retrouvez hors de sa tour. Vous ne savez pas ce qui s’est passé. Pourtant, vous vous sentez étrangement confus. Vous pensez que la confusion se dissipera avec le temps. Ce n’est pas le cas.",
+ "42": "Une source fraîche et scintillante jaillit d’une petite fissure dans la paroi de cette caverne.",
+ "48": "L’énergie afflue en vous ! Vous vous sentez en meilleure santé, et votre peau prend une étrange texture de cuir ! Un puissant désir de combattre vous envahit !",
+ "54": "L’eau est fraîche et agréable à boire. Vous buvez tout votre soûl. Puis, alors que vous vous éloignez, elle tourne dans vos estomacs. Vous titubez, horriblement malades.",
+ "60": "Il y a longtemps, quelqu’un a enchaîné un géant près de ce campement et l’a laissé mourir. Les lézards des cavernes n’ont laissé qu’un squelette. Autour de son cou pend un collier. Il était très serré pour lui, mais il vous va parfaitement.",
+ "_voices": {
+  "Aimee Grand-Voyageuse (Aimee Far-Traveler)": "mage; vous to the party; calm, serene, a little dreamy and generous; party → her: vous"
+ }
+}

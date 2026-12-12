@@ -1,0 +1,30 @@
+{
+ "0": "Dans la partie sud de cette caverne jonchée de gravats, vous trouvez les vestiges d’un ancien cercle de pierres. Debout parmi ces pierres, deux fois plus hautes que vous et si vieilles qu’elles sont couvertes de stalagmites et de dépôts de calcite, vous ne pouvez vous empêcher de vous demander qui les a dressées.",
+ "2": "Une grande bande d’hommes et de femmes débraillés et lourdement armés est assise ici autour d’un feu de bois de caverne. La brume est épaisse dans cette caverne, si bien que vous pouvez vous approcher tout près sans qu’ils vous remarquent.",
+ "3": "Vous essayez d’écouter leur conversation, mais le son porte très mal. Vous ne savez pas qui ils sont ni ce qu’ils font ici.",
+ "6": "Un petit tunnel s’enfonce dans la paroi de la caverne. Vous écoutez, vous humez et vous scrutez de toutes vos forces, en employant toutes vos ruses d’aventuriers pour deviner ce qu’il y a à l’intérieur. Vous ne décelez aucun indice.",
+ "8": "Vous approchez, armes rengainées et mains tendues. Ils semblent très soulagés de constater que vous n’êtes pas des bandits. C’est un groupe de marchands qui se dirigent vers le sud, vers la Grande Caverne.",
+ "9": "Leur chef vous dit qu’ils transportent des provisions à travers ces cavernes dangereuses, de la Grande Caverne à l’Abîme et retour. L’Abîme, à l’ouest, est l’endroit où Avernum déverse tous ses criminels et ses éléments dangereux.",
+ "10": "Vous passez une longue soirée à lamper diverses boissons avec les marchands, puis ils soulèvent leurs lourds sacs et se dirigent avec méfiance vers le sud-est.",
+ "12": "La caverne est pleine d’immondices et de déchets en tout genre. Le seul objet intéressant est un arc de bois dur poli, couvert d’une épaisse croûte de rouille et de vase. Étonnamment, malgré des années d’abandon, il pourrait redevenir utilisable après un bon nettoyage.",
+ "13": "Vous surgissez de la brume et attaquez. Les gardes dégainent leurs armes. Ce n’est qu’en approchant et en voyant leurs ballots que vous vous rendez compte que ce sont des marchands ! Vous chargez un groupe de voyageurs inoffensifs.",
+ "14": "Vous vous arrêtez net et faites demi-tour, ne souhaitant pas entamer une vie de banditisme. Les gardes, heureusement, ne décident pas de vous poursuivre. Après quelques minutes, vous revenez sur vos pas et constatez que la caravane a disparu dans la brume.",
+ "15": "Les marchands sont morts. Un ou deux d’entre eux ont peut-être filé dans la mêlée, mais vous en doutez. Vous éventrez avidement leurs sacs et y trouvez une grande variété de marchandises utiles. Vous remplissez vos sacs de provisions autant que possible.",
+ "18": "La caverne est vide. Vous ne trouvez que quelques traces indiquant que des lézards y ont vécu il y a pas mal d’années.",
+ "20": "Vous approchez, armes rengainées et mains tendues.  Quand ils vous voient, ils ricanent. L’un d’eux crie : « Regardez ! Des voyageurs riches ! Attrapez-les ! » Les bandits dégainent leurs armes et attaquent.",
+ "21": "Vous surgissez de la brume et attaquez les campeurs. Ils sont bien armés, et leurs armes et armures portent les marques d’un combat récent. Mais ce ne sont manifestement pas des soldats avernites.",
+ "22": "Vous trouvez dans le camp plusieurs sacs de butin, dont certains sont encore tachés du sang de leurs anciens propriétaires. Ces gens étaient des bandits (et des bandits prospères) jusqu’à ce qu’ils vous rencontrent.",
+ "23": "Vous remplissez vos sacs de provisions et de pièces, récompense de votre vaillant labeur.",
+ "24": "Alors que vous quittez la caverne, son propriétaire revient, suivi de sa suite. Il semble content de vous voir, mais pas d’une façon qui vous plaît.",
+ "26": "Heureusement, votre solide savoir des cavernes vous sert. En sortant, vous trouvez quelques précieuses herbes d’alchimie.",
+ "30": "La caverne est presque entièrement nue. Vous ne trouvez que quelques bouts de tissu à l’odeur étrange, des ossements friables et un pourpoint de cuir sale et déchiré. Tout cela ne vaut rien.",
+ "32": "Vous regardez avec dégoût les flaques de vase et la végétation pourrie entassées au bord de ce bassin. Ça sent horriblement mauvais. Puis, lentement d’abord, puis beaucoup plus vite, les déchets se mettent à bouger.",
+ "35": "Vous vous tenez au bord d’une ancienne carrière. Des tonnes de calcaire et de granit y ont été extraites et transportées vers le sud. La pierre de cette fosse a dû servir à bâtir les nombreux forts et villes de la Grande Caverne.",
+ "38": "Un grand groupe de morts-vivants erre dans cette étendue désolée. Ils sont nombreux. Ils titubent çà et là sans but, en émettant d’étranges gémissements. Ils ne semblent pas vous remarquer (ni grand-chose d’autre).",
+ "39": "Ces groupes peuvent sembler inoffensifs, jusqu’à ce qu’ils tombent par hasard sur une colonie humaine : alors, c’est le carnage. Quelqu’un de courageux devrait sans doute débarrasser les cavernes de ces horreurs.",
+ "42": "Des morceaux desséchés de revenants et de zombies jonchent le sol autour de vous. C’est complètement répugnant. Vous nettoyez vos armes, profondément satisfaits de la chaleur d’un important travail bien fait.",
+ "_voices": {
+  "Marchands (caravan leader)": "vous to the party; relieved, friendly, plain-spoken; party → them: vous",
+  "Bandits": "vous to the party; rough, jeering, greedy; party → them: vous"
+ }
+}

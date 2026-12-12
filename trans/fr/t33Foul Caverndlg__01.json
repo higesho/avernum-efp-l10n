@@ -1,0 +1,24 @@
+{
+ "0": "Un squelette vêtu de haillons attend au sommet de cette estrade. Ses os sont couverts de poussière et de toiles d’araignée, qui se détachent lentement de lui quand il bouge. Il attend ici depuis très, très longtemps.",
+ "1": "Alors qu’il avance vers vous en titubant, il se met à luire. Des points de lumière infernale apparaissent dans ses orbites. Vous sentez le pouvoir glacial qui émane de lui. Ce sont les restes de quelqu’un qui, de son vivant, devait être un sorcier d’une grande puissance.",
+ "2": "Maintenant que la liche est morte, vous l’examinez de plus près. Son squelette n’est pas celui d’un humain. C’était une créature bien plus grande et plus mince, au crâne énorme et difforme. Vous n’avez jamais rien vu de pareil.",
+ "3": "Cela suffit à vous faire réfléchir : quelles sortes d’êtres habitaient ces cavernes avant l’arrivée des humains ? Vous espérez, d’une certaine façon, ne jamais le découvrir.",
+ "4": "Fantôme",
+ "5": "Une ombre flotte ici. Ce n’est pas celle d’un humain, pourtant. C’est celle d’une créature d’une race que vous n’avez jamais vue, grande et filiforme, au visage anguleux et aux yeux perçants. Elle vous regarde avec tristesse.",
+ "6": "« Que faites-vous ici ? »",
+ "7": "Une voix résonne dans votre esprit. « Je hante. »",
+ "8": "« Pourquoi hantez-vous ce lieu ? »",
+ "9": "Vous continuez d’entendre la voix douce, chuchotante, dans votre esprit. « Les seuls vahnatai que je perçoive encore sont morts. Mais vivants. Comme moi. Beaucoup sont dans la crypte. »",
+ "10": "« Où se trouve cette crypte ? »",
+ "11": "« Près d’ici. Restez à l’écart. Ce sont ceux qui haïssent les vivants et brûlent de les dévorer. »",
+ "12": "« Les vahnatai ? Que sont-ils ? »",
+ "13": "La voix s’attriste. « Nous sommes une race d’antan. J’ignore ce qu’il est advenu de mes frères et sœurs qui ont fui. Peut-être sont-ils allés plus profond. Moi, je reste ici. Et je perçois les débauches. »",
+ "14": "« Cela ne nous dit rien qui vaille. Des débauches ? »",
+ "15": "« Celles du seigneur de la crypte. Craignez-le. Fuyez-le. Il convoite le sang de tout être vivant. Je ne le servirai pas. J’attendrai sur cette corniche jusqu’à la fin du monde. »",
+ "16": "Vous essayez de lui demander autre chose, mais elle ne répond pas. La voix dans votre esprit est muette.",
+ "17": "« Vous n’avez plus à vous inquiéter. Nous avons tué le seigneur de cette crypte. »",
+ "18": "« Oh. Eh bien, je suppose alors que rien ne me retient plus ici. Adieu. » Elle s’évanouit.",
+ "_voices": {
+  "Ghost (vahnatai shade)": "vous to the party; soft, sad, archaic, telepathic whisper. Party → it: vous"
+ }
+}

@@ -1,0 +1,5 @@
+[
+{"key": "t1door__01#5", "type": "fragment", "why": "Joined after 'À moins' (#4), 'À moins  trouver la clé' is ungrammatical; needs 'de pouvoir'", "fr": "  de pouvoir trouver la clé, vous devrez les briser à l’aide d’un sort."},
+{"key": "t1door__01#6", "type": "fragment", "why": "Joined with '  faudra les briser avec un sort.' (#7), 'Vous faudra' is ungrammatical; must end with 'Il vous'", "fr": "Ouvrir la porte : la porte est maintenue close par des liens magiques. Il vous"},
+{"key": "t21Hidden Towerdlg__01#24", "type": "meaning", "why": "Garbled last sentence: EN says wait to take the key until Demonslayer is found", "fr": "« Elle est cachée derrière mon portail magique. Mais ne la prenez pas avant d’être sûrs d’avoir la force d’affronter le démon, car je n’en ai pas de double. Le mieux serait d’attendre, pour la prendre, d’avoir trouvé “Pourfendeur de démons”. »"}
+]

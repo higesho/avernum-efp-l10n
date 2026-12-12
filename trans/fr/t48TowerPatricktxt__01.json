@@ -1,0 +1,29 @@
+{
+ "0": "Cette bibliothèque est remplie de parchemins. Tous sont écrits sur du cuir et du papier grossier, du genre fabriqué ici-bas, les mots soigneusement tracés avec des encres faites de mousse et de charbon. Bien qu’ils soient rudimentaires, il est étonnant qu’ils soient là, et en telle quantité.",
+ "2": "Ce tome est un grimoire assez simple. Il est surtout là pour dispenser une formation aux rituels magiques les moins compliqués. Vous pouvez tirer quelque satisfaction du chemin parcouru depuis ces leçons élémentaires.",
+ "6": "Une série de petites étagères est alignée ici, protégées par de fines feuilles de verre. Le verre a dû être apporté de la surface. ",
+ "7": "Revoir de vrais livres est un spectacle étonnamment émouvant. Ils sont incroyablement rares ici-bas.",
+ "12": "Le bureau contient le papier à lettres habituel, des plumes, et ainsi de suite. Vous fouillez plus attentivement et trouvez un bouton sous l’une des étagères. ",
+ "14": "Patrick sourit. « Oui, je sais, et je vous suis immensément reconnaissant. En retour, je vais vous dire quelque chose que vous aurez besoin de savoir, je le sens. Il y a une forteresse en ruine, emplie de lave, loin à l’est d’ici. Des choses importantes s’y trouvent. »",
+ "15": "« Fouillez mon bureau, et vous trouverez le chemin d’une bibliothèque. Il y a là un journal violet. Une phrase est écrite à l’intérieur de la couverture arrière. Vous pouvez utiliser cette phrase au Château pour obtenir une clé d’or. Regardez dans les cellules. Cela vous sera très utile, un jour. »",
+ "16": "Vous frottez un peu d’onguent curatif sur son visage et ses bras. Vous lui en faites avaler un peu du reste. Puis vous attendez. Bientôt, les couleurs reviennent sur ses joues, ses marmonnements cessent et ses yeux s’ouvrent.",
+ "17": "Elle lève les yeux vers vous, surprise. « Je… je… Vous m’avez guérie. Je vous remercie, étrangers. Je suis Hathwisa. » Vous vous présentez. « Vous devriez dire à mon mari Patrick que je vais bien. Il vous récompensera, j’en suis sûre. »",
+ "18": "Quand vous appuyez sur le bouton, une étroite section de pierre du mur ouest coulisse.",
+ "19": "Clic. Rien ne se passe.",
+ "20": "Ces gros livres sont des catalogues, décrivant assez en détail le contenu des bibliothèques de Patrick. Comme vous ne cherchez aucun livre en particulier, ils ne vous sont pas très utiles.",
+ "21": "Ces gros livres sont des catalogues, décrivant assez en détail le contenu des bibliothèques de Patrick. Vous vérifiez s’il y a un exemplaire du Bestiaire de Valorim ici. Hélas, non.",
+ "24": "Plusieurs livres poussiéreux se trouvent sur ce piédestal. Cependant, leur contenu n’a aucun sens pour vous. Ce sont surtout des notes obscures d’expériences obscures. Rien qui puisse vous aider.",
+ "30": "Puis, vous souvenant de ce que Patrick vous a dit, vous cherchez le carnet violet. Quand vous le trouvez, vous regardez à l’intérieur de la couverture arrière. Vous y trouvez la phrase “Le Fort appelle à nouveau.” Vous en prenez note.",
+ "32": "Ce tome est un travail en cours. Il traite du règne du roi Micah, sage et populaire premier roi d’Avernum.",
+ "33": "Il décrit son commandement lorsqu’il a chassé les démons d’Avernum, la rendant propice à l’occupation humaine. Il énumère ses accomplissements pour rassembler les humains et les inspirer à bâtir une nation à partir des ténèbres.",
+ "34": "Il couvre les quarante années de règne de Micah et, bien sûr, comme Micah est toujours en vie, il n’est pas terminé. ",
+ "35": "Le livre semble étonnamment honnête et même parfois critique. N’ayant vu que le genre de livres que l’empereur Hawthorne autorise à la surface, vous êtes très surpris.",
+ "37": "Le livre est un mince journal intitulé « Sur mes recherches de l’Orbe de Thralni. » Un bref passage :",
+ "38": "Je savais donc que l’Orbe pouvait, en effet, me permettre de voler. Tous les gouffres et rivières, hormis les plus puissants, pourraient être franchis avec une arrogante aisance. Mais où était-il ?",
+ "39": "Ma meilleure hypothèse était la Garenne de la cascade, un dangereux nid de rapides à l’ouest du Fort Dranlon. Hélas, ma recherche s’est arrêtée là. Mes maigres ressources n’auraient servi à rien contre les créatures qui s’y trouvent.",
+ "40": "Alors j’ai poursuivi. J’ai fixé mon regard sur un but bien plus facile à atteindre : la lame perdue Pourfendeur de démons. Je crois que je la trouverai sans peine.",
+ "_voices": {
+  "Patrick": "vous to the party; weary scholar, grateful",
+  "Hathwisa": "vous to the party; frail, grateful"
+ }
+}

@@ -1,0 +1,2048 @@
+[
+{
+"en": "Energy Potion",
+"fr": "Potion d’énergie",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Ensnaring Wand",
+"fr": "Baguette d’entrave",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Ever-Rotting Bow",
+"fr": "Arc putréfiant",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Eyestalks",
+"fr": "Pédoncules oculaires",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Farsight Band",
+"fr": "Bracelet de longue vue",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Farsight Longbow",
+"fr": "Arc long de longue vue",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Fibrous Breastplate",
+"fr": "Cuirasse fibreuse",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Fiery Wand",
+"fr": "Baguette ardente",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Fine Cloak",
+"fr": "Cape fine",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Fine Leather",
+"fr": "Cuir fin",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Fine Razordisk",
+"fr": "Disque tranchant fin",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Fine Robe",
+"fr": "Robe fine",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Fine Slith Spear",
+"fr": "Lance slith fine",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Fine Steel",
+"fr": "Acier fin",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Fine Steel Bracers",
+"fr": "Brassards en acier fin",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Fine Steel Dagger",
+"fr": "Dague en acier fin",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Fine Steel Gauntlets",
+"fr": "Gantelets en acier fin",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Fine Steel Waveblade",
+"fr": "Lame ondulée en acier fin",
+"keep": true,
+"g": "f"
+},
+{
+"en": "First Expedition Boots",
+"fr": "Bottes de l’expédition",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "First Expedition Bow",
+"fr": "Arc de l’expédition",
+"keep": true,
+"g": "m"
+},
+{
+"en": "First Expedition Greaves",
+"fr": "Jambières de l’expédition",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "First Expedition Ring",
+"fr": "Anneau de l’expédition",
+"keep": true,
+"g": "m"
+},
+{
+"en": "First Expedition Vest",
+"fr": "Veste de l’expédition",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Fish",
+"fr": "Poisson",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Fishing Pole",
+"fr": "Canne à pêche",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Flawed Crystal",
+"fr": "Cristal imparfait",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Flawless Crystal",
+"fr": "Cristal parfait",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Focusing Crystal",
+"fr": "Cristal de focalisation",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Fork",
+"fr": "Fourchette",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Fruit",
+"fr": "Fruit",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Gazerskin Sandals",
+"fr": "Sandales de scrutateur",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Girdle of Avoidance",
+"fr": "Ceinturon d’évitement",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Girdle of Endurance",
+"fr": "Ceinturon d’endurance",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Girdle of Genius",
+"fr": "Ceinturon de génie",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Girdle of Insight",
+"fr": "Ceinturon de perspicacité",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Girdle of Life",
+"fr": "Ceinturon de vie",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Girdle of Might",
+"fr": "Ceinturon de puissance",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Girdle of Nimbleness",
+"fr": "Ceinturon d’agilité",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Girdle of Strength",
+"fr": "Ceinturon de force",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Goblet",
+"fr": "Gobelet",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Gold Bar",
+"fr": "Lingot d’or",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Gold Coins",
+"fr": "Pièces d’or",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Gold Necklace",
+"fr": "Collier en or",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Gold Ring",
+"fr": "Anneau en or",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Golden Goblet",
+"fr": "Gobelet doré",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Graymold",
+"fr": "Moisissure grise",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Graymold Salve UNUSED",
+"fr": "Baume gris INUTILISÉ",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Grounded Boots",
+"fr": "Bottes isolantes",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Grounded Cloak",
+"fr": "Cape isolante",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Hammer",
+"fr": "Marteau",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Hatchet",
+"fr": "Hachette",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Healing Elixir",
+"fr": "Élixir de soin",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Healing Potion",
+"fr": "Potion de soin",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Heavy Boots",
+"fr": "Bottes lourdes",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Heavy Iron Cleaver",
+"fr": "Fendoir lourd en fer",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Helm of Khar",
+"fr": "Heaume de Khar",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Helm of Klin",
+"fr": "Heaume de Klin",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Hero's Necklace",
+"fr": "Collier du héros",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Ice Hydra Helm",
+"fr": "Heaume d’hydre des glaces",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Icedrake Greaves",
+"fr": "Jambières de drake glacé",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Incantor's Ring",
+"fr": "Anneau de l’incantateur",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Incense",
+"fr": "Encens",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Inertial Shield",
+"fr": "Bouclier inertiel",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Invulnerability Elixir",
+"fr": "Élixir d’invulnérabilité",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Invulnerability Potion",
+"fr": "Potion d’invulnérabilité",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Iron Bracers",
+"fr": "Brassards de fer",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Iron Breastplate",
+"fr": "Cuirasse de fer",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Iron Broadsword",
+"fr": "Épée large de fer",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Iron Dagger",
+"fr": "Dague de fer",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Iron Gauntlets",
+"fr": "Gantelets de fer",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Iron Greaves",
+"fr": "Jambières de fer",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Iron Halberd",
+"fr": "Hallebarde de fer",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Iron Helmet",
+"fr": "Casque de fer",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Iron Javelin",
+"fr": "Javelot de fer",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Iron Shield",
+"fr": "Bouclier de fer",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Iron Shortsword",
+"fr": "Épée courte de fer",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Iron Spear",
+"fr": "Lance de fer",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Ivory Band",
+"fr": "Bracelet d’ivoire",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Jade-Studded Chain",
+"fr": "Cotte cloutée de jade",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Kabob",
+"fr": "Brochette",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Knife",
+"fr": "Couteau",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Lab Equipment",
+"fr": "Matériel de laboratoire",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Lantern",
+"fr": "Lanterne",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Lava-Fired Spear",
+"fr": "Lance trempée de lave",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Leather Armor",
+"fr": "Armure de cuir",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Leather Bracers",
+"fr": "Brassards de cuir",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Leather Greaves",
+"fr": "Jambières de cuir",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Leather Helmet",
+"fr": "Casque de cuir",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Leather Pants",
+"fr": "Pantalon de cuir",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Lemonwood Bow",
+"fr": "Arc en citronnier",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Lemonwood Longbow",
+"fr": "Arc long en citronnier",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Lightstep Band",
+"fr": "Bracelet de pas léger",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Limb",
+"fr": "Membre",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Lodestone Bracers",
+"fr": "Brassards de magnétite",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Lost Mage's Robe",
+"fr": "Robe du mage perdu",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Lovely Crystal",
+"fr": "Beau cristal",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Magestone Band",
+"fr": "Bracelet de pierre-mage",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Magical Notes",
+"fr": "Notes magiques",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Mandrake Root",
+"fr": "Racine de mandragore",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Mandrake Tincture",
+"fr": "Teinture de mandragore",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Marksman Vest",
+"fr": "Veste de tireur",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Mauler's Ring",
+"fr": "Anneau du lacérateur",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Meat",
+"fr": "Viande",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Medic's Shield",
+"fr": "Bouclier du médecin",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Mercuric Chain",
+"fr": "Cotte mercurique",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Mercuric Leather",
+"fr": "Cuir mercurique",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Mercuric Plate",
+"fr": "Armure mercurique",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Metal Bowl",
+"fr": "Bol en métal",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Mica Band",
+"fr": "Bracelet de mica",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Missionary Cloak",
+"fr": "Cape du missionnaire",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Molten Halberd",
+"fr": "Hallebarde en fusion",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Momentum Gauntlets",
+"fr": "Gantelets d’élan",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Mooneye Girdle",
+"fr": "Ceinturon œil-de-lune",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Mop",
+"fr": "Serpillière",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Mortar and Pestle",
+"fr": "Mortier et pilon",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Mug",
+"fr": "Chope",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Mushroom",
+"fr": "Champignon",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Mushrooms",
+"fr": "Champignons",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Nephil Warblade",
+"fr": "Lame de guerre néphil",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Nimble Chain",
+"fr": "Cotte agile",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Nimble Sandals",
+"fr": "Sandales agiles",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Nullity Shield",
+"fr": "Bouclier de nullité",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Old Records",
+"fr": "Vieux registres",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Oozing Wand",
+"fr": "Baguette suintante",
+"keep": true,
+"g": "f"
+},
+{
+"en": "PLACEHODLER SCROLL",
+"fr": "Parchemin provisoire",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pants",
+"fr": "Pantalon",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pen and Ink",
+"fr": "Plume et encre",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Pick",
+"fr": "Pioche",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Piercing Crystal",
+"fr": "Cristal perçant",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pillow",
+"fr": "Oreiller",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pincers",
+"fr": "Pinces",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Pipe",
+"fr": "Pipe",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Pitcher",
+"fr": "Cruche",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Plate",
+"fr": "Assiette",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Platinum Ring",
+"fr": "Anneau de platine",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Polar Fur Cloak",
+"fr": "Cape en fourrure polaire",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Poor Leather Helmet",
+"fr": "Casque de mauvais cuir",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Possessed Bow",
+"fr": "Arc possédé",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pot",
+"fr": "Pot",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Potted Plant",
+"fr": "Plante en pot",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Purging Crystal",
+"fr": "Cristal purgeur",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Pustulant Greaves",
+"fr": "Jambières pustuleuses",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Putrified Gauntlets",
+"fr": "Gantelets putréfiés",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Quicksilver Bulwark",
+"fr": "Rempart de vif-argent",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Quicksilver Sandals",
+"fr": "Sandales de vif-argent",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Radiant Belt",
+"fr": "Ceinture radieuse",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Radiant Boots",
+"fr": "Bottes radieuses",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Radiant Gauntlets",
+"fr": "Gantelets radieux",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Radiant Greaves",
+"fr": "Jambières radieuses",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Radiant Plate",
+"fr": "Armure de plates radieuse",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Radiant Shortblade",
+"fr": "Lame courte radieuse",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Radiant Soulblade",
+"fr": "Lame d’âme radieuse",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Rat Tail Band",
+"fr": "Bracelet en queue de rat",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Ratskin Helmet",
+"fr": "Casque en peau de rat",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Ratskin Shawl",
+"fr": "Châle en peau de rat",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Reflecting Shield",
+"fr": "Bouclier réfléchissant",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Reflective Pants",
+"fr": "Pantalon réfléchissant",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Robe",
+"fr": "Robe",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Robe of the Magi",
+"fr": "Robe des Mages",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Rock",
+"fr": "Pierre",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Rod of Alacrity",
+"fr": "Sceptre d’alacrité",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Rod of Battle",
+"fr": "Sceptre de bataille",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Rod of Defense",
+"fr": "Sceptre de défense",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Rod of Succor",
+"fr": "Sceptre de secours",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Roll",
+"fr": "Petit pain",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Rolling Pin",
+"fr": "Rouleau à pâtisserie",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Rope",
+"fr": "Corde",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Ruby",
+"fr": "Rubis",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Ruby Breastplate",
+"fr": "Cuirasse de rubis",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Ruby Chain",
+"fr": "Cotte de rubis",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Ruby Necklace",
+"fr": "Collier de rubis",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Runed Greaves",
+"fr": "Jambières runiques",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Runed Helm",
+"fr": "Heaume runique",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Runed Jade Necklace",
+"fr": "Collier de jade runique",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Runed Plate",
+"fr": "Armure de plates runique",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Rusty Helmet",
+"fr": "Casque rouillé",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Sage's Longbow",
+"fr": "Arc long du sage",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Samaritan Sandals",
+"fr": "Sandales du samaritain",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Sandals",
+"fr": "Sandales",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Saw",
+"fr": "Scie",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Scales",
+"fr": "Balance",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Scalpel",
+"fr": "Scalpel",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scissors",
+"fr": "Ciseaux",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Scroll - Acid Shower",
+"fr": "Parchemin - Pluie acide",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scroll - Domination",
+"fr": "Parchemin - Domination",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scroll - Group Heal",
+"fr": "Parchemin - Soin groupé",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scroll - Lightning",
+"fr": "Parchemin - Foudre",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scroll - Powerlash",
+"fr": "Parchemin - Fouettement",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scroll - Radiate Ice",
+"fr": "Parchemin - Nova de glace",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scroll - Recovery",
+"fr": "Parchemin - Récupération",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scroll - Return Life",
+"fr": "Parch. - Retour à la vie",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scroll - Speed Burst",
+"fr": "Parchemin - Accélération",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scroll - Spellward",
+"fr": "Parchemin - Égide magique",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scroll - Spineshield",
+"fr": "Parchemin - Écu d’épines",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Scroll - Steelward",
+"fr": "Parchemin - Égide d’acier",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Seeking Rapier",
+"fr": "Rapière chercheuse",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Serpentskin Helmet",
+"fr": "Casque en peau de serpent",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Shackles",
+"fr": "Entraves",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Shadow Band",
+"fr": "Bracelet d’ombre",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Shadowstep Chitin",
+"fr": "Chitine du pas d’ombre",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Sheet of Papyrus",
+"fr": "Feuille de papyrus",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Shield Ring",
+"fr": "Anneau protecteur",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Shielding Knife",
+"fr": "Couteau protecteur",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Shielding Potion",
+"fr": "Potion protectrice",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Shining Golden Band",
+"fr": "Bracelet d’or luisant",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Shining Silk Robe",
+"fr": "Robe de soie luisante",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Shining Silver Band",
+"fr": "Bracelet d’argent luisant",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Shovel",
+"fr": "Pelle",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Silk-Woven Cord",
+"fr": "Cordon tissé de soie",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Silver Coins",
+"fr": "Pièces d’argent",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Silver Necklace",
+"fr": "Collier d’argent",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Singing Rapier",
+"fr": "Rapière chantante",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Skull",
+"fr": "Crâne",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Slime-Stained Tunic",
+"fr": "Tunique tachée de gelée",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Slith Bloodspear",
+"fr": "Lance de sang slith",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Slith Spear",
+"fr": "Lance slith",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Slith Warspear",
+"fr": "Lance de guerre slith",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Sniper's Vest",
+"fr": "Veste de tireur d’élite",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Spear of the Fen",
+"fr": "Lance du marais",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Spectral Boots",
+"fr": "Bottes spectrales",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Spectral Falchion",
+"fr": "Fauchon spectral",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Spectral Gloves",
+"fr": "Gants spectraux",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Spectral Robe",
+"fr": "Robe spectrale",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Speed Elixir",
+"fr": "Élixir de vitesse",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Speed Potion",
+"fr": "Potion de vitesse",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Spiritual Herbs",
+"fr": "Herbes spirituelles",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Spoon",
+"fr": "Cuillère",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Stability Bauble",
+"fr": "Babiole de stabilité",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Stability Girdle",
+"fr": "Ceinturon de stabilité",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Starlight Greaves",
+"fr": "Jambières stellaires",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Static Band",
+"fr": "Bracelet statique",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Steel Breastplate",
+"fr": "Cuirasse en acier",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Steel Broadsword",
+"fr": "Épée large en acier",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Steel Greaves",
+"fr": "Jambières en acier",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Steel Halberd",
+"fr": "Hallebarde en acier",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Steel Helmet",
+"fr": "Casque en acier",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Steel Javelin",
+"fr": "Javelot en acier",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Steel Shield",
+"fr": "Bouclier en acier",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Steel Shortsword",
+"fr": "Épée courte en acier",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Steel Spear",
+"fr": "Lance en acier",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Stein",
+"fr": "Pot à bière",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Stick",
+"fr": "Branche",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Stone Blocks",
+"fr": "Blocs de pierre",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Stone Crescent",
+"fr": "Croissant de pierre",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Stone Limb",
+"fr": "Membre de pierre",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Stout Oak Shield",
+"fr": "Bouclier en chêne robuste",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Strange Cloak",
+"fr": "Cape étrange",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Studded Belt",
+"fr": "Ceinture cloutée",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Suede Gloves",
+"fr": "Gants de daim",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Swamp Boots",
+"fr": "Bottes de marais",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Swampwalker Leather",
+"fr": "Cuir du rôdeur des marais",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Symbiotic Cloak",
+"fr": "Cape symbiotique",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Talisman of Might",
+"fr": "Talisman de puissance",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Tarnished Chain",
+"fr": "Cotte ternie",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Teacup",
+"fr": "Tasse à thé",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Teapot",
+"fr": "Théière",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Temperate Necklace",
+"fr": "Collier tempéré",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Ten Blessings Band",
+"fr": "Bracelet de dix grâces",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Terror Wand",
+"fr": "Baguette de terreur",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Thick Leather Gloves",
+"fr": "Gants en cuir épais",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Thick Wool Tunic",
+"fr": "Tunique en laine épaisse",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Thread",
+"fr": "Fil",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Thrice-Blessed Shield",
+"fr": "Bouclier trois fois béni",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Thug's Cap",
+"fr": "Calotte du voyou",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Tinker's Bauble",
+"fr": "Babiole de bricoleur",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Tinker's Gloves",
+"fr": "Gants de bricoleur",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Tongs",
+"fr": "Tenailles",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Tools",
+"fr": "Outils",
+"keep": true,
+"g": "mpl"
+},
+{
+"en": "Towel",
+"fr": "Serviette",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Trash",
+"fr": "Ordures",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Treated Carapace",
+"fr": "Carapace traitée",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Treated Leather",
+"fr": "Cuir traité",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Tribal Symbol",
+"fr": "Symbole tribal",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Trowel",
+"fr": "Truelle",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Tunic",
+"fr": "Tunique",
+"keep": true,
+"g": "f"
+},
+{
+"en": "UNUSED Gremlin Wine",
+"fr": "INUT. Vin de gremlin",
+"keep": true,
+"g": "m"
+},
+{
+"en": "UNUSED Knowledge Brew",
+"fr": "INUT. Breuvage de savoir",
+"keep": true,
+"g": "m"
+},
+{
+"en": "UNUSED Knowledge Elixir",
+"fr": "INUT. Élixir de savoir",
+"keep": true,
+"g": "m"
+},
+{
+"en": "UNUSED Skribbane",
+"fr": "INUT. Skribbane",
+"keep": true,
+"g": "f"
+},
+{
+"en": "UNUSED Tinker's Crystal",
+"fr": "Cristal de bricoleur",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Unused",
+"fr": "Inutilisé",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Vampiric Knife",
+"fr": "Couteau vampirique",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Vase",
+"fr": "Vase",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Venomous Blade",
+"fr": "Lame venimeuse",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Viperskin Boots",
+"fr": "Bottes en peau de vipère",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Wand of Carrunos",
+"fr": "Baguette de Carrunos",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Wand of Death",
+"fr": "Baguette de mort",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Wand of the Inferno",
+"fr": "Baguette du brasier",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Warmth Ring",
+"fr": "Anneau de chaleur",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Warrior's Cloak",
+"fr": "Cape du guerrier",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Warrior's Greaves",
+"fr": "Jambières du guerrier",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Waveblade",
+"fr": "Lame ondulée",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Whip",
+"fr": "Fouet",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Wine",
+"fr": "Vin",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Wisdom Crystal",
+"fr": "Cristal de sagesse",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Wooden Shield",
+"fr": "Bouclier en bois",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Worgskin Cloak",
+"fr": "Cape en peau de worg",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Woven Golden Chain",
+"fr": "Chaîne d’or tressée",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Woven Silver Chain",
+"fr": "Chaîne d’argent tressée",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Yew Bow",
+"fr": "Arc en if",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Yew Longbow",
+"fr": "Arc long en if",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Anvil ND",
+"fr": "Enclume ND",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Armor D",
+"fr": "Armure D",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Art",
+"fr": "Œuvre d’art",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Bale of Hay",
+"fr": "Botte de foin",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Barrel C D",
+"fr": "Tonneau C D",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Barrel ND NC",
+"fr": "Tonneau ND NC",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Basin of Water DS",
+"fr": "Bassin d’eau DS",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Basket D NC",
+"fr": "Panier D NC",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Basket ND NC",
+"fr": "Panier ND NC",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Bed D",
+"fr": "Lit D",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Blue Box",
+"fr": "Boîte bleue",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Boat",
+"fr": "Barque",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Book Stand S",
+"fr": "Lutrin S",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Bookshelves D",
+"fr": "Étagères à livres D",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Boom Barrier",
+"fr": "Barrière levante",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Brazier D",
+"fr": "Brasero D",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Bush D",
+"fr": "Buisson D",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Caldera S",
+"fr": "Caldeira S",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Candles",
+"fr": "Bougies",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Case",
+"fr": "Boîte",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Chair D",
+"fr": "Chaise D",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Chair ND",
+"fr": "Chaise ND",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Clay Jar D C",
+"fr": "Jarre d’argile D C",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Cloaks on Wall D",
+"fr": "Capes au mur D",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Closed Gate",
+"fr": "Porte fermée",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Coffin ND",
+"fr": "Cercueil ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Control Panel S",
+"fr": "Console S",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Crate D",
+"fr": "Caisse D",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Crossed Swords ND",
+"fr": "Épées croisées ND",
+"keep": true,
+"g": "fpl"
+},
+{
+"en": "Crys No Use S",
+"fr": "Cristal inutile S",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Crystal Formation S",
+"fr": "Amas de cristal S",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Curtain D",
+"fr": "Rideau D",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Desk C",
+"fr": "Bureau C",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Dock Post ND",
+"fr": "Poteau de quai ND",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Door 1 N",
+"fr": "Porte 1 N",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Door 1 W",
+"fr": "Porte 1 W",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Door 2 N",
+"fr": "Porte 2 N",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Door 2 W",
+"fr": "Porte 2 W",
+"keep": true,
+"g": "f"
+},
+{
+"en": "Egg Sac S",
+"fr": "Sac d’œufs S",
+"keep": true,
+"g": "m"
+},
+{
+"en": "Fence D",
+"fr": "Clôture D",
+"keep": true,
+"g": "f"
+}
+]

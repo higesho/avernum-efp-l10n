@@ -15,6 +15,9 @@ the exe string table; the DLL decodes the same way, see avernum_l10n.ini):
       MacRoman, so untranslated strings keep working. The game font has no glyphs above 0x7F:
       the DLL draws ä ö ü Ä Ö Ü as the game's a o u A O U plus the marks of the GDI font, and
       ß „ ‚ … with the GDI font. “ (0xD2) and ‘ ’ (0xD4/0xD5) use the game's own quote glyphs.
+  fr  MacRoman like de: é è ê à ù â ô û ë ü É È Ê À ... are the game's letter plus an accent; ç î ï œ « »
+      come from the GDI font. Spaces stay ASCII spaces: the DLL never breaks a line at a space before
+      ! ? : ; » or after « (wrap=french), which is what the no-break spaces of French typography do.
   zh-hans, zh-hant  UTF-8: GBK and Big5 trail bytes overlap ASCII ('\', '|', '_'), UTF-8 bytes never do.
       A hanzi is three bytes. The DLL draws every non-ASCII character with the GDI font (Microsoft
       YaHei / Microsoft JhengHei). Traditional is converted from Simplified (OpenCC s2twp) and reviewed.
@@ -25,10 +28,11 @@ import re
 L = os.environ.get('L10N_LANG', 'ko')
 
 ZH = L in ('zh-hans', 'zh-hant')
-CHARSET = {'ko': 'EUC-KR (KS X 1001)', 'de': 'MacRoman', 'zh-hans': 'UTF-8', 'zh-hant': 'UTF-8'}[L]
+CHARSET = {'ko': 'EUC-KR (KS X 1001)', 'de': 'MacRoman', 'fr': 'MacRoman', 'zh-hans': 'UTF-8', 'zh-hant': 'UTF-8'}[L]
 # characters of the target script: a unit without any is reported as "left in English"
 NATIVE = {'ko': r'[가-힣]',
           'de': r'[äöüÄÖÜß]|\b(?:der|die|das|und|ist|nicht|ein|eine|einen|du|ich|wir|ihr|Sie|mit|zu|den|dem|auf|für|von|sich|es|hat|sind|war|nach|aus|noch|auch|hier|wird|kann)\b',
+          'fr': r'[éèêàçùâîôûœÉÈÀ]|\b(?:le|la|les|des|du|un|une|et|est|pas|vous|nous|je|il|elle|ce|qui|que|dans|pour|sur|avec|au|aux|ne|sont|mais|ici|votre|vos)\b',
           'zh-hans': r'[一-鿿]', 'zh-hant': r'[一-鿿]'}[L]
 NATIVE_RE = re.compile(NATIVE)
 
@@ -48,6 +52,9 @@ NORMALIZE = str.maketrans({'～': '~', '－': '-', ' ': ' ', '–': '-', '—':
 NORMALIZE_DE = str.maketrans({'ẞ': 'SS', ' ': ' ', ' ': ' ', '−': '-'})
 # MacRoman characters allowed in German text (the DLL draws these; anything else is a typo or a calque)
 DE_EXTRA = set('äöüÄÖÜßéèêàâçëïîôûñÉÈ„“‚‘’–—…«»°§')
+# French: the same MacRoman fold; quotes « » (secondary “ ”), apostrophe ’ or '
+FR_EXTRA = set('éèêëàâäçîïôöùûüÿœæÉÈÊËÀÂÇÎÏÔÙÛŒÆ«»“”‘’…–—°§')
+NORMALIZE_FR = str.maketrans({'\u00a0': ' ', '\u202f': ' ', '\u2009': ' ', '−': '-'})
 
 
 # Chinese: a no-break space is a letter to the game; Japanese-only marks are typos
@@ -59,6 +66,17 @@ def term_used(term, tr):
     """Is the glossary translation `term` used in `tr`? German inflects nouns and adjectives
     (die Große Höhle -> in der Großen Höhle) and drops the article (Das Schloss -> im Schloss), so each
     word only has to occur with its ending trimmed."""
+    if L == 'fr':
+        if term in tr:
+            return True
+        words = re.findall(r"[\w-]+", re.sub(r"^(?:Le|La|Les|L['’])\s*", '', term))
+        low = tr.lower()
+        for w in words:
+            w = w.lower()
+            stem = re.sub(r'(?:es|s|x|e)$', '', w) if len(w) > 4 else w
+            if stem not in low:
+                return False
+        return True
     if L != 'de':
         return term in tr
     if term in tr:
@@ -86,8 +104,9 @@ def enc(s):
             else:
                 out += ch.encode('utf-8')
         return bytes(out)
-    if L == 'de':
-        s = s.translate(NORMALIZE_DE)
+    if L in ('de', 'fr'):
+        s = s.translate(NORMALIZE_DE if L == 'de' else NORMALIZE_FR)
+        extra = DE_EXTRA if L == 'de' else FR_EXTRA
         out = bytearray()
         for i, ch in enumerate(s):
             o = ord(ch)
@@ -95,10 +114,10 @@ def enc(s):
                 out.append(o)
             elif 0xDC80 <= o <= 0xDCFF:
                 out.append(o - 0xDC00)
-            elif ch in DE_EXTRA:
+            elif ch in extra:
                 out += ch.encode('mac_roman')
             else:
-                raise UnicodeEncodeError(CHARSET, s, i, i + 1, 'not allowed in German text')
+                raise UnicodeEncodeError(CHARSET, s, i, i + 1, 'not allowed in %s text' % ('German' if L == 'de' else 'French'))
         return bytes(out)
     s = s.translate(NORMALIZE)
     out = bytearray()
@@ -139,7 +158,7 @@ def enc_lossy(s):
 def dec(b):
     if ZH:
         return b.decode('utf-8', errors='replace')
-    return b.decode('mac_roman' if L == 'de' else 'cp949', errors='replace')
+    return b.decode('mac_roman' if L in ('de', 'fr') else 'cp949', errors='replace')
 
 
 # translation job files: trans/jobs, trans_exe/jobs, trans_scen/jobs for Korean (the first language), jobs_<lang> for others
@@ -155,6 +174,7 @@ def path(tdir, name):
 
 
 METRIC = {'ko': r'미터|센티|킬로', 'de': r'\b(?:Meter|Zentimeter|Kilometer|Millimeter)\b|\d\s?(?:m|cm|km)\b',
+          'fr': r'\b(?:mètres?|centimètres?|kilomètres?|millimètres?)\b|\d\s?(?:m|cm|km)\b',
           'zh-hans': r'[\d一二三四五六七八九十百千几数]\s*(?:米|公里|厘米|公尺)', 'zh-hant': r'[\d一二三四五六七八九十百千幾數]\s*(?:米|公里|釐米|公尺)'}[L]
 # particle markers resolved by the DLL after a run-time value ({A/B}: A after a final consonant)
 MARKERS = {'{이/가}', '{을/를}', '{은/는}', '{과/와}', '{으로/로}', '{아/야}', '{이나/나}', '{이에요/예요}',
@@ -195,6 +215,12 @@ def check_style(u, en, tr):
         m = re.search(r'\b(?:fur|uber|Schlussel|konnen|mussen|naturlich|grosse?n?|heisst|Strasse)\b', tr)
         if m:
             errs.append(f'{i}: umlaut or ß missing in {m.group(0)!r}')
+    if L == 'fr':
+        if re.fullmatch(r'\s*_[^_]*_\s*', en) and not re.match(r'\s*«', tr):
+            errs.append(f'{i}: the whole English is speech (_..._) but the French does not start with «')
+        errs += [f'{i}: {e}' for e in fr_errors(tr)]
+        if '  ' in tr.strip() and '  ' not in en.strip():
+            errs.append(f'{i}: two spaces in a row')
     if ZH:
         errs += [f'{i}: {e}' for e in zh_errors(tr)]
         q = '“' if L == 'zh-hans' else '「'
@@ -229,6 +255,31 @@ def zh_errors(tr):
     return errs
 
 
+# French typography: a space inside « » and before ! ? ; : (the DLL keeps them on the line)
+FR_NOSPACE_BEFORE = re.compile(r"[^\s!?.…«(\[%$\d][!?;]|[^\s.…«(\[%$\d]:(?=\s|$)|«(?!\s)|(?<!\s)»")
+
+
+def fr_errors(tr):
+    errs = []
+    if tr.count('«') != tr.count('»'):
+        errs.append(f'« and » are not paired ({tr.count("«")} vs {tr.count("»")})')
+    if tr.count('“') != tr.count('”'):
+        errs.append('“ and ” are not paired')
+    # the English game title keeps its own colon
+    m = FR_NOSPACE_BEFORE.search(tr.replace('Avernum: Escape', 'Avernum Escape'))
+    if m:
+        errs.append(f'French spacing {m.group(0)!r}: a space before ! ? ; : and inside « »')
+    m = re.search(r'„|‚|(?<![\w’\'])\'\w[^\']*\'(?![\w’])', tr)
+    if m:
+        errs.append(f'quote {m.group(0)!r}: use « » (and “ ” inside them)')
+    m = re.search(r'\b(?:etre|tres|deja|voila|apres|bientot|epee|epees|fenetre|chateau|foret)\b', tr)
+    if m:
+        errs.append(f'accent missing in {m.group(0)!r}')
+    if re.search(r'[A-Za-z]\s+[,.](?:\s|$)', tr):
+        errs.append('space before , or .')
+    return errs
+
+
 def marker_errors(k, tr):
     """Particle-marker and full-width-symbol errors (exe and scenario strings)."""
     errs = []
@@ -241,4 +292,6 @@ def marker_errors(k, tr):
             errs.append(f'{k}: 全角の記号 {m.group(0)!r} がある')
     if ZH:
         errs += [f'{k}: {e}' for e in zh_errors(tr)]
+    if L == 'fr':
+        errs += [f'{k}: {e}' for e in fr_errors(tr)]
     return errs

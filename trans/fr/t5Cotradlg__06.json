@@ -1,0 +1,26 @@
+{
+ "236": "Statue",
+ "237": "C’est une statue d’un vieil homme voûté. En la regardant de près, vous constatez qu’elle vous regarde en retour. ",
+ "238": "« Statue, pouvez-vous nous donner un conseil ? »",
+ "239": "Elle sourit d’un air narquois. « Je sais quelque chose. Il y a une caverne de cristal cachée près d’ici, aux pouvoirs magiques de guérison. Mais quelqu’un l’a vandalisée, et elle attend d’être réparée. » Elle sourit de nouveau d’un air narquois. Elle n’a rien d’autre à dire.",
+ "240": "« Euh... Bonjour, statue. »",
+ "241": "Vous essayez de faire réagir la statue, mais vous ne savez pas quoi dire. Finalement, vous vous énervez et abandonnez.",
+ "242": "En entrant dans ce petit atelier, vous voyez un pylône de pierre au fond de la pièce. Il luit faiblement, fortement chargé d’énergie. Il vous distrait tant que vous heurtez de plein fouet le jeune apprenti qui sortait de la pièce.",
+ "243": "Il est surpris de vous voir. Il dit : « Je... Je... Je suis Tamus. Je ne crois pas que vous devriez être ici. »",
+ "244": "« Qui êtes-vous ? »",
+ "245": "« Je suis Tamus. Je ne l’ai pas dit ? »",
+ "246": "« Pourquoi ne devrions-nous pas être ici ? »",
+ "247": "« Parce que le pylône... Il peut être dangereux. C’est de la magie. Seuls ceux qui ont reçu une formation devraient s’en mêler. »",
+ "248": "« Qu’est-ce que ce pylône ? »",
+ "249": "« C’est... C’est une chose dangereuse. Rien qu’il faudrait tripoter. Pas sans formation. »",
+ "250": "« À quoi sert-il ? »",
+ "251": "« Il vous déplace. Dans tout Avernum. Très vite. De la magie de portail. Je... Je ne devrais peut-être pas vous le dire. »",
+ "252": "« Où pouvons-nous recevoir une formation ? »",
+ "253": "« À la Tour des Mages. Au sud. S’ils veulent bien vous enseigner. Ils ne le feront probablement pas. Sans vouloir vous offenser. »",
+ "254": "« Au revoir. »",
+ "255": "« Je... Quoi ? Oh. Oui. Au revoir. » Il s’éloigne vers le sud.",
+ "_voices": {
+  "Statue": "vous to the party; smug, smirking old stone statue, cryptic. Party → it: vous",
+  "Tamus": "vous to the party; nervous, stammering young mage apprentice. Party → him: vous"
+ }
+}

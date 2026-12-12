@@ -6,6 +6,7 @@ Unofficial fan translations of Spiderweb Software's RPG *Avernum: Escape From th
 |---|---|---|---|
 | 한국어 (Korean) | 시험판 v0.1.0 (prototype) | [ko/](https://higesho.github.io/avernum-efp-l10n/ko/) | [ko-v0.1.0](https://github.com/higesho/avernum-efp-l10n/releases/tag/ko-v0.1.0) |
 | Deutsch (German) | Testversion v0.1.0 (prototype) | [de/](https://higesho.github.io/avernum-efp-l10n/de/) | [de-v0.1.0](https://github.com/higesho/avernum-efp-l10n/releases/tag/de-v0.1.0) |
+| Français (French) | version d’essai v0.1.0 (prototype) | [fr/](https://higesho.github.io/avernum-efp-l10n/fr/) | [fr-v0.1.0](https://github.com/higesho/avernum-efp-l10n/releases/tag/fr-v0.1.0) |
 | 简体中文 (Simplified Chinese) | 试用版 v0.1.0 (prototype) | [zh-hans/](https://higesho.github.io/avernum-efp-l10n/zh-hans/) | [zh-hans-v0.1.0](https://github.com/higesho/avernum-efp-l10n/releases/tag/zh-hans-v0.1.0) |
 | 繁體中文 (Traditional Chinese, Taiwan) | 試玩版 v0.1.0 (prototype) | [zh-hant/](https://higesho.github.io/avernum-efp-l10n/zh-hant/) | [zh-hant-v0.1.0](https://github.com/higesho/avernum-efp-l10n/releases/tag/zh-hant-v0.1.0) |
 | 日本語 (Japanese) | v0.9.6 (separate project) | [avernum-efp-jp](https://higesho.github.io/avernum-efp-jp/) | [releases](https://github.com/higesho/avernum-efp-jp/releases/latest) |
@@ -18,7 +19,8 @@ More languages will follow, using the same patch engine.
 game data from the player's own files using `avernum_l10n/l10n_patch.bin` (a delta, no game data
 is redistributed) and saves it in `avernum_l10n/cache`. It then redirects the game's file reads
 to the cache, draws the text with a Windows font in the target language (EUC-KR for Korean;
-for German the game's own letters in MacRoman, with umlaut dots, ß and „“ added by the DLL), and
+for German and French the game's own letters in MacRoman, with umlaut dots, accents, ß, ç, œ and quotation
+marks added by the DLL), and
 replaces the strings built into `Avernum.exe` from `avernum_l10n_exe.tsv`.
 The game's own files are never modified. Deleting `dsound.dll`, `avernum_l10n.ini` and the
 `avernum_l10n` folder restores the original game.
@@ -26,6 +28,9 @@ The game's own files are never modified. Deleting `dsound.dll`, `avernum_l10n.in
 Korean particles (이/가, 을/를, 은/는, 와/과, 으로/로 …) after names the game inserts at run time
 are written as `{이/가}` in the translation and chosen by the DLL from the final consonant
 of the preceding word.
+
+French line breaking (`wrap=french`) keeps a word together with the following `! ? : ;` and the
+text inside « » together with its guillemets.
 
 German text that does not fit a fixed box (the intro slides) is drawn with a smaller game font
 (`fit_font=1` in `avernum_l10n.ini`).

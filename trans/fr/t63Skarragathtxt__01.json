@@ -1,0 +1,19 @@
+{
+ "0": "Le livre énumère « Ceux qui sont morts pour vaincre Grah-Hoth ». C’est une longue liste de noms, accompagnés des dates de leur mort. Vous ne reconnaissez aucun de ces noms. Ils sont tous morts il y a des décennies, à peu près à l’époque de la fondation d’Avernum.",
+ "1": "Le livre se termine sur cette inscription : « Et bien d’autres s’ajouteront à cette sinistre liste, si jamais Grah-Hoth est libéré. »",
+ "3": "Vous entendez un bruit au sud. C’est de l’acier qui racle lentement la pierre.",
+ "4": "Vous entendez un bruit au nord. C’est de l’acier qui racle lentement la pierre.",
+ "6": "Un énorme trône de laiton se dresse sur cette plate-forme. De part et d’autre, deux braseros brûlent du bois parfumé. Il est étrange que les braseros soient allumés, étant donné que vous êtes les premiers vivants à venir ici depuis longtemps.",
+ "7": "Un grand agenouilloir est placé bien en vue à côté du trône.",
+ "12": "L’image du roi Micah d’Avernum apparaît, assise sur le trône. Il paraît bien plus jeune que l’homme vieillissant que vous avez rencontré au Château. L’image se met à parler.",
+ "13": "« Je suis le général Micah, fier soldat d’Avernum. Je ne sais pas qui vous êtes. Je ne sais pas à qui va votre allégeance. Je sais seulement ceci. Vous ne devriez pas être ici. Une force horrible se trouve au-delà de ce lieu. Si elle était libérée, toute notre jeune nation en souffrirait. »",
+ "14": "« Mais nous savons que, pour une raison ou une autre, il pourra un jour être nécessaire que quelqu’un passe. Soyez certains que c’est nécessaire. Et veillez à accomplir le rituel pour désactiver les gardes. » L’image disparaît et le trône reste vide.",
+ "15": "Un rituel ? Personne au Château ne vous a parlé d’un rituel. Peut-être l’ont-ils oublié.",
+ "17": "Une structure massive bloque entièrement le passage vers l’est. Les murs sont faits d’énormes blocs de pierre. Quiconque a construit cet endroit était déterminé à ce que personne ne passe sans de grandes difficultés.",
+ "18": "Le mur qui vous fait face n’offre aucun moyen visible d’entrer. Vous n’avez aucune idée de la façon d’y pénétrer.",
+ "19": "Le mur qui vous fait face n’offre aucun moyen visible d’entrer. Alors que vous observez le fort, une ouverture apparaît lentement dans le mur et vous permet d’entrer. Sous vos yeux, un mot apparaît au-dessus de l’ouverture, gravé dans la pierre : « Skarragath ».",
+ "20": "À votre approche de Skarragath, les portes de l’est s’ouvrent devant vous.",
+ "_voices": {
+  "Micah (image)": "vous to the party; stern, grave general, formal"
+ }
+}

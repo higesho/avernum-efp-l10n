@@ -117,6 +117,7 @@ static int g_markDot = 0;       // [font] mark_dot: size of an umlaut dot in px 
 #define MARK_ROW(bh) ((bh) >= 17 ? 2 : 1) // top row of the synthesized umlaut dots in the glyph cell
 static int g_markDx = 0;        // [font] mark_dx: px added to the horizontal position of accents
 static int g_wrapSpace = 1;     // 1 = break lines only at spaces (Korean, Latin); 0 = between CJK characters (Japanese)
+static int g_wrapFrench = 0;    // [text] wrap=french: spaces before ! ? : ; » and after « do not break (French no-break spaces)
 static int g_fitFont = 0;       // [text] fit_font: 1 = wrapped text taller than its box drops to a smaller font
 static int g_particles = 1;     // 1 = resolve Korean particle markers {A/B} after the preceding word
 static int g_lineGap = 1;      // min px between the CJK em box and the next line
@@ -130,6 +131,7 @@ static void load_config(const char *dir)
             : !_stricmp(enc, "macroman") ? ENC_MACROMAN : ENC_EUCKR;
     GetPrivateProfileStringA("text", "wrap", (g_eucjp == ENC_EUCJP || !g_eucjp) ? "cjk" : "space", enc, sizeof enc, ini);
     g_wrapSpace = _stricmp(enc, "cjk") != 0;
+    g_wrapFrench = !_stricmp(enc, "french");
     g_particles = GetPrivateProfileIntA("text", "particles", g_eucjp == ENC_EUCKR, ini);
     g_fitFont = GetPrivateProfileIntA("text", "fit_font", 0, ini);
     if (g_eucjp == ENC_EUCKR)
@@ -619,7 +621,13 @@ static int can_break_before(Unit *u, int i)
 {
     DWORD a = u[i - 1].cp, b = u[i].cp;
     if (a == ' ')
+    {
+        // French: "mot !" and "« mot »" stay together (u[i] is the first unit of the next line)
+        if (g_wrapFrench && (b == '!' || b == '?' || b == ':' || b == ';' || b == 0xBB ||
+                             (i >= 2 && u[i - 2].cp == 0xAB)))
+            return 0;
         return 1;
+    }
     if (g_wrapSpace)
         return 0;
     if (!(is_cjk(a) || is_cjk(b)))

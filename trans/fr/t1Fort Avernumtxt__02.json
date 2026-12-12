@@ -1,0 +1,13 @@
+{
+ "78": "Les occupants du bâtiment en ruine ont laissé deux flacons de liquide sur la table. Un cadeau pour vous, peut-être, ou un pot-de-vin destiné à apaiser les brutes qui vous attendent. Ces potions pourraient vous aider si vous devez vous frayer un passage au combat.",
+ "79": "(Pour utiliser une potion, ouvrez la fenêtre d’inventaire et prenez une potion. Pour utiliser un objet, comme une lampe, un parchemin ou une potion, appuyez sur le bouton en forme de soleil à côté.)",
+ "82": "Vous avancez prudemment dans le couloir. Vous avez dépassé les brutes de Lagran, mais leur chef est toujours devant vous. Et sans sa clé, vous doutez de pouvoir vous échapper de ce gouffre.",
+ "83": "(Si ce n’est déjà fait, c’est le bon moment pour sauvegarder votre partie.)",
+ "85": "Lagran a le champ libre jusqu’à la porte de sortie. Il glisse sa clé dans la serrure, la tourne et pousse les barreaux de fer. Dès qu’ils s’entrouvrent de quelques pouces, il se faufile et grimpe l’escalier en courant. Vous entendez aussitôt un tumulte venir d’en haut.",
+ "88": "La caverne au nord est coupée par un profond bassin d’eau croupie et fétide. Un homme se tient de l’autre côté, l’épée tirée, et vous observe.",
+ "89": "Il pourra peut-être vous dire comment gagner un lieu sûr. S’il existe un endroit sûr, ici.",
+ "_voices": {
+  "Lagran": "enemy leader, narrated only (Lagran’s thugs). Party → Lagran: tu (villain)",
+  "Man across the pool": "narration only"
+ }
+}

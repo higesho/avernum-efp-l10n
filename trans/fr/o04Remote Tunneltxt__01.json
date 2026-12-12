@@ -1,0 +1,23 @@
+{
+ "0": "Ce réseau tortueux de passages vous met mal à l’aise. Il est trop silencieux et trop froid. L’humidité et la chaleur qui règnent dans la plus grande partie d’Avernum sont absentes ici, et le champignon luminescent du plafond est très clairsemé.",
+ "1": "Tandis que vous errez dans ces passages tortueux, en vous efforçant de garder votre sens de l’orientation, vous avez l’impression d’être observés. Pistés, même. Quelque chose ici vous traque.",
+ "6": "Dans cette petite grotte latérale, quelqu’un a construit une petite tour. Un panneau devant indique : « Sathis – Bric-à-brac. Visiteurs bienvenus. »",
+ "10": "Vous retournez à la tour de Sathis. Il est toujours là et toujours disposé à vous montrer sa marchandise.",
+ "12": "En fouinant dans la tour encombrée, vous trouvez un vieux slith d’un gris verdâtre. Il ne vous accueille pas avec hostilité, mais avec une amabilité qui frise la servilité.",
+ "13": "« Aahsss… Bienvenue ! Bienvenue ! Je suis Sathis ! Quel plaisir d’avoir des clientsss. Enfin, à part ma principale cliente. Mais entrez ! Laissez-moi vous montrer mes marchandisesss ! »",
+ "14": "Vous examinez ses potions et les autres objets qu’il a fabriqués. C’est un travail remarquable. Vous demandez qui est sa principale cliente. Tout ce qu’il dit, c’est qu’elle s’appelle Sulfras.",
+ "15": "Avant de partir, vous avez la possibilité d’examiner sa marchandise…",
+ "18": "Le passage vers l’ouest devient très rectiligne et commence à monter fortement. La température change. À mesure que vous vous éloignez des évents de vapeur naturels d’Avernum, l’air devient de plus en plus froid. Le champignon luminescent du plafond est presque absent ici. Il fait très sombre.",
+ "20": "Ces morts-vivants avancent vers vous comme des automates, rapides, en lignes droites, guidés par une main invisible. Quelqu’un les a envoyés pour vous traquer. Vous essayez de fuir, mais ils vous distancent sans peine.",
+ "21": "Ce groupe de statues ambulantes entoure un étrange vieillard courbé. Ses yeux sont vitreux, et il se déplace d’un mouvement raide et bizarre. Il ne semble pas savoir qui il est ni où il est.",
+ "22": "Il semble pourtant parfaitement savoir ce qu’il est venu faire ici. Il fait un geste tranchant de la main, et les statues passent à l’attaque.",
+ "24": "Un étroit pont de pierre naturel enjambe ce gouffre. Loin en contrebas, vous entendez l’écho lointain d’une eau rapide et tumultueuse. Des vents glacés vous frôlent, et le pont est glissant de brume.",
+ "25": "Alors que vous êtes à mi-chemin, une nuée de sphères sinistres et grimaçantes jaillit de dessous le pont et vous attaque. Elles attendaient là une proie depuis un bon moment.",
+ "27": "Il y a ici un squelette. Il porte encore l’armure en ruine d’un soldat de l’Empire. Le corps n’est ici que depuis un an ou deux. Vous vous posez des questions. Comment un soldat de la surface est-il arrivé ici si récemment ?",
+ "30": "Vous examinez le corps du magicien mort. Dans sa bourse, vous trouvez un bout de parchemin. En le lisant, vous y découvrez votre nom et une description sommaire de vous.",
+ "31": "Vous ne trouvez aucun autre indice sur celui qui a envoyé ce puissant assassin à votre recherche. Toutefois, le teint de cet homme vous apprend clairement qu’il se trouvait à la surface il y a très peu de temps. Intéressant.",
+ "33": "Vous fouillez les décombres du champ de bataille, en quête d’un indice sur la raison pour laquelle ces créatures vous ont traqués. Vous ne trouvez rien.",
+ "_voices": {
+  "Sathis": "slith merchant; vous to the party; servile, eager, hissing (sss) as in the English; party → him: vous"
+ }
+}
