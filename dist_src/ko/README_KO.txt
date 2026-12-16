@@ -53,7 +53,9 @@ Spiderweb Software의 RPG "Avernum: Escape From the Pit"(Steam판)을 한국어�
 
 
 ■ 업데이트 기록
-  __VERSION__ (2026-12-11)
+  __VERSION__ (2026-12-16)
+    도움말 목차에서 잘리던 항목 이름(“아버넘에 오신 걸 환영합니다!”)을 줄였습니다.
+  v0.1.0 (2026-12-11)
     첫 시험판.
 
 

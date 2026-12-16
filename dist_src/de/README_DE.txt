@@ -63,7 +63,9 @@ melde sie bitte über GitHub Issues.
 
 
 ■ Versionsgeschichte
-  __VERSION__ (2026-12-11)
+  __VERSION__ (2026-12-16)
+    Ein im Inhaltsverzeichnis der Hilfe abgeschnittener Titel wurde gekürzt („Die Gruppenerstellung“).
+  v0.1.0 (2026-12-11)
     Erste Testversion.
 
 

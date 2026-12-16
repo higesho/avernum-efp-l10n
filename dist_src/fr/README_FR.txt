@@ -64,7 +64,9 @@ problèmes d’affichage, signalez-les sur GitHub Issues.
 
 
 ■ Historique des versions
-  __VERSION__ (2026-12-12)
+  __VERSION__ (2026-12-16)
+    Un titre coupé dans la table des matières de l’aide a été raccourci (« Déplacements, attaques »).
+  v0.1.0 (2026-12-12)
     Première version d’essai.
 
 

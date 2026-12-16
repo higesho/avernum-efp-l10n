@@ -3,14 +3,14 @@
 
 // Version information (release and test builds). build.bat passes /dL10N_DE, /dL10N_ZH_HANT etc. from L10N_LANG.
 #ifdef L10N_DE
-#define V_BIN 0,1,0,0
-#define V_STR "0.1.0"
+#define V_BIN 0,1,1,0
+#define V_STR "0.1.1"
 #define V_BLOCK "040704B0"
 #define V_LANG 0x0407
 #define V_NAME "Avernum: Escape From the Pit – Deutsche Übersetzung (inoffiziell)"
 #elif defined(L10N_FR)
-#define V_BIN 0,1,0,0
-#define V_STR "0.1.0"
+#define V_BIN 0,1,1,0
+#define V_STR "0.1.1"
 #define V_BLOCK "040C04B0"
 #define V_LANG 0x040C
 #define V_NAME "Avernum: Escape From the Pit – traduction française (non officielle)"
@@ -33,8 +33,8 @@
 #define V_LANG 0x0401
 #define V_NAME "Avernum: Escape From the Pit – تعريب غير رسمي"
 #else
-#define V_BIN 0,1,0,0
-#define V_STR "0.1.0"
+#define V_BIN 0,1,1,0
+#define V_STR "0.1.1"
 #define V_BLOCK "041204B0"
 #define V_LANG 0x0412
 #define V_NAME "Avernum: Escape From the Pit 한국어 패치 (비공식)"
