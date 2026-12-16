@@ -140,6 +140,10 @@ SPEC = {
 # each Japanese line is looked up in trans/images_<lang>.json and drawn with an OFL font
 # (L10N_IMAGE_FONT, or the default below). The boxes stay the same.
 LANG = os.environ.get('L10N_LANG', 'ko')
+if LANG == 'hi':   # Pillow has no shaper here: Devanagari is drawn by Windows GDI (gdi_text.py)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import gdi_text
+    gdi_text.install()
 if LANG != 'ja':
     import json
     _root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avernum: Escape From the Pit – हिंदी अनुवाद (प्रोटोटाइप)</title>
+<meta name="description" content="Spiderweb Software के रोल-प्लेइंग खेल “Avernum: Escape From the Pit” (Steam संस्करण) का अनौपचारिक हिंदी अनुवाद: संवाद, किताबें, वस्तुएँ, इंटरफ़ेस और नक्शे।">
+<meta property="og:title" content="Avernum: Escape From the Pit – हिंदी अनुवाद (प्रोटोटाइप)">
+<meta property="og:description" content="अवर्नम का भूमिगत संसार हिंदी में: संवाद, किताबें, वस्तुएँ, इंटरफ़ेस के पाठ और नक्शों का अनौपचारिक अनुवाद।">
+<meta property="og:image" content="https://higesho.github.io/avernum-efp-l10n/hi/img/worldmap.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Martel:wght@400;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #120f0c;
+  --bg2: #1b1712;
+  --panel: #231d16;
+  --line: #3a3026;
+  --text: #e9e1d2;
+  --muted: #b3a690;
+  --gold: #d9b26a;
+  --gold2: #f0d79c;
+  --accent: #7fb7a4;
+  --danger: #e48a6d;
+  --radius: 10px;
+  --serif: "Martel", "Nirmala UI", serif;
+  --sans: "Noto Sans Devanagari", "Nirmala UI", "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  line-height: 1.85;
+  font-size: 17px;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--gold2); }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+/* hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(180deg, rgba(18,15,12,.55) 0%, rgba(18,15,12,.82) 60%, var(--bg) 100%),
+    url("img/worldmap.jpg") center 30% / cover no-repeat;
+}
+.hero .wrap { padding-top: 88px; padding-bottom: 72px; }
+.eyebrow {
+  display: inline-block;
+  font-size: 13px;
+
+  color: var(--accent);
+  border: 1px solid rgba(127,183,164,.45);
+  border-radius: 999px;
+  padding: 2px 12px;
+  margin-bottom: 18px;
+  background: rgba(18,15,12,.5);
+}
+h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(30px, 5.4vw, 54px);
+  line-height: 1.25;
+  margin: 0 0 6px;
+  color: var(--gold2);
+  text-shadow: 0 2px 18px rgba(0,0,0,.7);
+}
+h1 small {
+  display: block;
+  font-size: .5em;
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: .04em;
+  margin-top: 6px;
+}
+.lead {
+  max-width: 640px;
+  font-size: 17px;
+  color: var(--text);
+  text-shadow: 0 1px 8px rgba(0,0,0,.8);
+  margin: 20px 0 30px;
+}
+.cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: var(--radius);
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 17px;
+  transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+.btn-primary {
+  background: linear-gradient(180deg, #e7c47c, #c8974a);
+  color: #23170a;
+  box-shadow: 0 6px 24px rgba(217,178,106,.25), inset 0 1px 0 rgba(255,255,255,.4);
+}
+.btn-primary:hover { transform: translateY(-1px); box-shadow: 0 10px 30px rgba(217,178,106,.35), inset 0 1px 0 rgba(255,255,255,.4); }
+.btn-ghost { color: var(--text); border: 1px solid var(--line); background: rgba(35,29,22,.7); }
+.btn-ghost:hover { border-color: var(--gold); }
+.btn svg { width: 20px; height: 20px; }
+.meta { font-size: 13px; color: var(--muted); margin-top: 14px; }
+
+/* sections */
+section { padding: 64px 0 8px; }
+h2 {
+  font-family: var(--serif);
+  font-size: 28px;
+  color: var(--gold2);
+  margin: 0 0 22px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--line), transparent); }
+h3 { font-size: 18px; margin: 0 0 6px; color: var(--text); }
+p { margin: 0 0 14px; }
+.muted { color: var(--muted); }
+
+/* gallery */
+.gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.shot { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.shot a { display: block; background: #000; }
+.shot img { width: 100%; aspect-ratio: 16 / 11; object-fit: cover; object-position: center; transition: opacity .15s; }
+.shot a:hover img { opacity: .9; }
+.shot figcaption { padding: 10px 14px 12px; font-size: 14px; color: var(--muted); }
+.shot figcaption b { color: var(--text); font-weight: 700; }
+
+/* stats */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 26px; }
+.stat { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+.stat .num { font-family: var(--serif); font-size: 30px; font-weight: 800; color: var(--gold2); line-height: 1.2; font-variant-numeric: tabular-nums; }
+.stat .lbl { font-size: 13px; color: var(--muted); }
+
+.features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 28px; list-style: none; padding: 0; margin: 0; }
+.features li { padding-left: 22px; position: relative; }
+.features li::before { content: ""; position: absolute; left: 2px; top: .8em; width: 8px; height: 8px; border-radius: 2px; background: var(--gold); transform: rotate(45deg); }
+
+/* steps */
+.steps { counter-reset: step; list-style: none; padding: 0; margin: 0 0 20px; display: grid; gap: 14px; }
+.steps li {
+  counter-increment: step;
+  position: relative;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px 14px 64px;
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute; left: 18px; top: 16px;
+  width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center;
+  font-family: var(--serif); font-weight: 800;
+  background: var(--gold); color: #23170a;
+}
+.steps li p:last-child { margin-bottom: 0; }
+code, kbd {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: .9em;
+  background: #2e261d;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 1px 6px;
+}
+.note {
+  border-left: 3px solid var(--accent);
+  background: rgba(127,183,164,.08);
+  padding: 12px 16px;
+  border-radius: 0 var(--radius) var(--radius) 0;
+  margin: 0 0 14px;
+}
+.note.warn { border-left-color: var(--danger); background: rgba(228,138,109,.08); }
+
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+.card p:last-child, .card ul:last-child { margin-bottom: 0; }
+.card ul { padding-left: 1.2em; padding-right: 0; margin: 0 0 12px; }
+
+footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 28px 0 40px; font-size: 13px; color: var(--muted); }
+footer p { margin: 0 0 6px; }
+
+@media (max-width: 760px) {
+  .hero .wrap { padding-top: 56px; padding-bottom: 48px; }
+  .gallery, .features, .cols { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .wrap { padding: 0 16px; }
+  .btn { width: 100%; justify-content: center; }
+}
+.parent-link {
+  display: inline-block;
+  margin: 0 0 18px;
+  font-size: 13px;
+  opacity: .85;
+  text-decoration: none;
+}
+.parent-link:hover { opacity: 1; text-decoration: underline; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <a class="parent-link" href="../">← Avernum: Escape From the Pit — Translations / अनुवाद / 翻訳</a><br>
+    <span class="eyebrow">प्रशंसकों का अनौपचारिक अनुवाद · प्रोटोटाइप v0.1.0</span>
+    <h1>Avernum: Escape From the Pit<small>हिंदी अनुवाद</small></h1>
+    <p class="lead">
+      आपको अवर्नम के भूमिगत संसार में निर्वासित कर दिया गया है। गुफाओं में ज़िंदा रहिए और सतह पर लौटने का रास्ता खोजिए।
+      यह अनुवाद Spiderweb Software के इस क्लासिक रोल-प्लेइंग खेल को हिंदी में लाता है: संवाद, किताबें, वस्तुएँ,
+      इंटरफ़ेस के पाठ और नक्शे भी — सब कुछ देवनागरी में।
+    </p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://github.com/higesho/avernum-efp-l10n/releases/tag/hi-v0.1.0">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        अनुवाद डाउनलोड करें
+      </a>
+      <a class="btn btn-ghost" href="#install">इंस्टॉल करना</a>
+    </div>
+    <p class="meta">Windows के लिए (Steam संस्करण पर परखा गया; GOG आदि संस्करणों पर नहीं परखा गया) · इसमें खेल की कोई मूल फ़ाइल शामिल नहीं है</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="note warn" style="margin-top:36px">
+    <b>यह एक प्रोटोटाइप है।</b> अनुवाद AI की मदद से किया गया है, और खेल के अंदर इसके प्रदर्शन की जाँच सिर्फ़ शुरुआती हिस्से में हुई है।
+    अटपटे वाक्य, अनुवाद की ग़लतियाँ या प्रदर्शन की समस्याएँ दिखें तो <a href="https://github.com/higesho/avernum-efp-l10n/issues">GitHub Issues</a> पर बताइए —
+    हिंदी में ही।
+  </div>
+  <div class="note">
+    <b>सामग्री के बारे में सूचना।</b> यह खेल एक पश्चिमी काल्पनिक रचना है। इसमें गढ़े हुए देवता, पंथ और अनुष्ठान (मंदिर, वेदियाँ, प्रार्थना, बलि),
+    दानव, जीवित मुर्दे और जादू हैं, और शराब, मांस व जुए का ज़िक्र है। इन्हें बिना हटाए और अर्थ बदले अनुवादित किया गया है।
+    खेल के सभी देवता काल्पनिक हैं, इसलिए उन्हें “देवता” और “देवी” कहा गया है; किसी वास्तविक देवी-देवता का नाम, पवित्र मंत्र या
+    धार्मिक अभिवादन इस्तेमाल नहीं किया गया। गुफाओं की दुनिया को “भूमिगत संसार” कहा गया है, “पाताल” नहीं, और काल्पनिक वर्गों
+    के लिए जाति-सूचक शब्दों का प्रयोग नहीं किया गया।
+  </div>
+
+  <section id="screens">
+    <h2>खेल की झलकियाँ</h2>
+    <div class="gallery">
+      <figure class="shot">
+        <a href="img/title.jpg"><img src="img/title.jpg" alt="हिंदी में शीर्षक मेनू" loading="lazy"></a>
+        <figcaption><b>शीर्षक स्क्रीन</b> – मेनू भी हिंदी में</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/intro.jpg"><img src="img/intro.jpg" alt="हिंदी में कहानी की प्रस्तावना" loading="lazy"></a>
+        <figcaption><b>प्रस्तावना</b> – आपको धरती के नीचे क्यों भेजा गया</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/party.jpg"><img src="img/party.jpg" alt="दल बनाने की स्क्रीन, हिंदी सहायता-पाठ के साथ" loading="lazy"></a>
+        <figcaption><b>दल बनाना</b> – सहायता-पाठ हिंदी में</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/character.jpg"><img src="img/character.jpg" alt="हिंदी में पात्र के गुणांक" loading="lazy"></a>
+        <figcaption><b>पात्र के गुणांक</b> – गुणांक, प्रतिरोध और कौशल</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/tutorial.jpg"><img src="img/tutorial.jpg" alt="अवर्नम क़िले में पहली घटना, हिंदी में" loading="lazy"></a>
+        <figcaption><b>पहली घटना</b> – अवर्नम क़िले में पहले क़दम</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/worldmap.jpg"><img src="img/worldmap.jpg" alt="हिंदी में जगहों के नामों वाला दुनिया का नक्शा" loading="lazy"></a>
+        <figcaption><b>दुनिया का नक्शा</b> – जगहों के नाम दोबारा लिखे गए</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>क्या-क्या अनुवादित है</h2>
+    <div class="stats">
+      <div class="stat"><div class="num">11978</div><div class="lbl">संवाद, किताबों और घटनाओं के पाठ</div></div>
+      <div class="stat"><div class="num">1685</div><div class="lbl">पात्रों, वस्तुओं और मंत्रों के नाम</div></div>
+      <div class="stat"><div class="num">1121</div><div class="lbl">जगहों, संकेत-पट्टों और विवरणों के पाठ</div></div>
+      <div class="stat"><div class="num">929</div><div class="lbl">स्क्रीन और युद्ध के संदेश</div></div>
+    </div>
+    <ul class="features">
+      <li>सारे संवाद और जवाब, किताबें और नोट्स, और कार्यों (क्वेस्ट) के विवरण</li>
+      <li>वस्तुओं, मंत्रों, कौशलों, गुणों और जीवों के नाम और विवरण</li>
+      <li>मेनू, बटन, टूलटिप, युद्ध के संदेश और स्क्रीन के बाकी पाठ</li>
+      <li>शहर, इलाक़े, संकेत-पट्ट और किसी जगह में प्रवेश करते समय दिखने वाले पाठ</li>
+      <li>पाठ वाली 16 तस्वीरें, जैसे शीर्षक मेनू और खिड़कियों के शीर्षक</li>
+      <li>नक्शों पर जगहों के नाम (अनुवाद से मेल खाने के लिए दोबारा लिखे गए)</li>
+    </ul>
+    <p class="muted" style="margin-top:18px">
+      व्यक्तिवाचक नाम एक साझा शब्दकोश का पालन करते हैं। कथावाचक और निर्देश आपको “आप” कहकर संबोधित करते हैं;
+      खेल के पात्र अपने स्वभाव के अनुसार “आप” या “तुम” कहते हैं। खेल में देवनागरी अक्षर Windows के Nirmala UI फ़ॉन्ट से
+      बनाए जाते हैं, ताकि मात्राएँ और संयुक्ताक्षर सही रूप में दिखें। खेल की तस्वीरों में लिखा पाठ मुक्त फ़ॉन्ट Martel
+      (SIL Open Font License) में है।
+    </p>
+  </section>
+
+  <section id="install">
+    <h2>इंस्टॉल करना</h2>
+    <ol class="steps">
+      <li>
+        <h3>डाउनलोड करें</h3>
+        <p><a href="https://github.com/higesho/avernum-efp-l10n/releases/tag/hi-v0.1.0">रिलीज़ पेज</a> से <code>AvernumEFP_HI_v0.1.0.zip</code> डाउनलोड करें और उसे अनज़िप करें।</p>
+      </li>
+      <li>
+        <h3>खेल के फ़ोल्डर में कॉपी करें</h3>
+        <p><code>dsound.dll</code>, <code>avernum_l10n.ini</code> और <code>avernum_l10n</code> फ़ोल्डर को खेल के फ़ोल्डर (जिसमें <code>Avernum.exe</code> है) में कॉपी करें।</p>
+        <p class="muted">Steam में: खेल पर राइट-क्लिक करें → “Manage” → “Browse local files”, तो यह फ़ोल्डर खुल जाएगा।</p>
+      </li>
+      <li>
+        <h3>Steam से चलाएँ</h3>
+        <p>हमेशा की तरह Steam से खेल शुरू करें, वह हिंदी में दिखेगा। पहली बार चलाने पर हिंदी डेटा आपकी अपनी खेल-फ़ाइलों से बनाया जाता है।</p>
+      </li>
+    </ol>
+    <div class="note">
+      खेल की मूल फ़ाइलें नहीं बदली जातीं। अनुवाद में खेल की कोई फ़ाइल शामिल नहीं है; हिंदी डेटा आपकी अपनी फ़ाइलों से बनकर
+      <code>avernum_l10n</code> फ़ोल्डर में रखा जाता है।
+    </div>
+  </section>
+
+  <section id="more">
+    <h2>हटाना · सेटिंग्स · टिप्पणियाँ</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>हटाना</h3>
+        <p>खेल के फ़ोल्डर से <code>dsound.dll</code>, <code>avernum_l10n.ini</code> और <code>avernum_l10n</code> फ़ोल्डर हटा दें; खेल फिर से अंग्रेज़ी में हो जाएगा।</p>
+      </div>
+      <div class="card">
+        <h3>सेटिंग्स</h3>
+        <p>खेल के फ़ोल्डर की <code>avernum_l10n.ini</code> फ़ाइल में देवनागरी का फ़ॉन्ट (डिफ़ॉल्ट: Nirmala UI), उसकी मोटाई,
+        आकार, ऊँचाई और पंक्तियों के बीच की दूरी बदली जा सकती है।</p>
+      </div>
+    </div>
+    <div class="cols" style="margin-top:18px">
+      <div class="card">
+        <h3>प्रोटोटाइप के बारे में</h3>
+        <ul>
+          <li>खेल के अंदर मेनू, दल बनाना, प्रस्तावना, पात्र-पृष्ठ और अवर्नम क़िले की शुरुआत जाँची गई है।</li>
+          <li>खेल अंत तक नहीं खेला गया।</li>
+          <li>अंग्रेज़ी संस्करण की सेव फ़ाइल लोड करने पर उसमें सहेजे गए कुछ पाठ अंग्रेज़ी में रह सकते हैं। नया खेल शुरू करना बेहतर है।</li>
+          <li>खेल शुरू होने से पहले रिज़ॉल्यूशन चुनने वाली खिड़की (Windows की खिड़की) अंग्रेज़ी में रहती है।</li>
+          <li>संवादों में कीबोर्ड से टाइप किए जाने वाले पासवर्ड की तुलना खेल अंग्रेज़ी से करता है, इसलिए वे मूल की तरह लैटिन अक्षरों में लिखे गए हैं।</li>
+          <li>पहले से बने दल के पात्रों के नाम (Aldous आदि) अंग्रेज़ी में रहते हैं।</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>समस्या बताएँ</h3>
+        <p>प्रदर्शन या अनुवाद की ग़लतियाँ और अटपटी जगहें <a href="https://github.com/higesho/avernum-efp-l10n/issues">GitHub Issues</a> पर बताइए।
+        जगह (शहर, किस पात्र से बात हो रही थी…) और एक स्क्रीनशॉट बहुत मदद करते हैं।</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="history">
+    <h2>संस्करण इतिहास</h2>
+    <ul>
+      <li>v0.1.0 (2026-12-17): पहला प्रोटोटाइप।</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="../">अन्य भाषाएँ / Other languages</a> · <a href="https://github.com/higesho/avernum-efp-l10n">GitHub रिपॉज़िटरी</a></p>
+    <p>यह प्रशंसकों द्वारा बनाया गया अनौपचारिक अनुवाद है और इसका Spiderweb Software से कोई संबंध नहीं है। इसका उपयोग अपनी ज़िम्मेदारी पर करें।</p>
+    <p>Avernum, Spiderweb Software का ट्रेडमार्क है। स्क्रीनशॉट में दिखे खेल के चित्र Spiderweb Software की संपत्ति हैं।
+    तस्वीरों का फ़ॉन्ट: Martel (SIL Open Font License 1.1)।</p>
+  </div>
+</footer>
+</body>
+</html>

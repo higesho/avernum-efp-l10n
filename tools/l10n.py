@@ -28,25 +28,28 @@ the exe string table; the DLL decodes the same way, see avernum_l10n.ini):
 """
 import os
 import re
+import unicodedata
 
 L = os.environ.get('L10N_LANG', 'ko')
 
 ZH = L in ('zh-hans', 'zh-hant')
 AR = L == 'ar'
+HI = L == 'hi'
 U8 = ZH or AR  # UTF-8 game text
-CHARSET = {'ko': 'EUC-KR (KS X 1001)', 'de': 'MacRoman', 'fr': 'MacRoman', 'zh-hans': 'UTF-8', 'zh-hant': 'UTF-8', 'ar': 'UTF-8'}[L]
+CHARSET = {'ko': 'EUC-KR (KS X 1001)', 'de': 'MacRoman', 'fr': 'MacRoman', 'zh-hans': 'UTF-8', 'zh-hant': 'UTF-8', 'ar': 'UTF-8',
+           'hi': 'one-byte Devanagari (deva1)'}[L]
 # characters of the target script: a unit without any is reported as "left in English"
 NATIVE = {'ko': r'[가-힣]',
           'de': r'[äöüÄÖÜß]|\b(?:der|die|das|und|ist|nicht|ein|eine|einen|du|ich|wir|ihr|Sie|mit|zu|den|dem|auf|für|von|sich|es|hat|sind|war|nach|aus|noch|auch|hier|wird|kann)\b',
           'fr': r'[éèêàçùâîôûœÉÈÀ]|\b(?:le|la|les|des|du|un|une|et|est|pas|vous|nous|je|il|elle|ce|qui|que|dans|pour|sur|avec|au|aux|ne|sont|mais|ici|votre|vos)\b',
-          'zh-hans': r'[一-鿿]', 'zh-hant': r'[一-鿿]', 'ar': r'[ء-ي]'}[L]
+          'zh-hans': r'[一-鿿]', 'zh-hant': r'[一-鿿]', 'ar': r'[ء-ي]', 'hi': r'[\u0905-\u0939]'}[L]
 NATIVE_RE = re.compile(NATIVE)
 
 
 def left_english(en, tr):
     """True when a translation looks untranslated. Korean: no Hangul at all. Latin-script languages share
     letters and many words with English, so only a translation identical to the English counts."""
-    if L == 'ko' or ZH or AR:
+    if L == 'ko' or ZH or AR or HI:
         return not NATIVE_RE.search(tr)
     return tr.strip().lower() == en.strip().lower()
 
@@ -97,6 +100,18 @@ def term_used(term, tr):
             return out
         have = set().union(*[stems(w) for w in re.findall(r'[ء-ي]+', tr)] or [set()])
         return all(stems(w) & have for w in re.findall(r'[ء-ي]+', term))
+    if HI:
+        # Hindi inflects (oblique and plural: गोबलिन / गोबलिनों, किला / किले): compare words without the vowel
+        # signs and nasal marks at their end
+        tr = unicodedata.normalize('NFC', tr)
+        term = unicodedata.normalize('NFC', term)
+        if term in tr:
+            return True
+        def stem(w):
+            x = re.sub(r'[\u093E-\u094C\u0901\u0902]+$', '', w)
+            return x if len(x) >= 2 else w
+        have = tr
+        return all(stem(w) in have for w in re.findall(r'[\u0900-\u0963]+', term))
     if L != 'de':
         return term in tr
     if term in tr:
@@ -115,9 +130,34 @@ def term_used(term, tr):
 AR_ALLOWED = set(chr(c) for c in range(0x0621, 0x063B)) | set(chr(c) for c in range(0x0640, 0x0653)) | set('،؛؟٪«»“”‘’…–—°')
 NORMALIZE_AR = str.maketrans({'\u00a0': ' ', '\u202f': ' ', '\u2009': ' ', '−': '-', 'ی': 'ي', 'ک': 'ك'})
 
+# Hindi: one byte per code point (the DLL's encoding=deva1). Byte 0x80 + k is U+0900 + k, except slots of code
+# points Hindi never uses, which carry punctuation; 0xD0-0xD5 are the same dashes and quotes as in MacRoman.
+HI_SLOTS = {0x80: '\u200c', 0x84: '\u200d', 0xD0: '–', 0xD1: '—', 0xD2: '“', 0xD3: '”', 0xD4: '‘', 0xD5: '’', 0xD6: '…'}
+HI_DEC = {b: HI_SLOTS.get(b, chr(0x0900 + b - 0x80)) for b in range(0x80, 0x100)}
+HI_ENC = {c: b for b, c in HI_DEC.items()}
+# characters a translation may use: Devanagari without the Vedic, Sindhi and other non-Hindi signs (and ॐ),
+# the punctuation slots
+HI_ALLOWED = (set(chr(c) for c in range(0x0901, 0x0904)) | set(chr(c) for c in range(0x0905, 0x093A)) |
+              set(chr(c) for c in range(0x093C, 0x094E)) | set(chr(c) for c in range(0x0960, 0x0971)) |
+              set(HI_SLOTS.values()))
+NORMALIZE_HI = str.maketrans({'\u00a0': ' ', '\u202f': ' ', '\u2009': ' ', '−': '-', '«': '“', '»': '”'})
+
 
 def enc(s):
     """str -> game bytes. Raises UnicodeEncodeError for characters the game cannot show."""
+    if HI:
+        out = bytearray()
+        for i, ch in enumerate(unicodedata.normalize('NFC', s).translate(NORMALIZE_HI)):
+            o = ord(ch)
+            if o < 0x80:
+                out.append(o)
+            elif 0xDC80 <= o <= 0xDCFF:  # original MacRoman byte kept by errors='surrogateescape'
+                out.append(o - 0xDC00)
+            elif ch in HI_ALLOWED:
+                out.append(HI_ENC[ch])
+            else:
+                raise UnicodeEncodeError(CHARSET, s, i, i + 1, 'not allowed in Hindi text (Devanagari, “ ” ‘ ’ … – — only)')
+        return bytes(out)
     if AR:
         out = bytearray()
         for i, ch in enumerate(s.replace('ى\u0654', 'ئ').translate(NORMALIZE_AR)):
@@ -195,6 +235,8 @@ def enc_lossy(s):
 
 
 def dec(b):
+    if HI:
+        return ''.join(chr(c) if c < 0x80 else HI_DEC[c] for c in b)
     if U8:
         return b.decode('utf-8', errors='replace')
     return b.decode('mac_roman' if L in ('de', 'fr') else 'cp949', errors='replace')
@@ -214,6 +256,7 @@ def path(tdir, name):
 
 METRIC = {'ko': r'미터|센티|킬로', 'de': r'\b(?:Meter|Zentimeter|Kilometer|Millimeter)\b|\d\s?(?:m|cm|km)\b',
           'fr': r'\b(?:mètres?|centimètres?|kilomètres?|millimètres?)\b|\d\s?(?:m|cm|km)\b',
+          'hi': r'मीटर|किलोमीटर|सेंटीमीटर|मिलीमीटर|\d\s?(?:m|cm|km|मी|सेमी|किमी)(?![\u0900-\u097F\w])',
           'ar': r'(?<![ء-ي])(?:[وبل]?ال)?(?:(?:متر|أمتار|كيلومتر|سنتيمتر)(?:ًا|ا|ات)?|سم|كم)(?![ء-ي])', 'zh-hans': r'[\d一二三四五六七八九十百千几数]\s*(?:米|公里|厘米|公尺)', 'zh-hant': r'[\d一二三四五六七八九十百千幾數]\s*(?:米|公里|釐米|公尺)'}[L]
 # particle markers resolved by the DLL after a run-time value ({A/B}: A after a final consonant)
 MARKERS = {'{이/가}', '{을/를}', '{은/는}', '{과/와}', '{으로/로}', '{아/야}', '{이나/나}', '{이에요/예요}',
@@ -264,6 +307,12 @@ def check_style(u, en, tr):
         errs += [f'{i}: {e}' for e in ar_errors(tr)]
         if re.fullmatch(r'\s*_[^_]*_\s*', en) and not re.match(r'\s*«', tr):
             errs.append(f'{i}: the whole English is speech (_..._) but the Arabic does not start with «')
+        if '  ' in tr.strip() and '  ' not in en.strip():
+            errs.append(f'{i}: two spaces in a row')
+    if HI:
+        errs += [f'{i}: {e}' for e in hi_errors(tr)]
+        if re.fullmatch(r'\s*_[^_]*_\s*', en) and not re.match(r'\s*“', tr):
+            errs.append(f'{i}: the whole English is speech (_..._) but the Hindi does not start with “')
         if '  ' in tr.strip() and '  ' not in en.strip():
             errs.append(f'{i}: two spaces in a row')
     if ZH:
@@ -359,6 +408,52 @@ def ar_errors(tr):
     return errs
 
 
+# Hindi typography and the religion / caste rules (game-localization skill, target/hi/guide.md section 8).
+# Python's \b fails on Devanagari (vowel signs are not \w): use these boundaries.
+HB = r'(?<![\u0900-\u0963\u0966-\u097F])'
+HE = r'(?![\u0900-\u0963\u0966-\u097F])'
+HM = r'(?:ओं|ओ|[\u0901\u0902\u093E-\u094C])*'
+HI_SPACE_BEFORE = re.compile(r'[\u0900-\u097F”’]\s+[।?!,;:.](?![.:])')
+HI_PERIOD = re.compile(r'(?<=[\u0900-\u0963])\.(?=\s|$|[”’)])')
+HI_GOD = re.compile(HB + r'(?:भगवान|ईश्वर|परमेश्वर|परमात्मा|प्रभु|ख़ुदा|अल्लाह)' + HM + HE)
+HI_DEITY = re.compile(HB + r'(?:राम|कृष्ण|शिव|महादेव|विष्णु|नारायण|ब्रह्मा|दुर्गा|गणेश|हनुमान|सरस्वती|पार्वती|इंद्र|इन्द्र|यमराज|कामदेव|सूर्यदेव|अग्निदेव)(?:जी)?' + HE)
+HI_FORMULA = re.compile(r'ॐ|स्वस्तिक|हरि ?ओम|जय श्री|नमः शिवाय|हर हर महादेव|जय माता दी|राम[- ]राम|हे राम|तथास्तु|इंशा ?अल्लाह|सत श्री अकाल|आमीन')
+HI_RITUAL = re.compile(HB + r'(?:आरती|प्रसाद|तिलक|हवन|यज्ञ|अभिषेक|भजन|कीर्तन|व्रत|पूजा-पाठ|पंडित|पुरोहित|ऋषि|मुनि|संन्यासी|मोक्ष|निर्वाण|यमलोक|पाताल|अधोलोक)' + HM + HE)
+HI_FAITH = re.compile(HB + r'(?:नमाज़?|मस्जिद|इमाम|क़ुरान|कुरान|जन्नत|पैग़?ंबर|गुरुद्वारा|लंगर|तीर्थंकर|भिक्षु|चर्च(?!ा)|पादरी|बाइबिल|मसीह)' + HM + HE)
+HI_CASTE = re.compile(HB + r'(?:ब्राह्मण|क्षत्रिय|वैश्य|शूद्र|दलित|अछूत|हरिजन|चांडाल|जनजाति|आदिवासी|बनिया|राजपूत|वर्ण)' + HM + HE)
+HI_CREATURE = re.compile(HB + r'(?:असुर|किन्नर|अप्सरा|अमृत|म्लेच्छ)' + HM + HE + r'|पवित्र गाय|गोहत्या|गोमाता|गौ ?रक्षक')
+
+
+def hi_errors(tr):
+    errs = []
+    tr = unicodedata.normalize('NFC', tr)
+    if '।।' in tr:
+        errs.append('two dandas: use ॥ or one ।')
+    m = HI_SPACE_BEFORE.search(tr)
+    if m:
+        errs.append(f'space before punctuation {m.group(0)!r}')
+    m = HI_PERIOD.search(tr)
+    if m:
+        errs.append('a Hindi sentence ends with । (danda), not "."')
+    if tr.count('“') != tr.count('”'):
+        errs.append(f'“ and ” are not paired ({tr.count("“")} vs {tr.count("”")})')
+    m = re.search(r'[०-९]', tr)
+    if m:
+        errs.append('Devanagari digits: this patch uses 0-9')
+    m = re.search(r'(?<![\u0915-\u0939\u093C])[\u093E-\u094C]|[\u093E-\u094C]{2}', tr)
+    if m:
+        errs.append(f'vowel sign without a consonant or doubled near {tr[max(0, m.start() - 3):m.end() + 2]!r}')
+    for rx, what in ((HI_GOD, 'real-God word (fictional gods: देवता / देवी / the god\'s name)'),
+                     (HI_DEITY, 'name of a real deity'), (HI_FORMULA, 'sacred formula or symbol'),
+                     (HI_RITUAL, 'Hindu ritual word for a fictional faith (use प्रार्थना, पूजा करना, मंदिर, पुजारी...)'),
+                     (HI_FAITH, 'word of a real religion'), (HI_CASTE, 'caste word for a fictional class or people'),
+                     (HI_CREATURE, 'creature or cow-politics word (see STYLE_hi.md)')):
+        m = rx.search(tr)
+        if m:
+            errs.append(f'{what}: {m.group(0)!r}')
+    return errs
+
+
 def marker_errors(k, tr):
     """Particle-marker and full-width-symbol errors (exe and scenario strings)."""
     errs = []
@@ -375,4 +470,6 @@ def marker_errors(k, tr):
         errs += [f'{k}: {e}' for e in fr_errors(tr)]
     if AR:
         errs += [f'{k}: {e}' for e in ar_errors(tr)]
+    if HI:
+        errs += [f'{k}: {e}' for e in hi_errors(tr)]
     return errs

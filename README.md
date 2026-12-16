@@ -8,6 +8,7 @@ Unofficial fan translations of Spiderweb Software's RPG *Avernum: Escape From th
 | Deutsch (German) | Testversion v0.1.1 (prototype) | [de/](https://higesho.github.io/avernum-efp-l10n/de/) | [de-v0.1.1](https://github.com/higesho/avernum-efp-l10n/releases/tag/de-v0.1.1) |
 | Français (French) | version d’essai v0.1.1 (prototype) | [fr/](https://higesho.github.io/avernum-efp-l10n/fr/) | [fr-v0.1.1](https://github.com/higesho/avernum-efp-l10n/releases/tag/fr-v0.1.1) |
 | العربية (Arabic) | نسخة تجريبية v0.1.0 (prototype) | [ar/](https://higesho.github.io/avernum-efp-l10n/ar/) | [ar-v0.1.0](https://github.com/higesho/avernum-efp-l10n/releases/tag/ar-v0.1.0) |
+| हिंदी (Hindi) | प्रोटोटाइप v0.1.0 (prototype) | [hi/](https://higesho.github.io/avernum-efp-l10n/hi/) | [hi-v0.1.0](https://github.com/higesho/avernum-efp-l10n/releases/tag/hi-v0.1.0) |
 | 简体中文 (Simplified Chinese) | 试用版 v0.1.0 (prototype) | [zh-hans/](https://higesho.github.io/avernum-efp-l10n/zh-hans/) | [zh-hans-v0.1.0](https://github.com/higesho/avernum-efp-l10n/releases/tag/zh-hans-v0.1.0) |
 | 繁體中文 (Traditional Chinese, Taiwan) | 試玩版 v0.1.0 (prototype) | [zh-hant/](https://higesho.github.io/avernum-efp-l10n/zh-hant/) | [zh-hant-v0.1.0](https://github.com/higesho/avernum-efp-l10n/releases/tag/zh-hant-v0.1.0) |
 | 日本語 (Japanese) | v0.9.6 (separate project) | [avernum-efp-jp](https://higesho.github.io/avernum-efp-jp/) | [releases](https://github.com/higesho/avernum-efp-jp/releases/latest) |

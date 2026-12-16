@@ -110,7 +110,11 @@ static int g_cjkSpacing = 0;   // extra px between CJK glyphs
 #define ENC_EUCJP 1
 #define ENC_EUCKR 2
 #define ENC_MACROMAN 3
-static int g_eucjp = ENC_EUCKR; // text encoding of game files: ENC_EUCJP, ENC_EUCKR, ENC_MACROMAN, 0 = UTF-8
+#define ENC_DEVA 4 // one byte per Devanagari code point (see deva_cp)
+static int g_eucjp = ENC_EUCKR; // text encoding of game files: ENC_EUCJP, ENC_EUCKR, ENC_MACROMAN, ENC_DEVA, 0 = UTF-8
+static int g_indic = 0;         // [text] indic=1: Devanagari syllables are drawn whole by GDI (see cluster_indic)
+static int g_lineExtra = 0;     // [font] line_extra: px added to the line advance of wrapped text
+static int g_markRows = 0;      // [font] mark_rows: % of the cell kept above and below it for marks (0 = by script)
 static int g_markDyLower = 0;   // [font] mark_dy_lower: px added to the height of accents over small letters
 static int g_markDyUpper = -3;  // [font] mark_dy_upper: the same over capitals
 static int g_markDot = 0;       // [font] mark_dot: size of an umlaut dot in px (0 = by font size)
@@ -147,7 +151,10 @@ static void load_config(const char *dir)
     _snprintf(ini, sizeof ini, "%s\\avernum_l10n.ini", dir);
     GetPrivateProfileStringA("text", "encoding", "euckr", enc, sizeof enc, ini);
     g_eucjp = !_stricmp(enc, "eucjp") ? ENC_EUCJP : (!_stricmp(enc, "utf8") || !_stricmp(enc, "utf-8")) ? 0
-            : !_stricmp(enc, "macroman") ? ENC_MACROMAN : ENC_EUCKR;
+            : !_stricmp(enc, "macroman") ? ENC_MACROMAN : !_stricmp(enc, "deva1") ? ENC_DEVA : ENC_EUCKR;
+    g_indic = GetPrivateProfileIntA("text", "indic", g_eucjp == ENC_DEVA, ini);
+    g_lineExtra = GetPrivateProfileIntA("font", "line_extra", 0, ini);
+    g_markRows = GetPrivateProfileIntA("font", "mark_rows", 0, ini);
     GetPrivateProfileStringA("text", "wrap", (g_eucjp == ENC_EUCJP || !g_eucjp) ? "cjk" : "space", enc, sizeof enc, ini);
     g_wrapSpace = _stricmp(enc, "cjk") != 0;
     g_wrapFrench = !_stricmp(enc, "french");
@@ -160,13 +167,15 @@ static void load_config(const char *dir)
         lstrcpynA(g_fontFace, "Malgun Gothic", sizeof g_fontFace);
     if (g_eucjp == ENC_MACROMAN)
         lstrcpynA(g_fontFace, "Palatino Linotype", sizeof g_fontFace); // the game's own font is a Palatino
+    if (g_eucjp == ENC_DEVA)
+        lstrcpynA(g_fontFace, "Nirmala UI", sizeof g_fontFace);
     g_markDyLower = GetPrivateProfileIntA("font", "mark_dy_lower", g_markDyLower, ini);
     g_markDyUpper = GetPrivateProfileIntA("font", "mark_dy_upper", g_markDyUpper, ini);
     g_markDx = GetPrivateProfileIntA("font", "mark_dx", g_markDx, ini);
     g_markDot = GetPrivateProfileIntA("font", "mark_dot", g_markDot, ini);
     GetPrivateProfileStringA("font", "face", g_fontFace, g_fontFace, sizeof g_fontFace, ini);
     // GDI charset of the font (134 = GB2312 for Simplified Chinese, 136 = Big5 for Traditional)
-    g_fontCharset = GetPrivateProfileIntA("font", "charset", g_eucjp == ENC_MACROMAN ? DEFAULT_CHARSET : SHIFTJIS_CHARSET, ini);
+    g_fontCharset = GetPrivateProfileIntA("font", "charset", (g_eucjp == ENC_MACROMAN || g_eucjp == ENC_DEVA) ? DEFAULT_CHARSET : SHIFTJIS_CHARSET, ini);
     g_fontWeight = GetPrivateProfileIntA("font", "weight", g_fontWeight, ini);
     g_sizeAdjust = GetPrivateProfileIntA("font", "size_adjust", g_sizeAdjust, ini);
     g_yAdjust = GetPrivateProfileIntA("font", "y_adjust", g_yAdjust, ini);
@@ -218,6 +227,8 @@ typedef struct
     DWORD key; // (fontIdx << 24) | codepoint, 0 = empty
     unsigned char page;
     short x, y, w, h, adv;
+    signed char ox;  // px of the bitmap left of the pen position (marks that hang left)
+    signed char top; // rows of the bitmap above the cell (marks above the letters)
 } CGlyph;
 
 #define CACHE_SIZE 16384
@@ -328,14 +339,55 @@ static HFONT get_hfont(int fi, const BYTE *font)
     return g_hfont[fi];
 }
 
+// ---------------------------------------------------------------- Devanagari syllables
+// A syllable (consonants joined by virama, vowel signs, nasal marks) is shaped by GDI as one
+// string and cached as one glyph; its unit carries CLUSTER_BASE + index into this table.
+#define CLUSTER_BASE 0x200000u
+#define MAX_CLUSTERS 8192
+#define CLUSTER_LEN 8
+static WCHAR g_clusters[MAX_CLUSTERS][CLUSTER_LEN];
+static int g_nClusters;
+static int g_clusterHash[MAX_CLUSTERS * 2]; // index + 1, 0 = empty
+
+static int is_deva_consonant(DWORD cp) { return (cp >= 0x0915 && cp <= 0x0939) || (cp >= 0x0958 && cp <= 0x095F) || (cp >= 0x0978 && cp <= 0x097F); }
+static int is_deva_mark(DWORD cp)
+{
+    return (cp >= 0x0900 && cp <= 0x0903) || (cp >= 0x093A && cp <= 0x094F && cp != 0x093D) ||
+           (cp >= 0x0951 && cp <= 0x0957) || cp == 0x0962 || cp == 0x0963 || cp == 0x200C || cp == 0x200D;
+}
+
+static DWORD cluster_id(const WCHAR *w, int n)
+{
+    DWORD h = 2166136261u;
+    int i, k;
+    for (i = 0; i < n; i++)
+        h = (h ^ w[i]) * 16777619u;
+    for (k = h & (MAX_CLUSTERS * 2 - 1);; k = (k + 1) & (MAX_CLUSTERS * 2 - 1))
+    {
+        int id = g_clusterHash[k] - 1;
+        if (id < 0)
+            break;
+        // w holds exactly n code units (no terminator): compare n of them, then the stored length
+        if (!memcmp(g_clusters[id], w, n * sizeof(WCHAR)) && (n == CLUSTER_LEN || g_clusters[id][n] == 0))
+            return CLUSTER_BASE + id;
+    }
+    if (g_nClusters >= MAX_CLUSTERS)
+        return w[0]; // table full: draw the first code point only
+    memcpy(g_clusters[g_nClusters], w, n * sizeof(WCHAR));
+    if (n < CLUSTER_LEN)
+        g_clusters[g_nClusters][n] = 0;
+    g_clusterHash[k] = g_nClusters + 1;
+    return CLUSTER_BASE + g_nClusters++;
+}
+
 static CGlyph *get_glyph(const BYTE *font, DWORD cp)
 {
     int fi = font_index(font);
     DWORD key = ((DWORD)fi << 24) | cp;
     DWORD h = (cp * 2654435761u ^ (DWORD)fi * 40503u) & (CACHE_SIZE - 1);
     CGlyph *g;
-    WCHAR wc[2];
-    int wn, bh, adv, x, y, synth, dot = 0, gap = 0, top;
+    WCHAR wc[CLUSTER_LEN];
+    int wn, bh, adv, x, y, synth, dot = 0, gap = 0, top, bot = 0, ox = 0, bw;
     SIZE sz;
     DWORD *rgba;
     GLint oldRow, oldAlign;
@@ -352,7 +404,13 @@ static CGlyph *get_glyph(const BYTE *font, DWORD cp)
 
     ensure_gdi();
     SelectObject(g_dc, get_hfont(fi, font));
-    if (cp >= 0x10000)
+    if (cp >= CLUSTER_BASE)
+    {
+        const WCHAR *c = g_clusters[cp - CLUSTER_BASE];
+        for (wn = 0; wn < CLUSTER_LEN && c[wn]; wn++)
+            wc[wn] = c[wn];
+    }
+    else if (cp >= 0x10000)
     {
         wc[0] = (WCHAR)(0xD800 + ((cp - 0x10000) >> 10));
         wc[1] = (WCHAR)(0xDC00 + ((cp - 0x10000) & 0x3FF));
@@ -380,15 +438,29 @@ static CGlyph *get_glyph(const BYTE *font, DWORD cp)
     // Arabic sits higher in the cell than CJK, so hamza and other marks above the letters would be
     // cut off at the top of the cell: keep some rows above it (drawn above the line, see draw_line_ltr).
     top = g_rtl ? bh / 4 + 1 : 0;
-    if (bh + top > g_shelfH)
-        top = g_shelfH - bh;
+    // Devanagari: vowel signs, nasal marks and reph rise above the cell, u/uu/ri signs hang below it,
+    // and a few signs reach left of the pen or right of the advance.
+    if (g_indic)
+    {
+        top = bot = (bh * (g_markRows > 0 ? g_markRows : 40) + 99) / 100;
+        ox = 2;
+    }
+    if (g_markRows > 0 && !g_indic)
+        top = (bh * g_markRows + 99) / 100;
+    if (bh + top + bot > g_shelfH)
+        g_shelfH = bh + top + bot > DIB_H ? DIB_H : bh + top + bot;
+    if (bh + top + bot > DIB_H)
+        top = bot = (DIB_H - bh) / 2;
+    bw = adv + (g_indic ? 2 * ox + 1 : 0);
+    if (bw > DIB_W)
+        bw = DIB_W;
 
     memset(g_dibBits, 0, DIB_W * DIB_H * 4);
-    TextOutW(g_dc, 0, -g_emTop[fi] + g_yAdjust + top, wc, wn);
+    TextOutW(g_dc, ox, -g_emTop[fi] + g_yAdjust + top, wc, wn);
     GdiFlush();
-    bh += top;
+    bh += top + bot;
 
-    if (g_pageCount == 0 || g_curX + adv + 2 > g_texW)
+    if (g_pageCount == 0 || g_curX + bw + 2 > g_texW)
     {
         g_curX = 1;
         g_curY += g_shelfH;
@@ -399,25 +471,25 @@ static CGlyph *get_glyph(const BYTE *font, DWORD cp)
             return NULL;
     }
 
-    rgba = (DWORD *)malloc((size_t)adv * bh * 4 + 4);
+    rgba = (DWORD *)malloc((size_t)bw * bh * 4 + 4);
     for (y = 0; y < bh; y++)
-        for (x = 0; x < adv; x++)
+        for (x = 0; x < bw; x++)
         {
             DWORD p = (y < DIB_H) ? g_dibBits[y * DIB_W + x] : 0;
             DWORD a = ((p & 0xff) + ((p >> 8) & 0xff) + ((p >> 16) & 0xff)) / 3;
             a = g_alphaLut[a];
-            rgba[y * adv + x] = (a << 24) | 0x00ffffff;
+            rgba[y * bw + x] = (a << 24) | 0x00ffffff;
         }
     if (synth)
         for (y = 0; y < bh; y++)
-            for (x = 0; x < adv; x++)
-                rgba[y * adv + x] = (y >= MARK_ROW(bh) && y < MARK_ROW(bh) + dot && (x < dot || x >= dot + gap) ? 0xff000000u : 0) | 0x00ffffff;
+            for (x = 0; x < bw; x++)
+                rgba[y * bw + x] = (y >= MARK_ROW(bh) && y < MARK_ROW(bh) + dot && (x < dot || x >= dot + gap) ? 0xff000000u : 0) | 0x00ffffff;
 #ifdef AVL10N_TEST
     {
         int nz = 0, ymin = 99, ymax = -1;
         for (y = 0; y < bh; y++)
-            for (x = 0; x < adv; x++)
-                if (rgba[y * adv + x] >> 24)
+            for (x = 0; x < bw; x++)
+                if (rgba[y * bw + x] >> 24)
                     nz++, ymin = y < ymin ? y : ymin, ymax = y > ymax ? y : ymax;
         jp_log("glyph U+%04x font %d adv=%d bh=%d nonzero=%d rows %d-%d at %d,%d\n", cp, fi, adv, bh, nz, ymin, ymax, g_curX, g_curY);
     }
@@ -428,7 +500,7 @@ static CGlyph *get_glyph(const BYTE *font, DWORD cp)
     glGetIntegerv(GL_UNPACK_ALIGNMENT, &oldAlign);
     glPixelStorei(GL_UNPACK_ROW_LENGTH, 0);
     glPixelStorei(GL_UNPACK_ALIGNMENT, 4);
-    glTexSubImage2D(g_target, 0, g_curX, g_curY, adv, bh, GL_RGBA, GL_UNSIGNED_BYTE, rgba);
+    glTexSubImage2D(g_target, 0, g_curX, g_curY, bw, bh, GL_RGBA, GL_UNSIGNED_BYTE, rgba);
     glPixelStorei(GL_UNPACK_ROW_LENGTH, oldRow);
     glPixelStorei(GL_UNPACK_ALIGNMENT, oldAlign);
     free(rgba);
@@ -437,10 +509,12 @@ static CGlyph *get_glyph(const BYTE *font, DWORD cp)
     g->page = (unsigned char)(g_pageCount - 1);
     g->x = (short)g_curX;
     g->y = (short)g_curY;
-    g->w = (short)adv;
+    g->w = (short)bw;
     g->h = (short)bh;
+    g->ox = (signed char)ox;
+    g->top = (signed char)top;
     g->adv = (short)(adv + g_cjkSpacing - (g_rtl && joins_left_form(cp) ? g_rtlJoinOverlap : 0));
-    g_curX += adv + 2;
+    g_curX += bw + 2;
     return g;
 }
 
@@ -570,6 +644,66 @@ static void macroman_unit(unsigned char c, Unit *u)
     u->ascii = 0;
 }
 
+// Merge each Devanagari syllable of u[0..n) into one unit. Returns the new count.
+static int cluster_indic(Unit *u, int n)
+{
+    int i = 0, o = 0;
+    while (i < n)
+    {
+        int j = i + 1;
+        if (u[i].cp >= 0x0900 && u[i].cp <= 0x097F && !is_deva_mark(u[i].cp))
+            while (j < n && j - i < CLUSTER_LEN)
+            {
+                DWORD c = u[j].cp, p = u[j - 1].cp;
+                if (is_deva_mark(c))
+                    j++;
+                else if (is_deva_consonant(c) && (p == 0x094D || ((p == 0x200C || p == 0x200D) && j >= 2 && u[j - 2].cp == 0x094D)))
+                    j++;
+                else
+                    break;
+            }
+        u[o] = u[i];
+        if (j - i > 1)
+        {
+            WCHAR w[CLUSTER_LEN];
+            int k;
+            for (k = i; k < j; k++)
+                w[k - i] = (WCHAR)u[k].cp;
+            u[o].cp = cluster_id(w, j - i);
+        }
+        o++;
+        i = j;
+    }
+    return o;
+}
+
+// One-byte Devanagari (encoding=deva1): byte 0x80 + k is U+0900 + k, except slots of code points
+// Hindi never uses, which carry punctuation. 0xD0-0xD5 are the same dashes and quotes as in MacRoman,
+// so English text left in the game files still shows them.
+static const WORD kDevaSlots[][2] = {
+    {0x80, 0x200C}, {0x84, 0x200D}, {0xD0, 0x2013}, {0xD1, 0x2014}, {0xD2, 0x201C},
+    {0xD3, 0x201D}, {0xD4, 0x2018}, {0xD5, 0x2019}, {0xD6, 0x2026}};
+static DWORD deva_cp(unsigned char c)
+{
+    int i;
+    for (i = 0; i < (int)(sizeof kDevaSlots / sizeof kDevaSlots[0]); i++)
+        if (kDevaSlots[i][0] == c)
+            return kDevaSlots[i][1];
+    return 0x0900 + (c - 0x80);
+}
+static int deva_byte(WCHAR w)
+{
+    int i;
+    if (w < 0x80)
+        return w;
+    for (i = 0; i < (int)(sizeof kDevaSlots / sizeof kDevaSlots[0]); i++)
+        if (kDevaSlots[i][1] == w)
+            return kDevaSlots[i][0];
+    if (w >= 0x0900 && w <= 0x097F && deva_cp((unsigned char)(0x80 + w - 0x0900)) == w)
+        return 0x80 + w - 0x0900;
+    return -1;
+}
+
 // Decode EUC-JP, EUC-KR, MacRoman or UTF-8 (per config), falling back to the game's MacRoman
 // cleanup for bytes that are not part of a valid sequence.
 static int decode(const unsigned char *s, Unit *u, int max)
@@ -584,6 +718,14 @@ static int decode(const unsigned char *s, Unit *u, int max)
         if (c >= 0x80 && g_eucjp == ENC_MACROMAN)
         {
             macroman_unit(c, &u[n]);
+            n++;
+            s++;
+            continue;
+        }
+        if (c >= 0x80 && g_eucjp == ENC_DEVA)
+        {
+            u[n].cp = deva_cp(c);
+            u[n].ascii = 0;
             n++;
             s++;
             continue;
@@ -978,11 +1120,11 @@ static void draw_line_ltr(const BYTE *font, Unit *u, int n, int x, int y, int r,
             CGlyph *gl = get_glyph(font, u[i].cp);
             if (gl && u[i].cp != 0x3000)
             {
-                int top = gl->h - bh; // rows kept above the cell (Arabic)
+                int top = gl->top, gx = x - gl->ox; // rows kept above the cell (Arabic, Devanagari), px left of the pen
                 DWORD src1 = ((DWORD)(WORD)gl->x << 16) | (WORD)gl->y;
                 DWORD src2 = ((DWORD)(WORD)(gl->x + gl->w) << 16) | (WORD)(gl->y + gl->h);
-                DWORD dst1 = ((DWORD)(WORD)x << 16) | (WORD)(y - top);
-                DWORD dst2 = ((DWORD)(WORD)(x + gl->w) << 16) | (WORD)(y + bh);
+                DWORD dst1 = ((DWORD)(WORD)gx << 16) | (WORD)(y - top);
+                DWORD dst2 = ((DWORD)(WORD)(gx + gl->w) << 16) | (WORD)(y - top + gl->h);
                 *(float *)VA(A_COLOR_R) = r / 31.0f;
                 *(float *)VA(A_COLOR_G) = g / 31.0f;
                 *(float *)VA(A_COLOR_B) = b / 31.0f;
@@ -1106,6 +1248,8 @@ static void __cdecl my_draw_text(int mode, const char *str, int code, int r, int
     n = decode((const unsigned char *)str, u, MAX_UNITS);
     if (g_particles)
         n = resolve_particles(u, n);
+    if (g_indic)
+        n = cluster_indic(u, n);
     g_rtlNow = 0;
     if (g_rtl)
     {
@@ -1136,6 +1280,7 @@ static void __cdecl my_draw_text(int mode, const char *str, int code, int r, int
     else if (mode == 0)
     {
         int maxw = rect[3] - rect[1] - 6;
+        lh += g_lineExtra; // Devanagari: room for marks above and below the letters
         // German and other longer languages: text that overflows a fixed box (intro slides, help)
         // gets a smaller game font. The box remembers the smallest font it needed, so all its
         // paragraphs (the intro slides draw each one separately) use the same size.
@@ -1161,7 +1306,7 @@ static void __cdecl my_draw_text(int mode, const char *str, int code, int r, int
                     continue;
                 f2 = font_for_code(c2);
                 measure(f2, u, n);
-                if (wrap_text(f2, u, n, maxw, 0, 0, c2 + 1, 0, 0, 0, 0) * (c2 + 1) <= rect[2] - rect[0] - 2)
+                if (wrap_text(f2, u, n, maxw, 0, 0, c2 + 1 + g_lineExtra, 0, 0, 0, 0) * (c2 + 1 + g_lineExtra) <= rect[2] - rect[0] - 2)
                     break;
             }
             if (k == 4)
@@ -1171,7 +1316,7 @@ static void __cdecl my_draw_text(int mode, const char *str, int code, int r, int
             if (slot >= 0 && c2 < shrunkCode[slot])
                 shrunkCode[slot] = c2;
             f2 = font_for_code(c2);
-            lh2 = c2 + 1;
+            lh2 = c2 + 1 + g_lineExtra;
             measure(f2, u, n);
             font = f2;
             lh = lh2;
@@ -1305,6 +1450,22 @@ static char *to_game_encoding(const char *utf8, int *unmappable)
     *unmappable = 0;
     if (!g_eucjp)
         return _strdup(utf8);
+    if (g_eucjp == ENC_DEVA)
+    {
+        w = (WCHAR *)malloc(wn * sizeof(WCHAR));
+        MultiByteToWideChar(CP_UTF8, 0, utf8, -1, w, wn);
+        out = (char *)malloc(wn + 1);
+        for (i = n = 0; i < wn && w[i]; i++)
+        {
+            int b = deva_byte(w[i]);
+            if (b < 0)
+                b = '?', *unmappable = 1;
+            out[n++] = (char)b;
+        }
+        out[n] = 0;
+        free(w);
+        return out;
+    }
     if (g_eucjp == ENC_MACROMAN)
     {
         w = (WCHAR *)malloc(wn * sizeof(WCHAR));

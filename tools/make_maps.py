@@ -48,6 +48,10 @@ SEAM_X = ((700 - 12.2) / 1.303 + 656.0 / 1.3044) / 2   # middle of the strip bot
 # gives each one in the target language, drawn with an OFL font. Vertical labels are drawn
 # horizontally across the box for scripts that are not written vertically.
 LANG = os.environ.get('L10N_LANG', 'ko')
+if LANG == 'hi':   # Pillow has no shaper here: Devanagari is drawn by Windows GDI (gdi_text.py)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import gdi_text
+    gdi_text.install()
 if LANG != 'ja':
     import json
     _root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -60,7 +64,10 @@ if LANG != 'ja':
     # null: the name is the same as in the English map, so its original lettering is kept
     LABELS = [(lab[0], _map[lab[1]]) + tuple(lab[2:]) for lab in LABELS if _map[lab[1]] is not None]
     if LANG not in ('ko', 'zh-hans', 'zh-hant', 'ar'):  # Latin-script names are never written vertically (Arabic: rotated)
+        # the tall decorative lettering of a vertical name (Avernum) is lighter than the other labels: erase it harder
+        STRONG = {lab[0] for lab in LABELS if lab[2]} if LANG == 'hi' else set()
         LABELS = [lab[:2] + (False,) + tuple(lab[3:]) for lab in LABELS]
+STRONG = globals().get('STRONG', set())
 
 
 def tbox(box, tr, w, h):
@@ -72,15 +79,18 @@ def tbox(box, tr, w, h):
     return [int(round(v)) for v in b]
 
 
-def erase(rgb, boxes, margin=8):
+def erase(rgb, boxes, margin=8, strong=()):
     gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
     glow = cv2.blur(gray, (15, 15))
     mask = np.zeros(gray.shape, np.uint8)
     H, W = gray.shape
-    for x0, y0, x1, y1 in boxes:
+    for i, (x0, y0, x1, y1) in enumerate(boxes):
         x0, y0, x1, y1 = max(0, x0 - margin), max(0, y0 - margin // 2), min(W, x1 + margin), min(H, y1 + margin // 2)
         g, gl = gray[y0:y1, x0:x1], glow[y0:y1, x0:x1]
         mask[y0:y1, x0:x1] |= (((g < 145) & (gl > 135)).astype(np.uint8) * 255)
+        if i in strong:   # anything clearly darker than its surroundings
+            med = cv2.medianBlur(gray, 31)[y0:y1, x0:x1].astype(int)
+            mask[y0:y1, x0:x1] |= ((g.astype(int) < med - 22).astype(np.uint8) * 255)
     mask = cv2.dilate(mask, np.ones((3, 3), np.uint8))
     return cv2.inpaint(rgb, mask, 5, cv2.INPAINT_TELEA)
 
@@ -125,7 +135,11 @@ def draw_label(img, box, text, vertical, scale):
             cy += size
     else:
         max_w = bw * 1.3 + 4 * scale          # Japanese names may be a little wider than the English
+        if LANG == 'hi':   # Devanagari labels are wide: keep them closer to the box so neighbours do not touch
+            max_w = bw * 1.1 + 4 * scale
         size = int(min(bh / len(lines) * 0.95, 26 * scale))
+        if LANG == 'hi' and len(lines) > 1:   # tall Devanagari lines: two-line labels a little smaller
+            size = int(size * 0.85)
         while size > 9:
             f = ImageFont.truetype(FONT, size)
             if max(f.getbbox(t)[2] for t in lines) <= max_w:
@@ -159,10 +173,11 @@ def main(argv):
             eb = tbox(b, tr, w, h)
             if eb:
                 g = lab[3] if len(lab) > 3 else b
-                placed.append((eb, tbox(g, tr, w, h) if len(lab) > 3 else eb, t, v, (g[0] + g[2]) / 2))
-        rgb = erase(np.array(im), [p[0] for p in placed], int(round(8 * tr[0])))
+                placed.append((eb, tbox(g, tr, w, h) if len(lab) > 3 else eb, t, v, (g[0] + g[2]) / 2, b))
+        rgb = erase(np.array(im), [p[0] for p in placed], int(round(8 * tr[0])),
+                    [i for i, p in enumerate(placed) if p[5] in STRONG])
         img = Image.fromarray(rgb)
-        for eb, db, t, v, cx in placed:
+        for eb, db, t, v, cx, _b in placed:
             # G176/G177 are shown side by side and overlap a little at the seam (G200 x 503-528):
             # a label that crosses an image edge would show up twice. Draw it whole in one half,
             # chosen by its centre, and only erase the old lettering in the other half.

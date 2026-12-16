@@ -32,6 +32,12 @@
 #define V_BLOCK "040104B0"
 #define V_LANG 0x0401
 #define V_NAME "Avernum: Escape From the Pit – تعريب غير رسمي"
+#elif defined(L10N_HI)
+#define V_BIN 0,1,0,0
+#define V_STR "0.1.0"
+#define V_BLOCK "043904B0"
+#define V_LANG 0x0439
+#define V_NAME "Avernum: Escape From the Pit – हिंदी अनुवाद (अनौपचारिक)"
 #else
 #define V_BIN 0,1,1,0
 #define V_STR "0.1.1"
