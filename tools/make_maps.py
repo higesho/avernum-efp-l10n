@@ -59,7 +59,7 @@ if LANG != 'ja':
         raise SystemExit('images_%s.json _maps is missing: %s' % (LANG, ' | '.join(_missing)))
     # null: the name is the same as in the English map, so its original lettering is kept
     LABELS = [(lab[0], _map[lab[1]]) + tuple(lab[2:]) for lab in LABELS if _map[lab[1]] is not None]
-    if LANG not in ('ko', 'zh-hans', 'zh-hant'):  # Latin-script names are never written vertically
+    if LANG not in ('ko', 'zh-hans', 'zh-hant', 'ar'):  # Latin-script names are never written vertically (Arabic: rotated)
         LABELS = [lab[:2] + (False,) + tuple(lab[3:]) for lab in LABELS]
 
 
@@ -89,9 +89,26 @@ def draw_label(img, box, text, vertical, scale):
     x0, y0, x1, y1 = box
     bw, bh = x1 - x0, y1 - y0
     lines = text.split('|')
+    if LANG == 'ar':   # Pillow has no shaper here: draw the visual order (arabic_visual.py)
+        import sys as _sys; _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from arabic_visual import visual
+        lines = [visual(x) for x in lines]
     layer = Image.new('L', img.size, 0)
     d = ImageDraw.Draw(layer)
-    if vertical:
+    if vertical and LANG == 'ar':   # Arabic cannot be stacked: draw it along the box, rotated to read bottom to top
+        t = lines[0]
+        size = int(bw * 0.8)
+        while size > 9:
+            f = ImageFont.truetype(FONT, size)
+            if f.getbbox(t)[2] <= bh * 0.9:
+                break
+            size -= 1
+        f = ImageFont.truetype(FONT, size)
+        bb = f.getbbox(t)
+        tmp = Image.new('L', (bh, bw), 0)
+        ImageDraw.Draw(tmp).text(((bh - bb[2]) / 2, (bw - (bb[3] + bb[1])) / 2), t, font=f, fill=255)
+        layer.paste(tmp.rotate(90, expand=True), (int(x0), int(y0)))
+    elif vertical:
         n = len(text)
         size = int(min(bw * 0.85, bh / n * 0.95))
         f = ImageFont.truetype(FONT, size)

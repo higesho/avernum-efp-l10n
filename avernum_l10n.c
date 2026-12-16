@@ -122,6 +122,25 @@ static int g_fitFont = 0;       // [text] fit_font: 1 = wrapped text taller than
 static int g_particles = 1;     // 1 = resolve Korean particle markers {A/B} after the preceding word
 static int g_lineGap = 1;      // min px between the CJK em box and the next line
 
+#include "arabic_shape.h"
+static int g_rtl;                // [text] rtl=1: Arabic, right to left (see shape_arabic)
+static int g_rtlNow;             // the text being drawn has Arabic in it (else it keeps the game's left alignment)
+static int g_baseline = 88;      // [font] baseline: GDI baseline, in % of the em from the top of the cell
+static int g_rtlJoinOverlap = 0; // [font] join_overlap: px a joining glyph overlaps its left neighbour
+// initial and medial forms (and tatweel) connect to the glyph drawn on their left
+static int joins_left_form(DWORD cp)
+{
+    int i;
+    if (cp == 0x0640)
+        return 1;
+    if (cp < 0xFE70 || cp > 0xFEFC)
+        return 0;
+    for (i = 0; i < (int)(sizeof kArabicForms / sizeof kArabicForms[0]); i++)
+        if ((kArabicForms[i][3] && kArabicForms[i][3] == cp) || (kArabicForms[i][4] && kArabicForms[i][4] == cp))
+            return 1;
+    return 0;
+}
+
 static void load_config(const char *dir)
 {
     char ini[MAX_PATH], enc[16];
@@ -134,6 +153,9 @@ static void load_config(const char *dir)
     g_wrapFrench = !_stricmp(enc, "french");
     g_particles = GetPrivateProfileIntA("text", "particles", g_eucjp == ENC_EUCKR, ini);
     g_fitFont = GetPrivateProfileIntA("text", "fit_font", 0, ini);
+    g_rtl = GetPrivateProfileIntA("text", "rtl", 0, ini);
+    g_rtlJoinOverlap = GetPrivateProfileIntA("font", "join_overlap", 0, ini);
+    g_baseline = GetPrivateProfileIntA("font", "baseline", 88, ini);
     if (g_eucjp == ENC_EUCKR)
         lstrcpynA(g_fontFace, "Malgun Gothic", sizeof g_fontFace);
     if (g_eucjp == ENC_MACROMAN)
@@ -299,8 +321,8 @@ static HFONT get_hfont(int fi, const BYTE *font)
                                   DEFAULT_PITCH, g_fontFace);
         SelectObject(g_dc, g_hfont[fi]);
         GetTextMetricsW(g_dc, &tm);
-        // Place the ideographic em box (approx. 0.88em above baseline) at the top of the cell.
-        g_emTop[fi] = tm.tmAscent - (int)(em * 0.88 + 0.5) - shift;
+        // Place the baseline [font] baseline % of the em below the top of the cell (88: the ideographic em box fills the cell; Arabic sits higher).
+        g_emTop[fi] = tm.tmAscent - (int)(em * g_baseline / 100.0 + 0.5) - shift;
         jp_log("font %d: box=%d em=%d ascent=%d descent=%d emTop=%d\n", fi, bh, em, tm.tmAscent, tm.tmDescent, g_emTop[fi]);
     }
     return g_hfont[fi];
@@ -313,7 +335,7 @@ static CGlyph *get_glyph(const BYTE *font, DWORD cp)
     DWORD h = (cp * 2654435761u ^ (DWORD)fi * 40503u) & (CACHE_SIZE - 1);
     CGlyph *g;
     WCHAR wc[2];
-    int wn, bh, adv, x, y, synth, dot = 0, gap = 0;
+    int wn, bh, adv, x, y, synth, dot = 0, gap = 0, top;
     SIZE sz;
     DWORD *rgba;
     GLint oldRow, oldAlign;
@@ -355,10 +377,16 @@ static CGlyph *get_glyph(const BYTE *font, DWORD cp)
     if (adv > DIB_W - 2)
         adv = DIB_W - 2;
     bh = box_h(font);
+    // Arabic sits higher in the cell than CJK, so hamza and other marks above the letters would be
+    // cut off at the top of the cell: keep some rows above it (drawn above the line, see draw_line_ltr).
+    top = g_rtl ? bh / 4 + 1 : 0;
+    if (bh + top > g_shelfH)
+        top = g_shelfH - bh;
 
     memset(g_dibBits, 0, DIB_W * DIB_H * 4);
-    TextOutW(g_dc, 0, -g_emTop[fi] + g_yAdjust, wc, wn);
+    TextOutW(g_dc, 0, -g_emTop[fi] + g_yAdjust + top, wc, wn);
     GdiFlush();
+    bh += top;
 
     if (g_pageCount == 0 || g_curX + adv + 2 > g_texW)
     {
@@ -411,7 +439,7 @@ static CGlyph *get_glyph(const BYTE *font, DWORD cp)
     g->y = (short)g_curY;
     g->w = (short)adv;
     g->h = (short)bh;
-    g->adv = (short)(adv + g_cjkSpacing);
+    g->adv = (short)(adv + g_cjkSpacing - (g_rtl && joins_left_form(cp) ? g_rtlJoinOverlap : 0));
     g_curX += adv + 2;
     return g;
 }
@@ -724,6 +752,160 @@ static int resolve_particles(Unit *u, int n)
     return o;
 }
 
+// ---------------------------------------------------------------- Arabic (right to left)
+// [text] rtl=1: the text files hold Arabic in logical order (UTF-8). At draw time each letter takes its
+// contextual form (presentation forms U+FE70-FEFC, drawn one by one with the GDI font), lam + alef
+// become one ligature, and every line is wrapped in logical order first, then reordered for display
+// (Arabic right to left, runs of Latin letters and digits left to right) and right-aligned.
+
+static const WORD *arabic_forms(DWORD cp)
+{
+    int i;
+    if (cp < 0x0621 || cp > 0x064A)
+        return NULL;
+    for (i = 0; i < (int)(sizeof kArabicForms / sizeof kArabicForms[0]); i++)
+        if (kArabicForms[i][0] == cp)
+            return kArabicForms[i];
+    return NULL;
+}
+static int is_harakah(DWORD cp) { return (cp >= 0x064B && cp <= 0x065F) || cp == 0x0670; }
+// joins the following letter (dual-joining or tatweel)
+static int joins_next(DWORD cp)
+{
+    const WORD *f = arabic_forms(cp);
+    return cp == 0x0640 || (f && f[3]);
+}
+// can join the preceding letter
+static int joins_prev(DWORD cp)
+{
+    const WORD *f = arabic_forms(cp);
+    return cp == 0x0640 || (f && f[2]);
+}
+static int is_rtl_cp(DWORD cp) { return (cp >= 0x0590 && cp <= 0x08FF) || (cp >= 0xFB1D && cp <= 0xFEFC); }
+
+// Logical Arabic letters -> contextual forms, in place. Harakat are dropped (the per-glyph drawing
+// cannot place them). Returns the new count.
+static int shape_arabic(Unit *u, int n)
+{
+    int i, o = 0;
+    for (i = 0; i < n; i++)
+        if (!is_harakah(u[i].cp))
+            u[o++] = u[i];
+    n = o;
+    o = 0;
+    {
+        DWORD prev = 0; // logical letter before u[i] (u[o - 1] already holds a shaped form)
+        for (i = 0; i < n; i++)
+        {
+            DWORD c = u[i].cp, next;
+            const WORD *f = arabic_forms(c);
+            int jp, jn, k;
+            if (!f)
+            {
+                u[o++] = u[i];
+                prev = c;
+                continue;
+            }
+            jp = joins_next(prev) && joins_prev(c);
+            if (c == 0x0644 && i + 1 < n)
+            {
+                for (k = 0; k < (int)(sizeof kLamAlef / sizeof kLamAlef[0]); k++)
+                    if (kLamAlef[k][0] == u[i + 1].cp)
+                        break;
+                if (k < (int)(sizeof kLamAlef / sizeof kLamAlef[0]))
+                {
+                    u[o] = u[i];
+                    u[o].cp = jp ? kLamAlef[k][2] : kLamAlef[k][1];
+                    u[o].ascii = 0;
+                    o++;
+                    prev = u[i + 1].cp; // alef: joins nothing after it
+                    i++;
+                    continue;
+                }
+            }
+            next = i + 1 < n ? u[i + 1].cp : 0; // not yet overwritten (o <= i)
+            jn = joins_next(c) && joins_prev(next);
+            u[o] = u[i];
+            u[o].cp = jp && jn ? f[4] : jp ? f[2] : jn ? f[3] : f[1];
+            u[o].ascii = 0;
+            o++;
+            prev = c;
+        }
+    }
+    return o;
+}
+
+static DWORD mirror_cp(DWORD cp)
+{
+    switch (cp)
+    {
+    case '(': return ')';
+    case ')': return '(';
+    case '[': return ']';
+    case ']': return '[';
+    case '{': return '}';
+    case '}': return '{';
+    case '<': return '>';
+    case '>': return '<';
+    case 0xAB: return 0xBB;
+    case 0xBB: return 0xAB;
+    }
+    return cp;
+}
+
+// strong left-to-right: Latin letters and digits (digits keep their order inside Arabic text)
+static int is_ltr_unit(const Unit *u)
+{
+    DWORD c = u->cp;
+    if (c < 0x80)
+        return (c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z') || (c >= '0' && c <= '9');
+    return !is_rtl_cp(c) && c >= 0xC0 && c < 0x2000;
+}
+
+// Visual order of one line with a right-to-left base: runs of left-to-right units (Latin words,
+// numbers, and the spaces or punctuation between two of them, as in "Fort Avernum" or "12.5")
+// keep their order; everything else is reversed and brackets are mirrored.
+static int reorder_line(const Unit *src, int n, Unit *dst)
+{
+    int i = 0, o = n;
+    while (i < n)
+    {
+        if (is_ltr_unit(&src[i]))
+        {
+            int j = i + 1, last = i, k;
+            while (j < n)
+            {
+                if (is_ltr_unit(&src[j]))
+                    last = j;
+                else if (is_rtl_cp(src[j].cp) || src[j].cp == '|')
+                    break;
+                j++;
+            }
+            // units i..last stay in order, placed before (to the left of) what came earlier
+            o -= last - i + 1;
+            for (k = i; k <= last; k++)
+                dst[o + k - i] = src[k];
+            i = last + 1;
+        }
+        else
+        {
+            o--;
+            dst[o] = src[i];
+            dst[o].cp = mirror_cp(src[i].cp);
+            i++;
+        }
+    }
+    return n;
+}
+
+static int line_width(const Unit *u, int n)
+{
+    int i, w = 0;
+    for (i = 0; i < n; i++)
+        w += u[i].w;
+    return w;
+}
+
 static void measure(const BYTE *font, Unit *u, int n)
 {
     int i, x = 0;
@@ -744,7 +926,7 @@ static void measure(const BYTE *font, Unit *u, int n)
     }
 }
 
-static void draw_line(const BYTE *font, Unit *u, int n, int x, int y, int r, int g, int b)
+static void draw_line_ltr(const BYTE *font, Unit *u, int n, int x, int y, int r, int g, int b)
 {
     DrawAsciiFn drawAscii = (DrawAsciiFn)VA(A_DRAW_ASCII);
     char buf[1024];
@@ -796,9 +978,10 @@ static void draw_line(const BYTE *font, Unit *u, int n, int x, int y, int r, int
             CGlyph *gl = get_glyph(font, u[i].cp);
             if (gl && u[i].cp != 0x3000)
             {
+                int top = gl->h - bh; // rows kept above the cell (Arabic)
                 DWORD src1 = ((DWORD)(WORD)gl->x << 16) | (WORD)gl->y;
-                DWORD src2 = ((DWORD)(WORD)(gl->x + gl->w) << 16) | (WORD)(gl->y + bh);
-                DWORD dst1 = ((DWORD)(WORD)x << 16) | (WORD)y;
+                DWORD src2 = ((DWORD)(WORD)(gl->x + gl->w) << 16) | (WORD)(gl->y + gl->h);
+                DWORD dst1 = ((DWORD)(WORD)x << 16) | (WORD)(y - top);
                 DWORD dst2 = ((DWORD)(WORD)(x + gl->w) << 16) | (WORD)(y + bh);
                 *(float *)VA(A_COLOR_R) = r / 31.0f;
                 *(float *)VA(A_COLOR_G) = g / 31.0f;
@@ -809,6 +992,18 @@ static void draw_line(const BYTE *font, Unit *u, int n, int x, int y, int r, int
             i++;
         }
     }
+}
+
+// Draw one line; with rtl the line is reordered for display first.
+static void draw_line(const BYTE *font, Unit *u, int n, int x, int y, int r, int g, int b)
+{
+    static Unit vis[1024];
+    if (g_rtlNow && n <= (int)(sizeof vis / sizeof vis[0]))
+    {
+        reorder_line(u, n, vis);
+        u = vis;
+    }
+    draw_line_ltr(font, u, n, x, y, r, g, b);
 }
 
 // ---------------------------------------------------------------- replacement
@@ -859,7 +1054,8 @@ static int wrap_text(const BYTE *font, Unit *u, int n, int maxw, int x, int y, i
             {
                 // re-measure x relative to line start
                 if (draw)
-                    draw_line(font, u + start, e - start, x, y, r, g, b);
+                    draw_line(font, u + start, e - start,
+                              g_rtlNow ? x + maxw - line_width(u + start, e - start) : x, y, r, g, b);
             }
         }
         if (next >= n)
@@ -910,6 +1106,13 @@ static void __cdecl my_draw_text(int mode, const char *str, int code, int r, int
     n = decode((const unsigned char *)str, u, MAX_UNITS);
     if (g_particles)
         n = resolve_particles(u, n);
+    g_rtlNow = 0;
+    if (g_rtl)
+    {
+        n = shape_arabic(u, n);
+        for (i = 0; i < n && !g_rtlNow; i++)
+            g_rtlNow = is_rtl_cp(u[i].cp);
+    }
     if (mode == 2)
         for (i = 0; i < n; i++)
             if (u[i].cp == '|')

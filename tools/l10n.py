@@ -21,6 +21,10 @@ the exe string table; the DLL decodes the same way, see avernum_l10n.ini):
   zh-hans, zh-hant  UTF-8: GBK and Big5 trail bytes overlap ASCII ('\', '|', '_'), UTF-8 bytes never do.
       A hanzi is three bytes. The DLL draws every non-ASCII character with the GDI font (Microsoft
       YaHei / Microsoft JhengHei). Traditional is converted from Simplified (OpenCC s2twp) and reviewed.
+  ar  UTF-8, Modern Standard Arabic in logical order (two bytes per letter). The DLL ([text] rtl=1) shapes
+      the letters into their contextual forms, wraps each line in logical order, then reverses it for
+      display (Latin names and digits stay left to right) and right-aligns it. Harakat are dropped at
+      draw time, so the text should not rely on them. Western digits 0-9.
 """
 import os
 import re
@@ -28,19 +32,21 @@ import re
 L = os.environ.get('L10N_LANG', 'ko')
 
 ZH = L in ('zh-hans', 'zh-hant')
-CHARSET = {'ko': 'EUC-KR (KS X 1001)', 'de': 'MacRoman', 'fr': 'MacRoman', 'zh-hans': 'UTF-8', 'zh-hant': 'UTF-8'}[L]
+AR = L == 'ar'
+U8 = ZH or AR  # UTF-8 game text
+CHARSET = {'ko': 'EUC-KR (KS X 1001)', 'de': 'MacRoman', 'fr': 'MacRoman', 'zh-hans': 'UTF-8', 'zh-hant': 'UTF-8', 'ar': 'UTF-8'}[L]
 # characters of the target script: a unit without any is reported as "left in English"
 NATIVE = {'ko': r'[가-힣]',
           'de': r'[äöüÄÖÜß]|\b(?:der|die|das|und|ist|nicht|ein|eine|einen|du|ich|wir|ihr|Sie|mit|zu|den|dem|auf|für|von|sich|es|hat|sind|war|nach|aus|noch|auch|hier|wird|kann)\b',
           'fr': r'[éèêàçùâîôûœÉÈÀ]|\b(?:le|la|les|des|du|un|une|et|est|pas|vous|nous|je|il|elle|ce|qui|que|dans|pour|sur|avec|au|aux|ne|sont|mais|ici|votre|vos)\b',
-          'zh-hans': r'[一-鿿]', 'zh-hant': r'[一-鿿]'}[L]
+          'zh-hans': r'[一-鿿]', 'zh-hant': r'[一-鿿]', 'ar': r'[ء-ي]'}[L]
 NATIVE_RE = re.compile(NATIVE)
 
 
 def left_english(en, tr):
     """True when a translation looks untranslated. Korean: no Hangul at all. Latin-script languages share
     letters and many words with English, so only a translation identical to the English counts."""
-    if L == 'ko' or ZH:
+    if L == 'ko' or ZH or AR:
         return not NATIVE_RE.search(tr)
     return tr.strip().lower() == en.strip().lower()
 
@@ -77,6 +83,20 @@ def term_used(term, tr):
             if stem not in low:
                 return False
         return True
+    if L == 'ar':
+        # Arabic adds ال and attached prepositions (بالإمبراطورية، للإمبراطورية), changes case endings
+        # (الأفيرنيون / الأفيرنيين) and the article of a construct state: compare word stems.
+        if term in tr:
+            return True
+        def stems(w):
+            out = set()
+            for pre in ('', 'ال', 'لل', 'وال', 'فال', 'بال', 'كال', 'و', 'ف', 'ب', 'ل'):
+                if w.startswith(pre) and len(w) - len(pre) >= 2:
+                    x = w[len(pre):]
+                    out.add(re.sub(r'(?:ون|ين|ان|ات|ة|ه|ي|ا)$', '', x) if len(x) > 3 else x)
+            return out
+        have = set().union(*[stems(w) for w in re.findall(r'[ء-ي]+', tr)] or [set()])
+        return all(stems(w) & have for w in re.findall(r'[ء-ي]+', term))
     if L != 'de':
         return term in tr
     if term in tr:
@@ -91,8 +111,27 @@ def term_used(term, tr):
     return True
 
 
+# Arabic: letters, tatweel, harakat (dropped by the DLL), Arabic punctuation, quotes and dashes the GDI font draws
+AR_ALLOWED = set(chr(c) for c in range(0x0621, 0x063B)) | set(chr(c) for c in range(0x0640, 0x0653)) | set('،؛؟٪«»“”‘’…–—°')
+NORMALIZE_AR = str.maketrans({'\u00a0': ' ', '\u202f': ' ', '\u2009': ' ', '−': '-', 'ی': 'ي', 'ک': 'ك'})
+
+
 def enc(s):
     """str -> game bytes. Raises UnicodeEncodeError for characters the game cannot show."""
+    if AR:
+        out = bytearray()
+        for i, ch in enumerate(s.replace('ى\u0654', 'ئ').translate(NORMALIZE_AR)):
+            o = ord(ch)
+            if o < 0x80:
+                out.append(o)
+            elif 0xDC80 <= o <= 0xDCFF:  # original MacRoman byte kept by errors='surrogateescape'
+                out.append(o - 0xDC00)
+            elif ch in AR_ALLOWED:
+                out += ch.encode('utf-8')
+            else:
+                raise UnicodeEncodeError(CHARSET, s, i, i + 1, 'not allowed in Arabic text (presentation forms, '
+                                         'Persian letters and Arabic-Indic digits are not used)')
+        return bytes(out)
     if ZH:
         out = bytearray()
         for i, ch in enumerate(s.translate(NORMALIZE_ZH)):
@@ -156,7 +195,7 @@ def enc_lossy(s):
 
 
 def dec(b):
-    if ZH:
+    if U8:
         return b.decode('utf-8', errors='replace')
     return b.decode('mac_roman' if L in ('de', 'fr') else 'cp949', errors='replace')
 
@@ -175,7 +214,7 @@ def path(tdir, name):
 
 METRIC = {'ko': r'미터|센티|킬로', 'de': r'\b(?:Meter|Zentimeter|Kilometer|Millimeter)\b|\d\s?(?:m|cm|km)\b',
           'fr': r'\b(?:mètres?|centimètres?|kilomètres?|millimètres?)\b|\d\s?(?:m|cm|km)\b',
-          'zh-hans': r'[\d一二三四五六七八九十百千几数]\s*(?:米|公里|厘米|公尺)', 'zh-hant': r'[\d一二三四五六七八九十百千幾數]\s*(?:米|公里|釐米|公尺)'}[L]
+          'ar': r'(?<![ء-ي])(?:[وبل]?ال)?(?:(?:متر|أمتار|كيلومتر|سنتيمتر)(?:ًا|ا|ات)?|سم|كم)(?![ء-ي])', 'zh-hans': r'[\d一二三四五六七八九十百千几数]\s*(?:米|公里|厘米|公尺)', 'zh-hant': r'[\d一二三四五六七八九十百千幾數]\s*(?:米|公里|釐米|公尺)'}[L]
 # particle markers resolved by the DLL after a run-time value ({A/B}: A after a final consonant)
 MARKERS = {'{이/가}', '{을/를}', '{은/는}', '{과/와}', '{으로/로}', '{아/야}', '{이나/나}', '{이에요/예요}',
            '{이라는/라는}', '{}'}
@@ -219,6 +258,12 @@ def check_style(u, en, tr):
         if re.fullmatch(r'\s*_[^_]*_\s*', en) and not re.match(r'\s*«', tr):
             errs.append(f'{i}: the whole English is speech (_..._) but the French does not start with «')
         errs += [f'{i}: {e}' for e in fr_errors(tr)]
+        if '  ' in tr.strip() and '  ' not in en.strip():
+            errs.append(f'{i}: two spaces in a row')
+    if AR:
+        errs += [f'{i}: {e}' for e in ar_errors(tr)]
+        if re.fullmatch(r'\s*_[^_]*_\s*', en) and not re.match(r'\s*«', tr):
+            errs.append(f'{i}: the whole English is speech (_..._) but the Arabic does not start with «')
         if '  ' in tr.strip() and '  ' not in en.strip():
             errs.append(f'{i}: two spaces in a row')
     if ZH:
@@ -280,6 +325,40 @@ def fr_errors(tr):
     return errs
 
 
+# Arabic typography and the religion rules (the game's faiths are all fictional)
+AR_LATIN_PUNCT = re.compile(r'[ء-ي][\s»”]*[?,;]|[?,;]\s*[ء-ي]')
+AR_SPACE_BEFORE = re.compile(r'[ء-ي»”]\s+[،؛؟!.:](?!\.)')
+AR_ISLAMIC = re.compile(r'(?<![ء-ي])(?:[وفبل]?الله|اللهم|إن ?شاء ?الله|الحمد ?لله|سبحان ?الله|بسم ?الله|ما ?شاء ?الله)(?![ء-ي])')
+AR_RITUAL = re.compile(r'(?<![ء-ي])(?:[وفبل]|لل)?(?:ال)?(?:صلاة|صلوات|وضوء|مسجد|مساجد|إمام|قرآن|سورة|نبي|أنبياء|حج)(?![ء-ي])')
+
+
+def ar_errors(tr):
+    errs = []
+    m = AR_LATIN_PUNCT.search(tr)
+    if m:
+        errs.append(f'Latin punctuation next to Arabic {m.group(0)!r} (use ؟ ، ؛)')
+    if tr.count('«') != tr.count('»'):
+        errs.append(f'« and » are not paired ({tr.count("«")} vs {tr.count("»")})')
+    if tr.count('“') != tr.count('”'):
+        errs.append('“ and ” are not paired')
+    m = AR_SPACE_BEFORE.search(tr)
+    if m:
+        errs.append(f'space before punctuation {m.group(0)!r}')
+    m = re.search(r'(?<![ء-ي])و\s+(?=[ء-ي])', tr)
+    if m:
+        errs.append('the conjunction و is written joined to the next word (وذهب, not و ذهب)')
+    m = AR_ISLAMIC.search(tr)
+    if m:
+        errs.append(f'Islamic name or formula {m.group(0)!r}: the gods of this game are fictional (إله / آلهة)')
+    m = AR_RITUAL.search(tr)
+    if m:
+        errs.append(f'Islamic ritual word {m.group(0)!r} for a fictional faith (use دعاء، معبد، مزار، كاهن...)')
+    m = re.search(r'[٠-٩۰-۹]', tr)
+    if m:
+        errs.append('Arabic-Indic digits: this patch uses 0-9')
+    return errs
+
+
 def marker_errors(k, tr):
     """Particle-marker and full-width-symbol errors (exe and scenario strings)."""
     errs = []
@@ -294,4 +373,6 @@ def marker_errors(k, tr):
         errs += [f'{k}: {e}' for e in zh_errors(tr)]
     if L == 'fr':
         errs += [f'{k}: {e}' for e in fr_errors(tr)]
+    if AR:
+        errs += [f'{k}: {e}' for e in ar_errors(tr)]
     return errs

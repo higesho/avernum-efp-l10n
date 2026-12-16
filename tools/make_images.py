@@ -155,6 +155,10 @@ if LANG != 'ja':
                 if _l not in _map:
                     _missing.add(_l)
                 _lines.extend(_map.get(_l, _l).split('\n'))   # a translation may take two lines
+            if LANG == 'ar':   # Pillow has no shaper here: draw the visual order (arabic_visual.py)
+                import sys as _sys; _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+                from arabic_visual import visual
+                _lines = [visual(x) for x in _lines]
             _new.append((_t[0], _lines, _font) + tuple(_t[3:]))
         _spec['texts'] = _new
     if _missing:

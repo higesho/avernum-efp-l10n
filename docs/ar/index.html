@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avernum: Escape From the Pit – التعريب العربي (نسخة تجريبية)</title>
+<meta name="description" content="تعريب غير رسمي للعبة تقمّص الأدوار «Avernum: Escape From the Pit» من Spiderweb Software (نسخة Steam): الحوارات والكتب والأدوات ونصوص الواجهة والخرائط بالعربية.">
+<meta property="og:title" content="Avernum: Escape From the Pit – التعريب العربي (نسخة تجريبية)">
+<meta property="og:description" content="عالم أفيرنوم الجوفي بالعربية: تعريب غير رسمي للحوارات والكتب والأدوات ونصوص الواجهة والخرائط.">
+<meta property="og:image" content="https://higesho.github.io/avernum-efp-l10n/ar/img/worldmap.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #120f0c;
+  --bg2: #1b1712;
+  --panel: #231d16;
+  --line: #3a3026;
+  --text: #e9e1d2;
+  --muted: #b3a690;
+  --gold: #d9b26a;
+  --gold2: #f0d79c;
+  --accent: #7fb7a4;
+  --danger: #e48a6d;
+  --radius: 10px;
+  --serif: "Amiri", "Traditional Arabic", serif;
+  --sans: "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  line-height: 1.9;
+  font-size: 17px;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--gold2); }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+/* hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(180deg, rgba(18,15,12,.55) 0%, rgba(18,15,12,.82) 60%, var(--bg) 100%),
+    url("img/worldmap.jpg") center 30% / cover no-repeat;
+}
+.hero .wrap { padding-top: 88px; padding-bottom: 72px; }
+.eyebrow {
+  display: inline-block;
+  font-size: 13px;
+
+  color: var(--accent);
+  border: 1px solid rgba(127,183,164,.45);
+  border-radius: 999px;
+  padding: 2px 12px;
+  margin-bottom: 18px;
+  background: rgba(18,15,12,.5);
+}
+h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(30px, 5.4vw, 54px);
+  line-height: 1.25;
+  margin: 0 0 6px;
+  color: var(--gold2);
+  text-shadow: 0 2px 18px rgba(0,0,0,.7);
+}
+h1 small {
+  display: block;
+  font-size: .5em;
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: .04em;
+  margin-top: 6px;
+}
+.lead {
+  max-width: 640px;
+  font-size: 17px;
+  color: var(--text);
+  text-shadow: 0 1px 8px rgba(0,0,0,.8);
+  margin: 20px 0 30px;
+}
+.cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: var(--radius);
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 17px;
+  transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+.btn-primary {
+  background: linear-gradient(180deg, #e7c47c, #c8974a);
+  color: #23170a;
+  box-shadow: 0 6px 24px rgba(217,178,106,.25), inset 0 1px 0 rgba(255,255,255,.4);
+}
+.btn-primary:hover { transform: translateY(-1px); box-shadow: 0 10px 30px rgba(217,178,106,.35), inset 0 1px 0 rgba(255,255,255,.4); }
+.btn-ghost { color: var(--text); border: 1px solid var(--line); background: rgba(35,29,22,.7); }
+.btn-ghost:hover { border-color: var(--gold); }
+.btn svg { width: 20px; height: 20px; }
+.meta { font-size: 13px; color: var(--muted); margin-top: 14px; }
+
+/* sections */
+section { padding: 64px 0 8px; }
+h2 {
+  font-family: var(--serif);
+  font-size: 28px;
+  color: var(--gold2);
+  margin: 0 0 22px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(270deg, var(--line), transparent); }
+h3 { font-size: 18px; margin: 0 0 6px; color: var(--text); }
+p { margin: 0 0 14px; }
+.muted { color: var(--muted); }
+
+/* gallery */
+.gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.shot { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.shot a { display: block; background: #000; }
+.shot img { width: 100%; aspect-ratio: 16 / 11; object-fit: cover; object-position: center; transition: opacity .15s; }
+.shot a:hover img { opacity: .9; }
+.shot figcaption { padding: 10px 14px 12px; font-size: 14px; color: var(--muted); }
+.shot figcaption b { color: var(--text); font-weight: 700; }
+
+/* stats */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 26px; }
+.stat { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+.stat .num { font-family: var(--serif); font-size: 30px; font-weight: 800; color: var(--gold2); line-height: 1.2; font-variant-numeric: tabular-nums; }
+.stat .lbl { font-size: 13px; color: var(--muted); }
+
+.features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 28px; list-style: none; padding: 0; margin: 0; }
+.features li { padding-right: 22px; position: relative; }
+.features li::before { content: ""; position: absolute; right: 2px; top: .8em; width: 8px; height: 8px; border-radius: 2px; background: var(--gold); transform: rotate(45deg); }
+
+/* steps */
+.steps { counter-reset: step; list-style: none; padding: 0; margin: 0 0 20px; display: grid; gap: 14px; }
+.steps li {
+  counter-increment: step;
+  position: relative;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 64px 14px 18px;
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute; right: 18px; top: 16px;
+  width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center;
+  font-family: var(--serif); font-weight: 800;
+  background: var(--gold); color: #23170a;
+}
+.steps li p:last-child { margin-bottom: 0; }
+code, kbd {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: .9em;
+  background: #2e261d;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 1px 6px;
+}
+.note {
+  border-right: 3px solid var(--accent);
+  background: rgba(127,183,164,.08);
+  padding: 12px 16px;
+  border-radius: var(--radius) 0 0 var(--radius);
+  margin: 0 0 14px;
+}
+.note.warn { border-right-color: var(--danger); background: rgba(228,138,109,.08); }
+
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+.card p:last-child, .card ul:last-child { margin-bottom: 0; }
+.card ul { padding-right: 1.2em; padding-left: 0; margin: 0 0 12px; }
+
+footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 28px 0 40px; font-size: 13px; color: var(--muted); }
+footer p { margin: 0 0 6px; }
+
+@media (max-width: 760px) {
+  .hero .wrap { padding-top: 56px; padding-bottom: 48px; }
+  .gallery, .features, .cols { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .wrap { padding: 0 16px; }
+  .btn { width: 100%; justify-content: center; }
+}
+.parent-link {
+  display: inline-block;
+  margin: 0 0 18px;
+  font-size: 13px;
+  opacity: .85;
+  text-decoration: none;
+}
+.parent-link:hover { opacity: 1; text-decoration: underline; }
+.ltr { direction: ltr; unicode-bidi: isolate; }
+code, kbd { direction: ltr; unicode-bidi: isolate; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <a class="parent-link" href="../">→ Avernum: Escape From the Pit — Translations / الترجمات / 翻訳</a><br>
+    <span class="eyebrow">تعريب غير رسمي من المعجبين · نسخة تجريبية <span class="ltr">v0.1.0</span></span>
+    <h1><span class="ltr">Avernum: Escape From the Pit</span><small>التعريب العربي</small></h1>
+    <p class="lead">
+      نُفيتم إلى عالم أفيرنوم الجوفي، فابقوا على قيد الحياة في الكهوف وابحثوا عن طريق العودة إلى السطح.
+      هذا التعريب ينقل جوهرة ألعاب تقمّص الأدوار من Spiderweb Software إلى العربية: الحوارات والكتب والأدوات
+      ونصوص الواجهة، بل والخرائط أيضًا، مكتوبة من اليمين إلى اليسار بحروف متصلة.
+    </p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://github.com/higesho/avernum-efp-l10n/releases/tag/ar-v0.1.0">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        تنزيل التعريب
+      </a>
+      <a class="btn btn-ghost" href="#install">التثبيت</a>
+    </div>
+    <p class="meta">لنظام Windows (جُرّب على نسخة Steam؛ لم تُجرَّب نسخ GOG وغيرها) · لا يحتوي على أي ملف أصلي من ملفات اللعبة</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="note warn" style="margin-top:36px">
+    <b>هذه نسخة تجريبية.</b> أُنجزت الترجمة بمساعدة الذكاء الاصطناعي، ولم يُراجَع عرضها داخل اللعبة إلا في بدايتها.
+    إذا لاحظتم جملًا ركيكة أو أخطاء في الترجمة أو في العرض فأبلغونا عنها في <a href="https://github.com/higesho/avernum-efp-l10n/issues">GitHub Issues</a>،
+    وبالعربية طبعًا.
+  </div>
+
+  <div class="note">
+    <b>تنبيه بشأن المحتوى.</b> هذه اللعبة عمل خيالي من إنتاج غربي. تحتوي على آلهة وأديان وطقوس مختلَقة (معابد ومذابح ودعاء وقرابين)،
+    وعلى شياطين وموتى أحياء وسحر، وعلى ذكر الخمر والقمار. تُرجمت كما هي دون حذف أو تغيير في المعنى.
+    آلهة اللعبة كلها خيالية، ولذلك تُسمّى «الإله» و«الآلهة»، ولم تُستعمل في الترجمة ألفاظ دينية إسلامية.
+  </div>
+
+  <section id="screens">
+    <h2>لقطات من اللعبة</h2>
+    <div class="gallery">
+      <figure class="shot">
+        <a href="img/title.jpg"><img src="img/title.jpg" alt="قائمة العنوان بالعربية" loading="lazy"></a>
+        <figcaption><b>شاشة العنوان</b> – القائمة أيضًا بالعربية</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/intro.jpg"><img src="img/intro.jpg" alt="مقدمة القصة بالعربية" loading="lazy"></a>
+        <figcaption><b>المقدمة</b> – كيف نُفيتم إلى ما تحت الأرض</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/party.jpg"><img src="img/party.jpg" alt="إنشاء المجموعة مع نصوص المساعدة بالعربية" loading="lazy"></a>
+        <figcaption><b>إنشاء المجموعة</b> – نصوص المساعدة بالعربية</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/character.jpg"><img src="img/character.jpg" alt="صفحة خصائص الشخصية بالعربية" loading="lazy"></a>
+        <figcaption><b>خصائص الشخصية</b> – الخصائص والمقاومات والمهارات</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/tutorial.jpg"><img src="img/tutorial.jpg" alt="الدرس التعليمي في حصن أفيرنوم بالعربية" loading="lazy"></a>
+        <figcaption><b>الدرس التعليمي</b> – الخطوات الأولى في حصن أفيرنوم</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/worldmap.jpg"><img src="img/worldmap.jpg" alt="خريطة العالم بأسماء الأماكن العربية" loading="lazy"></a>
+        <figcaption><b>خريطة العالم</b> – أُعيدت كتابة أسماء الأماكن</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>ما الذي تُرجم</h2>
+    <div class="stats">
+      <div class="stat"><div class="num">11978</div><div class="lbl">نصًّا من الحوارات والكتب والأحداث</div></div>
+      <div class="stat"><div class="num">1685</div><div class="lbl">اسمًا للشخصيات والأدوات والتعاويذ</div></div>
+      <div class="stat"><div class="num">1121</div><div class="lbl">اسمًا للأماكن واللافتات والأوصاف</div></div>
+      <div class="stat"><div class="num">929</div><div class="lbl">رسالة من رسائل الشاشة والقتال</div></div>
+    </div>
+    <ul class="features">
+      <li>كل الحوارات والردود، والكتب والملاحظات، وأوصاف المهام</li>
+      <li>أسماء الأدوات والتعاويذ والمهارات والسمات والمخلوقات وأوصافها</li>
+      <li>القوائم والأزرار والتلميحات وسجل القتال وسائر نصوص الشاشة</li>
+      <li>المدن والمناطق واللافتات والنصوص التي تظهر عند دخول مكان</li>
+      <li>16 صورة فيها نصوص، مثل قائمة العنوان وعناوين النوافذ</li>
+      <li>أسماء الأماكن على الخرائط (أُعيدت كتابتها لتوافق الترجمة)</li>
+    </ul>
+    <p class="muted" style="margin-top:18px">
+      تتبع أسماء الأعلام مسردًا موحدًا. يخاطبكم الراوي والتعليمات بصيغة الجمع (أنتم)، لأنكم مجموعة من المغامرين.
+      تُرسم الحروف العربية بخط Tahoma من Windows متصلةً بأشكالها السياقية، وتُعرض الكلمات اللاتينية والأرقام داخل السطر من اليسار إلى اليمين.
+      أما الكتابة داخل صور اللعبة فبخط Amiri الحر (رخصة SIL Open Font License).
+    </p>
+  </section>
+
+  <section id="install">
+    <h2>التثبيت</h2>
+    <ol class="steps">
+      <li>
+        <h3>التنزيل</h3>
+        <p>من <a href="https://github.com/higesho/avernum-efp-l10n/releases/tag/ar-v0.1.0">صفحة الإصدار</a> نزّلوا الملف <code>AvernumEFP_AR_v0.1.0.zip</code> وفكّوا ضغطه.</p>
+      </li>
+      <li>
+        <h3>النسخ إلى مجلد اللعبة</h3>
+        <p>انسخوا <code>dsound.dll</code> و<code>avernum_l10n.ini</code> ومجلد <code>avernum_l10n</code> إلى مجلد اللعبة (المجلد الذي فيه <code>Avernum.exe</code>).</p>
+        <p class="muted">في Steam: انقروا بزر الفأرة الأيمن على اللعبة ← «إدارة» ← «تصفّح الملفات المحلية» لفتح هذا المجلد.</p>
+      </li>
+      <li>
+        <h3>التشغيل من Steam</h3>
+        <p>شغّلوا اللعبة من Steam كالمعتاد، فتظهر بالعربية. في التشغيل الأول تُنشأ البيانات العربية من ملفات اللعبة الموجودة لديكم.</p>
+      </li>
+    </ol>
+    <div class="note">
+      لا تُعدَّل ملفات اللعبة الأصلية. لا يحتوي التعريب على أي ملف من ملفات اللعبة؛ تُنشأ البيانات العربية من ملفاتكم أنتم
+      وتُحفظ في مجلد <code>avernum_l10n</code>.
+    </div>
+  </section>
+
+  <section id="more">
+    <h2>الإزالة · الإعدادات · ملاحظات</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>الإزالة</h3>
+        <p>احذفوا <code>dsound.dll</code> و<code>avernum_l10n.ini</code> ومجلد <code>avernum_l10n</code> من مجلد اللعبة، فتعود اللعبة إلى الإنجليزية.</p>
+      </div>
+      <div class="card">
+        <h3>الإعدادات</h3>
+        <p>في ملف <code>avernum_l10n.ini</code> داخل مجلد اللعبة يمكن تغيير الخط الذي تُرسم به الحروف العربية (الافتراضي Tahoma عريض)،
+        وكثافته وحجمه وموضعه، وتداخل الحروف المتصلة إذا ظهرت فجوات بينها.</p>
+      </div>
+    </div>
+    <div class="cols" style="margin-top:18px">
+      <div class="card">
+        <h3>عن النسخة التجريبية</h3>
+        <ul>
+          <li>رُوجعت داخل اللعبة القوائم وصفحة الشخصية والمقدمة والدرس التعليمي والتعليمات وخريطة العالم.</li>
+          <li>لم تُلعب اللعبة حتى نهايتها.</li>
+          <li>إذا حمّلتم حفظًا من النسخة الإنجليزية فقد تبقى النصوص المحفوظة فيه بالإنجليزية. يُنصح ببدء لعبة جديدة.</li>
+          <li>نافذة اختيار الدقة قبل بدء اللعبة (نافذة من Windows) تبقى بالإنجليزية.</li>
+          <li>كلمات السر التي تُكتب بلوحة المفاتيح أثناء الحوارات تقارنها اللعبة بالإنجليزية، ولذلك تُكتب كما في الأصل.</li>
+          <li>تُرسم الحروف بلا حركات، وبعض السطور ذات الموضع الثابت (مثل سجل الرسائل) تبقى محاذاتها إلى اليسار.</li>
+          <li>النصوص الطويلة في الإطارات الثابتة (المقدمة مثلًا) تُرسم بخط اللعبة الأصغر، وبعض صفحات التعليمات اختُصرت قليلًا.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>الإبلاغ عن مشكلة</h3>
+        <p>أبلغونا عن أخطاء العرض والترجمة والمواضع الركيكة في <a href="https://github.com/higesho/avernum-efp-l10n/issues">GitHub Issues</a>.
+        ذِكرُ المكان (المدينة، الشخص الذي تحادثونه…) ولقطةُ شاشة يساعداننا كثيرًا.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="history">
+    <h2>سجل الإصدارات</h2>
+    <ul>
+      <li><span class="ltr">v0.1.0</span> (2026-12-16): أول نسخة تجريبية.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="../">لغات أخرى / Other languages</a> · <a href="https://github.com/higesho/avernum-efp-l10n">مستودع GitHub</a></p>
+    <p>هذا تعريب غير رسمي من صنع المعجبين، ولا علاقة له بـ Spiderweb Software. استخدامه على مسؤوليتكم الخاصة.</p>
+    <p>Avernum علامة تجارية لـ Spiderweb Software. رسوم اللعبة الظاهرة في اللقطات ملك لـ Spiderweb Software.
+    خط الصور: Amiri (رخصة SIL Open Font License 1.1).</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -24,7 +24,9 @@ LITERAL_MAX = 510
 KIND_MAX = {'give_char_text_bubble': 39, 'cr_name': 19, 'set_name': 19, 'set_personality_name': 19,
             'ab_name': 19, 'ob_name': 19, 'it_name': 25,
             # joined as "<name><text>" into a 256-byte buffer by the DLL (0x47bcfc); name <= 19 bytes
-            'print_named_str': 230}
+            'print_named_str': 230,
+            # help topic titles (textdocs, every 20th id) are cut at 29 bytes in the help window's topic list
+            'help_topic': 29}
 
 
 def euc_len(s):
@@ -114,6 +116,8 @@ def main(argv):
             if extra:
                 errs.append(f'原文にないid: {extra[:10]}')
             for u in src['units']:
+                if name.startswith('textdocs') and int(u['id']) % 20 == 0:
+                    u = dict(u, kind='help_topic')
                 e, w = check_unit(u, out.get(str(u['id'])), gloss)
                 errs += e
                 warns += w
